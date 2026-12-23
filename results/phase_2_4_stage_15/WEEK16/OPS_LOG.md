@@ -12,6 +12,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-CHECK16-SPEECH-1 | 5.8281 | Complete |
 | W16-CHECK16-WASH-1 | 0.2344 | Complete |
 | W16-CHECK16-WASH-2a | 0.6250 | Complete |
+| W16-COOL-costello | 1.8906 | Complete |
 | W16-PERSON-0075 | 7.2031 | Complete |
 | W16-PERSON-0076 | 1.0625 | Complete |
 | W16-PERSON-1 | 2.8906 | Complete |
@@ -23,6 +24,14 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-PERSON-2-repair3 | 3099.6719 | Complete |
 | W16-PERSON-bind | 2.4688 | Complete |
 | W16-PERSON-seamless | 31.3125 | Complete |
+| W16-R1-PERSON-aspects | 8.3750 | Complete |
+| W16-R2-WASH-diurnal-atus | 15.3281 | Failed |
+| W16-R2-WASH-diurnal-atus-repair1 | 565.0156 | Complete |
+| W16-R3-SPEECH-chunk-overwriting | 5.2031 | Failed |
+| W16-R3-SPEECH-chunk-overwriting-repair1 | 16.2969 | Failed |
+| W16-R3-SPEECH-chunk-overwriting-repair2 | 64.9531 | Complete |
+| W16-R4-DEEP-BANKS-part2 | 453.3125 | Failed |
+| W16-R4-DEEP-BANKS-part4 | 283.5156 | Failed |
 | W16-REPAIR-1 | 14.5156 | Complete |
 | W16-REPAIR-1-cal | 26.8906 | Complete |
 | W16-REPAIR-bind | 4.4219 | Failed |
@@ -58,7 +67,7 @@ CPU accounting includes failed attempts. Supervision and verification are record
 | W16-WASH-urai | 1.2812 | Failed |
 | W16-WASH-urai-repair1 | 1.6562 | Complete |
 
-Execution CPU seconds total 23078.3750. Supervision and verification CPU seconds total 432.2031.
+Execution CPU seconds total 24492.2656. Supervision and verification CPU seconds total 462.5469.
 
 The initial REPAIR reader passed a set to a vector interface. The retry counted speakers but mistook reciprocal references for shared pair IDs. The additional counterpart check supersedes that field only.
 
@@ -66,7 +75,17 @@ The planning target is 360 CPU-hours. Only timed and qualified work counts towar
 
 The first Urai run refused nonpositive response times before fitting. The [retry](../../../docs/design/stage-15/week16/WASH-urai.md#response-clock-qualification) kept original adjacency and required two positive times. Retain both charges.
 
-The [six authorized studies](../../../docs/design/stage-15/week16/R46.md) completed in order while the CANDOR source request stayed open. A changed handoff stopped the initial source check before reservation. Revalidation added Costello to the roster. It retains the ordinary companion dependency.
+The [six authorized studies](../../../docs/design/stage-15/week16/R46.md) completed in order while the CANDOR source request stayed open. A changed handoff stopped the initial source check before reservation. Revalidation added Costello to the roster. The [next instruction](../../../docs/design/stage-15/week16/RESERVE.md) allows Costello and R1 through R4 to proceed before CANDOR.
+
+R2 completed the diary checkpoint and stopped on a floating-point sampling frequency in the first film slice. The retry checks for exactly 1000 Hz before converting to an integer index. A two-clock regression test passed. Both attempts remain charged.
+
+R3 stopped before replay because 1,447 local files did not equal 1,445 registered sessions. All original hashes and registered event counts matched. The [retry](../../../docs/design/stage-15/week16/R3-SPEECH-chunk-overwriting.md) keeps the prior two exclusions and the complete writer roster.
+
+The first R3 retry refused a non-text insertion. The second uses the existing 1,399-session timing roster across 61 writers, with original digests and event counts. No object was converted to text. Retain all attempts.
+
+[R4](../../../docs/design/stage-15/week16/R4-DEEP-BANKS.md) partitions the six passing banks by panel ordinal across five ordinary CPU slots. Part zero also replays the history discrepancy. All charged parts and the join count as one roster unit.
+
+The [R4 recovery](../../../docs/design/stage-15/week16/R4_RECOVERY.md) retained 807 and 814 checkpoints in parts four and two. Both reduced fits reproduced line search failures. Training-only refinement passed both derivative checks on the same panels. The five parts and every retry must reconcile before the joined report can land.
 
 SPEECH-2 stopped before the first acted fit. The [format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) confirmed that every stereo recording carries two identical copies. The retry accepts this layout only after checking every sample for equality. Each attempt retains its own charge.
 

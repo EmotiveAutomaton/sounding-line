@@ -34,12 +34,21 @@ UNITS = {'W16-'+u: ('inventory' if u=='BIND' else 'bind_'+u.split('-')[0].lower(
 for code in reg.CALS+reg.PAIRS+[reg.HOLM]+reg.WAVE3+reg.CONDITIONAL+reg.RESERVE:
     UNITS['W16-'+code] = (code.lower().replace('-','_'),reg.parents(code),6,3600)
 UNITS['W16-REPAIR-bind-pairs']=('bind_awry',['REPAIR-bind'],3,300)
+# Keep one scientific R4 row. The five interleaved sets make independent
+# claims on the same shared resources as every other measured child.
+DEEP='R4-DEEP-BANKS'
+PARTS=tuple(DEEP+'-part'+str(i) for i in range(5))
+for i,part in enumerate(PARTS):
+    UNITS['W16-'+part]=('r4_deep_banks',reg.parents(DEEP),7 if i==0 else 3,5100)
+UNITS['W16-'+DEEP]=('r4_deep_banks',reg.parents(DEEP)+list(PARTS),3,120)
 for code in reg.CALS:
     module, parents, memory, forecast=UNITS['W16-'+code]
     UNITS['W16-'+code]=(module,parents+['REPAIR-bind-pairs'],memory,forecast)
 
 
 def operator(u):
+    if u[4:] in PARTS and (RAW/u/'FAILED.json').is_file():
+        return importlib.import_module('runners.drive.cards.week16_r4_resume')
     return importlib.import_module('runners.drive.cards.week16_'+UNITS[u][0])
 
 
@@ -57,9 +66,9 @@ def pins(u):
     local.extend(op.inputs(u))
     if u[4:] in reg.CALS:
         local.extend([REG.parent/'CALIBRATION.md',REPO/'runners/drive/cards/week16_bank.py'])
-    if u[4:] in reg.CONDITIONAL+reg.RESERVE:
+    if u[4:] in (*reg.CONDITIONAL,*reg.RESERVE,*PARTS):
         from tools import week16_handoffs
-        if u[4:] in reg.WHILE_CANDOR:
+        if u[4:] in reg.WHILE_CANDOR+reg.BEFORE_ATTENTION+PARTS:
             # op.inputs validates every document and payload for this study.
             # Keep the exact batch receipt pinned without rereading other datasets.
             promoted=read(STATE/'R46.json')
@@ -72,6 +81,10 @@ def pins(u):
         if u[4:] in reg.CONDITIONAL:
             require(u[4:] in promoted['after_wave3'],'Conditional entry not cleared')
         order=reg.WHILE_CANDOR if u[4:] in reg.WHILE_CANDOR else promoted['after_wave3']
+        if u[4:] in reg.BEFORE_ATTENTION+PARTS:
+            require(set(reg.WHILE_CANDOR+('COOL-costello',))<=set(promoted['after_wave3']),
+                    'New delivery requires review')
+            local.append(reg.DESIGN/'RESERVE.md')
         for unlocked in order:
             if unlocked==u[4:]:
                 break

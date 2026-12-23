@@ -67,7 +67,7 @@ theory text changes merely on packet arrival. Wake policy remains unchanged.
 
 **Current sheet: [Week 16, December 22, JT to JY](docs/design/stage-15/week16/SHEET_2026-12-22.md).** Keep [Week 15 issue B](docs/design/stage-15/week15/SHEET_2026-12-21_B.md), the [Week 14 sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md) and [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md) beside it. Gear 2 admits at most five local CPU workers under live controls and peer reservations, with one numerical thread each. No GPU.
 
-**December 23 scheduling instruction.** Run the [six verified R46 studies](docs/design/stage-15/week16/R46.md) in their listed order while SPEECH-candor awaits its two inputs. Preserve all other prerequisites, the CANDOR registration and the reserve order.
+**December 23 scheduling instruction, updated.** After the [six verified R46 studies](docs/design/stage-15/week16/R46.md), run [Costello and R1 through R4](docs/design/stage-15/week16/RESERVE.md) in order ahead of SPEECH-candor while the attention key is outstanding. Preserve the CANDOR registration and other prerequisites.
 
 Follow the [Week 16 registration](docs/design/stage-15/week16/DESIGN.md). Finish the six binds before calibration. Pair each protected comparison with its independent CHECK16 implementation and keep all six positions in Holm. Run companions, verified conditional entries and then R1 through R4. Resolve external sources through `SOUNDING_LINE_DATA_ROOT`. Class S stays on the workstation. Every released human cell requires at least eleven distinct people.
 

@@ -2,7 +2,7 @@
 
 ## December 23 · Week 16
 
-Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete locally. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Nine companions and the [six authorized conditional studies](docs/design/stage-15/week16/R46.md) are complete locally. Recheck [CANDOR](docs/design/stage-15/week16/SPEECH_CANDOR.md#input-check) when Data Collection supplies the attention codebook or a verified acoustic projection. The new Costello entry follows CANDOR, ahead of the four reserves. Recheck Ghost Scale on delivery. Verify the published reports, released tables and digest on GitHub before acknowledging receipts.
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Costello and R1 through R3 have verified local reports. Monitor the five [R4 partitions](docs/design/stage-15/week16/R4-DEEP-BANKS.md), verify the combined bank and history replay and file one report. Recheck [CANDOR](docs/design/stage-15/week16/SPEECH_CANDOR.md#input-check) when Data Collection supplies the numeric attention key and omission rules. Its acoustic projection passed local review. Recheck Ghost Scale on delivery. Verify reports, tables and digest on GitHub before acknowledging the receipts they cover.
 
 ## December 22 · F22 exploratory follow-ups
 

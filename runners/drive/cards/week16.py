@@ -26,6 +26,7 @@ CONDITIONAL = 'WASH-urai REPAIR-cheng WASH-habit-prune PERSON-0075 ROOM-habermas
 # December 23 curator instruction applies only to the six received sources.
 WHILE_CANDOR = ('WASH-urai','REPAIR-cheng','WASH-habit-prune','PERSON-0075','ROOM-habermas','WASH-pharmaco')
 RESERVE = 'R1-PERSON-aspects R2-WASH-diurnal-atus R3-SPEECH-chunk-overwriting R4-DEEP-BANKS'.split()
+BEFORE_ATTENTION = ('COOL-costello', *RESERVE)
 BASE = BINDS + CALS + PAIRS + [HOLM] + WAVE3 + RESERVE
 assert len(set(BASE)) == len(BASE) == 43
 
@@ -61,8 +62,9 @@ def parents(u):
         return [HOLM]
     if u in WHILE_CANDOR:
         return [k for k in WAVE3 if k!='SPEECH-candor']+list(WHILE_CANDOR[:WHILE_CANDOR.index(u)])
+    if u in BEFORE_ATTENTION:
+        return ([k for k in WAVE3 if k!='SPEECH-candor']+list(WHILE_CANDOR)
+                +list(BEFORE_ATTENTION[:BEFORE_ATTENTION.index(u)]))
     if u in CONDITIONAL:
         return WAVE3
-    if u in RESERVE:
-        return WAVE3+RESERVE[:RESERVE.index(u)]
     raise ValueError(u)

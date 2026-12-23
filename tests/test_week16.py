@@ -19,6 +19,57 @@ from runners.drive.cards import (week16 as reg, week16_audit as audit, week16_ba
 from tools import week16_block as runner, week16_return as output, week16_handoffs as hand
 
 
+def test_reserve_replay_inputs_and_partitions(tmp_path,monkeypatch):
+    monkeypatch.setattr(runner,'RAW',tmp_path)
+    from runners.drive.cards import (week16_r4_deep_banks as deep,
+        week16_r2_wash_diurnal_atus as clock,week16_r3_speech_chunk_overwriting as writing)
+    assert clock.fixture('W16-'+clock.UNIT)['lag']
+    assert writing.fixture('W16-'+writing.UNIT)['utf16']
+    assert deep.PARTS==runner.PARTS
+    assert sorted(i for k in deep.PARTS for i in deep.stripe(k))==list(range(200,1000))
+    assert not set(deep.PARTS).intersection(reg.BASE)
+    assert runner.UNITS['W16-'+runner.DEEP][1]==reg.parents(runner.DEEP)+list(deep.PARTS)
+    for p in deep.PARTS:
+        assert runner.UNITS['W16-'+p][1]==reg.parents(runner.DEEP)
+        assert runner.operator('W16-'+p) is deep
+    assert output.coverage_status(runner.DEEP,'running · 5 workers',set(),[])[1]=='running'
+    from tools import week16_deep_recovery as recover
+    part='W16-'+deep.PARTS[0]
+    initial=tmp_path/part
+    initial.mkdir()
+    assert recover.inspect(part)=='original'
+    (initial/'FAILED.json').write_text('{}')
+    assert runner.operator(part) is recover.resume and recover.inspect(part)=='check'
+    with pytest.raises((FileNotFoundError,ValueError)):
+        recover.resume.provenance('not-an-admitted-part')
+    repair=tmp_path/(part+'-repair1')
+    repair.mkdir()
+    assert recover.inspect(part)=='retry'
+    (repair/'FAILED.json').write_text('{}')
+    assert recover.inspect(part)=='inspect failure'
+
+
+def test_publication_requires_all_three_unchanged_files(tmp_path,monkeypatch):
+    from runners.stage14.common import freeze,filehash
+    from tools import r48_reports as rr
+    monkeypatch.setattr(output,'REPO',tmp_path)
+    monkeypatch.setattr(reg,'STATE',tmp_path/'state')
+    monkeypatch.setattr(reg,'PUB',tmp_path/'aggregate')
+    monkeypatch.setattr(rr,'OUT',tmp_path/'reports')
+    paths=[reg.PUB/'X.json',rr.OUT/'W16-X.md',rr.OUT/'W16-X.csv']
+    for p in paths:
+        p.parent.mkdir(exist_ok=True)
+        p.write_bytes(b'expected')
+    sha='ab'*20
+    freeze(reg.STATE/'published'/(sha+'.json'),dict(commit=sha,verified_at='2026-12-23',
+           units=['X'],files={p.relative_to(tmp_path).as_posix():filehash(p) for p in paths}))
+    assert output.published_reports(['X'])[0]==['X']
+    for p in paths:
+        p.write_bytes(b'change')
+        assert not output.published_reports(['X'])[0]
+        p.write_bytes(b'expected')
+
+
 def test_paired_filing_waits_for_replay_without_hiding_checker_work():
     for lead in reg.LEADS:
         check='CHECK16-'+lead
@@ -99,9 +150,11 @@ def test_dependencies():
     assert list(reg.WHILE_CANDOR)==approved
     for i,k in enumerate(approved):
         assert reg.parents(k)==[s for s in reg.WAVE3 if s!='SPEECH-candor']+approved[:i]
-    assert all(reg.parents(k)==reg.WAVE3 for k in reg.CONDITIONAL if k not in approved)
-    assert all('SPEECH-candor' in reg.parents(k) for k in reg.RESERVE)
-    assert reg.parents(reg.RESERVE[-1])==reg.WAVE3+reg.RESERVE[:-1]
+    assert reg.parents('PERSON-ghost-bounds')==reg.WAVE3
+    new=['COOL-costello',*reg.RESERVE]
+    assert list(reg.BEFORE_ATTENTION)==new
+    for i,k in enumerate(new):
+        assert reg.parents(k)==[s for s in reg.WAVE3 if s!='SPEECH-candor']+approved+new[:i]
 
 
 def test_mixed_speaker_components_and_missing():

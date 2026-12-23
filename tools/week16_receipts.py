@@ -71,6 +71,13 @@ def attempts_for(event):
         k = unit[4:]
         if outcome == 'complete':
             require(w.completed(k) == d, 'Different successful attempt')
+        from tools.week16_block import DEEP, PARTS
+        if k in PARTS:
+            # Internal partitions remain pending until the combined release verifies.
+            release=read(w.PUB/(DEEP+'.json'))
+            require(release['parts']=={part:filing.verified(part)['terminal_sha256'] for part in PARTS},
+                    'R4 release does not cover the verified partitions')
+            k=DEEP
         yield name, ('REPAIR-bind' if k == filing.KEY else k), cost['cpu_seconds'], outcome
 
 

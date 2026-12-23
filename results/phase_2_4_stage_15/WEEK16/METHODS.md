@@ -351,3 +351,35 @@ How do classified responses and choice shares differ between each active conditi
 Subtract the person’s placebo proportion from each active proportion in percentage points. For amphetamine use explicit feedback, Go and NoGo outcomes. For cabergoline use labeled choices and feedback. For the bandit task average six block percentages within condition from Figure 5. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. These within-person summaries depend on classified events and recorded assignments. They cannot establish a neurotransmitter mechanism, a time course or a treatment recommendation.
 
 [Report and table](../../../docs/exchange/r48/W16-WASH-pharmaco.md) · [Receipt](WASH-pharmaco.json)
+
+### S15-W16-COOL-costello
+
+How far below initial belief are respondents two months after a conversation? More people in the treatment group should remain below their starting rating.
+
+Subtract control from treatment reductions in confidence on a 0 to 100 scale. Match immediate and later responses on people. Count sustained declines among all matched people at zero and ten point margins. The bounds put every missing later rating at opposite extremes by arm. Resample intact trajectories within arm. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. The corrected sample and follow-up losses limit generalization. Remaining below the starting belief rating cannot establish calm or acceptance of a particular reply.
+
+[Report and table](../../../docs/exchange/r48/W16-COOL-costello.md) · [Receipt](COOL-costello.json)
+
+### S15-W16-R1-PERSON-aspects
+
+Does distinguishing two aspects within each personality domain improve prediction in the other sample? Separate moderators should improve transfer. Within-aspect item halves should agree more closely.
+
+Compare held-out log scores for separate and paired moderators with the same main effects. Drop one moderator at a time. Resample the held-out people within sample. In SAPA subtract the average sister correlation from the correlation between alternating signed item halves. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. Transfer intervals condition on the fitted models. Correlations in sparse SAPA responses check measurement, not moderation or the direction of effects.
+
+[Report and table](../../../docs/exchange/r48/W16-R1-PERSON-aspects.md) · [Receipt](R1-PERSON-aspects.json)
+
+### S15-W16-R2-WASH-diurnal-atus
+
+How do ratings vary with clock time and waking, and how closely do physiological changes follow film ratings? The time terms may separate on common activity support. Surprise should align more closely with subsequent than preceding conductance rises.
+
+Use episode weights with equal years. Remove year by activity by company means. Fit 24-hour harmonics and saturating time awake. Resample linearized whole-diary scores. For each film fit standardized rises before and after surprise adjusting for anxiety and drift. Regress log pulse RMSSD on two anxiety blocks, its own preceding value and drift. Report one minus the 30-second lag coefficient. Give each viewer equal weight. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. A 04:00 diary boundary and reported sleep approximate time awake. Time of day and wake pressure are correlated. Film annotations describe the stimulus. Skin conductance and pulse timing are motion-sensitive proxies. Loss of pulse persistence is neither an ECG measure nor an identified rate of stress decay. The two sample clocks are sensitivity analyses.
+
+[Report and table](../../../docs/exchange/r48/W16-R2-WASH-diurnal-atus.md) · [Receipt](R2-WASH-diurnal-atus.json)
+
+### S15-W16-R3-SPEECH-chunk-overwriting
+
+Do writers keep distinctive details more often after a familiar phrase than after isolated overlapping words? Phrase coverage should predict more retention and unpaired overlap less retention.
+
+For each ten percentage points of coverage in the prior clause, estimate how often words and adjacent pairs unique to the current clause survive. Distinguish exact phrases from leftover shared words. Include lag three, length, position and unique word fraction. Remove passage or burst means. Refit both outcomes on whole-writer resamples. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations. Punctuation approximates clauses. Lexical survival also reflects topic and editing. An adjacent phrase and a competing word need not cause compression and interference. The two tasks have different writers. Shared prompts are not resampled.
+
+[Report and table](../../../docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md) · [Receipt](R3-SPEECH-chunk-overwriting.json)

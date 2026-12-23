@@ -3967,4 +3967,8 @@ One line per released estimate, check or inventory.
 | [S15-W16-PERSON-0075](../../docs/exchange/r48/W16-PERSON-0075.md) | description |
 | [S15-W16-ROOM-habermas](../../docs/exchange/r48/W16-ROOM-habermas.md) | description |
 | [S15-W16-WASH-pharmaco](../../docs/exchange/r48/W16-WASH-pharmaco.md) | description |
+| [S15-W16-COOL-costello](../../docs/exchange/r48/W16-COOL-costello.md) | description |
+| [S15-W16-R1-PERSON-aspects](../../docs/exchange/r48/W16-R1-PERSON-aspects.md) | description |
+| [S15-W16-R2-WASH-diurnal-atus](../../docs/exchange/r48/W16-R2-WASH-diurnal-atus.md) | description |
+| [S15-W16-R3-SPEECH-chunk-overwriting](../../docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md) | description |
 <!-- End Week 16 evidence -->

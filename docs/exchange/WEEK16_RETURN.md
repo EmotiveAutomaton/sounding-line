@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 44 of 50 units have verified local terminals (88.0%). 44 reports are on disk. Remote verification is tracked separately.
+The work list is open. 48 of 50 units have verified local terminals (96.0%). 48 reports are on disk. 44 have matching GitHub verification receipts at assembly.
 
 ## Six protected comparisons
 
@@ -57,7 +57,7 @@ See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator 
 
 Diary 0057 uses 1 for interaction and 2 for a solitary activity. The zero in the commission does not occur. The [codebook audit](../design/stage-15/week10/TRD1_BINDING.md) and a fresh scan of the routing column agree. The [paired comparison plan](../design/stage-15/week16/WAVE2.md) records the interpretation and the independent checks.
 
-The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six named studies to proceed while CANDOR is pending. Verified promotions include W16-WASH-urai, W16-REPAIR-cheng, W16-WASH-habit-prune, W16-PERSON-0075, W16-ROOM-habermas, W16-COOL-costello, W16-WASH-pharmaco.
+The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six named studies to proceed while CANDOR is pending. The [revised order](../design/stage-15/week16/RESERVE.md) also releases Costello and R1 through R4 in sequence. Verified promotions include W16-WASH-urai, W16-REPAIR-cheng, W16-WASH-habit-prune, W16-PERSON-0075, W16-ROOM-habermas, W16-COOL-costello, W16-WASH-pharmaco.
 
 - [W16-BIND](r48/W16-BIND.md) · The catalogue pins each provider manifest or local inventory before any contrast.
 - [W16-CHECK16-PERSON-1](r48/W16-CHECK16-PERSON-1.md) · Independent implementation. Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws.
@@ -67,6 +67,7 @@ The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six n
 - [W16-CHECK16-WASH-1](r48/W16-CHECK16-WASH-1.md) · Independent implementation. Require five complete stable OFF and ON reports per patient before lag adjustment. [Null and recovery counts](W16-WASH-1-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-CHECK16-WASH-2a](r48/W16-CHECK16-WASH-2a.md) · Independent implementation. Subtract TEST change from PROG change after normalization, then compare affiliation with power. Apply the archived zpt1 transformation before estimating differential slopes. [Null and recovery counts](W16-WASH-2-cal.md). Intervals, where present, use 2,000 paired draws.
 - [W16-CHECK16-holm](r48/W16-CHECK16-holm.md) · Order the inclusive plus-one tail shares, multiply by tests remaining and take the running maximum.
+- [W16-COOL-costello](r48/W16-COOL-costello.md) · Subtract control from treatment reductions in confidence on a 0 to 100 scale. Match immediate and later responses on people. Count sustained declines among all matched people at zero and ten point margins. The bounds put every missing later rating at opposite extremes by arm. Resample intact trajectories within arm. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
 - [W16-PERSON-0075](r48/W16-PERSON-0075.md) · Average centered within-person covariances and regress each next-day measure on both current measures. Slopes use scale points per point. The error rival allows ten percent measurement noise and a same-day error correlation of −0.10. Compare absolute co-fluctuation in squared points against 200 Gaussian panels matched on each person’s linked sample size and covariance. Use 2,000 whole-cluster draws for 95% percentile intervals. For each source or domain, 200 synthetic normal panels check averaging at the first contrast’s cluster count. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
 - [W16-PERSON-0076](r48/W16-PERSON-0076.md) · Average five-point ratings within each person, then give people equal weight. Others counts the people besides the respondent. Changes compare each larger category with one other person in the same respondents. Net sign is the fraction rated higher minus the fraction rated lower. Brackets give pointwise 95% intervals from 2,000 paired resamples of people. Control rows give means and central ranges from 200 Gaussian panels with matched covariance or error correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_0076.md).
 - [W16-PERSON-1](r48/W16-PERSON-1.md) · Use both survey transfer directions with PUR_POMP and M_POMP. Fit the social angle in training. MeanPurp_Unadj is the home replication endpoint. [Null and recovery counts](W16-PERSON-1-cal.md). Intervals, where present, use 2,000 paired draws.
@@ -75,6 +76,9 @@ The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six n
 - [W16-PERSON-2-cal](r48/W16-PERSON-2-cal.md) · Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.
 - [W16-PERSON-bind](r48/W16-PERSON-bind.md) · Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
 - [W16-PERSON-seamless](r48/W16-PERSON-seamless.md) · For each held speaker, compare the average distribution of training speakers with one weighted by five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). Intervals use 2,000 paired draws of connected groups and separately of speakers. Control rows show means and central ranges from 200 panels of independent Gaussian traits with matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md).
+- [W16-R1-PERSON-aspects](r48/W16-R1-PERSON-aspects.md) · Compare held-out log scores for separate and paired moderators with the same main effects. Drop one moderator at a time. Resample the held-out people within sample. In SAPA subtract the average sister correlation from the correlation between alternating signed item halves. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+- [W16-R2-WASH-diurnal-atus](r48/W16-R2-WASH-diurnal-atus.md) · Use episode weights with equal years. Remove year by activity by company means. Fit 24-hour harmonics and saturating time awake. Resample linearized whole-diary scores. For each film fit standardized rises before and after surprise adjusting for anxiety and drift. Regress log pulse RMSSD on two anxiety blocks, its own preceding value and drift. Report one minus the 30-second lag coefficient. Give each viewer equal weight. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+- [W16-R3-SPEECH-chunk-overwriting](r48/W16-R3-SPEECH-chunk-overwriting.md) · For each ten percentage points of coverage in the prior clause, estimate how often words and adjacent pairs unique to the current clause survive. Distinguish exact phrases from leftover shared words. Include lag three, length, position and unique word fraction. Remove passage or burst means. Refit both outcomes on whole-writer resamples. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
 - [W16-REPAIR-1](r48/W16-REPAIR-1.md) · The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients.
 - [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
 - [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
@@ -108,57 +112,57 @@ The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six n
 
 | Unit | Family | Status | Check16 | Responsible owner |
 |---|---|---|---|---|
-| W16-BIND | BIND | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-bind | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-bind | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-bind | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-ROOM-bind | ROOM | filed locally, publication pending | — | Sounding Line |
-| W16-REPAIR-bind | REPAIR | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-2-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-3-cal | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-1-cal | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-2-cal | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-3-cal | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-1-cal | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-2-cal | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-ROOM-1-cal | ROOM | filed locally, publication pending | — | Sounding Line |
-| W16-REPAIR-1-cal | REPAIR | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-1 | PERSON | filed locally, publication pending | CHECK16-PERSON-1 | Sounding Line |
-| W16-CHECK16-PERSON-1 | PERSON | filed locally, publication pending | PERSON-1 | Sounding Line |
-| W16-WASH-1 | WASH | filed locally, publication pending | CHECK16-WASH-1 | Sounding Line |
-| W16-CHECK16-WASH-1 | WASH | filed locally, publication pending | WASH-1 | Sounding Line |
-| W16-WASH-2a | WASH | filed locally, publication pending | CHECK16-WASH-2a | Sounding Line |
-| W16-CHECK16-WASH-2a | WASH | filed locally, publication pending | WASH-2a | Sounding Line |
-| W16-ROOM-1 | ROOM | filed locally, publication pending | CHECK16-ROOM-1 | Sounding Line |
-| W16-CHECK16-ROOM-1 | ROOM | filed locally, publication pending | ROOM-1 | Sounding Line |
-| W16-SPEECH-1 | SPEECH | filed locally, publication pending | CHECK16-SPEECH-1 | Sounding Line |
-| W16-CHECK16-SPEECH-1 | SPEECH | filed locally, publication pending | SPEECH-1 | Sounding Line |
-| W16-PERSON-2 | PERSON | filed locally, publication pending | CHECK16-PERSON-2 | Sounding Line |
-| W16-CHECK16-PERSON-2 | PERSON | filed locally, publication pending | PERSON-2 | Sounding Line |
-| W16-CHECK16-holm | holm | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-2 | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-3 | SPEECH | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-candor | SPEECH | blocked on [attention key and acoustic input](../design/stage-15/week16/SPEECH_CANDOR.md#input-check) | — | Data Collection and Sounding Line |
-| W16-WASH-2b | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-2c | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-3 | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-0076 | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-seamless | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-ROOM-meetings | ROOM | filed locally, publication pending | — | Sounding Line |
-| W16-REPAIR-1 | REPAIR | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-urai | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-REPAIR-cheng | REPAIR | filed locally, publication pending | — | Sounding Line |
-| W16-WASH-habit-prune | WASH | filed locally, publication pending | — | Sounding Line |
-| W16-PERSON-0075 | PERSON | filed locally, publication pending | — | Sounding Line |
-| W16-ROOM-habermas | ROOM | filed locally, publication pending | — | Sounding Line |
-| W16-COOL-costello | COOL | pending SPEECH-candor | — | Sounding Line |
-| W16-WASH-pharmaco | WASH | filed locally, publication pending | — | Sounding Line |
+| W16-BIND | BIND | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-bind | SPEECH | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-bind | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-bind | PERSON | landed, verified on GitHub | — | Sounding Line |
+| W16-ROOM-bind | ROOM | landed, verified on GitHub | — | Sounding Line |
+| W16-REPAIR-bind | REPAIR | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-cal | SPEECH | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-2-cal | SPEECH | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-3-cal | SPEECH | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-1-cal | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-2-cal | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-3-cal | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-1-cal | PERSON | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-2-cal | PERSON | landed, verified on GitHub | — | Sounding Line |
+| W16-ROOM-1-cal | ROOM | landed, verified on GitHub | — | Sounding Line |
+| W16-REPAIR-1-cal | REPAIR | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-1 | PERSON | landed, verified on GitHub | CHECK16-PERSON-1 | Sounding Line |
+| W16-CHECK16-PERSON-1 | PERSON | landed, verified on GitHub | PERSON-1 | Sounding Line |
+| W16-WASH-1 | WASH | landed, verified on GitHub | CHECK16-WASH-1 | Sounding Line |
+| W16-CHECK16-WASH-1 | WASH | landed, verified on GitHub | WASH-1 | Sounding Line |
+| W16-WASH-2a | WASH | landed, verified on GitHub | CHECK16-WASH-2a | Sounding Line |
+| W16-CHECK16-WASH-2a | WASH | landed, verified on GitHub | WASH-2a | Sounding Line |
+| W16-ROOM-1 | ROOM | landed, verified on GitHub | CHECK16-ROOM-1 | Sounding Line |
+| W16-CHECK16-ROOM-1 | ROOM | landed, verified on GitHub | ROOM-1 | Sounding Line |
+| W16-SPEECH-1 | SPEECH | landed, verified on GitHub | CHECK16-SPEECH-1 | Sounding Line |
+| W16-CHECK16-SPEECH-1 | SPEECH | landed, verified on GitHub | SPEECH-1 | Sounding Line |
+| W16-PERSON-2 | PERSON | landed, verified on GitHub | CHECK16-PERSON-2 | Sounding Line |
+| W16-CHECK16-PERSON-2 | PERSON | landed, verified on GitHub | PERSON-2 | Sounding Line |
+| W16-CHECK16-holm | holm | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-2 | SPEECH | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-3 | SPEECH | landed, verified on GitHub | — | Sounding Line |
+| W16-SPEECH-candor | SPEECH | blocked on [attention response key](../design/stage-15/week16/SPEECH_CANDOR.md#input-check) | — | Data Collection |
+| W16-WASH-2b | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-2c | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-3 | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-0076 | PERSON | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-seamless | PERSON | landed, verified on GitHub | — | Sounding Line |
+| W16-ROOM-meetings | ROOM | landed, verified on GitHub | — | Sounding Line |
+| W16-REPAIR-1 | REPAIR | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-urai | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-REPAIR-cheng | REPAIR | landed, verified on GitHub | — | Sounding Line |
+| W16-WASH-habit-prune | WASH | landed, verified on GitHub | — | Sounding Line |
+| W16-PERSON-0075 | PERSON | landed, verified on GitHub | — | Sounding Line |
+| W16-ROOM-habermas | ROOM | landed, verified on GitHub | — | Sounding Line |
+| W16-COOL-costello | COOL | filed locally, publication pending | — | Sounding Line |
+| W16-WASH-pharmaco | WASH | landed, verified on GitHub | — | Sounding Line |
 | W16-PERSON-ghost-bounds | PERSON | blocked on NS1.2 | — | Ghost Scale |
-| W16-R1-PERSON-aspects | R1 | pending SPEECH-candor | — | Sounding Line |
-| W16-R2-WASH-diurnal-atus | R2 | pending SPEECH-candor | — | Sounding Line |
-| W16-R3-SPEECH-chunk-overwriting | R3 | pending SPEECH-candor | — | Sounding Line |
-| W16-R4-DEEP-BANKS | R4 | pending SPEECH-candor | — | Sounding Line |
+| W16-R1-PERSON-aspects | R1 | filed locally, publication pending | — | Sounding Line |
+| W16-R2-WASH-diurnal-atus | R2 | filed locally, publication pending | — | Sounding Line |
+| W16-R3-SPEECH-chunk-overwriting | R3 | filed locally, publication pending | — | Sounding Line |
+| W16-R4-DEEP-BANKS | R4 | running · 5 workers, 0 of 5 parts complete | — | Sounding Line |
 
 ## Diary timing
 

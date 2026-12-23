@@ -942,15 +942,51 @@ def candor_input_hold():
         return item['at']
 
 
-def coverage_status(u,status,successful,reports):
+def acoustic_clearance():
+    path=w.STATE/'inspections'/'candor-projection-b3431cd302af.json'
+    if not path.exists() or not candor_input_hold():
+        return None
+    p=read(path)
+    old=read(path.with_name('candor-input-status.json'))
+    if (p['unit']=='W16-SPEECH-candor' and p['delivery'].startswith('b3431cd302af')
+            and p['verified_projection_hash'] and p['schema'] and p['companion_pins_checked']
+            and p['reader_pin']==filehash(REPO/'runners/drive/cards/week6_sealed_support_v1.py')
+            and p['charged_with_three_pass_reservation']<=p['maximum']==2000000000
+            and p['provider_attention']==old['attention_hash'] and p['attention_key_pending']
+            and p['scientific_admission'] is False):
+        return p['at']
+
+
+def published_reports(reports):
+    # A later return changes the shared digest and ledgers. Keep proof for each
+    # unchanged release bound to its own Markdown, CSV and aggregate record.
+    proofs=sorted((w.STATE/'published').glob('*.json'),key=lambda x:x.stat().st_mtime)
+    known=set()
+    last={}
+    for path in proofs:
+        proof=read(path)
+        if path.stem!=proof.get('commit') or not proof.get('verified_at'):
+            continue
+        last=proof
+        for u in set(reports).intersection(proof['units']):
+            targets=[rr.OUT/('W16-'+u+ext) for ext in ('.md','.csv')]+[w.PUB/(u+'.json')]
+            if all(p.is_file() and proof['files'].get(p.relative_to(REPO).as_posix())==filehash(p)
+                   for p in targets):
+                known.add(u)
+    return sorted(known),last
+
+
+def coverage_status(u,status,successful,reports,published=()):
     """Keep the checker's own action visible while the lead awaits paired filing."""
+    if u in published:
+        return 'landed, verified on GitHub','closed'
     if u in reports:
         return 'filed locally, publication pending','waiting'
     if u in successful:
         if u in w.LEADS and 'CHECK16-'+u not in successful:
             return 'verified locally, awaiting CHECK16-'+u,'waiting'
         return status,'file'
-    if status in ('running','admitted'):
+    if status in ('running','admitted') or status.startswith('running · '):
         return status,'running'
     if status=='recover':
         return status,'recover'
@@ -982,6 +1018,13 @@ def build(file=False):
             jobs[unit]='running' if is_same_live_process(read(d/'START.json')['native']) else 'recover'
         else:
             jobs[unit]='admitted'
+    from tools.week16_block import DEEP,PARTS
+    if DEEP not in jobs and any(k in jobs for k in PARTS):
+        finished=sum(k in successful for k in PARTS)
+        running=sum(jobs.get(k)=='running' for k in PARTS)
+        jobs[DEEP]=('recover' if any(jobs.get(k)=='recover' for k in PARTS) else
+                    f'running · {running} workers, {finished} of 5 parts complete' if running else
+                    'admitted' if any(jobs.get(k)=='admitted' for k in PARTS) else 'build and qualify')
     if KEY not in successful and 'REPAIR-bind' in jobs:
         jobs['REPAIR-bind']=jobs.get(KEY,'verify counterpart keys')
     local=sorted(set(active)&successful)
@@ -1026,17 +1069,22 @@ def build(file=False):
         for unit in w.WHILE_CANDOR:
             if unit in successful:
                 r46.register(unit,verified(unit))
+        from tools import week16_reserve_reports as reserve
+        for unit in w.BEFORE_ATTENTION:
+            if unit in successful:
+                reserve.register(unit,verified(unit))
         rr.build()
         rr.build(check=True)
         index.build()
     reports=[u for u in local if (rr.OUT/('W16-'+u+'.md')).is_file()]
+    published,proof=published_reports(reports)
     if not file:
         current=week16_pairs.file_pairs(successful,verified,TERMS,write=False)
         paired={k:v for k,v in current.items() if k in reports and 'CHECK16-'+k in reports}
     n=len(active)
     lines=['# Week 16 · Human evidence','',
        f'The work list is open. {len(local)} of {n} units have verified local terminals ({len(local)/n:.1%}). '
-       f'{len(reports)} reports are on disk. Remote verification is tracked separately.','',
+       f'{len(reports)} reports are on disk. {len(published)} have matching GitHub verification receipts at assembly.','',
        '## Six protected comparisons','',
        'All six positions remain in Holm. An unsupported contrast has tail share one. The support checks below do not compare outcomes.','',
        '| Lead | Qualification | Independent implementation |','|---|---|---|']
@@ -1111,7 +1159,8 @@ def build(file=False):
         'The [codebook audit](../design/stage-15/week10/TRD1_BINDING.md) and a fresh scan of the routing column agree. '
         'The [paired comparison plan](../design/stage-15/week16/WAVE2.md) records the interpretation and the independent checks.',
         '', ('The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six named studies '
-             'to proceed while CANDOR is pending. Verified promotions include '+', '.join('W16-'+k for k in ready)+'.'
+             'to proceed while CANDOR is pending. The [revised order](../design/stage-15/week16/RESERVE.md) '
+             'also releases Costello and R1 through R4 in sequence. Verified promotions include '+', '.join('W16-'+k for k in ready)+'.'
              if ready else 'Conditional entries still await receipt verification.'),'']
     specs=read(rr.SPECS)
     for u in reports:
@@ -1124,6 +1173,7 @@ def build(file=False):
     stamp=now()
     review=(datetime.fromisoformat(stamp)+timedelta(hours=8)).isoformat()
     hold=candor_input_hold() if 'SPEECH-candor' not in jobs and w.HOLM in successful else None
+    acoustic=acoustic_clearance() if hold else None
     for u in roster:
         owner='Sounding Line'
         status=jobs.get(u)
@@ -1132,6 +1182,11 @@ def build(file=False):
             status='blocked on [attention key and acoustic input](../design/stage-15/week16/SPEECH_CANDOR.md#input-check)'
             owner='Data Collection and Sounding Line'
             inspected=hold
+            if acoustic:
+                status='blocked on [attention response key](../design/stage-15/week16/SPEECH_CANDOR.md#input-check)'
+                owner='Data Collection'
+                inspected=acoustic
+                hold=acoustic
             next_check=(datetime.fromisoformat(hold)+timedelta(hours=8)).isoformat()
         if not status and u not in active:
             owner='Ghost Scale' if 'ghost' in u else 'Data Collection'
@@ -1139,11 +1194,11 @@ def build(file=False):
         if not status:
             dependency=next((k for k in w.parents(u) if k not in successful),None)
             status=('pending '+dependency if dependency else 'build and qualify')
-        if u in w.PAIRS and u not in successful:
+        if u in (*w.PAIRS,*w.BEFORE_ATTENTION) and u not in successful:
             runner='week16_'+u.lower().replace('-','_')+'.py'
             if (REPO/'runners/drive/cards'/runner).is_file() and status.startswith('pending '):
                 status='Built, '+status
-        status,state=coverage_status(u,status,successful,reports)
+        status,state=coverage_status(u,status,successful,reports,published)
         if (w.RAW/('W16-'+u)/'FORECAST.json').exists():
             status+=' · investigate tenfold projection'
         pair=('CHECK16-'+u if u in w.LEADS else u[8:] if u in w.PAIRS else '—')
@@ -1169,7 +1224,30 @@ def build(file=False):
         ops+=['', 'The [six authorized studies](../../../docs/design/stage-15/week16/R46.md) '
               'completed in order while the CANDOR source request stayed open. A changed handoff '
               'stopped the initial source check before reservation. Revalidation added Costello '
-              'to the roster. It retains the ordinary companion dependency.']
+              'to the roster. The [next instruction](../../../docs/design/stage-15/week16/RESERVE.md) '
+              'allows Costello and R1 through R4 to proceed before CANDOR.']
+    if (w.RAW/'W16-R2-WASH-diurnal-atus'/'FAILED.json').is_file():
+        ops+=['','R2 completed the diary checkpoint and stopped on a floating-point sampling frequency '
+              'in the first film slice. The retry checks for exactly 1000 Hz before converting to an '
+              'integer index. A two-clock regression test passed. Both attempts remain charged.']
+    if (w.RAW/'W16-R3-SPEECH-chunk-overwriting'/'FAILED.json').is_file():
+        ops+=['','R3 stopped before replay because 1,447 local files did not equal 1,445 registered '
+              'sessions. All original hashes and registered event counts matched. The '
+              '[retry](../../../docs/design/stage-15/week16/R3-SPEECH-chunk-overwriting.md) '
+              'keeps the prior two exclusions and the complete writer roster.']
+    if (w.RAW/'W16-R3-SPEECH-chunk-overwriting-repair1'/'FAILED.json').is_file():
+        ops+=['','The first R3 retry refused a non-text insertion. The second uses the existing '
+              '1,399-session timing roster across 61 writers, with original digests and event counts. '
+              'No object was converted to text. Retain all attempts.']
+    if any(k in jobs for k in PARTS):
+        ops+=['','[R4](../../../docs/design/stage-15/week16/R4-DEEP-BANKS.md) partitions the six '
+              'passing banks by panel ordinal across five ordinary CPU slots. Part zero also replays '
+              'the history discrepancy. All charged parts and the join count as one roster unit.']
+        if any((w.RAW/('W16-'+k)/'FAILED.json').exists() for k in PARTS):
+            ops+=['','The [R4 recovery](../../../docs/design/stage-15/week16/R4_RECOVERY.md) retained '
+                  '807 and 814 checkpoints in parts four and two. Both reduced fits reproduced line search '
+                  'failures. Training-only refinement passed both derivative checks on the same panels. '
+                  'The five parts and every retry must reconcile before the joined report can land.']
     if (w.RAW/'W16-SPEECH-2'/'FAILED.json').exists():
         ops+=['', 'SPEECH-2 stopped before the first acted fit. The '
               '[format audit](../../../docs/design/stage-15/week16/SPEECH_2_RANK.md#acted-recording-layout-correction) '
@@ -1244,6 +1322,8 @@ def build(file=False):
     require(len(json.dumps(out).encode())<65000,'Coverage oversize')
     atomic(prior,out)
     atomic(w.STATE/'CURRENT.json',dict(at=stamp,roster_dry=False,active=active,local=local,reports=reports,
+        published=published,pending_publication=sorted(set(reports)-set(published)),
+        publication=proof.get('commit'),publication_checked=proof.get('verified_at'),
         attempts=costs,overhead=overhead,return_sha256=filehash(RETURN)))
     print('Verified locally',len(local),'of',n,'reports',len(reports),'attempt CPU',sum(costs.values()))
 

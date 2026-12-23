@@ -111052,4 +111052,80 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Visit mapping checks include a reversed order. The three Figure 5 choice shares sum to 100 in each block. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. These within-person summaries depend on classified events and recorded assignments. They cannot establish a neurotransmitter mechanism, a time course or a treatment recommendation.
 
 WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-pharmaco.md).
+
+### S15-W16-COOL-costello
+
+How far below initial belief are respondents two months after a conversation? More people in the treatment group should remain below their starting rating.
+
+**Method.** Subtract control from treatment reductions in confidence on a 0 to 100 scale. Match immediate and later responses on people. Count sustained declines among all matched people at zero and ten point margins. The bounds put every missing later rating at opposite extremes by arm. Resample intact trajectories within arm. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 2 months · reduction from baseline | 11.6367 [7.40861, 15.6574] | 520 people |
+| 2 months · immediate reduction on same people | 15.5195 [12.4442, 18.6954] | 520 people |
+| 2 months · rebound from post | 3.88274 [0.333526, 7.63957] | 520 people |
+| 2 months · decline sustained | 0.300717 [0.220724, 0.377666] | 520 people |
+
+Description. Invented trajectories checked ties, zero, missing ratings, direction and persistence. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. The corrected sample and follow-up losses limit generalization. Remaining below the starting belief rating cannot establish calm or acceptance of a particular reply.
+
+COOL · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-COOL-costello.md).
+
+### S15-W16-R1-PERSON-aspects
+
+Does distinguishing two aspects within each personality domain improve prediction in the other sample? Separate moderators should improve transfer. Within-aspect item halves should agree more closely.
+
+**Method.** Compare held-out log scores for separate and paired moderators with the same main effects. Drop one moderator at a time. Resample the held-out people within sample. In SAPA subtract the average sister correlation from the correlation between alternating signed item halves. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Separate minus paired moderators | -2.45713 [-6.71694, -0.151347] | 706 people |
+| Separate minus additive | -2.95139 [-7.5353, -0.465351] | 706 people |
+| Paired minus additive | -0.494256 [-0.827838, -0.220313] | 706 people |
+| Separate gain minus original domain gain | -2.67005 [-6.9205, -0.38524] | 706 people |
+
+Description. Planted opposition checked the transfer calculation. Known correlations checked the subtraction. Both SAPA catalogues matched on 696 identifiers. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. Transfer intervals condition on the fitted models. Correlations in sparse SAPA responses check measurement, not moderation or the direction of effects.
+
+R1 · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-R1-PERSON-aspects.md).
+
+### S15-W16-R2-WASH-diurnal-atus
+
+How do ratings vary with clock time and waking, and how closely do physiological changes follow film ratings? The time terms may separate on common activity support. Surprise should align more closely with subsequent than preceding conductance rises.
+
+**Method.** Use episode weights with equal years. Remove year by activity by company means. Fit 24-hour harmonics and saturating time awake. Resample linearized whole-diary scores. For each film fit standardized rises before and after surprise adjusting for anxiety and drift. Regress log pulse RMSSD on two anxiety blocks, its own preceding value and drift. Report one minus the 30-second lag coefficient. Give each viewer equal weight. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| ATUS WUTIRED · 24 h sine | 0.107273 [0.0279331, 0.182908] | 36073 people |
+| ATUS WUTIRED · 24 h cosine | 0.360491 [0.287362, 0.436446] | 36073 people |
+| ATUS WUTIRED · wake pressure per 0.1 | 0.180408 [0.139558, 0.220506] | 36073 people |
+| ATUS WUSTRESS · 24 h sine | 0.0411581 [-0.0282637, 0.112943] | 36073 people |
+
+Description. Known coefficients, a rise delayed by two seconds, flat pulse, broken clocks and equal sample clocks tested the reader. Two film clocks check timing sensitivity. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. A 04:00 diary boundary and reported sleep approximate time awake. Time of day and wake pressure are correlated. Film annotations describe the stimulus. Skin conductance and pulse timing are motion-sensitive proxies. Loss of pulse persistence is neither an ECG measure nor an identified rate of stress decay. The two sample clocks are sensitivity analyses.
+
+R2 · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-R2-WASH-diurnal-atus.md).
+
+### S15-W16-R3-SPEECH-chunk-overwriting
+
+Do writers keep distinctive details more often after a familiar phrase than after isolated overlapping words? Phrase coverage should predict more retention and unpaired overlap less retention.
+
+**Method.** For each ten percentage points of coverage in the prior clause, estimate how often words and adjacent pairs unique to the current clause survive. Distinguish exact phrases from leftover shared words. Include lag three, length, position and unique word fraction. Remove passage or burst means. Refit both outcomes on whole-writer resamples. Use 2,000 whole-person draws for 95% percentile intervals. For each source use 200 synthetic normal panels with up to 512 clusters. Count positive lower bounds at zero and find the first shift reaching 160 at 0, 0.1, 0.25, 0.5, 1 or 2 standard deviations.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Retell · unique word retention · prior phrase | -0.00295338 [-0.0081805, 0.00248069] | 1280 people |
+| Retell · unique word retention · prior unpaired word | -0.000917054 [-0.00520366, 0.00362559] | 1280 people |
+| Retell · unique word retention · phrase minus word | -0.00203633 [-0.00779328, 0.00435108] | 1280 people |
+| Retell · unique word retention · prior phrase minus distant phrase | -0.00220406 [-0.0104024, 0.00611321] | 1280 people |
+
+Description. Constructed changes verified order, survival of distinctive details, UTF-16 boundaries and opposite slopes. The synthetic diagnostic tests averaging alone. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers these source tasks. Art and ToMpathy cannot infer individual intent from these aggregates. Punctuation approximates clauses. Lexical survival also reflects topic and editing. An adjacent phrase and a competing word need not cause compression and interference. The two tasks have different writers. Shared prompts are not resampled.
+
+R3 · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md).
 <!-- End Week 16 evidence -->
