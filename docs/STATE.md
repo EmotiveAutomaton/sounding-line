@@ -22,6 +22,8 @@ The [SPEECH-2 worker](../runners/drive/cards/week16_speech_2.py) stopped in bloc
 
 That retry passed the acted comparison and stopped on a floating-point amplitude above integer full scale in the paired archive. The [format correction](design/stage-15/week16/SPEECH_2_RANK.md#paired-recording-format-correction) applies only to the authenticated edition. It preserves the original sample values. Review `eac0a9400b57` passed the level check. Block `1798011359249870800` started a complete replay under Gear 2 with the two earlier charges preserved.
 
+The second SPEECH-2 retry finished both controlled recording archives and began the 447 natural sides. The [SPEECH-3 fallback](design/stage-15/week16/SPEECH_3_DESCRIPTION.md) passed independent likelihood, routing, fold, rater and release checks. Review `3cde842d803c` entered block `1798011929602955200` in a second Gear 2 CPU slot. The diary check identified 1,678 people on 0057 and 307 on 0056 with both question sets. The 1,578 used in calibration remains on record. The task questions cannot supply missing social measures. Keep the failed component control visible even if a descriptive interval excludes zero.
+
 ## December 22 Pacific · Week 15 exploratory work
 
 The [follow-up return](exchange/WEEK15_FOLLOWUPS_2026-12-22.md) covers seven instrument checks and one further control for simultaneous rating errors. The last job started at 07:12:08 and the final block finished at 07:12:28 Pacific. No study remains to dispatch. These checks leave the 192 issue B dispositions intact. See the [operating record](../results/phase_2_4_stage_15/WEEK15/F22_OPS_LOG.md) for the three local blocks.

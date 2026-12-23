@@ -2,7 +2,7 @@
 
 ## December 22 · Week 16
 
-Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete locally. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. The [Bayer diary](docs/exchange/r48/W16-PERSON-0076.md) and the [conversation description](docs/exchange/r48/W16-PERSON-seamless.md) are complete locally. Verify the [SPEECH-2 retry](docs/design/stage-15/week16/SPEECH_2_RANK.md) and build SPEECH-3 under the failed calibration limit. Finish the other companions before taking verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete locally. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. The [Bayer diary](docs/exchange/r48/W16-PERSON-0076.md) and the [conversation description](docs/exchange/r48/W16-PERSON-seamless.md) are complete locally. Check the [SPEECH-2 retry](docs/design/stage-15/week16/SPEECH_2_RANK.md) and [SPEECH-3 fallback](docs/design/stage-15/week16/SPEECH_3_DESCRIPTION.md) against their terminals. Next check CANDOR on the workstation. Finish all companions before taking verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
 
 ## December 22 · F22 exploratory follow-ups
 

@@ -974,3 +974,92 @@ def test_speech2_roster_refresh_preserves_issued_decisions_without_writes(monkey
     assert issued[one].endswith('Against.')
     assert 'No scheduled lag can be verified.' in issued[two]
     assert issued[two].endswith('The test stays at one.')
+
+
+def test_speech3_native_checks_and_repeated_people():
+    from runners.drive.cards import week16_speech_3 as m
+    assert m.fixture('SPEECH-3')['decision'] is False
+    labels=['a','b','b','c']
+    a=m.mix.split('0057',labels)
+    assert a[1]==a[2]
+    x=np.arange(36.).reshape(12,3)
+    v=m.mix.bootstrap('scene',x)
+    assert v.shape==(2000,3)
+    np.testing.assert_allclose(m.mix.bootstrap('scene',x+1)-v,1)
+    with pytest.raises(ValueError):
+        m.mix.Sample(x,np.ones(len(x)),[3,9,1])
+
+
+def test_speech3_agrees_with_direct_censored_likelihood():
+    from scipy.integrate import quad
+    from scipy.special import ndtr
+    from runners.drive.cards import week16_speech_mixture as m
+    x=np.array([[1.,.5],[1.,.8],[1.,.3]])
+    y=np.array([0.,2.,3.])
+    data=m.Sample(x,y,np.array([3]))
+    s=1.4
+    b=.42
+    beta=np.array([.4,.7])
+    p=np.r_[beta/s,-np.log(s),np.log(b/s)]
+    def normal(t):
+        return np.exp(-.5*t*t)/np.sqrt(2*np.pi)
+    def probability(z):
+        e=(y-x@beta-b*z)/s
+        return normal(z)*ndtr(e[0])*np.prod(normal(e[1:])/s)
+    expected=np.log(quad(probability,-10,10)[0])
+    assert m.Sample(x,y,[3]).evaluate(p)[0][0]==pytest.approx(expected,abs=1e-7)
+    np.testing.assert_allclose(m.slopes(p),beta[1:])
+    assert all(np.isfinite(v.x).all() and np.all(v.y>=0) for v in m.worlds(data,'constructed',0))
+
+
+def test_speech3_held_fold_is_excluded_from_every_fit():
+    from runners.drive.cards import week16_speech_mixture as m
+    rng=np.random.default_rng(451)
+    n=np.full(80,8)
+    fold=np.arange(len(n))%5
+    x=np.column_stack([np.ones(n.sum()),rng.normal(size=(n.sum(),4))])
+    y=np.maximum(0.,x[:,1]+.6*x[:,3]+np.repeat(rng.normal(size=len(n)),n)+rng.normal(size=len(x)))
+    data=m.Sample(x,y,n)
+    models=m.train_models(data,fold)
+    gains=m.score(data,fold,models)
+    assert gains.shape==(len(n),3) and gains[:,0].mean()>0
+    y[np.repeat(fold==0,n)]+=4
+    for cols,coef in models[0]:
+        np.testing.assert_array_equal(m.fit(m.Sample(x,y,n).subset(fold!=0,cols)),coef)
+
+
+def test_speech3_structural_skip_and_paired_comment_rules():
+    import pandas as pd
+    from runners.drive.cards import week16_speech_3 as m
+    t=pd.DataFrame({c:[3,3,3,3] for c in m.diary_columns('0056')})
+    t['id']=[1,1,2,2]
+    t['interaction']=[1,2,1,2]
+    t.loc[t.interaction==1,['intellectual','concentrated','overwhelmed']]=np.nan
+    social,keys=m.assign(t,'int_',np.array([1,2]),'0056')
+    assert social.x.shape==(2,5) and 'task scanning' not in keys
+    with pytest.raises(ValueError,match='Unsupported route'):
+        m.assign(t,'int_',np.array([1,2]),'0056',True)
+    t.loc[1,'overwhelmed']=np.nan
+    with pytest.raises(ValueError,match='missing data'):
+        m.assign(t,'occup_',np.array([1,2]),'0056',True)
+    votes=pd.DataFrame(dict(id=[1,1],rater_id=[3,3],nervousness=[0,1],fear=[0,1]))
+    with pytest.raises(ValueError,match='Duplicate'):
+        m.votes(votes,'fear')
+
+
+def test_speech3_report_rejects_leaks_missing_cells_and_claims():
+    from tools import week16_return as ret
+    test=[0.,-.3,.3]
+    rows=[dict(panel=t,term=k,people=n,obs=o,estimate=test,noise=test,gaussian=test)
+          for t,k,n,o in ret.anxiety_grid()]
+    rows+=[dict(panel='GoEmotions',term=m+' '+k,people=40,obs=1532,estimate=test)
+           for k in ('fear','sadness or grief','anger or annoyance','curiosity or confusion')
+           for m in ('Dirichlet','raw')]
+    raw=dict(qualified=False,retain=False,sample=2000,rows=rows)
+    released=ret.anxiety_projection(raw)
+    assert len(released)==203 and sum(r['reading']=='control' for r in released)==130
+    for altered in [dict(raw,rows=rows[:-1]),dict(raw,retain=True),
+                    dict(raw,rows=[dict(rows[0],private='key'),*rows[1:]]),
+                    dict(raw,rows=[*rows[:-1],dict(rows[-1],people=10)])]:
+        with pytest.raises(ValueError):
+            ret.anxiety_projection(altered)

@@ -411,6 +411,91 @@ def register_speech_rank(rec):
             protocol=filehash(w.DESIGN/'SPEECH_2_RANK.md')))
 
 
+def anxiety_grid():
+    """Public labels and denominators are fixed independently of the worker."""
+    common=['insecurity and shame','sadness group','anger and resentment','low relaxation']
+    gains=['gain vs threat','gain vs stress','gain vs threat and sadness']
+    for code,n,s,t in [('0057',1678,37264,24693),('0056',307,17989,11471)]:
+        expanded=common[:3]+['task scanning']
+        if code=='0057':
+            expanded+=['research code two minus one']
+        expanded+=['overwhelm and low relaxation']
+        for tag,obs,keys in [('social',s,common+gains),('task',t,common+gains),
+               ('task expanded',t,expanded+gains),('task minus social',s+t,common)]:
+            for k in keys:
+                yield code+' '+tag,k,n,obs
+    for y,x in [('worrying','nervous'),('nervous','worrying')]:
+        for k in (x,'depressed','stressed','gain vs '+x,'gain vs stressed','gain vs '+x+' and depressed'):
+            yield '0040 '+y,k,218,35348
+
+
+def anxiety_projection(raw):
+    import math
+    require(raw['qualified'] is False and raw['retain'] is False and raw['sample']==2000,
+            'Failed calibration cannot be reversed')
+    grid=list(anxiety_grid())
+    rows=raw['rows']
+    require(len(grid)==65 and len(rows) in (65,73),'Incomplete coverage')
+    if len(rows)>65:
+        count=rows[65]['people']
+        require(type(count)==int and 11<=count<=82,'Unverified rater pool')
+        grid.extend(('GoEmotions',method+' '+key,count,1532)
+            for key in ('fear','sadness or grief','anger or annoyance','curiosity or confusion')
+            for method in ('Dirichlet','raw'))
+    estimates=[]
+    controls=[]
+    for r,(tag,key,n,obs) in zip(rows,grid,strict=True):
+        require((r['panel'],r['term'],r['people'],r['obs'])==(tag,key,n,obs) and n>=11,'Wrong cohort')
+        rivals={} if tag=='GoEmotions' else {'gaussian':'smooth cloud','noise':'correlated error'}
+        require(set(r)=={'people','term','panel','obs','estimate',*rivals},'Unexpected field')
+        for name,suffix in [('estimate',''),*rivals.items()]:
+            est,lo,hi=r[name]
+            require(all(type(v) in (int,float) and math.isfinite(v) for v in (est,lo,hi)) and lo<=hi,
+                    'Invalid paired interval')
+            if tag=='GoEmotions':
+                require(all(abs(v)<=1 for v in (est,lo,hi)),'Out of range rating contrast')
+            title=tag+' · '+key
+            if suffix:
+                controls.append(field(title+' · '+suffix,est,n,lo,hi,kind='control',obs=obs))
+            else:
+                estimates.append(field(title,est,n,lo,hi,obs=obs))
+    return estimates+controls
+
+
+def register_anxiety(rec):
+    rows=anxiety_projection(rec['data'])
+    bank=verified('SPEECH-3-cal')
+    require(bank['data']['qualified'] is False,'Wrong screen')
+    source='[EMOTIONS](https://doi.org/10.5334/jopd.83) 0057 and 0056 under CC BY 4.0. '
+    source+='[College Experience](https://doi.org/10.1145/3643501) 0040 under CC BY-NC-SA 4.0. '
+    source+='[GoEmotions](https://github.com/google-research/google-research/tree/master/goemotions) under Apache 2.0.'
+    votes=('The comment comparison pairs marked and unmarked ratings within 1,532 comments. Size counts raters. '
+           'Each binary label contrast uses a Dirichlet prior of one half per category and a raw check.'
+           if len(rec['data']['rows'])==73 else 'The paired rater groups lacked release support.')
+    spec=dict(week=16,question='How do reports of anxiety vary with other answers in social and task settings?',
+        short='Which answers accompany anxiety across settings?',
+        prediction='A five-component description should add at least .005 nats per held person over simpler models '
+                   'and the weights should change between settings. The calibration failed.',
+        source=source,
+        sample='Require both settings within a diary. The route intersection in 0057 is 1,678 people. '
+               'The planning count of 1,578 was used only for calibration. Diary 0056 contributes 307 people. '
+               'Diary 0040 has 218 people with complete joint answers. '+votes,
+        method='The [fallback design](../../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) gives each mapping. '
+               'Slopes are latent response steps per full predictor range in a left-censored model with a person intercept. '
+               'Gains are nats per person across five held folds. Intervals use 2,000 whole-person or whole-comment draws '
+               'with one-step slope updates. Control rows summarize 200 fixed-fit diagnostics each, with smooth covariance '
+               'or reporting errors correlated at −.10. The common measures alone enter the task minus social difference.',
+        verdict='description',basis='The [calibration](W16-SPEECH-3-cal.md) failed. The social route has no scanning '
+               'or overwhelm questions. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Prior exposure includes 0057. '
+               'Art and ToMpathy cannot identify distinct drives from the fitted weights.',
+        limit=rec['data']['limit'],status='Aggregate release',
+        withheld='No individual ratings, text, cluster keys, predictions or respondent weights are released.')
+    spec['class']='P'
+    week16_pairs.save_projection('SPEECH-3',rec,spec,rows,'description',
+        dict(holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],
+             protocol=filehash(w.DESIGN/'SPEECH_3_DESCRIPTION.md')))
+
+
 def coverage_status(u,status,successful,reports):
     """Keep the checker's own action visible while the lead awaits paired filing."""
     if u in reports:
@@ -479,6 +564,8 @@ def build(file=False):
             register_seamless(verified('PERSON-seamless'))
         if 'SPEECH-2' in successful:
             register_speech_rank(verified('SPEECH-2'))
+        if 'SPEECH-3' in successful:
+            register_anxiety(verified('SPEECH-3'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -529,6 +616,10 @@ def build(file=False):
         lines+=['','## Speech coverage','',
                 'The [cross-view comparison](../design/stage-15/week16/SPEECH_2_RANK.md) keeps actors, speakers and '
                 'connected groups together. Shared film raters link all films. Only calibrated methods may contribute.']
+    if 'SPEECH-3' in reports:
+        lines+=['','## Anxiety ratings','',
+                'The [description](r48/W16-SPEECH-3.md) uses only shared questions to compare settings. '
+                'The task questions have no social counterpart. The failed component screen remains binding.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '

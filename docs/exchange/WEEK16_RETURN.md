@@ -97,7 +97,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-CHECK16-PERSON-2 | PERSON | filed locally, publication pending | PERSON-2 | Sounding Line |
 | W16-CHECK16-holm | holm | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-2 | SPEECH | running | — | Sounding Line |
-| W16-SPEECH-3 | SPEECH | build and qualify | — | Sounding Line |
+| W16-SPEECH-3 | SPEECH | running | — | Sounding Line |
 | W16-SPEECH-candor | SPEECH | build and qualify | — | Sounding Line |
 | W16-WASH-2b | WASH | build and qualify | — | Sounding Line |
 | W16-WASH-2c | WASH | build and qualify | — | Sounding Line |
