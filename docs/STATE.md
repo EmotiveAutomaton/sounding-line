@@ -10,6 +10,8 @@ All ten banks finished and five [Wave 2 pairs](design/stage-15/week16/WAVE2.md) 
 
 Diary 0057 has no scheduled prompt numbers. The [clock audit](design/stage-15/week16/PERSON_2_CLOCK.md) limits PERSON-2 to a separate description of consecutive recorded answers. Both readers use 2 for solitary activity and check the original time order before filtering. Preserve the timing failure and both interrupted training fits. The third retry corrects the derivatives of the moving quadrature points. Run the independent replay when its primary completes, then check all six Holm positions. Keep the scheduled lag at one. Companion descriptions, verified promotions and reserves follow in dependency order. Verify remote coverage separately before acknowledging any scientific receipt.
 
+The [SPEECH-2 comparison](design/stage-15/week16/SPEECH_2_RANK.md) has a tested canonical projection and a method-specific screen. Source adapters and archive-level checks remain to be built. Keep empirical Wave 3 work behind CHECK16-holm. The paired diary replay uses the separate scaled-coordinate implementation. Its fixture checks all eight equations, missing times and missing items, a category absent from training, paired tails, intervals and the first and last rotation.
+
 ## December 22 Pacific · Week 15 exploratory work
 
 The [follow-up return](exchange/WEEK15_FOLLOWUPS_2026-12-22.md) covers seven instrument checks and one further control for simultaneous rating errors. The last job started at 07:12:08 and the final block finished at 07:12:28 Pacific. No study remains to dispatch. These checks leave the 192 issue B dispositions intact. See the [operating record](../results/phase_2_4_stage_15/WEEK15/F22_OPS_LOG.md) for the three local blocks.

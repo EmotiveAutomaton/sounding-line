@@ -84,6 +84,58 @@ def test_rank_exclusions_are_method_specific():
     assert sum(output.eligible_ranks(rows).values())==3
 
 
+def test_channel_rank_uses_only_outer_training_groups():
+    from runners.drive.cards import week16_channel_rank as channel
+    controls=[dict(arm=k,panels=200,calls=0,limit=rank.NULLS.get(k)) for k in [*rank.NULLS,*rank.DOSES]]
+    rng=np.random.default_rng(20261222)
+    groups=np.repeat(np.arange(100),5)
+    folds=groups%5
+    signal=rng.normal(size=(len(groups),6))
+    x=np.c_[signal,signal[:,0]]
+    y=signal+.05*rng.normal(size=signal.shape)
+    plain=signal[:,:2].copy()
+    fitted=channel.compare(controls,x,y,groups,folds,groups,plain)
+    assert fitted['selected']==[6]*5 and fitted['retain']
+    assert fitted['supported']==[(2,3,4,6)]*5
+    assert not channel.compare(controls,x,y,groups,folds,groups)['retain']
+    different=y.copy()
+    different[folds==0]*=-100
+    a=channel.outer(x,y,groups,folds,0,plain)
+    b=channel.outer(x,different,groups,folds,0,plain)
+    assert a[:2]==b[:2] and not np.array_equal(a[2]['rank2'],b[2]['rank2'])
+    null=channel.compare(controls,x,rng.normal(size=y.shape),groups,folds,groups,plain)
+    assert not null['retain']
+    bad=folds.copy()
+    bad[1]=3
+    with pytest.raises(ValueError,match='Split cluster'):
+        channel.compare(controls,x,y,groups,bad,groups,plain)
+    people=groups.copy()
+    people[0]=10
+    with pytest.raises(ValueError,match='Split cluster'):
+        channel.compare(controls,x,y,groups,folds,people,plain)
+    with pytest.raises(ValueError,match='Too few people'):
+        channel.compare(controls,x,y,groups%10,folds,groups%10,plain)
+    with pytest.raises(ValueError,match='Missing or repeated'):
+        channel.compare(controls[:-1],x,y,groups,folds,groups,plain)
+    next(r for r in controls if r['arm'].startswith('canonical views'))['calls']=1
+    with pytest.raises(ValueError,match='did not qualify'):
+        channel.compare(controls,x,y,groups,folds,groups,plain)
+
+
+def test_channel_rank_matches_calibrated_two_view_path():
+    from runners.drive.cards import week16_channel_rank as channel
+    rng=np.random.default_rng(42)
+    _,x,y,g=next(rank.views(6,77,768))
+    original=rank.rk.rank(x,y,g,rng)['canonical views'][0]
+    mask=np.arange(len(x))<512
+    losses={}
+    for k,guess in channel.candidates(x,y,mask,~mask):
+        losses[k]=np.mean((guess-y[~mask])**2,axis=1).reshape(16,16).mean(1)
+    assert tuple(losses)==rank.rk.GRID
+    best=min(losses.values(),key=np.mean)
+    assert min(k for k,v in losses.items() if v.mean()<=best.mean()+best.std(ddof=1)/4)==original
+
+
 def test_tobit_quadrature_and_derivatives():
     x,p,_=diary.diary(-10,100,'level',0.)
     beta=np.array([-1.,0.,.5,.125,.2,.05,np.log(.65)])
@@ -214,6 +266,54 @@ def test_answered_clock_agrees_without_scheduled_numbers():
         dr.extract(b,f)
     with pytest.raises(ValueError):
         independent.extract(b.to_dict('records'),f.to_dict('records'))
+
+
+def test_diary_replay_from_invented_times_to_paired_draws():
+    import pandas as pd
+    from runners.drive.cards import week16_person_2 as primary, week16_check16_person2 as other
+    from runners.drive.cards import week16_diary as dr, week16_check16_diary as reader
+    rng=np.random.default_rng(2417)
+    n=120
+    people=np.arange(n)
+    ids=people.astype(str)
+    traits=pd.DataFrame(rng.integers(1,6,(n,len(dr.BASE))),columns=dr.BASE)
+    traits['id']=ids
+    ix=np.repeat(people,12)
+    frame=pd.DataFrame(dict(id=ids[ix],wave='Both',beep=np.nan,
+        day=np.tile(np.repeat([1,2,3],4),n),interaction=np.tile([1,2,2,1],3*n)))
+    for name in dr.SOCIAL+dr.TASK:
+        subject=rng.normal(size=n)[ix]
+        frame[name]=np.clip(np.round(2.3+subject+rng.normal(size=len(ix))),1,6)
+    # The challenge field supplies entry categories, including the rare sixth level.
+    # Exercise every category within every complete person, on the six task rows.
+    frame.loc[frame.interaction==2,'intellectual']=np.tile([2,6,4,1,5,3],n)
+    frame['occup_pleasure']=rng.integers(0,101,len(ix))
+    for name in dr.ROLE:
+        frame[name]=rng.integers(1,5,len(ix))
+    frame['created_esm']=[f'2020-02-0{d}T{10+2*(j%4)}:00:00Z' for j,d in enumerate(frame.day)]
+    frame['ended_esm']=frame.created_esm.str.replace(':00:00Z',':03:00Z',regex=False)
+    frame.loc[0,'ended_esm']=None
+    frame.loc[13,'done']=np.nan
+    frame.loc[frame.id=='3','int_lonely']=np.nan
+    frame=frame.sample(frac=1,random_state=5)
+    left=dr.extract(traits,frame)
+    right=reader.extract(traits.to_dict('records'),frame.to_dict('records'))
+    assert len(left[3])==len(right[3])==8 and len(left[3][5][2])==3*n-4
+    for (z,fold,_,_),fn in ((left,primary.entry_gain),(right,other.entry)):
+        # Unseen categories in a held fold must still be refused by each implementation.
+        with pytest.raises(ValueError,match='support|Unseen'):
+            fn(z,fold!=0,[('rare',people,(fold==0).astype(int))])
+    fit,work=primary.baseline(*left)
+    check,replica=other.contrast(*right)
+    np.testing.assert_allclose(fit,check.T,atol=2e-5,rtol=1e-5)
+    estimate=bank.paired(fit[:,3],people,bank.stream('PERSON2','whole',0))
+    samples=other.random('whole',0).choice(check[3],size=(2000,n)).mean(1)
+    a=[estimate[k] for k in ('point','lo','hi')]
+    b=[np.mean(check[3]),*np.percentile(samples,[2.5,97.5])]
+    assert [format(v,'.3g') for v in a]==[format(v,'.3g') for v in b]
+    assert round(estimate['tail']*2001)==1+int((samples<=0).sum())
+    for seed in (0,199):
+        assert abs(primary.null_gain(work,seed)-other.random_gain(replica,seed,n))<1e-6
 
 
 def test_descriptive_clock_cannot_enter_holm():

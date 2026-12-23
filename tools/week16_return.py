@@ -149,20 +149,8 @@ def publish_local(u,rec):
 
 def eligible_ranks(cells):
     """Keep the planted recovery counts separate from the overcall screen."""
-    from runners.drive.cards import week16_speech_2_cal as rank
-    by={r['arm']:r for r in cells}
-    require(len(by)==len(cells) and set(by)==set(rank.NULLS)|set(rank.DOSES),
-            'Missing or repeated rank arm')
-    for label,row in by.items():
-        require(row['panels']==200 and 0<=row['calls']<=200 and
-                row['limit']==rank.NULLS.get(label),'Rank arm threshold changed')
-    out={}
-    for method in rank.rk.METHODS:
-        gates=[name for name in rank.NULLS if name.startswith(method+' K')
-               or method=='energy minima' and name.startswith('energy K')]
-        require(len(gates)==(24 if method=='energy minima' else 12),'Incomplete method gate')
-        out[method]=all(by[g]['calls']<=rank.NULLS[g] for g in gates)
-    return out
+    from runners.drive.cards.week16_channel_rank import eligible
+    return eligible(cells)
 
 
 def register_bank(u,rec):
