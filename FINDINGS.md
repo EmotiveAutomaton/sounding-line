@@ -110805,4 +110805,42 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure concerns assigned prompts. Art and ToMpathy cannot use these role codes as personal Status or Belonging ratings. Rotating all five axes preserves the distance used here. Prompt roles are assigned to tasks. No reliable speaker-to-role key is available. The first-party comparison measures wording, with only eleven independent conversation groups. It cannot identify an internal state, the cause of a feeling or a preferred social axis.
 
 PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-PERSON-seamless.md).
+
+### S15-W16-SPEECH-3
+
+How do reports of anxiety vary with other answers in social and task settings? A five-component description should add at least .005 nats per held person over simpler models and the weights should change between settings. The calibration failed.
+
+**Method.** The [fallback design](../../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) gives each mapping. Slopes are latent response steps per full predictor range in a left-censored model with a person intercept. Gains are nats per person across five held folds. Intervals use 2,000 whole-person or whole-comment draws with one-step slope updates. Control rows summarize 200 fixed-fit diagnostics each, with smooth covariance or reporting errors correlated at −.10. The common measures alone enter the task minus social difference.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 social · insecurity and shame | 4.71963 [4.35633, 5.06262] | 1678 people |
+| 0057 social · sadness group | 2.9432 [2.6693, 3.19426] | 1678 people |
+| 0057 social · anger and resentment | -1.21761 [-1.47868, -0.9439] | 1678 people |
+| 0057 social · low relaxation | 1.28485 [1.10909, 1.45898] | 1678 people |
+
+Description. The [calibration](W16-SPEECH-3-cal.md) failed. The social route has no scanning or overwhelm questions. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Prior exposure includes 0057. Art and ToMpathy cannot identify distinct drives from the fitted weights. The calibration did not separate component effects from a common mood or reporting error. These are concurrent answers. Shared questions alone support the scene comparison. The college items mix time windows. Comment resampling is conditional on the rater pool.
+
+SPEECH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-3.md).
+
+### S15-W16-SPEECH-2
+
+How many dimensions help predict a paired recording or a second set of measurements? The registered speech prediction favored higher rank. This description checks shared prediction only.
+
+**Method.** Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. Rank entries list distinct values in ascending order. The common ranks were available in every fold. The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Acted speech, Kids · gain over rank two | 0 [0, 0] | 24 people |
+| Acted speech, Kids · acoustic columns | 8 | 24 people |
+| Acted speech, Kids · common ranks, entry 1 | 2 | 24 people |
+| Acted speech, Kids · common ranks, entry 2 | 3 | 24 people |
+
+Description. The centered projection passed the added controls. Report only supported directions. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers acoustic and rating measurements. Film raters connect the entire panel. Nested regression, energy, temporal and rater models failed controls. Art and ToMpathy should not assign a psychological label to a fitted dimension. No independent pair of valence and arousal measurements supports the second baseline. Prediction across views does not identify a discrete state, a particular need or a universal rank.
+
+SPEECH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-SPEECH-2.md).
 <!-- End Week 16 evidence -->

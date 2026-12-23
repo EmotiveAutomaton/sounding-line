@@ -28775,5 +28775,39 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/PERSON-seamless.json",
     "headline": "ipc_a · component interval"
+  },
+  "W16-SPEECH-3": {
+    "week": 16,
+    "question": "How do reports of anxiety vary with other answers in social and task settings?",
+    "short": "Which answers accompany anxiety across settings?",
+    "prediction": "A five-component description should add at least .005 nats per held person over simpler models and the weights should change between settings. The calibration failed.",
+    "source": "[EMOTIONS](https://doi.org/10.5334/jopd.83) 0057 and 0056 under CC BY 4.0. [College Experience](https://doi.org/10.1145/3643501) 0040 under CC BY-NC-SA 4.0. [GoEmotions](https://github.com/google-research/google-research/tree/master/goemotions) under Apache 2.0.",
+    "sample": "Require both settings within a diary. The route intersection in 0057 is 1,678 people. The planning count of 1,578 was used only for calibration. Diary 0056 contributes 307 people. Diary 0040 has 218 people with complete joint answers. The comment comparison pairs marked and unmarked ratings within 1,532 comments. Size counts raters. Each binary label contrast uses a Dirichlet prior of one half per category and a raw check.",
+    "method": "The [fallback design](../../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) gives each mapping. Slopes are latent response steps per full predictor range in a left-censored model with a person intercept. Gains are nats per person across five held folds. Intervals use 2,000 whole-person or whole-comment draws with one-step slope updates. Control rows summarize 200 fixed-fit diagnostics each, with smooth covariance or reporting errors correlated at −.10. The common measures alone enter the task minus social difference.",
+    "verdict": "description",
+    "basis": "The [calibration](W16-SPEECH-3-cal.md) failed. The social route has no scanning or overwhelm questions. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Prior exposure includes 0057. Art and ToMpathy cannot identify distinct drives from the fitted weights.",
+    "limit": "The calibration did not separate component effects from a common mood or reporting error. These are concurrent answers. Shared questions alone support the scene comparison. The college items mix time windows. Comment resampling is conditional on the rater pool.",
+    "status": "Aggregate release",
+    "withheld": "No individual ratings, text, cluster keys, predictions or respondent weights are released.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/SPEECH-3.json",
+    "headline": "0057 social · insecurity and shame"
+  },
+  "W16-SPEECH-2": {
+    "week": 16,
+    "question": "How many dimensions help predict a paired recording or a second set of measurements?",
+    "short": "Can a paired view predict more than rank two?",
+    "prediction": "The registered speech prediction favored higher rank. This description checks shared prediction only.",
+    "source": "[RAVDESS](https://zenodo.org/records/1188976) and [validation](https://doi.org/10.1371/journal.pone.0196391.s004), [Hilton and Moser](https://zenodo.org/records/5525161), and [Seamless Interaction](https://github.com/facebookresearch/seamless_interaction). Inventory only for [Emo-FilM](https://openneuro.org/datasets/ds004872/versions/1.0.3), [GoEmotions](https://github.com/google-research/google-research/tree/master/goemotions), [ISEAR](https://www.ims.uni-stuttgart.de/data/deisear) and [CoAuthor](https://coauthor.stanford.edu/). See the [design](../../design/stage-15/week16/SPEECH_2_RANK.md) for terms and exclusions.",
+    "sample": "Speakers count once per comparison. Observations count recordings, conversation sides, films or rating records. In the inventory a CoAuthor file is a session log. No writer count is inferred.",
+    "method": "Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. Rank entries list distinct values in ascending order. The common ranks were available in every fold. The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply.",
+    "verdict": "description",
+    "basis": "The centered projection passed the added controls. Report only supported directions. Pursuit OPENED. Warrant DESCRIPTIVE ONLY. Exposure covers acoustic and rating measurements. Film raters connect the entire panel. Nested regression, energy, temporal and rater models failed controls. Art and ToMpathy should not assign a psychological label to a fitted dimension.",
+    "limit": "No independent pair of valence and arousal measurements supports the second baseline. Prediction across views does not identify a discrete state, a particular need or a universal rank.",
+    "status": "Aggregate release",
+    "withheld": "No media, words, embeddings, file keys, per-fold results or individual estimates are released.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/SPEECH-2.json",
+    "headline": "Acted speech, Kids · gain over rank two"
   }
 }

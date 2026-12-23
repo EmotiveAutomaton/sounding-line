@@ -247,3 +247,19 @@ Do five personality scores help predict prompt exposure or first-party wording i
 For each held speaker, compare the average distribution of training speakers with one weighted by five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). Intervals use 2,000 paired draws of connected groups and separately of speakers. Control rows show means and central ranges from 200 panels of independent Gaussian traits with matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md). Prompt roles are assigned to tasks. No reliable speaker-to-role key is available. The first-party comparison measures wording, with only eleven independent conversation groups. It cannot identify an internal state, the cause of a feeling or a preferred social axis.
 
 [Report and table](../../../docs/exchange/r48/W16-PERSON-seamless.md) · [Receipt](PERSON-seamless.json)
+
+### S15-W16-SPEECH-3
+
+How do reports of anxiety vary with other answers in social and task settings? A five-component description should add at least .005 nats per held person over simpler models and the weights should change between settings. The calibration failed.
+
+The [fallback design](../../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) gives each mapping. Slopes are latent response steps per full predictor range in a left-censored model with a person intercept. Gains are nats per person across five held folds. Intervals use 2,000 whole-person or whole-comment draws with one-step slope updates. Control rows summarize 200 fixed-fit diagnostics each, with smooth covariance or reporting errors correlated at −.10. The common measures alone enter the task minus social difference. The calibration did not separate component effects from a common mood or reporting error. These are concurrent answers. Shared questions alone support the scene comparison. The college items mix time windows. Comment resampling is conditional on the rater pool.
+
+[Report and table](../../../docs/exchange/r48/W16-SPEECH-3.md) · [Receipt](SPEECH-3.json)
+
+### S15-W16-SPEECH-2
+
+How many dimensions help predict a paired recording or a second set of measurements? The registered speech prediction favored higher rank. This description checks shared prediction only.
+
+Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. Rank entries list distinct values in ascending order. The common ranks were available in every fold. The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply. No independent pair of valence and arousal measurements supports the second baseline. Prediction across views does not identify a discrete state, a particular need or a universal rank.
+
+[Report and table](../../../docs/exchange/r48/W16-SPEECH-2.md) · [Receipt](SPEECH-2.json)

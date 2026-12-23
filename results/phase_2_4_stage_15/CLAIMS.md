@@ -3954,4 +3954,6 @@ One line per released estimate, check or inventory.
 | [S15-W16-CHECK16-holm](../../docs/exchange/r48/W16-CHECK16-holm.md) | control |
 | [S15-W16-PERSON-0076](../../docs/exchange/r48/W16-PERSON-0076.md) | description |
 | [S15-W16-PERSON-seamless](../../docs/exchange/r48/W16-PERSON-seamless.md) | description |
+| [S15-W16-SPEECH-3](../../docs/exchange/r48/W16-SPEECH-3.md) | description |
+| [S15-W16-SPEECH-2](../../docs/exchange/r48/W16-SPEECH-2.md) | description |
 <!-- End Week 16 evidence -->

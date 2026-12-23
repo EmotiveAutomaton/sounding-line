@@ -1063,3 +1063,19 @@ def test_speech3_report_rejects_leaks_missing_cells_and_claims():
                     dict(raw,rows=[*rows[:-1],dict(rows[-1],people=10)])]:
         with pytest.raises(ValueError):
             ret.anxiety_projection(altered)
+
+
+def test_candor_components_precede_repeat_filter():
+    import pandas as pd
+    from runners.drive.cards import week16_candor_support as c
+    rows=[]
+    for call,(a,b) in enumerate([('b','a'),('c','d'),('b','d'),('z','y')]):
+        rows.extend([(str(call),a,b),(str(call),b,a)])
+    frame=pd.DataFrame(rows,columns=c.COLUMNS)
+    group,fold=c.split(frame)
+    assert group.tolist()==['a']*6+['y']*2 and fold.iloc[:6].nunique()==1
+    assert c.split(frame.iloc[::-1])[1].sort_index().equals(fold)
+    assert not any(c.screen(frame).values())
+    for bad in (frame.iloc[:-1],frame.assign(partner_id='a'),pd.concat([frame,frame])):
+        with pytest.raises(ValueError):
+            c.split(bad)

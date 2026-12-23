@@ -618,7 +618,7 @@ def build(file=False):
                 'connected groups together. Shared film raters link all films. Only calibrated methods may contribute.']
     if 'SPEECH-3' in reports:
         lines+=['','## Anxiety ratings','',
-                'The [description](r48/W16-SPEECH-3.md) uses only shared questions to compare settings. '
+                'The [diary design](../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) uses only shared questions to compare settings. '
                 'The task questions have no social counterpart. The failed component screen remains binding.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '

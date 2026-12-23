@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 31 of 49 units have verified local terminals (63.3%). 31 reports are on disk. Remote verification is tracked separately.
+The work list is open. 33 of 49 units have verified local terminals (67.3%). 33 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -22,6 +22,14 @@ The [Bayer diary design](../design/stage-15/week16/PERSON_0076.md) compares thre
 ## Conversation records
 
 The [speaker study](../design/stage-15/week16/PERSON_SEAMLESS.md) distinguishes numeric scores from explicit nondisclosure, assigned prompt codes from speaker roles and response words from ratings.
+
+## Speech coverage
+
+The [cross-view comparison](../design/stage-15/week16/SPEECH_2_RANK.md) keeps actors, speakers and connected groups together. Shared film raters link all films. Only calibrated methods may contribute.
+
+## Anxiety ratings
+
+The [diary design](../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) uses only shared questions to compare settings. The task questions have no social counterpart. The failed component screen remains binding.
 
 ## Source checks
 
@@ -52,7 +60,9 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 - [W16-ROOM-1-cal](r48/W16-ROOM-1-cal.md) · Five whole-room folds per panel. Keep the direct dyad fixed and permute third-party stances inside rooms of equal size across the null panel. Compare held binary final decisions by paired log score.
 - [W16-ROOM-bind](r48/W16-ROOM-bind.md) · Count submitted choices and documented baseline records separately. A tracker that incorporates later messages cannot serve as a private prior.
 - [W16-SPEECH-1](r48/W16-SPEECH-1.md) · Reconstruct connected components and the planted recovery screen before any empirical acoustic comparison. [Null and recovery counts](W16-SPEECH-cal.md). Intervals, where present, use 2,000 paired draws.
+- [W16-SPEECH-2](r48/W16-SPEECH-2.md) · Select canonical dimensions in inner folds and score held groups. Gains are Gaussian log-score differences in nats per response coordinate. Intervals use 2,000 paired resamples of actors, speakers or connected groups. Rank entries list distinct values in ascending order. The common ranks were available in every fold. The extra controls count overshoots by more than two and recovery within two dimensions across 200 panels. The [original method screen](W16-SPEECH-2-cal.md) and all exclusions still apply.
 - [W16-SPEECH-2-cal](r48/W16-SPEECH-2-cal.md) · Test ten candidate ranks on whole sequences. For each planted count compare smooth Gaussian, autoregressive and correlated-error clouds with matched latent covariance. Select the smallest rank within one sequence standard error of the best held loss. Score discrete claims separately from rank overshoots.
+- [W16-SPEECH-3](r48/W16-SPEECH-3.md) · The [fallback design](../../design/stage-15/week16/SPEECH_3_DESCRIPTION.md) gives each mapping. Slopes are latent response steps per full predictor range in a left-censored model with a person intercept. Gains are nats per person across five held folds. Intervals use 2,000 whole-person or whole-comment draws with one-step slope updates. Control rows summarize 200 fixed-fit diagnostics each, with smooth covariance or reporting errors correlated at −.10. The common measures alone enter the task minus social difference.
 - [W16-SPEECH-3-cal](r48/W16-SPEECH-3-cal.md) · Generate smooth repeated diaries with a person intercept, a latent mood or fear driver and a four-fifths reporting floor. Compare the five-component model with each focal component removed in the same person folds. Count a false positive if either removal costs held log score and the paired lower bound clears zero. [Numerical recovery and checkpoint checks](../../design/stage-15/week16/SPEECH_3_RECOVERY.md).
 - [W16-SPEECH-bind](r48/W16-SPEECH-bind.md) · Join the annotation, transcript, voice activity and audio manifests by file key. Group sessions connected by a repeat speaker before splitting.
 - [W16-SPEECH-cal](r48/W16-SPEECH-cal.md) · On the first-party component layout, residualize sixteen centered acoustic terms against the training transcript basis. Add the residuals and their interactions with transcript valence. Tune ridge by whole-component validation and compare held Gaussian log scores.
@@ -96,8 +106,8 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-PERSON-2 | PERSON | filed locally, publication pending | CHECK16-PERSON-2 | Sounding Line |
 | W16-CHECK16-PERSON-2 | PERSON | filed locally, publication pending | PERSON-2 | Sounding Line |
 | W16-CHECK16-holm | holm | filed locally, publication pending | — | Sounding Line |
-| W16-SPEECH-2 | SPEECH | running | — | Sounding Line |
-| W16-SPEECH-3 | SPEECH | running | — | Sounding Line |
+| W16-SPEECH-2 | SPEECH | filed locally, publication pending | — | Sounding Line |
+| W16-SPEECH-3 | SPEECH | filed locally, publication pending | — | Sounding Line |
 | W16-SPEECH-candor | SPEECH | build and qualify | — | Sounding Line |
 | W16-WASH-2b | WASH | build and qualify | — | Sounding Line |
 | W16-WASH-2c | WASH | build and qualify | — | Sounding Line |
@@ -106,18 +116,18 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-PERSON-seamless | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-ROOM-meetings | ROOM | build and qualify | — | Sounding Line |
 | W16-REPAIR-1 | REPAIR | build and qualify | — | Sounding Line |
-| W16-WASH-urai | WASH | pending SPEECH-2 | — | Sounding Line |
-| W16-REPAIR-cheng | REPAIR | pending SPEECH-2 | — | Sounding Line |
-| W16-WASH-habit-prune | WASH | pending SPEECH-2 | — | Sounding Line |
-| W16-PERSON-0075 | PERSON | pending SPEECH-2 | — | Sounding Line |
-| W16-ROOM-habermas | ROOM | pending SPEECH-2 | — | Sounding Line |
+| W16-WASH-urai | WASH | pending SPEECH-candor | — | Sounding Line |
+| W16-REPAIR-cheng | REPAIR | pending SPEECH-candor | — | Sounding Line |
+| W16-WASH-habit-prune | WASH | pending SPEECH-candor | — | Sounding Line |
+| W16-PERSON-0075 | PERSON | pending SPEECH-candor | — | Sounding Line |
+| W16-ROOM-habermas | ROOM | pending SPEECH-candor | — | Sounding Line |
 | W16-COOL-costello | COOL | blocked on complete R46 promotion | — | Data Collection |
-| W16-WASH-pharmaco | WASH | pending SPEECH-2 | — | Sounding Line |
+| W16-WASH-pharmaco | WASH | pending SPEECH-candor | — | Sounding Line |
 | W16-PERSON-ghost-bounds | PERSON | blocked on NS1.2 | — | Ghost Scale |
-| W16-R1-PERSON-aspects | R1 | pending SPEECH-2 | — | Sounding Line |
-| W16-R2-WASH-diurnal-atus | R2 | pending SPEECH-2 | — | Sounding Line |
-| W16-R3-SPEECH-chunk-overwriting | R3 | pending SPEECH-2 | — | Sounding Line |
-| W16-R4-DEEP-BANKS | R4 | pending SPEECH-2 | — | Sounding Line |
+| W16-R1-PERSON-aspects | R1 | pending SPEECH-candor | — | Sounding Line |
+| W16-R2-WASH-diurnal-atus | R2 | pending SPEECH-candor | — | Sounding Line |
+| W16-R3-SPEECH-chunk-overwriting | R3 | pending SPEECH-candor | — | Sounding Line |
+| W16-R4-DEEP-BANKS | R4 | pending SPEECH-candor | — | Sounding Line |
 
 ## Diary timing
 

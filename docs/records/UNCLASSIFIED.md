@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3825 legacy records retained; 12 reviewed annotations; 3813 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3827 legacy records retained; 12 reviewed annotations; 3815 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2816,7 +2816,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W16-ROOM-1-cal](../../results/phase_2_4_stage_15/WEEK16/ROOM-1-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L75) |
 | [S15-W16-ROOM-bind](../../results/phase_2_4_stage_15/WEEK16/ROOM-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L35) |
 | [S15-W16-SPEECH-1](../../results/phase_2_4_stage_15/WEEK16/SPEECH-1.json) | unknown / unreviewed | unknown | could not say / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L131) |
+| [S15-W16-SPEECH-2](../../results/phase_2_4_stage_15/WEEK16/SPEECH-2.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L259) |
 | [S15-W16-SPEECH-2-cal](../../results/phase_2_4_stage_15/WEEK16/SPEECH-2-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L107) |
+| [S15-W16-SPEECH-3](../../results/phase_2_4_stage_15/WEEK16/SPEECH-3.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L251) |
 | [S15-W16-SPEECH-3-cal](../../results/phase_2_4_stage_15/WEEK16/SPEECH-3-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L123) |
 | [S15-W16-SPEECH-bind](../../results/phase_2_4_stage_15/WEEK16/SPEECH-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L11) |
 | [S15-W16-SPEECH-cal](../../results/phase_2_4_stage_15/WEEK16/SPEECH-cal.json) | unknown / unreviewed | unknown | calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK16/METHODS.md#L83) |
