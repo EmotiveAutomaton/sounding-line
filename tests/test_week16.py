@@ -268,6 +268,134 @@ def test_ravdess_audio_and_common_support():
         r.validation([(*row[:-1],None)])
 
 
+def test_hilton_archive_order_and_speaker_match():
+    from runners.drive.cards import week16_hilton as h
+    assert h.offsets([100,160,190,120,145],100)==[0,60,90,120,145]
+    for starts in ([100,160,160,130],[100,190,120,110],[100,160],[0,160,130],[100,201,130]):
+        with pytest.raises(ValueError):
+            h.offsets(starts,100)
+    paths=['IDS-corpus-raw/'+k+'.wav' for k in
+           ['AAA01D','BBB01B','AAA01B','AAA01C','CCC01D','AAA02B']]
+    assert h.pairs(paths)=={'AAA01':(paths[0],paths[2])}
+    with pytest.raises(ValueError,match='Repeated'):
+        h.pairs(paths+[paths[0].replace('.wav','.WAV')])
+    with pytest.raises(ValueError,match='Unrecognized'):
+        h.pairs(paths+['../IDS-corpus-raw/AAA02D.wav'])
+
+
+def test_hilton_header_support_and_extent():
+    from io import BytesIO
+    from scipy.io import wavfile
+    from runners.drive.cards import week16_hilton as h
+    for dtype,code,bits in [(np.int16,1,16),(np.float32,3,32)]:
+        for channels in (1,2):
+            buf=BytesIO()
+            wavfile.write(buf,16000,np.zeros((16000,channels),dtype=dtype))
+            data=buf.getvalue()
+            raw=BytesIO(data)
+            assert h.metadata(raw,len(data))==(code,channels,16000,bits)
+            assert raw.tell()==data.index(b'data')+8
+            with pytest.raises(ValueError,match='extent'):
+                h.metadata(BytesIO(data[:-1]),len(data)-1)
+            damaged=bytearray(data)
+            damaged[20:22]=b'\x06\x00'
+            with pytest.raises(ValueError,match='format'):
+                h.metadata(BytesIO(damaged),len(data))
+            damaged=bytearray(data)
+            pos=data.index(b'data')+4
+            damaged[pos:pos+4]=(len(data)+10).to_bytes(4,'little')
+            with pytest.raises(ValueError,match='Truncated'):
+                h.metadata(BytesIO(damaged),len(data))
+
+
+def test_hilton_stereo_pcm_matches_float_and_checks_both_channels():
+    from io import BytesIO
+    from scipy.io import wavfile
+    from runners.drive.cards import week16_hilton as h
+    def audio(v):
+        f=BytesIO()
+        wavfile.write(f,44100,v)
+        return h.acoustic_pair_member(f.getvalue())
+    tone=np.round(8100*np.sin(np.arange(44100)*400*np.pi/44100)).astype(np.int16)
+    x=np.c_[tone,2*tone]
+    floats=x.astype(np.float32)/32768
+    fmt,first=audio(x)
+    fmt2,other=audio(floats)
+    assert fmt==(1,2,44100,16) and fmt2==(3,2,44100,32)
+    np.testing.assert_allclose(first,other)
+    np.testing.assert_allclose(first,h.rav.waveform(44100,floats.mean(axis=1)))
+    with pytest.raises(ValueError,match='Silent'):
+        audio(np.c_[tone,-tone])
+    floats[0]=[1.05,-.5]
+    with pytest.raises(ValueError,match='amplitude'):
+        audio(floats)
+
+
+def test_hilton_paired_support_and_directions():
+    from runners.drive.cards import week16_hilton as h
+    controls=[dict(arm=k,panels=200,calls=0,limit=rank.NULLS.get(k)) for k in [*rank.NULLS,*rank.DOSES]]
+    gen=np.random.default_rng(23)
+    features={}
+    for j in range(404):
+        base=f'IDS-corpus-raw/AA{chr(65+j//99)}{1+j%99:02d}'
+        x=gen.normal(size=8)
+        features[base+'D.wav']=x
+        features[base+'B.wav']=x+.01*gen.normal(size=8)
+    links=h.pairs(features)
+    f=h.compare_pairs(controls,links,features)
+    assert (f['speakers'],f['features'],f['clips'])==(404,8,808) and not f['retain']
+    for key in ('adult_to_infant','infant_to_adult'):
+        assert f[key]['rank2']['lo']>0
+        assert f[key]['selected']==[8]
+    key=next(iter(features))
+    features[key]=features[key][:6]
+    g=h.compare_pairs(controls,links,features)
+    assert g['features']==6
+    for direction in ('adult_to_infant','infant_to_adult'):
+        assert max(g[direction]['supported'])==6
+    wrong=dict(links)
+    first,second=sorted(links)[:2]
+    wrong[first]=(links[first][0],links[second][1])
+    with pytest.raises(ValueError,match='paired views'):
+        h.compare_pairs(controls,wrong,features)
+    features.pop(key)
+    with pytest.raises(ValueError,match='paired views'):
+        h.compare_pairs(controls,links,features)
+
+
+def test_hilton_checked_extent_and_decoder():
+    import io, struct, zipfile, zlib
+    from copy import copy
+    from runners.drive.cards import week16_hilton as h
+    name='IDS-corpus-raw/ABC01D.wav'
+    encoded=name.encode('ascii')
+    sample=b'known synthetic bytes'
+    packed=zlib.compress(sample)[2:-4]
+    crc=zlib.crc32(sample)
+    local=struct.pack('<4s5H3I2H',b'PK\x03\x04',20,8,8,0,0,0,0,0,len(encoded),16)
+    tail=struct.pack('<4sIII',b'PK\x07\x08',crc,len(packed),len(sample))
+    data=local+encoded+bytes(16)+packed+tail
+    central=struct.pack('<4s6H3I5H2I',b'PK\x01\x02',20,20,8,8,0,0,crc,len(packed),len(sample),
+                        len(encoded),0,0,0,0,0,0)+encoded
+    eocd=struct.pack('<4s4H2IH',b'PK\x05\x06',0,0,1,1,len(central),len(data),0)
+    with zipfile.ZipFile(io.BytesIO(data+central+eocd)) as z:
+        entry=z.getinfo(name)
+        h.validate_member(z,entry)
+        assert z.read(entry)==sample
+        shifted=copy(entry)
+        shifted._end_offset-=1
+        with pytest.raises(ValueError,match='header'):
+            h.validate_member(z,shifted)
+        wrong=copy(entry)
+        wrong.CRC^=1
+        with pytest.raises(ValueError,match='descriptor'):
+            h.validate_member(z,wrong)
+        with pytest.raises(zipfile.BadZipFile):
+            z.read(wrong)
+        with pytest.raises(ValueError,match='inventory'):
+            h.directory(z)
+
+
 def test_ravdess_complete_actor_manifest_and_separate_scripts():
     from runners.drive.cards import week16_ravdess as r
     controls=[dict(arm=k,panels=200,calls=0,limit=rank.NULLS.get(k)) for k in [*rank.NULLS,*rank.DOSES]]

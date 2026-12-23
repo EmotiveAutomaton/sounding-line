@@ -125,7 +125,13 @@ def preflight():
 def acoustics(payload):
     """One mono WAV in memory. Missing pitch is distinct from a failed recording."""
     rate,samples=wavfile.read(BytesIO(payload))
-    require(8000<=rate<=96000 and samples.ndim==1 and len(samples)>=rate/10,
+    return waveform(rate,samples)
+
+
+def waveform(rate,samples,*,stereo=False):
+    """Check each channel before any authorized mix to mono."""
+    valid=samples.ndim==1 or (stereo and samples.ndim==2 and samples.shape[1]==2)
+    require(8000<=rate<=96000 and valid and len(samples)>=rate/10,
             'Invalid waveform dimensions')
     x=samples.astype(float)
     if samples.dtype.kind=='i':
@@ -135,6 +141,8 @@ def acoustics(payload):
     else:
         require(samples.dtype.kind=='f','Unknown waveform encoding')
     require(np.isfinite(x).all() and np.max(abs(x))<=1.,'Invalid waveform amplitude')
+    if x.ndim==2:
+        x=x.mean(axis=1)
     require(np.std(x)>1e-10,'Silent recording')
     x=resample_poly(x,8000,rate)
     require(np.std(x)>1e-10,'Silent recording')

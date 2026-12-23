@@ -14,6 +14,8 @@ Diary 0057 has no scheduled prompt numbers. The [clock audit](design/stage-15/we
 
 Wave 3 is open. The [Bayer comparison](exchange/r48/W16-PERSON-0076.md) is complete locally. Its focus and interaction questions went to different people. A separate reader reproduced the paired rating gaps, signs and changes across group sizes. The [SPEECH-2 comparison](design/stage-15/week16/SPEECH_2_RANK.md) has a tested canonical projection and a method-specific screen. The acted speech reader matched all 1,440 recording keys and preserved the original actor groups across the two scripts. Complete the archive readers and verify coverage before admitting the full unit. Companion descriptions precede verified promotions and reserves.
 
+The [paired speech reader](design/stage-15/week16/SPEECH_2_RANK.md#hilton-and-moser-paired-speech) matched 404 complete pairs and verified the 808 WAV headers. The registered ZIP needs a read-only correction for one directory offset wrap. Full decoding, CRC checks and scoring remain part of the reviewed SPEECH-2 worker.
+
 ## December 22 Pacific · Week 15 exploratory work
 
 The [follow-up return](exchange/WEEK15_FOLLOWUPS_2026-12-22.md) covers seven instrument checks and one further control for simultaneous rating errors. The last job started at 07:12:08 and the final block finished at 07:12:28 Pacific. No study remains to dispatch. These checks leave the 192 issue B dispositions intact. See the [operating record](../results/phase_2_4_stage_15/WEEK15/F22_OPS_LOG.md) for the three local blocks.

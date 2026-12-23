@@ -36,6 +36,18 @@ The five responses support at most ranks two, three and four on the registered g
 
 The [reader](../../../../runners/drive/cards/week16_ravdess.py) matched all keys to the original binding without decoding recordings or comparing human ratings. Its fixtures use generated tones, a full invented response grid and a deliberately reassigned actor. The pitch check uses a one-octave change. The level check doubles the amplitude. Removing pitch from one clip must leave the other script unchanged. Replaying the calibration reproduced all 92 arms. Archive scoring still requires the full SPEECH-2 worker, the Holm receipt and a reviewed launch.
 
+## Hilton and Moser paired speech
+
+Use the [Hilton and Moser archive](https://zenodo.org/records/5525161) held under `open/hilton-moser-vocalizations`. The [reader](../../../../runners/drive/cards/week16_hilton.py) checks the bound copy of `IDS-corpus-raw.zip` against its reviewed SHA-256 and verifies the role mapping in the local schema. Match the site and speaker together. There are 404 complete pairs. Keep the original recording keys inside the worker.
+
+In this edition the classic ZIP directory offsets wrap once at 2³² bytes. Treating the difference as a prefix misplaces the earlier files. Reconstruct the physical offsets in memory only, requiring one wrap and exact adjacency for all 3,140 directory entries. Check the local name, compression, size and trailing descriptor against the directory. Preserve the original archive and the decoder's overlap and CRC checks. Any mismatch holds the archive.
+
+The header audit verified 808 paired WAV headers, all stereo at 44.1 kHz. Both 16-bit integer PCM and 32-bit IEEE floating point occur. A header check cannot verify decoded samples. The admitted reader must read each full member to its CRC, normalize each channel, reject invalid or silent audio and average channels before applying the same waveform measures as for acted speech. Use the six nonpitch measures across both roles if any clip has fewer than ten voiced frames.
+
+Predict infant-directed measurements from adult-directed measurements and separately reverse the roles. Give each speaker one observation in each direction. Center on training speakers only. Centering both recordings on their speaker mean would reveal the target through the predictor. Assign speakers by the SHA-256 of `W16|CARE|` followed by the site and speaker key, modulo five. Keep the same speaker order and the same 2,000 paired resamples for both directions. Return only whole-sample summaries. There is no separate valence and arousal measurement. Withhold retention and any claim about discrete states or the listener's response.
+
+The fixtures use invented pairs and generated tones. They check both encodings, the loss of pitch support, missing and mismatched speakers, corrupt checksums and shifted boundaries. Full recording checks and both directions belong to the reviewed SPEECH-2 worker.
+
 ## DESIGN CHECK
 
 Lessons read from sections 2 through 5 and Controls section 1. For independent views, repeated people or selection on the test fold could produce an apparent gain. Smooth correlated measurements can have shared predictive dimensions without discrete states. Under a planted alternative, a redundant column can conceal the supported rank. Check separation with changed held targets, repeated owners, rank-deficient inputs, a planted cross-view signal and the original ten-rank fixture. A failed input check holds its source. A failed method screen excludes that method. A missing baseline withholds retention. This component has no separate dispatch entry.
