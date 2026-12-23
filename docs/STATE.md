@@ -6,9 +6,11 @@ The [repeated visit study](exchange/r48/W16-WASH-2b.md) completed block `1798013
 
 The [daily and overnight companion](exchange/r48/W16-WASH-2c.md) finished block `1798015205746974400` at 00:40:17 Pacific. A separate reconstruction matched the diary support, personal correlation means and five laboratory estimates. The [clock audit](design/stage-15/week16/WASH_2C.md) retains the original calibration and rejects overnight links. The private calculation replayed locally. The paired coffee question and three other unsupported contrasts have no released estimates.
 
-The [return](exchange/WEEK16_RETURN.md) has 35 locally verified reports for 49 units. All 43 attempts account for 22,983.421875 CPU seconds. The nine preceding block receipts reconciled to seven units, including both earlier SPEECH-2 failures and the verified retry. Publication verification remains outstanding.
+The [spatial audit](exchange/r48/W16-WASH-3.md) finished block `1798016792333042500` at 01:07:19 Pacific. All 28 checkpoints replayed. A [separate reconstruction](../tools/week16_spatial_check.py) verified the 71 eligible comparisons from full images and a second coordinate join. Five shape controls failed and those estimates remain withheld. The [public volume route](design/stage-15/week16/WASH_3.md) preserves the private task and small-cohort exclusions.
 
-The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. WASH-3 is the next independent build. ROOM-meetings and REPAIR-1 also precede the six verified promotions and four reserves.
+The [return](exchange/WEEK16_RETURN.md) has 36 locally verified reports for 49 units. All 44 attempts account for 23,025.078125 CPU seconds. The nine preceding block receipts reconciled to seven units, including both earlier SPEECH-2 failures and the verified retry. Publication verification remains outstanding.
+
+The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. ROOM-meetings and REPAIR-1 are the remaining independent builds before the six verified promotions and four reserves.
 
 ## December 22 Pacific · Week 16
 

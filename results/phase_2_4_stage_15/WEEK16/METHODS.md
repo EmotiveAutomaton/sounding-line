@@ -279,3 +279,11 @@ Do energy and anxiety change together on coffee days, and do overnight changes i
 The [analysis plan](../../design/stage-15/week16/WASH_2C.md) specifies person-centered standardized slopes, personal correlations and an adjusted coffee check. Coffee compares code 1 with 0. hr_acrophase drift uses consecutive days and assumes hours. MMASH uses wake minus bedtime log cortisol over melatonin and last minus first sleep hour log RMSSD, a measure of beat variation. The change regression allows random slopes and a common waking shift. Intervals use 2,000 whole-person draws. Controls show central ranges over 200 Gaussian or correlated-error panels. The coffee wording and rating anchors are unclear. The timing convention and standardized associations cannot establish changes caused by caffeine or a hormonal mechanism.
 
 [Report and table](../../../docs/exchange/r48/W16-WASH-2c.md) · [Receipt](WASH-2c.json)
+
+### S15-W16-WASH-3
+
+Do cortical receptor maps align with predicted functional maps? Positive differences for D1 and FDOPA versus MU on reward versus social interaction, 5HT1a and CB1 versus 5HT2a on fear versus default mode, and VAChT and M1 versus NAT on sensory versus salience.
+
+[Public volume comparison](../../design/stage-15/week16/WASH_3.md). Each Pearson correlation is followed by the central 95% band under 1,000 unrelated spatially matched fields. This is a null reference, not uncertainty across people. Each field passed through 200 simulated tests. More than twelve false calls withholds that field. The paired contrasts correlate differences of standardized profiles. The table includes two-sided tails without multiplicity adjustment. Different cohorts provide these group maps, so overlap cannot establish transmitter release, a subcortical effect or a causal mechanism.
+
+[Report and table](../../../docs/exchange/r48/W16-WASH-3.md) · [Receipt](WASH-3.json)

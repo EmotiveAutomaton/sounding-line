@@ -2,7 +2,7 @@
 
 ## December 23 · Week 16
 
-Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete locally. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Six companion reports are complete locally, most recently [daily ratings and overnight physiology](docs/exchange/r48/W16-WASH-2c.md). Recheck [CANDOR](docs/design/stage-15/week16/SPEECH_CANDOR.md#input-check) when the attention codebook or a verified acoustic projection arrives. Build WASH-3, ROOM-meetings and REPAIR-1. Finish all companions before taking verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
+Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete locally. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Seven companion reports are complete locally, most recently the [public spatial comparison](docs/exchange/r48/W16-WASH-3.md). Recheck [CANDOR](docs/design/stage-15/week16/SPEECH_CANDOR.md#input-check) when the attention codebook or a verified acoustic projection arrives. Build ROOM-meetings and REPAIR-1. Finish all companions before taking verified promotions in section 4 order and the four reserves. Keep remote report verification separate from local completion.
 
 ## December 22 · F22 exploratory follow-ups
 

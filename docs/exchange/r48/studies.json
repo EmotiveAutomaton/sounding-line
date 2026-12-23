@@ -28843,5 +28843,22 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/WASH-2c.json",
     "headline": "0017 · positive_energy · coffee · mean personal r"
+  },
+  "W16-WASH-3": {
+    "week": 16,
+    "question": "Do cortical receptor maps align with predicted functional maps?",
+    "short": "Do receptor distributions follow functional maps across the cortex?",
+    "prediction": "Positive differences for D1 and FDOPA versus MU on reward versus social interaction, 5HT1a and CB1 versus 5HT2a on fear versus default mode, and VAChT and M1 versus NAT on sensory versus salience.",
+    "source": "[Hansen et al.](https://doi.org/10.1038/s41593-022-01186-3), CC BY-NC-SA 4.0. [Original studies and cohort sizes](../../design/stage-15/week16/WASH_3.md#pet-source-key). [CANlab](https://github.com/canlab/Neuroimaging_Pattern_Masks), GPL-3.0 repository. [Neurosynth v7](https://github.com/neurosynth/neurosynth-data), deprecated release under ODbL 1.0.",
+    "sample": "Fifteen group templates for ten targets and 400 cortical parcels. The two functional sources may overlap. Counts for the v7 terms refer to studies. Individual participant records were unavailable.",
+    "method": "[Public volume comparison](../../design/stage-15/week16/WASH_3.md). Each Pearson correlation is followed by the central 95% band under 1,000 unrelated spatially matched fields. This is a null reference, not uncertainty across people. Each field passed through 200 simulated tests. More than twelve false calls withholds that field. The paired contrasts correlate differences of standardized profiles. The table includes two-sided tails without multiplicity adjustment.",
+    "verdict": "description",
+    "basis": "The [original screen](W16-WASH-3-cal.md) passed. The finer controls held 5 fields. A [second implementation](../../../tools/week16_spatial_check.py) verified all 71 correlations, bands and tails. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure is limited to aggregate maps. Art and ToMpathy cannot assign a transmitter to a feeling from these data.",
+    "limit": "Different cohorts provide these group maps, so overlap cannot establish transmitter release, a subcortical effect or a causal mechanism.",
+    "status": "Public volumetric fallback",
+    "withheld": "Failed shape screens require a separately qualified calibration. Affected fields include CANlab fear, v7 reward, v7 reward minus social interaction, v7 fear minus default mode, v7 sensory minus salience. HCP needs verified contrast and spatial keys, an eligible reader and a matched bank. Horikawa cannot clear the participant floor. Neither source contributes an estimate.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/WASH-3.json",
+    "headline": "mean D1 and FDOPA minus MU · CANlab reward minus social interaction · r [spatial null]"
   }
 }

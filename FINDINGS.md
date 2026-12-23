@@ -110881,4 +110881,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. The [shared calibration](W16-WASH-2-cal.md) failed the two session checks. The stationary lag screen passed. The diary cannot resolve the paired prediction. Pursuit STALLED. Warrant DESCRIPTIVE ONLY. Art and ToMpathy cannot infer a causal Stress effect. The coffee wording and rating anchors are unclear. The timing convention and standardized associations cannot establish changes caused by caffeine or a hormonal mechanism.
 
 WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-2c.md).
+
+### S15-W16-WASH-3
+
+Do cortical receptor maps align with predicted functional maps? Positive differences for D1 and FDOPA versus MU on reward versus social interaction, 5HT1a and CB1 versus 5HT2a on fear versus default mode, and VAChT and M1 versus NAT on sensory versus salience.
+
+**Method.** [Public volume comparison](../../design/stage-15/week16/WASH_3.md). Each Pearson correlation is followed by the central 95% band under 1,000 unrelated spatially matched fields. This is a null reference, not uncertainty across people. Each field passed through 200 simulated tests. More than twelve false calls withholds that field. The paired contrasts correlate differences of standardized profiles. The table includes two-sided tails without multiplicity adjustment.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| mean D1 and FDOPA minus MU · CANlab reward minus social interaction · r [spatial null] | -0.0154721 [-0.375576, 0.381649] | 400 parcels |
+| D1 · CANlab reward · r [spatial null] | 0.363254 [-0.355795, 0.354514] | 400 parcels |
+| D2 · CANlab reward · r [spatial null] | 0.130959 [-0.40062, 0.396306] | 400 parcels |
+| FDOPA · CANlab reward · r [spatial null] | 0.274939 [-0.282115, 0.288969] | 400 parcels |
+
+Description. The [original screen](W16-WASH-3-cal.md) passed. The finer controls held 5 fields. A [second implementation](../../../tools/week16_spatial_check.py) verified all 71 correlations, bands and tails. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure is limited to aggregate maps. Art and ToMpathy cannot assign a transmitter to a feeling from these data. Different cohorts provide these group maps, so overlap cannot establish transmitter release, a subcortical effect or a causal mechanism.
+
+WASH · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-WASH-3.md).
 <!-- End Week 16 evidence -->

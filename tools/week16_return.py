@@ -689,6 +689,90 @@ def register_wash_2c(rec):
              protocol=filehash(w.DESIGN/'WASH_2C.md')))
 
 
+def spatial_projection(raw):
+    import math
+    from runners.drive.cards import week16_wash_3 as card
+    require(set(raw)=={'rows','sample','support','retain','limit','atlas'} and raw['sample']==400
+            and raw['retain'] is False and len(raw['rows'])==13,'Unexpected atlas release')
+    tracers={k+'_'+t for k,group in card.TRACERS.items() for t in group}
+    require(set(raw['atlas'])==tracers and all(v==[132032,132032] for v in raw['atlas'].values()),
+            'Incomplete tracer support')
+    expected={s+' '+name for s,name,pair in card.grid() if not pair}
+    require(set(raw['support'])==expected,'Unexpected source field')
+    estimates,contrast,controls,held=[],[],[],[]
+    for (src,name,pair),r in zip(card.grid(),raw['rows'],strict=True):
+        title=src+' '+name
+        require(set(r)=={'key','calls','estimates'} and r['key']==title
+                and type(r['calls'])==int and 0<=r['calls']<=200,'Unexpected shape control')
+        controls.append(field(title+' · false calls',r['calls'],200,kind='control',unit='panels'))
+        if not pair:
+            a,b=raw['support'][title]
+            require(type(a)==type(b)==int and min(a,b)>=11,'Sparse term')
+            if src=='CANlab':
+                require(a==b==132032,'Missing volume coverage')
+            else:
+                require(a+b==10204,'Study count mismatch')
+                controls.append(field(title+' · with term',a,a+b,kind='support',unit='MNI studies'))
+        if r['calls']>12:
+            require(r['estimates']==[],'Failed field cannot contribute a score')
+            held.append(title)
+            continue
+        for target,result in zip(card.targets(pair),r['estimates'],strict=True):
+            label=target+' · '+title
+            value,lo,hi,p=result
+            require(all(type(v)==float and math.isfinite(v) and abs(v)<=1 for v in result)
+                    and lo<=hi and 1/1001<=p<=1 and abs(1001*p-round(1001*p))<1.e-8,
+                    'Invalid reference distribution')
+            (contrast if pair else estimates).append(field(label+' · r [spatial null]',value,400,
+                lo,hi,unit='parcels',obs=1000))
+            controls.append(field(label+' · two-sided tail',p,1000,unit='surrogates',kind='control'))
+    return contrast+estimates+controls,held,len(contrast)+len(estimates)
+
+
+def register_spatial(rec):
+    from runners.drive.cards import week16_wash_3 as card
+    check=REPO/'tools/week16_spatial_check.py'
+    rows,held,n=spatial_projection(rec['data'])
+    pins=read(w.STATE/'reviews'/read(w.completed('WASH-3')/'RESERVATION.json')['review']['review'])['pins']
+    require(filehash(card.PLAN)==pins[str(card.PLAN.resolve())]
+            and filehash(Path(card.__file__))==pins[str(Path(card.__file__).resolve())],'Spatial plan drift')
+    proof=next((v for p in sorted((w.STATE/'inspections').glob('spatial-*.json'))
+                if (v:=read(p))['terminal']==rec['terminal_sha256'] and v['source']==filehash(check)
+                and v['verified'] is True and v['estimates']==n and v['profiles']==13),None)
+    bank=verified('WASH-3-cal')
+    require(proof and bank['data']['qualified'],'Independent spatial check required')
+    spec=dict(week=16,question='Do cortical receptor maps align with predicted functional maps?',
+        short='Do receptor distributions follow functional maps across the cortex?',
+        prediction='Positive differences for D1 and FDOPA versus MU on reward versus social interaction, '
+                   '5HT1a and CB1 versus 5HT2a on fear versus default mode, and VAChT and M1 versus NAT on sensory versus salience.',
+        source='[Hansen et al.](https://doi.org/10.1038/s41593-022-01186-3), CC BY-NC-SA 4.0. '
+               '[Original studies and cohort sizes](../../design/stage-15/week16/WASH_3.md#pet-source-key). '
+               '[CANlab](https://github.com/canlab/Neuroimaging_Pattern_Masks), GPL-3.0 repository. '
+               '[Neurosynth v7](https://github.com/neurosynth/neurosynth-data), deprecated release under ODbL 1.0.',
+        sample='Fifteen group templates for ten targets and 400 cortical parcels. The two functional sources may '
+               'overlap. Counts for the v7 terms refer to studies. Individual participant records were unavailable.',
+        method='[Public volume comparison](../../design/stage-15/week16/WASH_3.md). Each Pearson correlation '
+               'is followed by the central 95% band under 1,000 unrelated spatially matched fields. This is a '
+               'null reference, not uncertainty across people. Each field passed through 200 simulated tests. '
+               'More than twelve false calls withholds that field. The paired contrasts correlate differences of '
+               'standardized profiles. The table includes two-sided tails without multiplicity adjustment.',
+        verdict='description',
+        basis='The [original screen](W16-WASH-3-cal.md) passed. The finer controls held '
+              +str(len(held))+' fields. A [second implementation](../../../tools/week16_spatial_check.py) '
+              'verified all '+str(n)+' correlations, bands and tails. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. '
+              'Exposure is limited to aggregate maps. Art and ToMpathy cannot assign a transmitter to a feeling from these data.',
+        limit='Different cohorts provide these group maps, so overlap cannot establish transmitter release, '
+              'a subcortical effect or a causal mechanism.',
+        status='Public volumetric fallback',
+        withheld='Failed shape screens require a separately qualified calibration. Affected fields include '
+                 +', '.join(held)+'. HCP needs verified contrast and spatial keys, an eligible reader and a matched bank. '
+                 'Horikawa cannot clear the participant floor. Neither source contributes an estimate.')
+    spec['class']='P'
+    week16_pairs.save_projection('WASH-3',rec,spec,rows,'description',dict(protocol=filehash(card.PLAN),
+        holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],
+        independent=proof['source'],verified_correlations=n))
+
+
 def candor_input_hold():
     """Reflect the last verified source check. New evidence always requires review."""
     path=w.STATE/'inspections'/'candor-input-status.json'
@@ -774,6 +858,8 @@ def build(file=False):
             register_wash_2b(verified('WASH-2b'))
         if 'WASH-2c' in successful:
             register_wash_2c(verified('WASH-2c'))
+        if 'WASH-3' in successful:
+            register_spatial(verified('WASH-3'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -836,6 +922,11 @@ def build(file=False):
         lines+=['','## Daily ratings and overnight physiology','',
                 'The [clock and support audit](../design/stage-15/week16/WASH_2C.md) keeps missed assessments '
                 'out of the comparison. The paired coffee question lacks support. All case estimates stay local.']
+    if 'WASH-3' in reports:
+        lines+=['','## Spatial comparisons','',
+                'The [atlas audit](../design/stage-15/week16/WASH_3.md) used public volumes. '
+                'The independent reconstruction checked each eligible correlation and its spatial reference band. '
+                'Failed field controls remain withheld. No private task measurements enter this comparison.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '
