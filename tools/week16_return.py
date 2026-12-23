@@ -856,6 +856,81 @@ def register_meetings(rec):
         holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],independent=proof['verified']))
 
 
+def repair_projection(raw):
+    import math
+    from runners.drive.cards import week16_repair_1 as card
+    require(set(raw)=={'rows','sample','retain','limit'} and raw['sample']==2000
+            and raw['retain'] is False,'Dialogue scope')
+    expected=[(1714,1714,2369,'pairs'),(2962,6800,3589,'posts'),(1012,1012,756,'dialogues')]
+    main=[]
+    rest=[]
+    for src,r,(groups,obs,people,unit) in zip(card.CORPORA,raw['rows'],expected,strict=True):
+        require(set(r)=={'source','people','groups','observations','active','rows'}
+                and src==r['source'] and (r['groups'],r['observations'],r['people'])==(groups,obs,people)
+                and people>=11 and r['active']==list(card.MARKERS),'Dialogue release support')
+        labels=['offer vs nuisance','warmth vs nuisance','norm vs nuisance','all vs nuisance']
+        if src=='Persuasion':
+            labels.append('norm by recipient scales vs all')
+        labels+=['offer vs warmth','offer minus warmth log odds','offer vs norm','offer minus norm log odds']
+        for label,(actual,val,lo,hi) in zip(labels,r['rows'],strict=True):
+            require(label==actual and all(type(t)==float and math.isfinite(t) for t in (val,lo,hi))
+                    and lo<=hi,'Invalid reply contrast')
+            suffix='' if label.endswith('log odds') else ' · nats'
+            dest=main if label=='offer vs warmth' else rest
+            dest.append(field(src+' · '+label+suffix,val,groups,lo,hi,obs=obs,unit=unit))
+        rest.append(field(src+' · distinct contributors',people,groups,kind='support',obs=obs,unit=unit))
+    return main+rest
+
+
+def register_repair(rec):
+    from runners.drive.cards import week16_repair_1 as card
+    proof=next((v for p in sorted((w.STATE/'overhead').glob('repair-verification-*.json'))
+                if (v:=read(p))['terminal']==rec['terminal_sha256'] and v['verified']==list(card.CORPORA)
+                and v['estimates']==25),None)
+    bank=verified('REPAIR-1-cal')
+    pins=read(w.STATE/'reviews'/read(w.completed('REPAIR-1')/'RESERVATION.json')['review']['review'])['pins']
+    require(proof and filehash(card.PLAN)==pins[str(card.PLAN.resolve())]
+            and filehash(Path(card.__file__))==pins[str(Path(card.__file__).resolve())],'Reply verification')
+    gates={r['arm']:r for r in bank['data']['rows']}
+    require(set(gates)==set(card.ARMS) and all(g['panels']==200 and 0<=g['calls']<=g['limit']==10
+            for g in gates.values()),'Dialogue control')
+    rows=repair_projection(rec['data'])
+    spec=dict(week=16,question='Does a concrete offer predict which discussion stays civil, which challenge '
+              'earns an award or which recipient donates?',
+        short='Do concrete offers predict outcomes better than warmth alone?',
+        prediction='Concrete changes without moralizing should outperform bare warmth in matched discussions '
+                   'and normative appeals in persuasion, especially among resistant recipients.',
+        source='[Conversations Gone Awry](https://convokit.cornell.edu/documentation/awry.html) and '
+               '[Winning Arguments](https://www.convokit.cornell.edu/documentation/winning.html) '
+               'for local research under the archived terms. No text redistribution assumed. '
+               '[Persuasion for Good](https://gitlab.com/ucdavisnlp/persuasionforgood) author release under Apache 2.0.',
+        sample='Use the second nonheading comment in each opening exchange before an attack, one unedited labelled '
+               'direct challenge per message by someone other than the original poster, or the first three persuader '
+               'turns. Distinct contributors count second commenters, challengers and recipients respectively. '
+               'B6 greater than zero records a donation. B7 counts turns.',
+        method='The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or '
+               'dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic '
+               'terms for log length and politeness. Offer marks a proposed concrete change without normative terms. '
+               'Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. '
+               'The donation models include five recipient foundation scores and rational.x. The interaction adds '
+               'their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. '
+               'Positive adjusted log odds favor the offer for the named outcome at average scale values. '
+               'Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in '
+               'full-sample coefficients.',
+        verdict='description',basis='All three arms passed the [permutation screen](W16-REPAIR-1-cal.md). '
+              'A second solver reproduced all 25 point estimates with the same features and folds. '
+              'Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers public replies. '
+              'Art and ToMpathy cannot infer a speaker’s intention from a lexical marker.',
+        limit='The hand-built vocabulary and politeness screen are proxies. Authors can recur across clusters, '
+              'unmarked revisions can remain, and these selected discussions cannot establish causation.',
+        status='Aggregate release',withheld='The sources lack comparable pretreatment measures of anger and '
+               'resistance. That subgroup comparison remains unavailable. No quotations, identities or individual '
+               'outcomes are released.')
+    spec['class']='P'
+    week16_pairs.save_projection('REPAIR-1',rec,spec,rows,'description',dict(protocol=filehash(card.PLAN),
+        holm=verified(w.HOLM)['terminal_sha256'],bank=bank['terminal_sha256'],independent=proof['verified']))
+
+
 def candor_input_hold():
     """Reflect the last verified source check. New evidence always requires review."""
     path=w.STATE/'inspections'/'candor-input-status.json'
@@ -945,6 +1020,8 @@ def build(file=False):
             register_spatial(verified('WASH-3'))
         if 'ROOM-meetings' in successful:
             register_meetings(verified('ROOM-meetings'))
+        if 'REPAIR-1' in successful:
+            register_repair(verified('REPAIR-1'))
         rr.build()
         rr.build(check=True)
         index.build()
@@ -1017,6 +1094,11 @@ def build(file=False):
                 'The [meeting comparison](../design/stage-15/week16/ROOM_MEETINGS.md) excludes tied starts '
                 'from turn ordering. Repeated speakers link the ICSI meetings. The survival exercise supplies '
                 'six four-person rooms. The speaker sequence cannot recover private agreement.']
+    if 'REPAIR-1' in reports:
+        lines+=['','## Opening replies','',
+                'The [reply design](../design/stage-15/week16/REPAIR_1.md) keeps matched conversations, original posts and '
+                'donation dialogues intact in each fold. A second solver checked all 25 estimates. '
+                'The sources cannot isolate anger or resistance before a reply.']
     lines+=['','## Source checks','',
         'See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. '
         'The conditional count includes only complete verified dependencies. '

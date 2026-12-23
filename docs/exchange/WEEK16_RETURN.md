@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The work list is open. 37 of 49 units have verified local terminals (75.5%). 37 reports are on disk. Remote verification is tracked separately.
+The work list is open. 38 of 49 units have verified local terminals (77.6%). 38 reports are on disk. Remote verification is tracked separately.
 
 ## Six protected comparisons
 
@@ -47,6 +47,10 @@ The [atlas audit](../design/stage-15/week16/WASH_3.md) used public volumes. The 
 
 The [meeting comparison](../design/stage-15/week16/ROOM_MEETINGS.md) excludes tied starts from turn ordering. Repeated speakers link the ICSI meetings. The survival exercise supplies six four-person rooms. The speaker sequence cannot recover private agreement.
 
+## Opening replies
+
+The [reply design](../design/stage-15/week16/REPAIR_1.md) keeps matched conversations, original posts and donation dialogues intact in each fold. A second solver checked all 25 estimates. The sources cannot isolate anger or resistance before a reply.
+
 ## Source checks
 
 See [the registration](../design/stage-15/week16/DESIGN.md) for the denominator and release rules. The conditional count includes only complete verified dependencies. [ConvoKit](https://convokit.cornell.edu/documentation/deli.html) describes a tracker that updates with submissions and mentions.
@@ -70,6 +74,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 - [W16-PERSON-2-cal](r48/W16-PERSON-2-cal.md) · Use the V37 G observation schedule. Fit separate left-censored random-effects equations with training-only optimization, adaptive quadrature and five person folds. Pair the held gains by person.
 - [W16-PERSON-bind](r48/W16-PERSON-bind.md) · Validate sample membership against both source files. Verify the Purpose and Meaning scales independently. Day-level pleasantness cannot stand for Meaning.
 - [W16-PERSON-seamless](r48/W16-PERSON-seamless.md) · For each held speaker, compare the average distribution of training speakers with one weighted by five-trait similarity. Keep partners and returning speakers together. Gains average each person equally, in nats per assigned prompt code (ipc_a or ipc_b) or per first-party word (1P-IS). Intervals use 2,000 paired draws of connected groups and separately of speakers. Control rows show means and central ranges from 200 panels of independent Gaussian traits with matched covariance or pairwise correlation −0.10. [Design and coding](../../design/stage-15/week16/PERSON_SEAMLESS.md).
+- [W16-REPAIR-1](r48/W16-REPAIR-1.md) · The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients.
 - [W16-REPAIR-1-cal](r48/W16-REPAIR-1-cal.md) · Use the bound counts for matched discussions, original posts and donation dialogues. Swap the two labels within each pair. For the other two layouts shuffle within joint position, length and politeness strata. Keep nuisance splines and room folds fixed.
 - [W16-REPAIR-bind](r48/W16-REPAIR-bind.md) · Use reciprocal conversation links, original post roots and the dialogue plus role key. Skip archive resource forks.
 - [W16-ROOM-1](r48/W16-ROOM-1.md) · Require independent pre-discussion card selections. Deduplicate final submissions within each role and room. [Null and recovery counts](W16-ROOM-1-cal.md). Intervals, where present, use 2,000 paired draws.
@@ -135,7 +140,7 @@ The verified queue after the companion studies includes W16-WASH-urai, W16-REPAI
 | W16-PERSON-0076 | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-PERSON-seamless | PERSON | filed locally, publication pending | — | Sounding Line |
 | W16-ROOM-meetings | ROOM | filed locally, publication pending | — | Sounding Line |
-| W16-REPAIR-1 | REPAIR | build and qualify | — | Sounding Line |
+| W16-REPAIR-1 | REPAIR | filed locally, publication pending | — | Sounding Line |
 | W16-WASH-urai | WASH | pending SPEECH-candor | — | Sounding Line |
 | W16-REPAIR-cheng | REPAIR | pending SPEECH-candor | — | Sounding Line |
 | W16-WASH-habit-prune | WASH | pending SPEECH-candor | — | Sounding Line |

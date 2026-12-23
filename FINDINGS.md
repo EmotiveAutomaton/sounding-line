@@ -110919,4 +110919,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Description. An independent reconstruction matched the entry fractions, diversity, GAP slopes and all-permutation tails. The [original screen](W16-ROOM-1-cal.md) covers a different prediction task. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers observable turns. Art and ToMpathy cannot infer private agreement from a silent turn. The next act need not answer the prior speaker, repeated speakers connect all eligible ICSI meetings and only six four-person GAP meetings support the outcome slopes.
 
 ROOM · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-ROOM-meetings.md).
+
+### S15-W16-REPAIR-1
+
+Does a concrete offer predict which discussion stays civil, which challenge earns an award or which recipient donates? Concrete changes without moralizing should outperform bare warmth in matched discussions and normative appeals in persuasion, especially among resistant recipients.
+
+**Method.** The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Awry · offer vs warmth · nats | -0.00106194 [-0.00238377, 0.000262441] | 1714 pairs |
+| ChangeMyView · offer vs warmth · nats | 4.09862e-06 [-0.00033785, 0.000340752] | 2962 posts |
+| Persuasion · offer vs warmth · nats | 0.000870486 [-0.00158724, 0.00343206] | 1012 dialogues |
+| Awry · offer vs nuisance · nats | -0.00175208 [-0.00280374, -0.000634256] | 1714 pairs |
+
+Description. All three arms passed the [permutation screen](W16-REPAIR-1-cal.md). A second solver reproduced all 25 point estimates with the same features and folds. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers public replies. Art and ToMpathy cannot infer a speaker’s intention from a lexical marker. The hand-built vocabulary and politeness screen are proxies. Authors can recur across clusters, unmarked revisions can remain, and these selected discussions cannot establish causation.
+
+REPAIR · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-REPAIR-1.md).
 <!-- End Week 16 evidence -->

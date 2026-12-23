@@ -28877,5 +28877,22 @@
     "class": "P",
     "record": "results/phase_2_4_stage_15/WEEK16/ROOM-meetings.json",
     "headline": "AMI · paired entry difference"
+  },
+  "W16-REPAIR-1": {
+    "week": 16,
+    "question": "Does a concrete offer predict which discussion stays civil, which challenge earns an award or which recipient donates?",
+    "short": "Do concrete offers predict outcomes better than warmth alone?",
+    "prediction": "Concrete changes without moralizing should outperform bare warmth in matched discussions and normative appeals in persuasion, especially among resistant recipients.",
+    "source": "[Conversations Gone Awry](https://convokit.cornell.edu/documentation/awry.html) and [Winning Arguments](https://www.convokit.cornell.edu/documentation/winning.html) for local research under the archived terms. No text redistribution assumed. [Persuasion for Good](https://gitlab.com/ucdavisnlp/persuasionforgood) author release under Apache 2.0.",
+    "sample": "Use the second nonheading comment in each opening exchange before an attack, one unedited labelled direct challenge per message by someone other than the original poster, or the first three persuader turns. Distinct contributors count second commenters, challengers and recipients respectively. B6 greater than zero records a donation. B7 counts turns.",
+    "method": "The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients.",
+    "verdict": "description",
+    "basis": "All three arms passed the [permutation screen](W16-REPAIR-1-cal.md). A second solver reproduced all 25 point estimates with the same features and folds. Pursuit OPEN. Warrant DESCRIPTIVE ONLY. Exposure covers public replies. Art and ToMpathy cannot infer a speaker’s intention from a lexical marker.",
+    "limit": "The hand-built vocabulary and politeness screen are proxies. Authors can recur across clusters, unmarked revisions can remain, and these selected discussions cannot establish causation.",
+    "status": "Aggregate release",
+    "withheld": "The sources lack comparable pretreatment measures of anger and resistance. That subgroup comparison remains unavailable. No quotations, identities or individual outcomes are released.",
+    "class": "P",
+    "record": "results/phase_2_4_stage_15/WEEK16/REPAIR-1.json",
+    "headline": "Awry · offer vs warmth · nats"
   }
 }

@@ -295,3 +295,11 @@ Does someone outside the last speaking pair enter after a question or proposal? 
 [Meeting design](../../design/stage-15/week16/ROOM_MEETINGS.md). Compare entry after elicitation versus information or suggestion in AMI, question versus statement in ICSI, and proposal versus no decision label in GAP. Tied starts cannot determine who spoke next. Diversity is normalized Simpson diversity. Changes run from halfway to three quarters. Intervals use 2,000 whole-room draws or whole linked sets for AMI. GAP slopes use 2,000 paired room residual draws. Lower AGS means closer agreement with the expert ranking. The next act need not answer the prior speaker, repeated speakers connect all eligible ICSI meetings and only six four-person GAP meetings support the outcome slopes.
 
 [Report and table](../../../docs/exchange/r48/W16-ROOM-meetings.md) · [Receipt](ROOM-meetings.json)
+
+### S15-W16-REPAIR-1
+
+Does a concrete offer predict which discussion stays civil, which challenge earns an award or which recipient donates? Concrete changes without moralizing should outperform bare warmth in matched discussions and normative appeals in persuasion, especially among resistant recipients.
+
+The [reply design](../../design/stage-15/week16/REPAIR_1.md) holds each pair, original post or dialogue together in five folds. Conditional and ordinary ridge logits use fixed positions and cubic terms for log length and politeness. Offer marks a proposed concrete change without normative terms. Warmth excludes concrete offers. Norm marks moral language. All includes all three indicators. The donation models include five recipient foundation scores and rational.x. The interaction adds their products with norm. Positive gains in nats per pair, challenge or dialogue favor the first model. Positive adjusted log odds favor the offer for the named outcome at average scale values. Intervals use 2,000 whole-cluster draws of held-out scores or approximate one-step changes in full-sample coefficients. The hand-built vocabulary and politeness screen are proxies. Authors can recur across clusters, unmarked revisions can remain, and these selected discussions cannot establish causation.
+
+[Report and table](../../../docs/exchange/r48/W16-REPAIR-1.md) · [Receipt](REPAIR-1.json)

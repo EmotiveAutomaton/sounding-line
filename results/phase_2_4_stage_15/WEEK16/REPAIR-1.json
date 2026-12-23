@@ -1,0 +1,298 @@
+{
+  "scope": "description",
+  "completed": "2026-12-23T09:37:20.700655+00:00",
+  "terminal_sha256": "30bdaed80a6d1d08dc969ca1387599d286db8ad67c6014f3a2c8d5b3a9308914",
+  "review": "fe897e255a13763a2d79353cb100388f1aa7c217cb36ac3faae3ed5ca3e04519",
+  "cpu_seconds": 14.515625,
+  "protocol": "bd5d6b0b63fa6474e8e76f71d92a84f6c73b868ee7b10db156695b0bd9b13847",
+  "holm": "a36a49c484c7876758f5231096fefb4db316e93df8843c1247816935c63ee47e",
+  "bank": "7bc8f30060552b37872d3c02d9dfc8d3c8bbb86e6f7fce8a37eb1caa9b3f2332",
+  "independent": [
+    "Awry",
+    "ChangeMyView",
+    "Persuasion"
+  ],
+  "aggregate": [
+    {
+      "quantity": "Awry · offer vs warmth · nats",
+      "estimate": -0.0010619382026340947,
+      "lower": -0.002383770995082581,
+      "upper": 0.00026244088068796316,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · offer vs warmth · nats",
+      "estimate": 4.098618320062572e-06,
+      "lower": -0.00033784970913051287,
+      "upper": 0.0003407522288526618,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · offer vs warmth · nats",
+      "estimate": 0.0008704864267121419,
+      "lower": -0.001587238127024538,
+      "upper": 0.0034320590501344186,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · offer vs nuisance · nats",
+      "estimate": -0.0017520774720315598,
+      "lower": -0.002803738897849317,
+      "upper": -0.0006342558234999233,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · warmth vs nuisance · nats",
+      "estimate": -0.0006901392693974647,
+      "lower": -0.001357601683977299,
+      "upper": 2.852834935934952e-05,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · norm vs nuisance · nats",
+      "estimate": 0.0011864851125684519,
+      "lower": -0.0012572335305429483,
+      "upper": 0.003607619968724368,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · all vs nuisance · nats",
+      "estimate": -0.0010639319534913533,
+      "lower": -0.0037802890590545525,
+      "upper": 0.0015603548439947807,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · offer minus warmth log odds",
+      "estimate": -0.08431924135839859,
+      "lower": -0.46160620639406746,
+      "upper": 0.3107613713539041,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · offer vs norm · nats",
+      "estimate": -0.0029385625846000112,
+      "lower": -0.005741355374158357,
+      "upper": -0.0001678113921618217,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · offer minus norm log odds",
+      "estimate": 0.13697596337206988,
+      "lower": -0.28563754242673195,
+      "upper": 0.5316672728098116,
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Awry · distinct contributors",
+      "estimate": 2369,
+      "lower": "",
+      "upper": "",
+      "size": 1714,
+      "unit": "pairs",
+      "observations": 1714,
+      "reading": "support"
+    },
+    {
+      "quantity": "ChangeMyView · offer vs nuisance · nats",
+      "estimate": -8.939179656254121e-05,
+      "lower": -0.00039395079132720966,
+      "upper": 0.00019703303744020813,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · warmth vs nuisance · nats",
+      "estimate": -9.349041488260379e-05,
+      "lower": -0.00024741587226448445,
+      "upper": 5.777590873897074e-05,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · norm vs nuisance · nats",
+      "estimate": 5.1248020939838094e-05,
+      "lower": -0.000309508935965878,
+      "upper": 0.00043579370471501244,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · all vs nuisance · nats",
+      "estimate": -0.0001339663739089112,
+      "lower": -0.0006389461031197544,
+      "upper": 0.00034270524215375685,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · offer minus warmth log odds",
+      "estimate": 0.13883356189092746,
+      "lower": -0.1983594428934073,
+      "upper": 0.4721330871599628,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · offer vs norm · nats",
+      "estimate": -0.00014063981750237931,
+      "lower": -0.0005712209185304586,
+      "upper": 0.0002984864304222012,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · offer minus norm log odds",
+      "estimate": 0.1867733575868778,
+      "lower": -0.13356375923028443,
+      "upper": 0.5076247259941995,
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "ChangeMyView · distinct contributors",
+      "estimate": 3589,
+      "lower": "",
+      "upper": "",
+      "size": 2962,
+      "unit": "posts",
+      "observations": 6800,
+      "reading": "support"
+    },
+    {
+      "quantity": "Persuasion · offer vs nuisance · nats",
+      "estimate": -0.00021313797879703338,
+      "lower": -0.002135271349181599,
+      "upper": 0.0017106707168111554,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · warmth vs nuisance · nats",
+      "estimate": -0.001083624405509175,
+      "lower": -0.0024957711846293916,
+      "upper": 0.0002479769461541267,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · norm vs nuisance · nats",
+      "estimate": 0.0003476299559848312,
+      "lower": -0.002741215920390868,
+      "upper": 0.0032739572657149484,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · all vs nuisance · nats",
+      "estimate": -0.0012890451037237216,
+      "lower": -0.005016125614871413,
+      "upper": 0.0024794816947204196,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · norm by recipient scales vs all · nats",
+      "estimate": -0.002658954117870183,
+      "lower": -0.011419839081362198,
+      "upper": 0.00410233724408122,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · offer minus warmth log odds",
+      "estimate": 0.06075414215496988,
+      "lower": -0.45683365705934925,
+      "upper": 0.6365394784358852,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · offer vs norm · nats",
+      "estimate": -0.0005607679347818643,
+      "lower": -0.003995825959191963,
+      "upper": 0.00291425070184375,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · offer minus norm log odds",
+      "estimate": 0.6132380991105184,
+      "lower": -0.1598309560488687,
+      "upper": 1.3956591270476892,
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "descriptive"
+    },
+    {
+      "quantity": "Persuasion · distinct contributors",
+      "estimate": 756,
+      "lower": "",
+      "upper": "",
+      "size": 1012,
+      "unit": "dialogues",
+      "observations": 1012,
+      "reading": "support"
+    }
+  ],
+  "table_sha256": "8d8f5bf71360c943a0d13b1bb847ace12f871fe05a94df3ef08174740e9d0843"
+}

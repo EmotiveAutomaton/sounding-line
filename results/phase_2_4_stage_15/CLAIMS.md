@@ -3960,4 +3960,5 @@ One line per released estimate, check or inventory.
 | [S15-W16-WASH-2c](../../docs/exchange/r48/W16-WASH-2c.md) | description |
 | [S15-W16-WASH-3](../../docs/exchange/r48/W16-WASH-3.md) | description |
 | [S15-W16-ROOM-meetings](../../docs/exchange/r48/W16-ROOM-meetings.md) | description |
+| [S15-W16-REPAIR-1](../../docs/exchange/r48/W16-REPAIR-1.md) | description |
 <!-- End Week 16 evidence -->

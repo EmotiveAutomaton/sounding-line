@@ -10,9 +10,11 @@ The [spatial audit](exchange/r48/W16-WASH-3.md) finished block `1798016792333042
 
 The [meeting companion](exchange/r48/W16-ROOM-meetings.md) completed block `1798017768670457200` at 01:23:05 Pacific. All three checkpoints replayed. Independent event windows, normalized diversity, slopes and permutation tails matched. The first diagnostic used lower interpolation of the event quartile. The inverse empirical distribution reproduces the registered event cutoff. All eligible ICSI rooms share a single speaker network. GAP contributes six four-person rooms.
 
-The [return](exchange/WEEK16_RETURN.md) has 37 locally verified reports for 49 units. All 45 attempts account for 23,040.09375 CPU seconds. The nine preceding block receipts reconciled to seven units, including both earlier SPEECH-2 failures and the verified retry. Publication verification remains outstanding.
+The [reply comparison](exchange/r48/W16-REPAIR-1.md) completed block `1798018623921257000` at 01:37:20 Pacific. All three checkpoints replayed. A second solver reproduced 25 point estimates with the same feature extraction and folds. The analysis preserves whole conversation pairs, original posts and dialogues. The lexical proxies cannot establish intent or test a subgroup defined by prior anger.
 
-The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. REPAIR-1 is the remaining independent build before the six verified promotions and four reserves.
+The [return](exchange/WEEK16_RETURN.md) has 38 locally verified reports for 49 units. All 46 attempts account for 23,054.609375 CPU seconds. The nine preceding block receipts reconciled to seven units, including both earlier SPEECH-2 failures and the verified retry. Publication verification remains outstanding.
+
+The [CANDOR source check](design/stage-15/week16/SPEECH_CANDOR.md#input-check) confirmed the two affect scales. The perceived-attention export key remains undocumented and both acoustic editions exceed the installed reader allowance. No outcome fit was attempted. Keep the unit in the denominator. The ready list has been empty since 01:37 Pacific. CANDOR remains open before the six verified promotions and four reserves.
 
 ## December 22 Pacific · Week 16
 
