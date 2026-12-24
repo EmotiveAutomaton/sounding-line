@@ -29132,5 +29132,22 @@
     "status": "Synthetic",
     "withheld": "No individual rows or keys. Require eleven contributors and safe differences for each reported human cell.",
     "class": "P"
+  },
+  "W17-NONFUNG-3-cal": {
+    "week": 17,
+    "question": "Can matched observations separate action types beyond two or three common dimensions?",
+    "short": "Can matched observations separate action types beyond two or three common dimensions?",
+    "record": "results/phase_2_4_stage_15/WEEK17/NONFUNG-3-cal.json",
+    "prediction": "At most ten calls per two hundred synthetic panels in each null. Require at most eighteen pooled, nondecreasing recovery and at least 170 detections at the middle dose.",
+    "source": "Constructed controls. No human contrast or individual history enters the released table.",
+    "sample": "Each world uses 200 panels. Supported contrasts use 2,000 whole-cluster draws.",
+    "method": "Create repeated episodes at the verified cluster sizes. Pair within person and coarsened state. Adjust paired responses using natural splines and a second noisy reading as an instrument. Require balance and positive lower limits on control, action, calling and the combined contrast across whole-group draws.",
+    "verdict": "calibration failed",
+    "basis": "The method missed the following requirements. ordered, recovery. No confirmatory reading is available.",
+    "limit": "Synthetic proxies are conditionally independent across measurements. The human diaries cannot establish that condition.",
+    "headline": "circumplex · null · calls",
+    "status": "Synthetic",
+    "withheld": "No individual rows or keys. Require eleven contributors and safe differences for each reported human cell.",
+    "class": "P"
   }
 }
