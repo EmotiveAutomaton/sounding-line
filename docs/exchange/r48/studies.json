@@ -29234,5 +29234,22 @@
     "status": "Replay",
     "withheld": "No individual rows or keys. Require eleven contributors and safe differences for each reported human cell.",
     "class": "P"
+  },
+  "W17-NONFUNG-2b": {
+    "week": 17,
+    "question": "Does retaining stops identify next actions after losses or unrelated-page attacks?",
+    "short": "Does retaining stops identify next actions after losses or unrelated-page attacks?",
+    "record": "results/phase_2_4_stage_15/WEEK17/NONFUNG-2b.json",
+    "prediction": "The prior control must make at most ten calls per two hundred panels. A human comparison requires elapsed time from the end of the prior game or verified distinct pages and an attack label.",
+    "source": "Lichess rated May and June 2017 releases under CC0, ConvoKit Wikipedia Talk Pages (CC BY-SA 4.0, Danescu-Niculescu-Mizil, Lee, Pang and Kleinberg, Echoes of Power, WWW 2012, https://convokit.cornell.edu/documentation/wiki.html) and constructed checks. Only field counts are released.",
+    "sample": "Counts cover synthetic panels and structural field inventories. There is no eligible human estimate.",
+    "method": "Count stops, fast clean returns, fast returns with a material loss and slower returns jointly on simulated histories. Keep a prior-game check on all origins with a previous game. Inspect the two full monthly header inventories and Wikipedia metadata before forming human outcomes.",
+    "verdict": "source hold",
+    "basis": "The unconditional prior controls passed. The archive lacks the event fields required to score the human replay.",
+    "limit": "A game start and the remaining playing clocks cannot date the end of the game. A conversation identifier does not establish a distinct page.",
+    "headline": "Earlier game calls · original histories",
+    "status": "Support",
+    "withheld": "A documented game-end join or page and attack label join is required to open a human comparison. No personal data are released.",
+    "class": "P"
   }
 }

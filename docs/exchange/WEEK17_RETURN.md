@@ -14,4 +14,4 @@ This return covers the two additional comparisons and the unconditional replay. 
 | [W17-NONFUNG-4](r48/W17-NONFUNG-4.md) | Nonfungibility | Descriptive fallback | — | W17-CHECK17-NONFUNG-4 |
 | [W17-CHECK17-NONFUNG-4](r48/W17-CHECK17-NONFUNG-4.md) | Nonfungibility | Verification passed | — | Internal replay |
 | [W17-CHECK17-addendum-holm](r48/W17-CHECK17-addendum-holm.md) | Nonfungibility | Verification passed | — | Internal replay |
-| W17-NONFUNG-2b | Nonfungibility | Pending | — | Internal replay |
+| [W17-NONFUNG-2b](r48/W17-NONFUNG-2b.md) | Nonfungibility | Source hold | — | Internal replay |
