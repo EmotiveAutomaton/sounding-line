@@ -74,3 +74,18 @@ The original 7,442 recordings include 38 exclusions for repeated bytes, silence 
 The verified subset opens W17-DERIVE-cremad behind the original companions. Separate held actors and raters and enforce the eleven-person release floor for each dimension and disclosure difference. The denominator now includes both A4 and C1. There are 31 local dispositions out of 68 records. The original six and the additional two protected positions have not changed.
 
 The two C1 verification attempts used 5.25 CPU seconds in total. At 02:42 UTC the 416th DERIVE-2 checkpoint and the 41st PERSON-1 checkpoint were 24 and 47 seconds old. Both workers advanced under their original leases and all four monitors were live. The next owner inspection remains at 05:51:38 UTC or an earlier block boundary. The 42 older receipt dispositions remain unchanged.
+
+## December 24 at 02:48 UTC · public reports through the first four blocks
+
+[Public revision 7010cce9f](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) adds the six original source checks and fourteen complete synthetic banks. Rebuilt the 28 support cells from the permitted source projections. Verified each checkpoint, thread count, review, reservation and cost against its terminal. The four blocks used 1,600.65625 worker CPU seconds. No unfinished control or sealed source material entered the release. The amended return retains both addendum positions separately from the six original places.
+
+| Block | Contents | Terminals |
+|---|---|---:|
+| 1798071231088726200 | Source checks including W17-BIND | 6 |
+| 1798072142584433800 | First completed synthetic group | 5 |
+| 1798072146081291600 | Second completed synthetic group | 5 |
+| 1798072147197342100 | Third completed synthetic group | 4 |
+
+The remote main revision, report generator check, digest, index entries and all 31 Week 17 report, table and aggregate receipt sets agreed. Each new roster closure requires its own verified terminal and published bytes. This is 31 of 68 records on the current roster. Neither of the two still-running banks is counted. The next check remains at 05:51:38 UTC or an earlier block boundary.
+
+The watcher accepted 24 acknowledgments after full verification. A second reading showed no open Week 17 receipts. Eighteen earlier Week 16 receipts remain separate. The coverage check found no further immediate filing action.

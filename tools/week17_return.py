@@ -37,6 +37,29 @@ def inspect(k,w=w):
     return 'recover','Check reservation '+last.name
 
 
+def publication(k):
+    """Match published markers against the actual terminal, table, report and aggregate record."""
+    import re
+    stamp=w.STATE/'published'/(k+'.json')
+    if not stamp.is_file():
+        return None
+    p=read(stamp)
+    if not re.fullmatch(r'[a-f0-9]{40}',p.get('revision','')):
+        return None
+    unit='W17-'+k
+    receipt=w.PUB/(k+'.json')
+    report=DEST.parent/'r48'/(unit+'.md')
+    table=report.with_suffix('.csv')
+    if not all(f.is_file() for f in (receipt,report,table)):
+        return None
+    terminal=filehash(w.completed(k)/'COMPLETE.json')
+    record=read(receipt)
+    if (p['terminal']==terminal==record['terminal_sha256'] and p['record']==filehash(receipt)
+            and p['report']==filehash(report) and p['table']==filehash(table)==record['table_sha256']):
+        return p['revision']
+    return None
+
+
 def addendum(lines,new,review):
     from runners.drive.cards import week17_addendum as ld
     status={k:inspect(k,ld) for k in ld.BASE}
@@ -187,6 +210,10 @@ def refresh(coverage=False):
             e='Local report · publication pending' if (DEST.parent/'r48'/('W17-'+k+'.md')).is_file() else 'Verified · report pending'
         if s=='file' and (DEST.parent/'r48'/('W17-'+k+'.md')).is_file():
             e='[Local report](r48/W17-'+k+'.md) · publication pending'
+        if s=='file' and (revision:=publication(k)):
+            word=word.replace(' locally','')+' · GitHub verified'
+            e=f'[Report](r48/W17-{k}.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/{revision})'
+            s='closed'
         check=('W17-CHECK17-'+k+' · ' if k in w.LEADS else '')+e
         lines.append(f'| W17-{k} | {k.split("-")[0]} | {word} | — | {check} |')
         new.append(dict(host='local',card='W17-'+k,state=s,evidence=e,review_by=review))
@@ -212,7 +239,8 @@ def refresh(coverage=False):
         new.append(dict(host='local',card='W17-'+k,state='admit' if k in handoff['candidates'] else 'waiting',
                         evidence=owner+' · '+decision,review_by=review))
     done,total=addendum(lines,new,review)
-    lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). Public verification is counted separately. The following summary covers KL through KQ.')
+    published=sum(item['state']=='closed' for item in new)
+    lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published} reports. The following summary covers KL through KQ.')
     DEST.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     if coverage:
         old=read(COVER)

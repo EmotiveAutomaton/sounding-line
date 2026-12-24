@@ -1,7 +1,7 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T02:42:27.404410+00:00.
-Including the addendum, 31/68 records have a local terminal (45.6%). Public verification is counted separately. The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T02:48:14.060447+00:00.
+Including the addendum, 31/68 records have a local terminal (45.6%). GitHub verification covers 31 reports. The following summary covers KL through KQ.
 
 20/57 registered records verified locally (35.1%). 2 running, 0 admitted and 6 queued for paired analysis and 2 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
@@ -26,28 +26,28 @@ Each row is one required record, including checks, controls and descriptive exte
 
 | Unit | Family | Status | Estimate and 95% interval | Check or dependency |
 |---|---|---|---|---|
-| W17-BIND | BIND | Bound locally | — | [Local report](r48/W17-BIND.md) · publication pending |
-| W17-DERIVE-bind | DERIVE | Bound locally | — | [Local report](r48/W17-DERIVE-bind.md) · publication pending |
-| W17-SOCIAL-bind | SOCIAL | Bound locally | — | [Local report](r48/W17-SOCIAL-bind.md) · publication pending |
-| W17-PERSON-bind | PERSON | Bound locally | — | [Local report](r48/W17-PERSON-bind.md) · publication pending |
-| W17-NONFUNG-bind | NONFUNG | Bound locally | — | [Local report](r48/W17-NONFUNG-bind.md) · publication pending |
-| W17-WASH-bind | WASH | Bound locally | — | [Local report](r48/W17-WASH-bind.md) · publication pending |
-| W17-DERIVE-1-cal | DERIVE | Calibration passed locally | — | [Local report](r48/W17-DERIVE-1-cal.md) · publication pending |
+| W17-BIND | BIND | Bound · GitHub verified | — | [Report](r48/W17-BIND.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-DERIVE-bind | DERIVE | Bound · GitHub verified | — | [Report](r48/W17-DERIVE-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-SOCIAL-bind | SOCIAL | Bound · GitHub verified | — | [Report](r48/W17-SOCIAL-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-PERSON-bind | PERSON | Bound · GitHub verified | — | [Report](r48/W17-PERSON-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-NONFUNG-bind | NONFUNG | Bound · GitHub verified | — | [Report](r48/W17-NONFUNG-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-WASH-bind | WASH | Bound · GitHub verified | — | [Report](r48/W17-WASH-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-DERIVE-1-cal | DERIVE | Calibration passed · GitHub verified | — | [Report](r48/W17-DERIVE-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-DERIVE-2-cal | DERIVE | Running | — | W17-DERIVE-2-cal |
-| W17-SOCIAL-1-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-1-cal.md) · publication pending |
-| W17-SOCIAL-2-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-2-cal.md) · publication pending |
-| W17-SOCIAL-3-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-3-cal.md) · publication pending |
-| W17-SOCIAL-4-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-4-cal.md) · publication pending |
+| W17-SOCIAL-1-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-SOCIAL-2-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-SOCIAL-3-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-3-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-SOCIAL-4-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-4-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-PERSON-1-cal | PERSON | Running | — | W17-PERSON-1-cal |
-| W17-PERSON-2-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-2-cal.md) · publication pending |
-| W17-PERSON-3-cal | PERSON | Calibration passed locally | — | [Local report](r48/W17-PERSON-3-cal.md) · publication pending |
-| W17-PERSON-4-cal | PERSON | Calibration passed locally | — | [Local report](r48/W17-PERSON-4-cal.md) · publication pending |
-| W17-PERSON-5-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-5-cal.md) · publication pending |
-| W17-PERSON-6-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-6-cal.md) · publication pending |
-| W17-NONFUNG-1-cal | NONFUNG | Calibration passed locally | — | [Local report](r48/W17-NONFUNG-1-cal.md) · publication pending |
-| W17-NONFUNG-2-cal | NONFUNG | Calibration failed locally | — | [Local report](r48/W17-NONFUNG-2-cal.md) · publication pending |
-| W17-WASH-1-cal | WASH | Calibration failed locally | — | [Local report](r48/W17-WASH-1-cal.md) · publication pending |
-| W17-WASH-2-cal | WASH | Calibration failed locally | — | [Local report](r48/W17-WASH-2-cal.md) · publication pending |
+| W17-PERSON-2-cal | PERSON | Calibration failed · GitHub verified | — | [Report](r48/W17-PERSON-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-PERSON-3-cal | PERSON | Calibration passed · GitHub verified | — | [Report](r48/W17-PERSON-3-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-PERSON-4-cal | PERSON | Calibration passed · GitHub verified | — | [Report](r48/W17-PERSON-4-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-PERSON-5-cal | PERSON | Calibration failed · GitHub verified | — | [Report](r48/W17-PERSON-5-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-PERSON-6-cal | PERSON | Calibration failed · GitHub verified | — | [Report](r48/W17-PERSON-6-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-NONFUNG-1-cal | NONFUNG | Calibration passed · GitHub verified | — | [Report](r48/W17-NONFUNG-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-NONFUNG-2-cal | NONFUNG | Calibration failed · GitHub verified | — | [Report](r48/W17-NONFUNG-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-WASH-1-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
+| W17-WASH-2-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-DERIVE-1 | DERIVE | Tested on invented data, queued | — | W17-CHECK17-DERIVE-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
 | W17-CHECK17-DERIVE-1 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
 | W17-SOCIAL-1 | SOCIAL | Waiting | — | W17-CHECK17-SOCIAL-1 · Needs W17-DERIVE-2-cal and 1 more |
