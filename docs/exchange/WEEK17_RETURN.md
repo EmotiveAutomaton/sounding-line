@@ -1,9 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T13:06:41.389061+00:00.
-Including the addendum, 40/68 records have a local terminal (58.8%). GitHub verification covers 32 reports. The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T13:16:43.019030+00:00.
+Including the addendum, 42/68 records have a local terminal (61.8%). GitHub verification covers 37 reports. The following summary covers KL through KQ.
 
-29/57 registered records verified locally (50.9%). 2 running, 0 admitted and 0 queued for paired analysis and 0 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
+31/57 registered records verified locally (54.4%). 1 running, 0 admitted and 0 queued for paired analysis and 0 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
 [Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
 
@@ -33,7 +33,7 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-NONFUNG-bind | NONFUNG | Bound · GitHub verified | — | [Report](r48/W17-NONFUNG-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-WASH-bind | WASH | Bound · GitHub verified | — | [Report](r48/W17-WASH-bind.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-DERIVE-1-cal | DERIVE | Calibration passed · GitHub verified | — | [Report](r48/W17-DERIVE-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
-| W17-DERIVE-2-cal | DERIVE | Calibration passed locally | — | [Local report](r48/W17-DERIVE-2-cal.md) · publication pending |
+| W17-DERIVE-2-cal | DERIVE | Calibration passed · GitHub verified | — | [Report](r48/W17-DERIVE-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-SOCIAL-1-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-SOCIAL-2-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-SOCIAL-3-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-3-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
@@ -49,18 +49,18 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-WASH-1-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-WASH-2-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-DERIVE-1 | DERIVE | Running | — | W17-CHECK17-DERIVE-1 · W17-DERIVE-1 |
-| W17-CHECK17-DERIVE-1 | CHECK17 | Running | — | W17-CHECK17-DERIVE-1 |
+| W17-CHECK17-DERIVE-1 | CHECK17 | Verified locally | — | Verified · report pending |
 | W17-SOCIAL-1 | SOCIAL | Build | — | W17-CHECK17-SOCIAL-1 · Awaiting implementation or inputs · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Sounding Line reader review |
 | W17-CHECK17-SOCIAL-1 | CHECK17 | Build | — | Awaiting implementation or inputs · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Sounding Line reader review |
 | W17-SOCIAL-2 | SOCIAL | Verified locally | — | W17-CHECK17-SOCIAL-2 · Verified · report pending |
 | W17-CHECK17-SOCIAL-2 | CHECK17 | Verified locally | — | Verified · report pending |
-| W17-PERSON-1 | PERSON | Closed locally on failed calibration | — | W17-CHECK17-PERSON-1 · [Local report](r48/W17-PERSON-1.md) · publication pending |
-| W17-CHECK17-PERSON-1 | CHECK17 | Closed locally on failed calibration | — | [Local report](r48/W17-CHECK17-PERSON-1.md) · publication pending |
+| W17-PERSON-1 | PERSON | Closed on failed calibration · GitHub verified | — | W17-CHECK17-PERSON-1 · [Report](r48/W17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
+| W17-CHECK17-PERSON-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-NONFUNG-1 | NONFUNG | Verified locally | — | W17-CHECK17-NONFUNG-1 · Verified · report pending |
-| W17-CHECK17-NONFUNG-1 | CHECK17 | Inspect attempt | — | W17-CHECK17-NONFUNG-1 |
-| W17-WASH-1 | WASH | Closed locally on failed calibration | — | W17-CHECK17-WASH-1 · [Local report](r48/W17-WASH-1.md) · publication pending |
-| W17-CHECK17-WASH-1 | CHECK17 | Closed locally on failed calibration | — | [Local report](r48/W17-CHECK17-WASH-1.md) · publication pending |
-| W17-CHECK17-holm | CHECK17 | Waiting | — | Needs W17-DERIVE-1 and 4 more |
+| W17-CHECK17-NONFUNG-1 | CHECK17 | Verified locally | — | Verified · report pending |
+| W17-WASH-1 | WASH | Closed on failed calibration · GitHub verified | — | W17-CHECK17-WASH-1 · [Report](r48/W17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
+| W17-CHECK17-WASH-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
+| W17-CHECK17-holm | CHECK17 | Waiting | — | Needs W17-DERIVE-1 and 2 more |
 | W17-DERIVE-2 | DERIVE | Waiting | — | Needs W17-CHECK17-holm |
 | W17-SOCIAL-3 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |
 | W17-SOCIAL-4 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |

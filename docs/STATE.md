@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 24 Pacific · Week 17 recovery and calibration controls
+
+The [return](exchange/WEEK17_RETURN.md) counts 37 verified filings among 68 commissioned units. All 16 base calibrations have completed. [DERIVE-2](exchange/r48/W17-DERIVE-2-cal.md) retained 10,090 panels after the interruption and reproduced the full 12,000-panel reduction. Its original CPU charge is a lower bound. The independent [PERSON](exchange/r48/W17-CHECK17-PERSON-1.md) and [WASH](exchange/r48/W17-CHECK17-WASH-1.md) checks agree with the held dispositions. Six Holm positions remain. See the [operations log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) for the diary repair and speech preparation.
+
 ## December 23 Pacific · Week 16 publication and Week 17 preparation
 
 All 49 completed [Week 16 units](exchange/WEEK16_RETURN.md) are verified on GitHub. The watcher acknowledged the remaining 18 receipts. Week 16 retains its attention-key hold. Fifteen of sixteen Week 17 calibration banks have finished. [PERSON-1](exchange/r48/W17-PERSON-1-cal.md) missed the recovery requirement. The [trait pair](design/stage-15/week17/PERSON_1.md) can record only paired refusals after DERIVE-2 finishes. Preserve the six original Holm positions. The [diary size check](exchange/r48/W17-PERSON-1-shape.md) reached the same decisions in all three components and counts separately. All four [speech readers](design/stage-15/week17/SOCIAL_READERS.md) passed their structural checks. The [operations log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) separates preparation from production.

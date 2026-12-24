@@ -1,0 +1,5 @@
+# NONFUNG-1 independent reader repair · 24 December
+
+The independent worker stopped before producing a checkpoint when the finite-value check encountered a nonnumeric object in the couples file. Preserve its failed receipt and 44.109375 CPU seconds and the complete primary attempt. The original independent SPSS dictionary reader can return Python None for a missing measurement. Convert that representation to numeric NaN only for non-key numeric items. Reject ambiguous keys, nonnumeric input or missing trial numbers. Never impute a zero. Keep every row for the original linking pass, so an absent measurement cannot connect two otherwise nonadjacent trials.
+
+A synthetic three-trial fixture checks that a missing disclosure answer leaves the closeness row, zero remains usable, an incomplete predictor suppresses affected contrasts and the time gap remains broken. The same independent trial, masks, folds, estimators, 2,000 draws and checkpoint reader apply. The [original fallback](NONFUNG_KEYS.md) and separate comparison of all 24 rows are mandatory. No new human contrast, release authority or Holm position.

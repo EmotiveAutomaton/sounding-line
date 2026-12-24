@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 24 Pacific · Week 17 paired checks
+
+Complete the [speech comparison](docs/design/stage-15/week17/SOCIAL_1.md) and its independent verification. Carry the [pitch checks](docs/design/stage-15/week17/SOCIAL_PITCH.md) into the source adapters. Verify every source clock, context definition, contribution floor and release form before using a human comparison. Preserve the matched diary rows locally pending their separate disclosure checks. Require the entire six-position correction before reporting protected effects. Recheck R47 at the wave boundary.
+
 ## December 23 Pacific · LD and LE
 
 Verify DERIVE-2 on completion. [PERSON-1 calibration](docs/exchange/r48/W17-PERSON-1-cal.md) failed recovery. The [separate diary sensitivity](docs/exchange/r48/W17-PERSON-1-shape.md) preserved that decision. Keep the [trait pair](docs/design/stage-15/week17/PERSON_1.md) and WASH-1 on the control-only path after all sixteen banks. The four speech reader checks passed. Qualify the [remaining speech joins](docs/design/stage-15/week17/SOCIAL_1.md), disclosure and paired implementation before admission.
