@@ -1,6 +1,6 @@
 # Week 16 · Human evidence
 
-The ready list emptied on 23 December 2026 at 05:18:55.489888 Pacific (13:18:55.489888 UTC). Week 16 remains open for CANDOR. 49 of 50 units have verified local terminals (98.0%). 49 reports are on disk. 48 have matching GitHub verification receipts at assembly.
+The ready list emptied on 23 December 2026 at 05:18:55.489888 Pacific (13:18:55.489888 UTC). Week 16 remains open for CANDOR. 49 of 50 units have verified local terminals (98.0%). 49 reports are on disk. 49 have matching GitHub verification receipts at assembly.
 
 ## Six protected comparisons
 
@@ -168,7 +168,7 @@ The [December 23 instruction](../design/stage-15/week16/R46.md) allows the six n
 | W16-R1-PERSON-aspects | R1 | landed, verified on GitHub | — | Sounding Line |
 | W16-R2-WASH-diurnal-atus | R2 | landed, verified on GitHub | — | Sounding Line |
 | W16-R3-SPEECH-chunk-overwriting | R3 | landed, verified on GitHub | — | Sounding Line |
-| W16-R4-DEEP-BANKS | R4 | filed locally, publication pending | — | Sounding Line |
+| W16-R4-DEEP-BANKS | R4 | landed, verified on GitHub | — | Sounding Line |
 
 ## Diary timing
 

@@ -109,3 +109,7 @@ The original PERSON-2 attempt stopped before fitting. The reader expected a sche
 The first two clock retries stopped during the baseline fits, before any rotation. The second reproduced an excessive derivative after nominal convergence. Synthetic checks traced a discrepancy to the moving quadrature points. The two corrected derivatives match central differences across twelve constructed cases without changing the likelihood, threshold, folds or seeds. Preserve all three charges.
 
 The corrected primary completed all 200 rotations. Its block and terminal receipts refer to one execution charge. A paired report requires agreement with the independent replay.
+
+## December 23 Pacific · R4 publication
+
+[GitHub main](https://github.com/EmotiveAutomaton/sounding-line/commit/ac5367b6a9c503dcb71f25ab1637fbfdeea96536) verified at 2026-12-24T04:13:46.036015+00:00. The 18 receipts cover seven blocks, five failed partitions, five successful retries and one combined report. The 11 attempts used 23,112.65625 CPU seconds, already charged above. The return, digest, released table, report, methods and evidence records matched the remote tree. All 49 completed units have publication receipts. SPEECH-candor still needs the attention key.
