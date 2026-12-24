@@ -2,7 +2,7 @@
 
 ## December 23, 2026 · Trait calibration and speech readers
 
-The [trait calibration](exchange/r48/W17-PERSON-1-cal.md) missed recovery at the required dose on transfer, diary and joint detection. Two recounts agreed on all five conditions, including the false-call and ordering checks. Keep the human comparison closed. The [diary sensitivity](design/stage-15/week17/PERSON_SHAPE.md) changes sample size and imbalance together. It cannot reverse the registered decision.
+The [trait calibration](exchange/r48/W17-PERSON-1-cal.md) missed recovery at the required dose on transfer, diary and joint detection. Two recounts agreed on all five conditions, including the false-call and ordering checks. The [diary sensitivity](exchange/r48/W17-PERSON-1-shape.md) replicated the recovery failure with the eligible diary lengths. It changes sample size and imbalance together. Keep the human comparison closed.
 
 The [speech reader review](../tools/week17_reader_review.py) checked the launch approvals, all five source and fixture paths, single-threaded execution, second traversals and metered costs on four completed checks. The [reader contract](design/stage-15/week17/SOCIAL_READERS.md) still requires separate context, acoustics, model and disclosure checks. No response comparison was made.
 

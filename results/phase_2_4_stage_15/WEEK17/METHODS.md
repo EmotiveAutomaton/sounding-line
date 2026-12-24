@@ -255,3 +255,11 @@ Can aspect effects survive halo adjustment and floor censoring? Allow at most 12
 Clip endpoint proportions before logit conversion, remove a training-only factor and compare two-block prediction on held respondents and original cohort boundaries. Integrate new-person effects over a random intercept with estimated log standard deviation. Each panel has 706 synthetic survey respondents and 1,645 synthetic diarists with 61,957 prompts. Require at least 0.005 nats and a positive lower bound from 2,000 whole-person draws. The joint control equally weights survey cross-validation and diary. Transfer is checked separately. Constructed noisy aspect and diary panels. The two instruments must qualify separately. A simulated effect cannot establish a human trait mechanism.
 
 [Report and table](../../../docs/exchange/r48/W17-PERSON-1-cal.md) · [Receipt](PERSON-1-cal.json)
+
+### S15-W17-PERSON-1-shape
+
+Does the trait calibration decision survive the smaller, uneven diary? Allow at most 12 domain and 10 halo false calls, 20 pooled, nondecreasing recovery and at least 165 calls at .22 SD per component.
+
+Compare transfer, diary and joint detection counts with 2,000 whole-person draws per panel. A detection requires a gain of at least .005 nats and a positive lower bound. Size and imbalance change together. Simulation noise can also change a decision. This check cannot rescue a failed gate or establish a human effect.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-1-shape.md) · [Receipt](PERSON-1-shape.json)

@@ -51,10 +51,13 @@ def test_receipt_counts_and_replay(tmp_path,monkeypatch):
     x["uneven_misses"]["diary"] = ["recovery"]
     spec,body,record = report.render(x)
     assert "withhold" in spec["basis"].lower()
+    # Model a self-contained repository even when TEMP is on a different drive.
+    monkeypatch.setattr(report.rr,"ROOT",tmp_path)
     monkeypatch.setattr(report.rr,"OUT",tmp_path)
     (tmp_path/(report.KEY+".csv")).write_bytes(body)
     rows = report.rr.rows_for(report.KEY,spec,{})
     assert "50,215" in report.rr.render(report.KEY,spec,rows)
+    assert spec["headline"] in {row["quantity"] for row in rows}
 
 
 def test_count_parent_from_105_chunks(tmp_path):

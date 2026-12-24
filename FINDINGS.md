@@ -111747,4 +111747,25 @@ Selected quantities from the full report. Brackets give the interval where avail
 Calibration failed. At 0.22 SD the method recovered 40 of 200 planted splits on transfer, 0 on diary and 8 on the joint check. All three passed the false-call limits and dose ordering, but missed recovery. Independent recounts agree. Keep the protected human comparison closed and retain its Holm position. Constructed noisy aspect and diary panels. The two instruments must qualify separately. A simulated effect cannot establish a human trait mechanism.
 
 PERSON · Infrastructure. No new theoretical claim. File paired control refusals after all sixteen banks. Keep the diary sensitivity separate. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-1-cal.md).
+
+### S15-W17-PERSON-1-shape
+
+Does the trait calibration decision survive the smaller, uneven diary? Allow at most 12 domain and 10 halo false calls, 20 pooled, nondecreasing recovery and at least 165 calls at .22 SD per component.
+
+**Method.** Compare transfer, diary and joint detection counts with 2,000 whole-person draws per panel. A detection requires a gain of at least .005 nats and a positive lower bound.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| joint · 0.22 SD plant · 61,957 prompts · calls | 8 | 200 panels |
+| joint · 0.22 SD plant · 50,215 prompts · calls | 12 | 200 panels |
+| transfer · 0.22 SD plant · 61,957 prompts · calls | 40 | 200 panels |
+| transfer · 0.22 SD plant · 50,215 prompts · calls | 35 | 200 panels |
+| diary · 0.22 SD plant · 61,957 prompts · calls | 0 | 200 panels |
+| diary · 0.22 SD plant · 50,215 prompts · calls | 0 | 200 panels |
+
+Sensitivity decisions unchanged. Both banks missed the recovery requirement on all three measures. At 0.22 SD, comparing the original and uneven diaries in that order, transfer detected 40 and 35 splits per 200 panels, diary detected 0 and 0 and the joint check detected 8 and 12. Both banks met the false-call limits and preserved dose ordering. Size and imbalance change together. Simulation noise can also change a decision. This check cannot rescue a failed gate or establish a human effect.
+
+PERSON · Infrastructure. No new theoretical claim. Preserve the original gate and count this sensitivity outside the six tests. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-1-shape.md).
 <!-- End Week 17 evidence -->

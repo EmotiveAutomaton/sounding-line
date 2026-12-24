@@ -137,6 +137,14 @@ def render(data):
     changed = [k for k in shape.FIELDS if bool(data["original_misses"][k])!=bool(data["uneven_misses"][k])]
     question = "Does the trait calibration decision survive the smaller, uneven diary?"
     wording = " ".join(notes)
+    if all(data[key][k]==["recovery"] for k in shape.FIELDS for key in ("original_misses","uneven_misses")):
+        def middle(k):
+            return f"{data['original'][k][3]} and {data['uneven'][k][3]}"
+        wording = ("Both banks missed the recovery requirement on all three measures. "
+                   "At 0.22 SD, comparing the original and uneven diaries in that order, "
+                   f"transfer detected {middle('transfer')} splits per 200 panels, "
+                   f"diary detected {middle('diary')} and the joint check detected {middle('joint')}. "
+                   "Both banks met the false-call limits and preserved dose ordering.")
     if changed:
         wording += " Withhold interpretation of the changed components."
     spec = dict(week=17,question=question,short=question,record=OUTPUT.relative_to(REPO).as_posix(),
@@ -146,7 +154,7 @@ def render(data):
         method="Compare transfer, diary and joint detection counts with 2,000 whole-person draws per panel. A detection requires a gain of at least .005 nats and a positive lower bound.",
         verdict="Sensitivity changed a decision" if changed else "Sensitivity decisions unchanged",
         basis=wording,limit="Size and imbalance change together. Simulation noise can also change a decision. This check cannot rescue a failed gate or establish a human effect.",
-        headline=rows[0]["quantity"],status="Simulation only",
+        headline="transfer · 0.22 SD plant · 50,215 prompts · calls",status="Simulation only",
         withheld="Only simulation totals appear here. The observed length distribution stays local.",
         **{"class":"P"})
     buf = io.StringIO()

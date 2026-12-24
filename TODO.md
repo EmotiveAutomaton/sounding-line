@@ -2,7 +2,7 @@
 
 ## December 23 Pacific · LD and LE
 
-Verify DERIVE-2 on completion. [PERSON-1 calibration](docs/exchange/r48/W17-PERSON-1-cal.md) failed recovery. Keep the [trait pair](docs/design/stage-15/week17/PERSON_1.md) and WASH-1 on the control-only path after all sixteen banks. For [W17-PERSON-1-shape](docs/design/stage-15/week17/PERSON_SHAPE.md), verify all three partitions, costs and the joined 1,000 panels. Compare the banks separately without changing the original decision. The four speech reader checks passed. Qualify the [remaining speech joins](docs/design/stage-15/week17/SOCIAL_1.md), disclosure and paired implementation before admission.
+Verify DERIVE-2 on completion. [PERSON-1 calibration](docs/exchange/r48/W17-PERSON-1-cal.md) failed recovery. The [separate diary sensitivity](docs/exchange/r48/W17-PERSON-1-shape.md) preserved that decision. Keep the [trait pair](docs/design/stage-15/week17/PERSON_1.md) and WASH-1 on the control-only path after all sixteen banks. The four speech reader checks passed. Qualify the [remaining speech joins](docs/design/stage-15/week17/SOCIAL_1.md), disclosure and paired implementation before admission.
 
 The NONFUNG-1 monitor now uses the verified retry. Keep the original preflight bytes intact while any admission depends on them. The [LD and LE appendix](docs/design/stage-15/week17/LD_LE_PREFLIGHT.md) is frozen in the combined review. Reopen [2b](docs/exchange/r48/W17-NONFUNG-2b.md) only on the documented source joins. Include 1,000 fresh panels for the new comparisons and the [selection check](results/phase_2_4_stage_15/WEEK17/W17-EXT-NONFUNG-selection.md), with the .05, .10, .15 and .25 SD grid in R1. Preserve both failed recovery decisions.
 

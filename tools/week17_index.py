@@ -47,6 +47,8 @@ def build():
         action='Apply the source and calibration gates before interpretation. Keep the six positions in Holm.'
         if k=='W17-PERSON-1-cal' and not rec['decision']['passed']:
             action='File paired control refusals after all sixteen banks. Keep the diary sensitivity separate.'
+        elif k=='W17-PERSON-1-shape':
+            action='Preserve the original gate and count this sensitivity outside the six tests.'
         elif k in {'W17-NONFUNG-3','W17-NONFUNG-4'}:
             action='Retain descriptive arms only. A protected estimate requires a newly qualified method.'
         elif k=='W17-NONFUNG-2b':
@@ -69,6 +71,8 @@ def build():
                  'Selected quantities from the full report. Brackets give the interval where available.','',
                  '| Quantity | Estimate | Size |','|---|---:|---:|']
         selected=t[:3] if k=='W17-PERSON-1-cal' else t[:4]
+        if k=='W17-PERSON-1-shape':
+            selected=[r for r in t if '0.22 SD plant' in r['quantity']]
         for r in selected:
             details.append(f"| {r['quantity']} | {rr.effect(r)} | {r['size']} {r['unit']} |")
         details.extend(['',s['verdict'].capitalize()+'. '+s['basis']+' '+s['limit'],'',

@@ -29625,5 +29625,22 @@
     "status": "Simulation only",
     "withheld": "No individual observations, group identifiers or private estimates are released.",
     "class": "P"
+  },
+  "W17-PERSON-1-shape": {
+    "week": 17,
+    "question": "Does the trait calibration decision survive the smaller, uneven diary?",
+    "short": "Does the trait calibration decision survive the smaller, uneven diary?",
+    "record": "results/phase_2_4_stage_15/WEEK17/PERSON-1-shape.json",
+    "prediction": "Allow at most 12 domain and 10 halo false calls, 20 pooled, nondecreasing recovery and at least 165 calls at .22 SD per component.",
+    "source": "Two independently seeded synthetic banks. The second uses the distribution of eligible diary lengths.",
+    "sample": "Each bank contains 200 panels in each of five conditions. Each panel represents 706 survey participants and 1,645 diarists.",
+    "method": "Compare transfer, diary and joint detection counts with 2,000 whole-person draws per panel. A detection requires a gain of at least .005 nats and a positive lower bound.",
+    "verdict": "Sensitivity decisions unchanged",
+    "basis": "Both banks missed the recovery requirement on all three measures. At 0.22 SD, comparing the original and uneven diaries in that order, transfer detected 40 and 35 splits per 200 panels, diary detected 0 and 0 and the joint check detected 8 and 12. Both banks met the false-call limits and preserved dose ordering.",
+    "limit": "Size and imbalance change together. Simulation noise can also change a decision. This check cannot rescue a failed gate or establish a human effect.",
+    "headline": "transfer · 0.22 SD plant · 50,215 prompts · calls",
+    "status": "Simulation only",
+    "withheld": "Only simulation totals appear here. The observed length distribution stays local.",
+    "class": "P"
   }
 }

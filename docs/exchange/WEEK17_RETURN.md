@@ -1,7 +1,7 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T06:45:55.853367+00:00.
-Including the addendum, 32/68 records have a local terminal (47.1%). GitHub verification covers 31 reports. The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T06:54:28.033145+00:00.
+Including the addendum, 32/68 records have a local terminal (47.1%). GitHub verification covers 32 reports. The following summary covers KL through KQ.
 
 21/57 registered records verified locally (36.8%). 1 running, 0 admitted and 6 queued for paired analysis and 4 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
@@ -38,7 +38,7 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-SOCIAL-2-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-SOCIAL-3-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-3-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-SOCIAL-4-cal | SOCIAL | Calibration passed · GitHub verified | — | [Report](r48/W17-SOCIAL-4-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
-| W17-PERSON-1-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-1-cal.md) · publication pending |
+| W17-PERSON-1-cal | PERSON | Calibration failed · GitHub verified | — | [Report](r48/W17-PERSON-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/1d6c340f2399a07ffbf39d7667de27fe62cf24ef) |
 | W17-PERSON-2-cal | PERSON | Calibration failed · GitHub verified | — | [Report](r48/W17-PERSON-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-PERSON-3-cal | PERSON | Calibration passed · GitHub verified | — | [Report](r48/W17-PERSON-3-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-PERSON-4-cal | PERSON | Calibration passed · GitHub verified | — | [Report](r48/W17-PERSON-4-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
@@ -141,7 +141,7 @@ Both additional leads retain their positions without a protected estimate. Recov
 
 ## Additional Stage 2 calibration
 
-[W17-PERSON-1-shape](../design/stage-15/week17/PERSON_SHAPE.md) · 3 partitions running, 0 verified. Join all three before filing.
+[W17-PERSON-1-shape](../design/stage-15/week17/PERSON_SHAPE.md) · Verified locally, joined report pending
 The diary size check counts once outside the sheet and addendum. It leaves the six protected comparisons unchanged.
 
 ## Speech reader qualification
