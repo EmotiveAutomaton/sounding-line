@@ -7,6 +7,7 @@ in either direction. Verify support, fold separation, control decisions and repl
 Verdict bands per arm, exhaustive: hold an invalid control, mark inadequate support,
 otherwise require independent agreement and the six-place Holm check before a reading.
 """
+from fractions import Fraction
 from math import log
 import numpy as np
 from .week15 import require
@@ -45,14 +46,19 @@ def scan(row,fn,omit):
             last,t,u=words[-1]
             if last in {'um','uh'}:
                 if len(words)>1 and words[-2][-1]<=t and words[-2][0] not in ('uh','um'):
-                    out.append((i,last,u-t,fn(words[-2][0],key)))
+                    elapsed=Fraction(str(u))-Fraction(str(t))
+                    out.append((i,last,float(elapsed),fn(words[-2][0],key)))
             else:
-                out.append((i,'rushed' if start-u<.15 else 'silence',start-u,fn(last,key)))
+                gap=Fraction(str(start))-Fraction(str(u))
+                out.append((i,'rushed' if 20*gap<3 else 'silence',float(gap),fn(last,key)))
         words.append((key,start,stop))
     return out
 
 
 def matches(seq,cut):
+    require(np.isfinite(cut),'Training threshold')
+    times={k:Fraction(str(r.seconds)) for k,r in enumerate(seq) if r.marker in ('uh','um','silence')}
+    require(all(v>0 for v in times.values()),'Invalid duration')
     seen=set()
     answer=[]
     for i,row in enumerate(seq):
@@ -65,9 +71,9 @@ def matches(seq,cut):
             if (row.speaker,row.context,row.fold,row.surprise>cut)!=(
                     candidate.speaker,candidate.context,candidate.fold,candidate.surprise>cut):
                 continue
-            delta=abs(log(candidate.seconds/row.seconds))
-            if delta<=log(1.25):
-                options.append((delta,j))
+            ratio=times[j]/times[i]
+            if Fraction(4,5)<=ratio<=Fraction(5,4):
+                options.append((ratio if ratio>=1 else 1/ratio,j))
         if options:
             j=min(options)[1]
             seen.add(j)

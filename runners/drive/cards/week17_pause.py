@@ -9,6 +9,7 @@ otherwise require independent agreement and the six-place Holm check before a re
 """
 from collections import Counter
 from dataclasses import dataclass
+from decimal import Decimal
 import math
 import numpy as np
 from .week15 import require
@@ -76,11 +77,13 @@ def events(turn,cost,excluded):
                 continue
             marker=prev
             before=seq[i-2][0]
-            duration=b-a
+            duration=Decimal(str(b))-Decimal(str(a))
         else:
             before=prev
-            duration=start-b
-            marker='silence' if duration>=.15 else 'rushed'
+            # Subtract the decimal annotations before converting the interval
+            # to seconds. A 150 ms gap at 61.15 s otherwise rounds down.
+            duration=Decimal(str(start))-Decimal(str(b))
+            marker='silence' if duration>=Decimal('0.15') else 'rushed'
         result.append(Event(turn.speaker,turn.session,turn.fold,turn.context,token,i,marker,
                             float(duration),cost(before,token)))
     return result
@@ -90,15 +93,26 @@ def match(rows,threshold):
     """Match within speaker and context before reading response variables. Do not reuse silence."""
     require(np.isfinite(threshold),'Training threshold')
     cells={}
+    durations={}
     for j,v in enumerate(rows):
+        if v.marker not in ('um','uh','silence'):
+            continue
+        require(math.isfinite(v.seconds) and v.seconds>0,'Invalid duration')
+        durations[j]=Decimal(str(v.seconds))
         key=(v.speaker,v.fold,v.context,v.surprise>threshold)
         cells.setdefault(key,{}).setdefault(v.marker,[]).append(j)
     pairs=[]
     for group in cells.values():
         pool=set(group.get('silence',[]))
         for i in sorted(group.get('uh',[])+group.get('um',[])):
-            options=[(abs(math.log(rows[j].seconds/rows[i].seconds)),j) for j in pool]
-            if options and min(options)[0]<=math.log(1.25):
+            # Same ordering as absolute log distance, with a symmetric
+            # inclusive 5:4 boundary and an input-order tie break.
+            options=[]
+            for j in pool:
+                lo,hi=sorted((durations[i],durations[j]))
+                if 4*hi<=5*lo:
+                    options.append((hi/lo,j))
+            if options:
                 _,j=min(options)
                 pairs.append((i,j))
                 pool.remove(j)

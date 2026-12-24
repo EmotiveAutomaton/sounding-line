@@ -6,6 +6,36 @@ from tools import week17_social_sources as inventory
 
 
 class PauseAudit(TestCase):
+    def test_decimal_clock_boundaries(self):
+        # Decimal annotations must have the same classification at any recording offset.
+        from decimal import Decimal
+        for offset in ('0.25', '1', '60', '300', '1200'):
+            end = Decimal(offset)
+            for gap, expected in [('0.149999','rushed'), ('0.150','silence'), ('0.150001','silence')]:
+                begin = end + Decimal(gap)
+                turn = a.Turn('m','s',0,0,(('first',0.,float(end)),
+                                           ('last',float(begin),float(begin+1))))
+                event, = a.events(turn,lambda *_:0,set())
+                check, = b.scan(turn,lambda *_:0,set())
+                self.assertEqual((event.marker,event.seconds),(expected,float(gap)))
+                self.assertEqual(check[1:3],(expected,float(gap)))
+            filled = a.Turn('m','s',0,0,(('first',0.,float(end)),('um',float(end),float(end+Decimal('.16'))),
+                                         ('last',float(end+1),float(end+2))))
+            self.assertEqual(a.events(filled,lambda *_:0,set())[0].seconds,.16)
+            self.assertEqual(b.scan(filled,lambda *_:0,set())[0][2],.16)
+
+    def test_inclusive_ratio_and_order(self):
+        def sample(marker,duration):
+            return a.Event('s','m',0,0,'term',1,marker,duration,1.)
+        for fn in (a.match,b.matches):
+            for left,right in ((.20,.25),(.25,.20),(.16,.20),(.20,.16)):
+                self.assertEqual(fn([sample('um',left),sample('silence',right)],.4),[(0,1)])
+            for gap in (.159999,.250001):
+                self.assertEqual(fn([sample('uh',.20),sample('silence',gap)],.4),[])
+            # Equal multiplicative distances go to the earliest available silence.
+            self.assertEqual(fn([sample('uh',.20),sample('silence',.25),
+                                 sample('silence',.16),sample('um',.20)],.4),[(0,1),(3,2)])
+
     def test_aliases(self):
         inventory.fixture()
 

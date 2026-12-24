@@ -31,3 +31,9 @@ The registered reduction averages um and uh separately in each arm. Subtract the
 The source owner delivered the workstation-only timing projection under `DC-20261223-W17-CANDOR-WORDS`. The delivery receipt matched the private handoff. Keep gaps and unmatched tokens, and reject substitutions from another transcription pass. Count every read, review context labels and check the historical roster and release forms on W before admission. Exclude the unkeyed attention question. The [original gate](GPT_PREFLIGHT_REVIEW.md) remains in force.
 
 The four [reader checks](SOCIAL_READERS.md) passed their separate traversals and checkpoint replays. The same-edition word and turn check remained on the workstation. Source parsing alone cannot identify a silent pause or establish a social context. Exact context and pitch joins, disclosure review, the remaining source adapters and the final paired fixture are still required. No production block has been admitted for SOCIAL-1.
+
+## December 24 · Timing boundaries before admission
+
+On constructed turns the two implementations both misclassified a 150 ms pause after 1, 60 and 300 seconds. Subtracting the floating-point endpoints rounded the interval below the threshold. The primary now subtracts decimal timestamps and the verifier independently subtracts rational timestamps. Both retain the inclusive 150 ms threshold. For matching, use the larger duration divided by the smaller one, which preserves the ordering of absolute log distances. Accept ratios through 5/4 in either direction and take the earlier candidate on a tie.
+
+The [regression tests](../../../../tests/test_week17_pauses.py) cover five recording offsets, gaps one microsecond either side of the cutoff, the exact boundary, both directions of the matching limit and a tie without replacement. Source adapters still need acoustic evidence before supplying a silent interval. This correction changes no completed comparison or registered threshold.
