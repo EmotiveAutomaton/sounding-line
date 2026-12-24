@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 23 · Week 17 · KL through KQ
+
+Use the [live unit roster](docs/exchange/WEEK17_RETURN.md). Require all six binds before the sixteen synthetic banks, then all sixteen terminal calibration records before opening any human lead. Require separate independent implementations and preserve every place in Holm. Keep calibration refusals and missing support visible. Poll the R47 receipt between stages, verify each source before admission and complete the reserve in order. Verify newly released tables and reports on the remote revision before acknowledging their receipts.
+
 ## December 23 · Week 16
 
 Follow the [named roster](docs/exchange/WEEK16_RETURN.md). All six pairs matched and the Holm check is complete. Preserve the [scheduled-prompt exclusion](docs/design/stage-15/week16/PERSON_2_CLOCK.md), failed recovery controls and support decisions. Costello and R1 through R3 have GitHub verification. The [combined R4 report](docs/exchange/r48/W16-R4-DEEP-BANKS.md) covers all five partitions and the history replay. Keep the earlier history comparisons on hold. Verify the report, table and digest on GitHub before acknowledging its receipts.

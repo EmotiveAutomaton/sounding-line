@@ -1,5 +1,11 @@
 # STATE: the agent's operational file
 
+## December 23 Pacific · Week 17 · KL through KQ
+
+The [new registration](design/stage-15/week17/DESIGN.md) opened at 23:48:08 UTC. The [cross-family review](design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) preceded all tests. The [live return](exchange/WEEK17_RETURN.md) distinguishes local verification from publication. Gear 2 allows five workstation CPU jobs at one numerical thread each. Only dependency, source, equipment and privacy gates apply. Keep the earlier CANDOR hold and earlier receipts intact. Week 17 excludes the unkeyed attention item. All Class S work stays on the workstation.
+
+The [clock audit](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) uses consecutive study days in the gaming diary and separate complete schedules in each crossover study. Resolve the marker meanings separately before computing response latency. No change to theory follows from structural support.
+
 ## December 23 Pacific · Week 16
 
 The [repeated visit study](exchange/r48/W16-WASH-2b.md) completed block `1798013343804951400` at 00:09:17 Pacific. All 36 checkpoints replayed. A second calculation matched contributor and date counts, the personal correlation means, the three-date sensitivity and the random slope estimates. Both failed session controls still apply. The report distinguishes the .06 band in the registered row from .05 in the summary. There is no equivalence decision.

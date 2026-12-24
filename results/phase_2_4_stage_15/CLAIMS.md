@@ -3973,3 +3973,32 @@ One line per released estimate, check or inventory.
 | [S15-W16-R3-SPEECH-chunk-overwriting](../../docs/exchange/r48/W16-R3-SPEECH-chunk-overwriting.md) | description |
 | [S15-W16-R4-DEEP-BANKS](../../docs/exchange/r48/W16-R4-DEEP-BANKS.md) | description |
 <!-- End Week 16 evidence -->
+
+<!-- Week 17 evidence -->
+## Week 17 · Voice, social interaction, personality, needs and feedback
+
+One line per released estimate, check or inventory.
+
+| Report | Disposition |
+|---|---|
+| [S15-W17-BIND](../../docs/exchange/r48/W17-BIND.md) | description |
+| [S15-W17-DERIVE-bind](../../docs/exchange/r48/W17-DERIVE-bind.md) | description |
+| [S15-W17-SOCIAL-bind](../../docs/exchange/r48/W17-SOCIAL-bind.md) | description |
+| [S15-W17-NONFUNG-bind](../../docs/exchange/r48/W17-NONFUNG-bind.md) | description |
+| [S15-W17-WASH-bind](../../docs/exchange/r48/W17-WASH-bind.md) | description |
+| [S15-W17-PERSON-bind](../../docs/exchange/r48/W17-PERSON-bind.md) | description |
+| [S15-W17-DERIVE-1-cal](../../docs/exchange/r48/W17-DERIVE-1-cal.md) | calibration passed |
+| [S15-W17-SOCIAL-1-cal](../../docs/exchange/r48/W17-SOCIAL-1-cal.md) | calibration passed |
+| [S15-W17-SOCIAL-2-cal](../../docs/exchange/r48/W17-SOCIAL-2-cal.md) | calibration passed |
+| [S15-W17-SOCIAL-3-cal](../../docs/exchange/r48/W17-SOCIAL-3-cal.md) | calibration passed |
+| [S15-W17-SOCIAL-4-cal](../../docs/exchange/r48/W17-SOCIAL-4-cal.md) | calibration passed |
+| [S15-W17-PERSON-2-cal](../../docs/exchange/r48/W17-PERSON-2-cal.md) | calibration failed |
+| [S15-W17-PERSON-3-cal](../../docs/exchange/r48/W17-PERSON-3-cal.md) | calibration passed |
+| [S15-W17-PERSON-4-cal](../../docs/exchange/r48/W17-PERSON-4-cal.md) | calibration passed |
+| [S15-W17-PERSON-5-cal](../../docs/exchange/r48/W17-PERSON-5-cal.md) | calibration failed |
+| [S15-W17-PERSON-6-cal](../../docs/exchange/r48/W17-PERSON-6-cal.md) | calibration failed |
+| [S15-W17-NONFUNG-1-cal](../../docs/exchange/r48/W17-NONFUNG-1-cal.md) | calibration passed |
+| [S15-W17-NONFUNG-2-cal](../../docs/exchange/r48/W17-NONFUNG-2-cal.md) | calibration failed |
+| [S15-W17-WASH-1-cal](../../docs/exchange/r48/W17-WASH-1-cal.md) | calibration failed |
+| [S15-W17-WASH-2-cal](../../docs/exchange/r48/W17-WASH-2-cal.md) | calibration failed |
+<!-- End Week 17 evidence -->

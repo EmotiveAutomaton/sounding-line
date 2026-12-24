@@ -1,0 +1,116 @@
+# Week 17 · Stage 15 · KL through KQ
+
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T01:12:56.711309+00:00.
+
+20/56 registered records verified locally (35.7%). 2 running, 0 admitted and 4 queued behind prerequisites. GitHub verification is a separate requirement. No Week 17 claim is released here.
+
+[Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
+
+## Protected comparisons
+
+Each comparison keeps its original place in the six-test Holm correction. A dash means no checked estimate is available.
+
+| Order | Question | Lead | Independent implementation | 95% interval | Holm |
+|---:|---|---|---|---|---|
+| 1 | Does voice improve prediction beyond the words? | W17-DERIVE-1 | W17-CHECK17-DERIVE-1 | — | Pair queued |
+| 2 | Do hesitations help understanding and cost standing in different contexts? | W17-SOCIAL-1 | W17-CHECK17-SOCIAL-1 | — | Pending |
+| 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Pair queued |
+| 4 | Do aspects improve on broad traits? | W17-PERSON-1 | W17-CHECK17-PERSON-1 | — | Pending |
+| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Pending |
+| 6 | Does feedback change the next decision under uncertainty? | W17-WASH-1 | W17-CHECK17-WASH-1 | — | Calibration hold, position retained |
+
+## Work roster
+
+Each row is one required record, including checks, controls and descriptive extensions. Retry attempts count once. Sounding Line owns local execution. The final column names the verifier or the immediate dependency.
+
+| Unit | Family | Status | Estimate and 95% interval | Check or dependency |
+|---|---|---|---|---|
+| W17-BIND | BIND | Bound locally | — | [Local report](r48/W17-BIND.md) · publication pending |
+| W17-DERIVE-bind | DERIVE | Bound locally | — | [Local report](r48/W17-DERIVE-bind.md) · publication pending |
+| W17-SOCIAL-bind | SOCIAL | Bound locally | — | [Local report](r48/W17-SOCIAL-bind.md) · publication pending |
+| W17-PERSON-bind | PERSON | Bound locally | — | [Local report](r48/W17-PERSON-bind.md) · publication pending |
+| W17-NONFUNG-bind | NONFUNG | Bound locally | — | [Local report](r48/W17-NONFUNG-bind.md) · publication pending |
+| W17-WASH-bind | WASH | Bound locally | — | [Local report](r48/W17-WASH-bind.md) · publication pending |
+| W17-DERIVE-1-cal | DERIVE | Calibration passed locally | — | [Local report](r48/W17-DERIVE-1-cal.md) · publication pending |
+| W17-DERIVE-2-cal | DERIVE | Running | — | W17-DERIVE-2-cal |
+| W17-SOCIAL-1-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-1-cal.md) · publication pending |
+| W17-SOCIAL-2-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-2-cal.md) · publication pending |
+| W17-SOCIAL-3-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-3-cal.md) · publication pending |
+| W17-SOCIAL-4-cal | SOCIAL | Calibration passed locally | — | [Local report](r48/W17-SOCIAL-4-cal.md) · publication pending |
+| W17-PERSON-1-cal | PERSON | Running | — | W17-PERSON-1-cal |
+| W17-PERSON-2-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-2-cal.md) · publication pending |
+| W17-PERSON-3-cal | PERSON | Calibration passed locally | — | [Local report](r48/W17-PERSON-3-cal.md) · publication pending |
+| W17-PERSON-4-cal | PERSON | Calibration passed locally | — | [Local report](r48/W17-PERSON-4-cal.md) · publication pending |
+| W17-PERSON-5-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-5-cal.md) · publication pending |
+| W17-PERSON-6-cal | PERSON | Calibration failed locally | — | [Local report](r48/W17-PERSON-6-cal.md) · publication pending |
+| W17-NONFUNG-1-cal | NONFUNG | Calibration passed locally | — | [Local report](r48/W17-NONFUNG-1-cal.md) · publication pending |
+| W17-NONFUNG-2-cal | NONFUNG | Calibration failed locally | — | [Local report](r48/W17-NONFUNG-2-cal.md) · publication pending |
+| W17-WASH-1-cal | WASH | Calibration failed locally | — | [Local report](r48/W17-WASH-1-cal.md) · publication pending |
+| W17-WASH-2-cal | WASH | Calibration failed locally | — | [Local report](r48/W17-WASH-2-cal.md) · publication pending |
+| W17-DERIVE-1 | DERIVE | Tested on invented data, queued | — | W17-CHECK17-DERIVE-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
+| W17-CHECK17-DERIVE-1 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
+| W17-SOCIAL-1 | SOCIAL | Waiting | — | W17-CHECK17-SOCIAL-1 · Needs W17-DERIVE-2-cal and 1 more |
+| W17-CHECK17-SOCIAL-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-SOCIAL-2 | SOCIAL | Tested on invented data, queued | — | W17-CHECK17-SOCIAL-2 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
+| W17-CHECK17-SOCIAL-2 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
+| W17-PERSON-1 | PERSON | Waiting | — | W17-CHECK17-PERSON-1 · Needs W17-DERIVE-2-cal and 1 more |
+| W17-CHECK17-PERSON-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-NONFUNG-1 | NONFUNG | Waiting | — | W17-CHECK17-NONFUNG-1 · Needs W17-DERIVE-2-cal and 1 more |
+| W17-CHECK17-NONFUNG-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-WASH-1 | WASH | Held by calibration | — | W17-CHECK17-WASH-1 · Review the registered fallback before use |
+| W17-CHECK17-WASH-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-CHECK17-holm | CHECK17 | Waiting | — | Needs W17-DERIVE-1 and 11 more |
+| W17-DERIVE-2 | DERIVE | Waiting | — | Needs W17-CHECK17-holm |
+| W17-SOCIAL-3 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |
+| W17-SOCIAL-4 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |
+| W17-PERSON-2 | PERSON | Held by calibration | — | Review the registered fallback before use |
+| W17-PERSON-3 | PERSON | Waiting | — | Needs W17-CHECK17-holm |
+| W17-PERSON-4 | PERSON | Waiting | — | Needs W17-CHECK17-holm |
+| W17-PERSON-5 | PERSON | Held by calibration | — | Review the registered fallback before use |
+| W17-PERSON-6 | PERSON | Held by calibration | — | Review the registered fallback before use |
+| W17-NONFUNG-2 | NONFUNG | Held by calibration | — | Review the registered fallback before use |
+| W17-WASH-2 | WASH | Held by calibration | — | Review the registered fallback before use |
+| W17-DERIVE-candor | DERIVE | Waiting | — | Needs W17-CHECK17-holm |
+| W17-DERIVE-emogator | DERIVE | Waiting | — | Needs W17-DERIVE-2 and 10 more |
+| W17-R1-DEEP-1000-BANKS | R1 | Waiting | — | Needs W17-DERIVE-2 and 10 more |
+| W17-R2-FULL-CHESS-AND-SPEECH-SWEEP | R2 | Waiting | — | Needs W17-R1-DEEP-1000-BANKS |
+| W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY | R3 | Waiting | — | Needs W17-R2-FULL-CHESS-AND-SPEECH-SWEEP |
+| W17-EXT-VOICE | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
+| W17-EXT-PLAY | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
+| W17-EXT-HALO | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
+| W17-EXT-GAP | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
+| W17-EXT-PUPIL | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
+| W17-R4-GPT-EXTENSIONS | R4 | Waiting | — | Needs W17-EXT-VOICE and 4 more |
+
+## Calibration timing
+
+Each row is a complete synthetic bank. The first column of numbers measures the first panel of the first world in CPU seconds. The forecast adds 200 times the pilot of each world. The last column is measured CPU time including verification. These times do not stop any job.
+
+| Bank | First panel | Forecast seconds | Actual seconds |
+|---|---:|---:|---:|
+| W17-DERIVE-1-cal | 0.0781 | 68.7500 | 73.6875 |
+| W17-SOCIAL-1-cal | 0.1250 | 128.1250 | 120.5938 |
+| W17-SOCIAL-2-cal | 0.0938 | 100.0000 | 95.2188 |
+| W17-SOCIAL-3-cal | 0.0000 | 3.1250 | 7.9531 |
+| W17-SOCIAL-4-cal | 0.0312 | 43.7500 | 40.9844 |
+| W17-PERSON-2-cal | 0.0000 | 0.0000 | 1.0938 |
+| W17-PERSON-3-cal | 0.0312 | 21.8750 | 28.3125 |
+| W17-PERSON-4-cal | 0.0625 | 50.0000 | 48.5938 |
+| W17-PERSON-5-cal | 0.0312 | 25.0000 | 22.4219 |
+| W17-PERSON-6-cal | 0.0312 | 6.2500 | 3.5781 |
+| W17-NONFUNG-1-cal | 0.2344 | 193.7500 | 204.4688 |
+| W17-NONFUNG-2-cal | 0.0156 | 3.1250 | 3.3750 |
+| W17-WASH-1-cal | 0.0781 | 81.2500 | 76.2500 |
+| W17-WASH-2-cal | 0.0000 | 6.2500 | 5.2500 |
+
+## Conditional studies
+
+The R47 intake lists 7 promoted sources. A source name triggers a review of its files, keys and terms. Conditional work joins the denominator on verified admission.
+
+| Unit | Admission state | Dependency owner |
+|---|---|---|
+| W17-WASH-oddball-pupil | Awaiting prerequisites | Data Collection |
+| W17-RLHF-5arena-human | Awaiting prerequisites | Data Collection |
+| W17-DERIVE-cremad | Awaiting prerequisites | Data Collection |
+| W17-PERSON-bfas-beh | Awaiting prerequisites | Data Collection |
+| W17-PERSON-ghost-v39 | Awaiting prerequisites | Ghost Scale |

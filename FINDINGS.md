@@ -111148,3 +111148,384 @@ Description. 6 of 6 controls still qualify. All 15 quantities match the earlier 
 
 R4 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W16-R4-DEEP-BANKS.md).
 <!-- End Week 16 evidence -->
+
+<!-- Week 17 evidence -->
+## Week 17 · Voice, social interaction, personality, needs and feedback
+
+### S15-W17-BIND
+
+Which source inventories can be traced to this commission? The registered study needs identifiable independent units and usable source keys.
+
+**Method.** Hash source receipts and local inventory files under the original registration. Count distinct inventory paths.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Distinct source inventory paths | 47 | 47 inventories |
+
+Description. The listed counts identify available inputs. No outcome contrast was calculated. A catalogue identifies the source. Each measurement still needs a validated field definition and matching payload.
+
+BIND · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-BIND.md).
+
+### S15-W17-DERIVE-bind
+
+Do self-descriptions and observer descriptions have matching voice and transcript files? The registered study needs identifiable independent units and usable source keys.
+
+**Method.** Join text annotations to audio, transcripts and voice activity by recorded side. Connect all repeat speakers and partners before assigning folds. Count actors and annotators separately.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Self-descriptions with complete side manifests | 132 | 132 people |
+| Observer descriptions with complete side manifests | 205 | 205 people |
+| Actors with spoken trials | 24 | 24 people |
+| Raters of comments | 82 | 82 people |
+
+Description. The listed counts identify available inputs. No outcome contrast was calculated. Matching filenames do not establish audio quality, target validity or the presence of a psychological state.
+
+DERIVE · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-bind.md).
+
+### S15-W17-SOCIAL-bind
+
+Can conversation, couple and diary sources support independent social comparisons? The registered study needs identifiable independent units and usable source keys.
+
+**Method.** Check the diary blocks for overlap. Count interaction respondents with strictly ordered same-day observations. Inspect independent couple identifiers separately by study. Inspect dialogue schemas without scoring their content.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Social diary with ordered responses | 174 | 174 people |
+| First relationship study | 44 | 44 couples |
+| Second relationship study | 86 | 86 couples |
+| Daily hassles | 100 | 100 couples |
+
+Description. The listed counts identify available inputs. No outcome contrast was calculated. The two diary blocks are disjoint. A complete time ordering does not establish exposure to play or listener uptake.
+
+SOCIAL · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-bind.md).
+
+### S15-W17-NONFUNG-bind
+
+Can neighboring opportunities be linked without joining across gaps? The registered study needs identifiable independent units and usable source keys.
+
+**Method.** Count adjacent study days within each diarist and verify that the timestamps increase. Cross-check by a second lookup on the next study day. Preserve all gaps.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Diarists with adjacent study days | 961 | 961 people |
+| Gaming diary before linking | 1284 | 1284 people |
+| Daily hassles | 100 | 100 couples |
+| Daily needs records | 1102 | 1102 people |
+
+Description. The listed counts identify available inputs. No outcome contrast was calculated. A study day can span unequal elapsed times. Calendar ordering does not identify a change in a need.
+
+NONFUNG · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-bind.md).
+
+### S15-W17-WASH-bind
+
+Do the task clocks and visit schedules identify separate repeated measurements? The registered study needs identifiable independent units and usable source keys.
+
+**Method.** Verify separate assignment groups, ordered trials and increasing markers in each run. Match participants with complete drug schedules against observed visits. Collapse the hormone records to one row per person and date.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Parallel assignment task | 56 | 56 people |
+| Pupil task | 27 | 27 people |
+| amphetamine-rl-ds003987 complete schedules | 23 | 23 people |
+| cabergoline-pst-ds004532 complete schedules | 27 | 27 people |
+
+Description. The listed counts identify available inputs. No outcome contrast was calculated. Increasing marker times do not identify cue and response semantics. Each task still requires an authenticated trigger map.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-WASH-bind.md).
+
+### S15-W17-PERSON-bind
+
+Can the original trait samples and writer roster be reconstructed? The registered study needs identifiable independent units and usable source keys.
+
+**Method.** Match the two trait samples to the combined scales in source order. Reconstruct the earlier writer population using the original duplicate and activity rules and compare the released census inside the workstation boundary.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Combined trait sample | 706 | 706 people |
+| Original trait sample 1 | 205 | 205 people |
+| Original trait sample 2 | 501 | 501 people |
+| sapa-sd7sve | 23679 | 23679 people |
+
+Description. The listed counts identify available inputs. No outcome contrast was calculated. The calibration must still test boundary scores, halo and reliability. An exact writer roster does not guarantee within-writer contrasts.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-bind.md).
+
+### S15-W17-DERIVE-1-cal
+
+Can a voice signature add information beyond transcript alone? At most ten calls per 200 null panels. At most eighteen across both nulls. Recovery must be nondecreasing with dose. Require 150 at .25 and 185 at .45.
+
+**Method.** Fit training-only voice projections using eight centered cues and two interactions. Compare all 36 penalty pairs on inner groups. Use one held-training variance on both arms. Count null gains of at least .005 nats and require a positive lower bound for recovery.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| text · null · calls | 0 | 200 panels |
+| text · null · first panel CPU seconds | 0.078125 | 1 panel |
+| text · null · mean gain | -0.000497057 | 200 panels |
+| text · null · mean legacy folds | 5 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Constructed sides on the connected first-party layout. Calibration cannot establish vocal meaning in conversation.
+
+DERIVE · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-1-cal.md).
+
+### S15-W17-SOCIAL-1-cal
+
+Are hesitation effects distinguishable from speech rate and transcription? At most ten calls per 200 null panels. At most eighteen across both nulls. Recovery must be nondecreasing with dose. Require 160 at .18.
+
+**Method.** Compare hesitations with matched silence within speakers. Estimate uptake minus status and require the expected direction of pitch restriction. Resample whole conversation groups.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| rate · null · calls | 6 | 200 panels |
+| rate · null · first panel CPU seconds | 0.125 | 1 panel |
+| rate · null · mean clamping | 3.42037e-05 | 200 panels |
+| rate · null · mean index | 0.00321107 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Speaker and transcription confounds in matched hesitation and silence opportunities. Only artificial outcomes are tested.
+
+SOCIAL · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-1-cal.md).
+
+### S15-W17-SOCIAL-2-cal
+
+Can a play effect be separated from pleasure and persistence? At most ten calls per 200 null panels. At most eighteen across both nulls. Recovery must be nondecreasing with dose. Require 160 at .12.
+
+**Method.** Estimate matched carry in three artificial diaries with a negative concurrent interaction. Test spurious carry and spurious attenuation separately before requiring both conditions on planted panels.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| inertia · null · calls | 2 | 200 panels |
+| inertia · null · first panel CPU seconds | 0.09375 | 1 panel |
+| inertia · null · mean attenuation | 0.000779941 | 200 panels |
+| inertia · null · mean carry | -0.000505742 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Pleasure inertia, endpoint censoring and concurrent Meaning attenuation on invented diary transitions. Only artificial outcomes are tested.
+
+SOCIAL · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-2-cal.md).
+
+### S15-W17-SOCIAL-3-cal
+
+Does compression predict responses beyond excitement or jargon? At most ten calls per 200 null panels. Recovery must be nondecreasing with dose. Require 165 at .20.
+
+**Method.** Control for prior arrival intensity, novelty, excitement and turn length. Count responses only from other participants over four future turns.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| burst · null · calls | 5 | 200 panels |
+| burst · null · first panel CPU seconds | 0 | 1 panel |
+| burst · null · mean effect | -0.000753996 | 200 panels |
+| burst · null · mean lower | -0.0180407 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Hawkes bursts, raw novelty and prefix compression in constructed conversations. Only artificial outcomes are tested.
+
+SOCIAL · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-3-cal.md).
+
+### S15-W17-SOCIAL-4-cal
+
+Could fatigue or conversation length imitate a change in care? At most ten calls per 200 null panels. Recovery must be nondecreasing with dose.
+
+**Method.** Compare both partner outcomes within couples and compare early and late distress at matched initial distress and duration.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| fatigue · null · calls | 0 | 200 panels |
+| fatigue · null · first panel CPU seconds | 0.03125 | 1 panel |
+| fatigue · null · mean inhibition | 0.000211392 | 200 panels |
+| fatigue · null · mean late | -0.0052277 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Fatigue and truncation controls for couples and support conversations. Only artificial outcomes are tested.
+
+SOCIAL · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-4-cal.md).
+
+### S15-W17-PERSON-2-cal
+
+Can different rating scales create spurious first-call interactions? At most ten calls per 200 null panels.
+
+**Method.** Simulate reciprocal first meetings with rater and target effects. Subtract partner ratings from beliefs on commensurate scales and test a trait by cue difference.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| round-robin · null · calls | 14 | 200 panels |
+| round-robin · null · first panel CPU seconds | 0 | 1 panel |
+| round-robin · null · mean effect | 0.000293782 | 200 panels |
+| round-robin · null · mean lower | -0.012358 | 200 panels |
+
+Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Reciprocal first-call scale and target test on artificial dyadic components. Only artificial outcomes are tested.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-2-cal.md).
+
+### S15-W17-PERSON-3-cal
+
+Can selection into communities mimic a stronger trait slope? At most ten calls per 200 null panels. Recovery must be nondecreasing with dose.
+
+**Method.** Compute ambiguity after removing every contribution by the focal writer. Hold writer and room baselines fixed while varying exposure and comment length.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| selection · null · calls | 5 | 200 panels |
+| selection · null · first panel CPU seconds | 0.03125 | 1 panel |
+| selection · null · mean effect | 1.5631e-05 | 200 panels |
+| selection · null · mean lower | -0.0306258 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Selection into communities with unequal comment lengths on the fixed writer count. Only artificial outcomes are tested.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-3-cal.md).
+
+### S15-W17-PERSON-4-cal
+
+Can hazard differences mimic changes after a life shock? At most ten calls per 200 null panels. Recovery must be nondecreasing with dose.
+
+**Method.** Account for the shared baseline measurement error when predicting change. Preserve three waves and resample whole families.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| baseline · null · calls | 1 | 200 panels |
+| baseline · null · first panel CPU seconds | 0.0625 | 1 panel |
+| baseline · null · mean effect | -0.00191713 | 200 panels |
+| baseline · null · mean lower | -0.0621062 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Three-wave latent change under baseline-dependent exposure and family sampling. Only artificial outcomes are tested.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-4-cal.md).
+
+### S15-W17-PERSON-5-cal
+
+Can elapsed time imitate an update after switching contexts? At most ten calls per 200 null panels.
+
+**Method.** Test stationary habit within separated trial windows. In a second control estimate smooth elapsed-time decay before testing a switch interaction.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| habit · null · calls | 11 | 200 panels |
+| habit · null · first panel CPU seconds | 0.03125 | 1 panel |
+| habit · null · mean effect | -0.00134145 | 200 panels |
+| habit · null · mean lower | -0.0188318 | 200 panels |
+
+Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Stationary choice gain and uneven diary intervals around switches. Only artificial outcomes are tested.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-5-cal.md).
+
+### S15-W17-PERSON-6-cal
+
+Can fixed totals imitate an interaction between bargaining partners? At most ten calls per 200 null panels.
+
+**Method.** Assign random priorities and conserve each item. Control for disagreement in values when testing whether social traits predict joint surplus.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| random-priority · null · calls | 11 | 200 panels |
+| random-priority · null · first panel CPU seconds | 0.03125 | 1 panel |
+| random-priority · null · mean effect | 0.000101809 | 200 panels |
+| random-priority · null · mean lower | -0.00273892 | 200 panels |
+
+Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Actor and partner bargaining priorities under fixed-pie arithmetic. Only artificial outcomes are tested.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-6-cal.md).
+
+### S15-W17-NONFUNG-1-cal
+
+Can noisy pleasure and arousal imitate domain-specific persistence? At most ten calls per 200 null panels. Recovery must be nondecreasing with dose. Require 165 at .16.
+
+**Method.** Instrument the two noisy axes with replicated indicators, censor at the lower endpoint and combine the two contrasts with paired diary draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| two-axes · null · calls | 0 | 200 panels |
+| two-axes · null · first panel CPU seconds | 0.234375 | 1 panel |
+| two-axes · null · mean effect | -0.000292315 | 200 panels |
+| two-axes · null · mean lower | -0.00716243 | 200 panels |
+
+Calibration passed. All registered gates passed. The study remains subject to source and independent checks. Correlated imperfect sliders and a censored two-axis rival on paired spillover and repair tests. Only artificial outcomes are tested.
+
+NONFUNG · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-1-cal.md).
+
+### S15-W17-NONFUNG-2-cal
+
+Can timing and attrition predict a preceding game placebo? At most ten calls per 200 null panels.
+
+**Method.** Match points lost within player and control for time, rating gap and session order after selection into another game. Test the preceding observation.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| preceding · null · calls | 14 | 200 panels |
+| preceding · null · first panel CPU seconds | 0.015625 | 1 panel |
+| preceding · null · mean effect | -0.00181536 | 200 panels |
+| preceding · null · mean lower | -0.0915136 | 200 panels |
+
+Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Prior-game placebo under time, fatigue, rating and stopping selection. Only artificial outcomes are tested.
+
+NONFUNG · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-2-cal.md).
+
+### S15-W17-WASH-1-cal
+
+Can arm assignment and pupil drift imitate an uncertainty reset? At most ten calls per 200 null panels. At most eighteen across both nulls. Recovery must be nondecreasing with dose.
+
+**Method.** Preserve parallel arm sizes, lapse and compressed confidence. In a separate control remove two prior baseline measurements and smooth response time terms. Check arm and pupil effects separately and require agreement for the combined direction.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| arm · null · calls | 1 | 200 panels |
+| arm · null · first panel CPU seconds | 0.078125 | 1 panel |
+| arm · null · mean arm | -0.0364982 | 200 panels |
+| arm · null · mean joint | -0.178413 | 200 panels |
+
+Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Parallel arm assignment, confidence compression and drift in feedback-locked pupil signals. Only artificial outcomes are tested.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-WASH-1-cal.md).
+
+### S15-W17-WASH-2-cal
+
+Can visit order or repeated dates produce false crossover effects? At most ten calls per 200 null panels.
+
+**Method.** Move assigned labels within artificial participants while retaining session drift. Shuffle hormone measurements across distinct dates within participant after removing row duplication. The crossover tasks remain separate.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| simon · null · calls | 24 | 200 panels |
+| simon · null · first panel CPU seconds | 0 | 1 panel |
+| simon · null · mean effect | 0.00416203 | 200 panels |
+| simon · null · mean lower | -0.504715 | 200 panels |
+
+Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Visit-order and repeated-date randomization controls by source. Only artificial outcomes are tested.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-WASH-2-cal.md).
+<!-- End Week 17 evidence -->

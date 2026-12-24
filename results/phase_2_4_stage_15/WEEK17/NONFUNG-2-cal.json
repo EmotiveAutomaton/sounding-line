@@ -1,0 +1,45 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-24T00:29:11.100666+00:00",
+  "review": "c580c824b128a46053464899a60f8f72c7a2e4ab1cf948d36eb6c38152e44376",
+  "cpu_seconds": 3.375,
+  "terminal_sha256": "e08ec5e77214d9dc5de19bad6b84a31690580ba2e6b77b4c66e26004c252214e",
+  "checkpoints": 21,
+  "decision": {
+    "checks": {
+      "nulls": false,
+      "ordered": true,
+      "pooled": true,
+      "recovery": true
+    },
+    "passed": false
+  },
+  "worlds": [
+    {
+      "calls": 14,
+      "diagnostics": {
+        "effect": {
+          "max": 0.11817464040859567,
+          "mean": -0.0018153596698239306,
+          "min": -0.13289654728705988
+        },
+        "lower": {
+          "max": 0.02422423912925246,
+          "mean": -0.0915136454571888,
+          "min": -0.22193808303753432
+        },
+        "upper": {
+          "max": 0.21000035970960182,
+          "mean": 0.08735315072776118,
+          "min": -0.0398584020588196
+        }
+      },
+      "dose": 0,
+      "forecast": 3.125,
+      "panels": 200,
+      "timing": 0.015625,
+      "world": "preceding"
+    }
+  ],
+  "table_sha256": "26b2e7c17c7530a4cc5d6d7528b60c4bf2bb5506207f2f2ebf5146a5bf18b1ac"
+}

@@ -1,0 +1,70 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-24T00:31:02.888145+00:00",
+  "review": "0ffffc30ed05e1810270c3bd8f29a5eff1776fde88970a33f22d572ac9740479",
+  "cpu_seconds": 22.421875,
+  "terminal_sha256": "45c3aef10591e6aa2690c689ff62559bacc70ee11a53adf1f0e3231409bf77d1",
+  "checkpoints": 42,
+  "decision": {
+    "checks": {
+      "nulls": false,
+      "ordered": true,
+      "pooled": true,
+      "recovery": true
+    },
+    "passed": false
+  },
+  "worlds": [
+    {
+      "calls": 11,
+      "diagnostics": {
+        "effect": {
+          "max": 0.02714383146427391,
+          "mean": -0.0013414517274789473,
+          "min": -0.02290382188084876
+        },
+        "lower": {
+          "max": 0.011251979918381647,
+          "mean": -0.018831837499761358,
+          "min": -0.039635485330453274
+        },
+        "upper": {
+          "max": 0.042999630663257654,
+          "mean": 0.016174951285306362,
+          "min": -0.006269027245572847
+        }
+      },
+      "dose": 0,
+      "forecast": 6.25,
+      "panels": 200,
+      "timing": 0.03125,
+      "world": "habit"
+    },
+    {
+      "calls": 12,
+      "diagnostics": {
+        "effect": {
+          "max": 0.030893780027261224,
+          "mean": -0.0010410817379473839,
+          "min": -0.02977447220449235
+        },
+        "lower": {
+          "max": 0.01135047341067606,
+          "mean": -0.02021835890031236,
+          "min": -0.04881855686850007
+        },
+        "upper": {
+          "max": 0.05047759207787625,
+          "mean": 0.01817390367157407,
+          "min": -0.01006499828182559
+        }
+      },
+      "dose": 0,
+      "forecast": 18.75,
+      "panels": 200,
+      "timing": 0.09375,
+      "world": "gaps"
+    }
+  ],
+  "table_sha256": "9c40497873b4bd7186c08def21a6024c39056f8c640f3a81241d3e304b184ee6"
+}

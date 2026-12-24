@@ -65,7 +65,9 @@ qualified-event primaries from the separately labelled all-report preflight
 reference. New runtime admission requires its own verified transition. No
 theory text changes merely on packet arrival. Wake policy remains unchanged.
 
-**Current sheet: [Week 16, December 22, JT to JY](docs/design/stage-15/week16/SHEET_2026-12-22.md).** Keep [Week 15 issue B](docs/design/stage-15/week15/SHEET_2026-12-21_B.md), the [Week 14 sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md) and [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md) beside it. Gear 2 admits at most five local CPU workers under live controls and peer reservations, with one numerical thread each. No GPU.
+**Current sheet: [Week 17, December 23, KL to KQ](docs/design/stage-15/week17/SHEET_2026-12-23.md).** Follow the [registration](docs/design/stage-15/week17/DESIGN.md) and [preflight](docs/design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md). Run binds, synthetic banks, protected pairs and Holm, companions, verified R47 entries and four reserve tiers in dependency order. Class S stays on the workstation. All released human cells require eleven distinct people and disclosure checks. No deadline or CPU ceiling. Preserve Week 16 records. The unkeyed CANDOR attention item is excluded from Week 17.
+
+**Earlier sheet: [Week 16, December 22, JT to JY](docs/design/stage-15/week16/SHEET_2026-12-22.md).** Keep [Week 15 issue B](docs/design/stage-15/week15/SHEET_2026-12-21_B.md), the [Week 14 sheet](docs/design/stage-15/week14/SHEET_2026-12-19.md) and [Week 13 Sunday handoff](docs/design/stage-15/week13/SHEET_2026-12-18.md) beside it. Gear 2 admits at most five local CPU workers under live controls and peer reservations, with one numerical thread each. No GPU.
 
 **December 23 scheduling instruction, updated.** After the [six verified R46 studies](docs/design/stage-15/week16/R46.md), run [Costello and R1 through R4](docs/design/stage-15/week16/RESERVE.md) in order ahead of SPEECH-candor while the attention key is outstanding. Preserve the CANDOR registration and other prerequisites.
 
