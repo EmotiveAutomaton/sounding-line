@@ -196,6 +196,10 @@ def refresh(coverage=False):
             word='Control-only verification queued' if queued[k]['hold_only'] else 'Tested on invented data, queued'
             e='Awaiting '+', '.join('W17-'+tag for tag in queued[k]['pending'])
             s='waiting'
+        if k in ('PERSON-1','CHECK17-PERSON-1') and k in queued:
+            e+=' · [Conditional trait pair](../design/stage-15/week17/PERSON_1.md)'
+        if k in ('SOCIAL-1','CHECK17-SOCIAL-1') and k not in queued and s in ('waiting','build'):
+            e+=' · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Data Collection and Sounding Line'
         if k in ('NONFUNG-1','CHECK17-NONFUNG-1') and s=='waiting':
             e+=' · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md)'
         if k=='DERIVE-cremad' and s=='waiting':

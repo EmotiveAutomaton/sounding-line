@@ -1,9 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T02:48:14.060447+00:00.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T04:37:49.528492+00:00.
 Including the addendum, 31/68 records have a local terminal (45.6%). GitHub verification covers 31 reports. The following summary covers KL through KQ.
 
-20/57 registered records verified locally (35.1%). 2 running, 0 admitted and 6 queued for paired analysis and 2 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
+20/57 registered records verified locally (35.1%). 2 running, 0 admitted and 8 queued for paired analysis and 2 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
 [Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
 
@@ -16,7 +16,7 @@ Each comparison keeps its original place in the six-test Holm correction. A dash
 | 1 | Does voice improve prediction beyond the words? | W17-DERIVE-1 | W17-CHECK17-DERIVE-1 | — | Pair queued |
 | 2 | Do hesitations help understanding and cost standing in different contexts? | W17-SOCIAL-1 | W17-CHECK17-SOCIAL-1 | — | Pending |
 | 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Pair queued |
-| 4 | Do aspects improve on broad traits? | W17-PERSON-1 | W17-CHECK17-PERSON-1 | — | Pending |
+| 4 | Do aspects improve on broad traits? | W17-PERSON-1 | W17-CHECK17-PERSON-1 | — | Pair queued |
 | 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Pair queued |
 | 6 | Does feedback change the next decision under uncertainty? | W17-WASH-1 | W17-CHECK17-WASH-1 | — | Calibration hold, position retained |
 
@@ -50,12 +50,12 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-WASH-2-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-DERIVE-1 | DERIVE | Tested on invented data, queued | — | W17-CHECK17-DERIVE-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
 | W17-CHECK17-DERIVE-1 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
-| W17-SOCIAL-1 | SOCIAL | Waiting | — | W17-CHECK17-SOCIAL-1 · Needs W17-DERIVE-2-cal and 1 more |
-| W17-CHECK17-SOCIAL-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-SOCIAL-1 | SOCIAL | Waiting | — | W17-CHECK17-SOCIAL-1 · Needs W17-DERIVE-2-cal and 1 more · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Data Collection and Sounding Line |
+| W17-CHECK17-SOCIAL-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Data Collection and Sounding Line |
 | W17-SOCIAL-2 | SOCIAL | Tested on invented data, queued | — | W17-CHECK17-SOCIAL-2 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
 | W17-CHECK17-SOCIAL-2 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
-| W17-PERSON-1 | PERSON | Waiting | — | W17-CHECK17-PERSON-1 · Needs W17-DERIVE-2-cal and 1 more |
-| W17-CHECK17-PERSON-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-PERSON-1 | PERSON | Tested on invented data, queued | — | W17-CHECK17-PERSON-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal · [Conditional trait pair](../design/stage-15/week17/PERSON_1.md) |
+| W17-CHECK17-PERSON-1 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal · [Conditional trait pair](../design/stage-15/week17/PERSON_1.md) |
 | W17-NONFUNG-1 | NONFUNG | Tested on invented data, queued | — | W17-CHECK17-NONFUNG-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md) |
 | W17-CHECK17-NONFUNG-1 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md) |
 | W17-WASH-1 | WASH | Control-only verification queued | — | W17-CHECK17-WASH-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |

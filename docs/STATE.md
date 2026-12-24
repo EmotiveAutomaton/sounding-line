@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 23 Pacific · Week 16 publication and Week 17 preparation
+
+All 49 completed [Week 16 units](exchange/WEEK16_RETURN.md) are verified on GitHub. The watcher acknowledged the remaining 18 receipts. Week 16 retains its attention-key hold. For Week 17 the [trait pair](design/stage-15/week17/PERSON_1.md) has a live supervisor and the [speech comparison](design/stage-15/week17/SOCIAL_1.md) needs a compact word clock. The [operations log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) separates prospective reviews from production results.
+
 ## December 23 Pacific · LD and LE
 
 The [combined roster](exchange/WEEK17_RETURN.md) includes eleven [published addendum dispositions](https://github.com/EmotiveAutomaton/sounding-line/blob/7e1eeeab2dbd2c88fbbeadd545d294b33a01cd14/docs/exchange/WEEK17_RETURN.md). The two additional leads permit descriptions only. The prior-game control passed with stops retained. A human replay needs observed game ends or labelled, distinct page links. Keep the original six positions unchanged. See the [receipt and monitor log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) and [preflight appendix](design/stage-15/week17/LD_LE_PREFLIGHT.md).
