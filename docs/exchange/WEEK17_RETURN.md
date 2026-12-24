@@ -1,9 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T13:16:43.019030+00:00.
-Including the addendum, 42/68 records have a local terminal (61.8%). GitHub verification covers 37 reports. The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T14:17:32.195235+00:00.
+Including the addendum, 43/68 records have a local terminal (63.2%). GitHub verification covers 37 reports. The following summary covers KL through KQ.
 
-31/57 registered records verified locally (54.4%). 1 running, 0 admitted and 0 queued for paired analysis and 0 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
+32/57 registered records have local terminals (56.1%). 0 running, 0 admitted and 0 queued for paired analysis and 0 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
 [Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
 
@@ -13,11 +13,11 @@ Each comparison keeps its original place in the six-test Holm correction. A dash
 
 | Order | Question | Lead | Independent implementation | 95% interval | Holm |
 |---:|---|---|---|---|---|
-| 1 | Does voice improve prediction beyond the words? | W17-DERIVE-1 | W17-CHECK17-DERIVE-1 | — | Pending |
+| 1 | Does voice improve prediction beyond the words? | W17-DERIVE-1 | W17-CHECK17-DERIVE-1 | — | Interval review required |
 | 2 | Do hesitations help understanding and cost standing in different contexts? | W17-SOCIAL-1 | W17-CHECK17-SOCIAL-1 | — | Pending |
-| 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Pending |
+| 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Pair matched, awaiting disclosure and Holm |
 | 4 | Do aspects improve on broad traits? | W17-PERSON-1 | W17-CHECK17-PERSON-1 | — | Calibration hold, position retained |
-| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Pending |
+| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Primary unsupported, descriptions under review |
 | 6 | Does feedback change the next decision under uncertainty? | W17-WASH-1 | W17-CHECK17-WASH-1 | — | Calibration hold, position retained |
 
 ## Work roster
@@ -48,19 +48,19 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-NONFUNG-2-cal | NONFUNG | Calibration failed · GitHub verified | — | [Report](r48/W17-NONFUNG-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-WASH-1-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-WASH-2-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
-| W17-DERIVE-1 | DERIVE | Running | — | W17-CHECK17-DERIVE-1 · W17-DERIVE-1 |
-| W17-CHECK17-DERIVE-1 | CHECK17 | Verified locally | — | Verified · report pending |
+| W17-DERIVE-1 | DERIVE | Interval review required | — | W17-CHECK17-DERIVE-1 · Protected report pending · [Fit diagnostic](../design/stage-15/week17/VOICE_FIT_AUDIT.md) |
+| W17-CHECK17-DERIVE-1 | CHECK17 | Interval review required | — | Protected report pending · [Fit diagnostic](../design/stage-15/week17/VOICE_FIT_AUDIT.md) |
 | W17-SOCIAL-1 | SOCIAL | Build | — | W17-CHECK17-SOCIAL-1 · Awaiting implementation or inputs · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Sounding Line reader review |
 | W17-CHECK17-SOCIAL-1 | CHECK17 | Build | — | Awaiting implementation or inputs · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Sounding Line reader review |
-| W17-SOCIAL-2 | SOCIAL | Verified locally | — | W17-CHECK17-SOCIAL-2 · Verified · report pending |
-| W17-CHECK17-SOCIAL-2 | CHECK17 | Verified locally | — | Verified · report pending |
+| W17-SOCIAL-2 | SOCIAL | Pair matched, awaiting disclosure and Holm | — | W17-CHECK17-SOCIAL-2 · Protected report pending |
+| W17-CHECK17-SOCIAL-2 | CHECK17 | Pair matched, awaiting disclosure and Holm | — | Protected report pending |
 | W17-PERSON-1 | PERSON | Closed on failed calibration · GitHub verified | — | W17-CHECK17-PERSON-1 · [Report](r48/W17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-PERSON-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
-| W17-NONFUNG-1 | NONFUNG | Verified locally | — | W17-CHECK17-NONFUNG-1 · Verified · report pending |
-| W17-CHECK17-NONFUNG-1 | CHECK17 | Verified locally | — | Verified · report pending |
+| W17-NONFUNG-1 | NONFUNG | Primary unsupported, descriptions under review | — | W17-CHECK17-NONFUNG-1 · Protected report pending |
+| W17-CHECK17-NONFUNG-1 | CHECK17 | Primary unsupported, descriptions under review | — | Protected report pending |
 | W17-WASH-1 | WASH | Closed on failed calibration · GitHub verified | — | W17-CHECK17-WASH-1 · [Report](r48/W17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-WASH-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
-| W17-CHECK17-holm | CHECK17 | Waiting | — | Needs W17-DERIVE-1 and 2 more |
+| W17-CHECK17-holm | CHECK17 | Waiting | — | Needs W17-SOCIAL-1 and 1 more |
 | W17-DERIVE-2 | DERIVE | Waiting | — | Needs W17-CHECK17-holm |
 | W17-SOCIAL-3 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |
 | W17-SOCIAL-4 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |

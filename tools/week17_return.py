@@ -194,6 +194,26 @@ def addendum(lines,new,review):
     return n,len(status)
 
 
+def pair_note(lead, states):
+    """Separate a successful program exit from an eligible inference."""
+    keys=(lead,'CHECK17-'+lead)
+    if any(states.get(key,('build',))[0]!='file' for key in keys):
+        return None
+    from runners.drive.cards import week17_gate as guard, week17_check_holm as correction
+    a,b=[read(guard.authenticated(key)[0]/'RESULT.json')['primary'] for key in keys]
+    try:
+        correction.pair(lead,a,b)
+    except ValueError as exc:
+        if str(exc)=='Collapsed or incomplete bootstrap':
+            return 'Interval review required'
+        return 'Independent review required'
+    if a['status']=='held':
+        return 'Calibration hold, position retained'
+    if a['status']=='unsupported':
+        return 'Primary unsupported, descriptions under review'
+    return 'Pair matched, awaiting disclosure and Holm'
+
+
 def refresh(coverage=False):
     handoff=w.poll()
     active=list(w.BASE)
@@ -241,7 +261,7 @@ def refresh(coverage=False):
                waiting='Admitted',build='Build')
     lines=['# Week 17 · Stage 15 · KL through KQ','',
       'The roster remains open. No dry time has been recorded. Updated '+at+'.','',
-      f'{n}/{len(active)} registered records verified locally ({n/len(active):.1%}). '
+      f'{n}/{len(active)} registered records have local terminals ({n/len(active):.1%}). '
       f'{counts["running"]} running, {counts["waiting"]} admitted and {len(queued)-closure_count} queued for paired analysis and {closure_count} queued for control-only review. '
       'GitHub verification is a separate requirement. No protected Week 17 result is claimed.','',
       '[Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)','',
@@ -249,6 +269,7 @@ def refresh(coverage=False):
       'Each comparison keeps its original place in the six-test Holm correction. A dash means no checked estimate is available.','',
       '| Order | Question | Lead | Independent implementation | 95% interval | Holm |',
       '|---:|---|---|---|---|---|']
+    pair_notes={k:pair_note(k,states) for k in w.LEADS}
     for i,(k,question) in enumerate(zip(w.LEADS,[
        'Does voice improve prediction beyond the words?',
        'Do hesitations help understanding and cost standing in different contexts?',
@@ -256,7 +277,7 @@ def refresh(coverage=False):
        'Do aspects improve on broad traits?',
        'Can relief in one domain substitute for relief in another?',
        'Does feedback change the next decision under uncertainty?']),1):
-        status='Pending'
+        status=pair_notes[k] or 'Pending'
         if k in queued:
             status='Pair queued'
         if states[k+'-cal'][0]=='file' and not read(w.completed(k+'-cal')/'RESULT.json')['decision']['passed']:
@@ -298,6 +319,12 @@ def refresh(coverage=False):
             if k in w.PAIRS and read(w.completed(k)/'RESULT.json')['primary']['status']=='held':
                 word='Closed locally on failed calibration'
             e='Local report · publication pending' if (DEST.parent/'r48'/('W17-'+k+'.md')).is_file() else 'Verified · report pending'
+        lead=k.removeprefix('CHECK17-')
+        if s=='file' and lead in pair_notes and pair_notes[lead]!='Calibration hold, position retained':
+            word=pair_notes[lead] or 'Local terminal, awaiting partner'
+            e='Protected report pending'
+            if lead=='DERIVE-1' and word=='Interval review required':
+                e+=' · [Fit diagnostic](../design/stage-15/week17/VOICE_FIT_AUDIT.md)'
         if s=='file' and (DEST.parent/'r48'/('W17-'+k+'.md')).is_file():
             e='[Local report](r48/W17-'+k+'.md) · publication pending'
         if s=='file' and (revision:=publication(k)):
