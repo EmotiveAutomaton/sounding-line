@@ -1,9 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T02:25:12.631025+00:00.
-Including the addendum, 31/67 records have a local terminal (46.3%). Public verification is counted separately. The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T02:42:27.404410+00:00.
+Including the addendum, 31/68 records have a local terminal (45.6%). Public verification is counted separately. The following summary covers KL through KQ.
 
-20/56 registered records verified locally (35.7%). 2 running, 0 admitted and 6 queued for paired analysis and 2 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
+20/57 registered records verified locally (35.1%). 2 running, 0 admitted and 6 queued for paired analysis and 2 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
 [Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
 
@@ -73,6 +73,7 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-WASH-2 | WASH | Held by calibration | — | Review the registered fallback before use |
 | W17-DERIVE-candor | DERIVE | Waiting | — | Needs W17-CHECK17-holm |
 | W17-DERIVE-emogator | DERIVE | Waiting | — | Needs W17-DERIVE-2 and 10 more |
+| W17-DERIVE-cremad | DERIVE | Waiting | — | Needs W17-DERIVE-2 and 10 more · 7,404 paired clips of 7,442, 91 actors and 2,443 rater tokens. Local use only. |
 | W17-R1-DEEP-1000-BANKS | R1 | Waiting | — | Needs W17-DERIVE-2 and 10 more |
 | W17-R2-FULL-CHESS-AND-SPEECH-SWEEP | R2 | Waiting | — | Needs W17-R1-DEEP-1000-BANKS |
 | W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY | R3 | Waiting | — | Needs W17-R2-FULL-CHESS-AND-SPEECH-SWEEP |
@@ -106,13 +107,12 @@ Each row is a complete synthetic bank. The first column of numbers measures the 
 
 ## Conditional studies
 
-The R47 intake lists 7 promoted sources. A source name triggers a review of its files, keys and terms. Conditional work joins the denominator on verified admission.
+The R47 intake lists 8 promoted sources. A source name triggers a review of its files, keys and terms. Conditional work joins the denominator on verified admission.
 
 | Unit | Admission state | Dependency owner |
 |---|---|---|
 | W17-WASH-oddball-pupil | Awaiting prerequisites | Data Collection |
 | W17-RLHF-5arena-human | Awaiting prerequisites | Data Collection |
-| W17-DERIVE-cremad | Awaiting prerequisites | Data Collection |
 | W17-PERSON-bfas-beh | Awaiting prerequisites | Data Collection |
 | W17-PERSON-ghost-v39 | Awaiting prerequisites | Ghost Scale |
 

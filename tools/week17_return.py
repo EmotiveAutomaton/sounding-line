@@ -98,6 +98,22 @@ def refresh(coverage=False):
         proof=read(w.STATE/'A4-projection.json')
         require(proof['operator']==filehash(REPO/'tools/week17_a4.py') and 'emogator-wav-projection' in handoff['slugs'],'Review A4')
         active.insert(active.index(w.RESERVE[0]),'DERIVE-emogator')
+    if (w.STATE/'C1-projection.json').exists():
+        import os
+        from tools.week17_c1 import SLUG, REV
+        proof=read(w.STATE/'C1-projection.json')
+        root=Path(os.environ['SOUNDING_LINE_DATA_ROOT'])
+        request=root/'_handoffs/repo-requests'/w.REQUEST/'READY.json'
+        require(filehash(request)==handoff['receipt'],'R47 changed during inspection')
+        [entry]=[e for e in read(request)['entries'] if e['slug']==SLUG]
+        require('DERIVE-cremad' in handoff['candidates'] and entry['ready'] and
+                proof['operator']==filehash(REPO/'tools/week17_c1.py') and
+                proof['source']==entry['revision']==REV and proof['entry']==entry['manifest']['sha256'] and
+                proof['receipt']==entry['receipt']['sha256']==filehash(root/'open'/SLUG/'READY.json') and
+                proof['terms']==filehash(root/'open'/SLUG/'REPORTING_R48.md') and
+                (proof['clips'],proof['omitted'],proof['actors'],proof['rater_tokens'],proof['channels'])==
+                (7404,38,91,2443,3),'Review C1')
+        active.insert(active.index(w.RESERVE[0]),'DERIVE-cremad')
     states={k:inspect(k) for k in active}
     counts=Counter(a for a,b in states.values())
     at=now()
@@ -159,6 +175,8 @@ def refresh(coverage=False):
             s='waiting'
         if k in ('NONFUNG-1','CHECK17-NONFUNG-1') and s=='waiting':
             e+=' · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md)'
+        if k=='DERIVE-cremad' and s=='waiting':
+            e+=' · 7,404 paired clips of 7,442, 91 actors and 2,443 rater tokens. Local use only.'
         if s=='file':
             word='Bound locally' if k in w.BINDS else 'Verified locally'
             if k in w.CALS:
