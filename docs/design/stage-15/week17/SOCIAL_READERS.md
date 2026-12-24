@@ -1,0 +1,17 @@
+# W17-SOCIAL-1 · reader qualification before human comparisons
+
+## DESIGN CHECK (2026-12-23)
+
+Lessons read: LESSONS sections 2 to 5 and CONTROLS sections 1 and 6 as in the [parent source review](SOCIAL_1.md).
+
+Gates, null/alternative/direction: with and without a planted signal a false join can invent a difference or erase one. Require exact clock and identity agreement before deriving an exposure. No outcome comparison, treatment selection or human estimate is authorized by this preflight.
+
+Verdict bands per arm, exhaustive: accept a matching reader for subsequent review, hold any mismatch, retain unusable rows in accounting and block the affected source on a custody failure. No scientific verdict and no addition to either Holm family.
+
+Four independent workstation CPU checks depend on the existing source binds. Each uses one live Gear 2 lease, one thread, actual metering and a second pass. No clock, ceiling or stop ladder. Their purpose is to remove source parsing from the critical path while the two remaining simulation banks run. They do not qualify the full protected pair.
+
+* AMI and ICSI each need a read of all original word tracks. Compare an XML tree traversal against an incremental traversal and independently decode decimal times. Preserve missing speaker mappings, tied or overlapping clocks, punctuation, nonlexical interruptions and absent times. A missing or malformed item breaks a run. Do not bridge a gap by sorting tokens. Reconcile participant and fold counts with the outcome-blind audit. A single linked component needs an external training corpus.
+* For IQ2, Switchboard and tennis, reconcile speaker keys and lexical streams across the original layouts. Use the IQ2 copy with the underscore exactly once after verifying both aliases. Require answer-side tennis rows, opposing debate roles and unmodified call ownership. Untimed text never supplies duration or a silent pause. Compare token categories under two traversals. No vote, rating, next response or semantic outcome is tabulated.
+* CANDOR stays on W. Check only the original same-edition word and turn projection against its private receipt and dictionary. Charge the installed reader budget before every source read, including metadata. Hold on any mismatch. Check unique side keys, paired channels, native ordering, complete containment, punctuations and unlinked cases in each aligned row group. Cross-check against a separate interval algorithm. A gap is not proof of silence. Do not read a survey, voice or waveform, export a key, write a transcript or change a removal decision. Retain only a private operational pass indicator and accounting. Fine, coarse and pooled forms all have an empty release for this reader check. Any later human estimate requires its own historical disclosure review, forms and distinct-contributor checks.
+
+Run `python -m tools.week17_readers --verify` on W after the constructed checks. Start with `--arm` and that exact approval hash. The launcher rechecks the pins and every fixture, waits for live capacity and registers the actual terminal files and block boundary. Use the existing failed-attempt path for a verified retry. Inspect the block's plan, costs and checks before recording the qualification in the operations log. The four receipts are engineering checks within SOCIAL-1. They do not become additional study rows. Human comparisons still require all sixteen base calibration terminals, valid control gates, independent reader and model checks, contextual and acoustic support, and disclosure qualification.

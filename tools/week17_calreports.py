@@ -49,6 +49,17 @@ def report(k):
     q,method=LABELS[unit]
     decision=data['decision']
     rows=[]
+    if unit=='PERSON-1':
+        from runners.drive.cards import week17_gate
+        from tools.week17_shape_report import parent_counts,audit
+        independent=week17_gate.audit(unit)
+        counts=parent_counts(w.completed(k),data,rec['review'])
+        misses=audit(counts,decision['checks'])
+        require(independent['passed']==decision['passed']==(not any(misses.values())),
+                'PERSON recount mismatch')
+        for arm in ('transfer','diary','joint'):
+            rows.append(field(arm+' · 0.22 SD recoveries',counts[arm][3],200,
+                              kind='control',unit='panels'))
     if unit=='DERIVE-2':
         methods=decision['methods']
         require(len(methods)==90 and len(data['rows'])==60,'Incomplete method bank')
@@ -83,7 +94,18 @@ def report(k):
     if unit in ('DERIVE-1','WASH-1','SOCIAL-1','SOCIAL-2'):
         prediction+=' At most eighteen across both nulls.'
     if unit=='PERSON-1':
-        prediction='At most twelve domain-only and ten halo calls, with twenty pooled. Require 165 recoveries at .22 on both sources.'
+        prediction=('Allow at most 12 false calls per 200 domain-only panels, 10 per 200 halo panels '
+                    'and 20 across both. Require at least 165 recoveries per 200 panels at 0.22 SD '
+                    'on both transfer and diary. The implementation also checks the joint series.')
+        method+=(' Each panel has 706 synthetic survey respondents and 1,645 synthetic diarists '
+                 'with 61,957 prompts. Require at least 0.005 nats and a positive lower bound '
+                 'from 2,000 whole-person draws. The joint control equally weights survey '
+                 'cross-validation and diary. Transfer is checked separately.')
+        if all(v==['recovery'] for v in misses.values()):
+            basis=(f"At 0.22 SD the method recovered {counts['transfer'][3]} of 200 planted splits "
+                   f"on transfer, {counts['diary'][3]} on diary and {counts['joint'][3]} on the joint check. "
+                   'All three passed the false-call limits and dose ordering, but missed recovery. '
+                   'Independent recounts agree. Keep the protected human comparison closed and retain its Holm position.')
     if any(j['dose'] for j in data['rows']):
         prediction+=' Recovery must be nondecreasing with dose.'
     prediction+=dict({'DERIVE-1':' Require 150 at .25 and 185 at .45.','SOCIAL-1':' Require 160 at .18.',

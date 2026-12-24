@@ -2,7 +2,7 @@
 
 ## December 23 Pacific · Week 16 publication and Week 17 preparation
 
-All 49 completed [Week 16 units](exchange/WEEK16_RETURN.md) are verified on GitHub. The watcher acknowledged the remaining 18 receipts. Week 16 retains its attention-key hold. For Week 17 the [trait pair](design/stage-15/week17/PERSON_1.md) has a live supervisor and the [speech comparison](design/stage-15/week17/SOCIAL_1.md) needs a compact word clock. The [operations log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) separates prospective reviews from production results.
+All 49 completed [Week 16 units](exchange/WEEK16_RETURN.md) are verified on GitHub. The watcher acknowledged the remaining 18 receipts. Week 16 retains its attention-key hold. Fifteen of sixteen Week 17 calibration banks have finished. [PERSON-1](exchange/r48/W17-PERSON-1-cal.md) missed the recovery requirement. The [trait pair](design/stage-15/week17/PERSON_1.md) can record only paired refusals after DERIVE-2 finishes. Preserve the six original Holm positions. The [diary size check](design/stage-15/week17/PERSON_SHAPE.md) is a separate diagnostic. All four [speech readers](design/stage-15/week17/SOCIAL_READERS.md) passed their structural checks. The [operations log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) separates preparation from production.
 
 ## December 23 Pacific · LD and LE
 

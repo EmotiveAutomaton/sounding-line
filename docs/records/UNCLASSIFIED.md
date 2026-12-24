@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3874 legacy records retained; 12 reviewed annotations; 3862 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3875 legacy records retained; 12 reviewed annotations; 3863 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2861,6 +2861,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W17-NONFUNG-4-bind](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-4-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L171) |
 | [S15-W17-NONFUNG-4-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-4-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L179) |
 | [S15-W17-NONFUNG-bind](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L27) |
+| [S15-W17-PERSON-1-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-1-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L251) |
 | [S15-W17-PERSON-2-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-2-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L91) |
 | [S15-W17-PERSON-3-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-3-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L99) |
 | [S15-W17-PERSON-4-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-4-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L107) |

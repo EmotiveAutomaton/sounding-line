@@ -1,5 +1,11 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## December 23, 2026 · Trait calibration and speech readers
+
+The [trait calibration](exchange/r48/W17-PERSON-1-cal.md) missed recovery at the required dose on transfer, diary and joint detection. Two recounts agreed on all five conditions, including the false-call and ordering checks. Keep the human comparison closed. The [diary sensitivity](design/stage-15/week17/PERSON_SHAPE.md) changes sample size and imbalance together. It cannot reverse the registered decision.
+
+The [speech reader review](../tools/week17_reader_review.py) checked the launch approvals, all five source and fixture paths, single-threaded execution, second traversals and metered costs on four completed checks. The [reader contract](design/stage-15/week17/SOCIAL_READERS.md) still requires separate context, acoustics, model and disclosure checks. No response comparison was made.
+
 ## December 23, 2026 · Week 17 LD and LE instruments
 
 The [preflight appendix](design/stage-15/week17/LD_LE_PREFLIGHT.md) specifies the source fields, label checks, distinct actions and matched samples. The [independent reconstruction](exchange/r48/W17-CHECK17-addendum-holm.md) verified the supported descriptive estimates and the decisions to withhold others. Both methods failed to recover planted effects at the required rate. Treat the two tests as unavailable in their own correction. The [preceding-game control](exchange/r48/W17-NONFUNG-2b-cal.md) passed when stops stayed in the sample. The [behavioral replay](exchange/r48/W17-NONFUNG-2b.md) still requires an end clock or verified page and attack keys. Game starts and conversation identifiers cannot supply them.

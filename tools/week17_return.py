@@ -37,7 +37,7 @@ def inspect(k,w=w):
     return 'recover','Check reservation '+last.name
 
 
-def publication(k):
+def publication(k, completed=None):
     """Match published markers against the actual terminal, table, report and aggregate record."""
     import re
     stamp=w.STATE/'published'/(k+'.json')
@@ -52,12 +52,72 @@ def publication(k):
     table=report.with_suffix('.csv')
     if not all(f.is_file() for f in (receipt,report,table)):
         return None
-    terminal=filehash(w.completed(k)/'COMPLETE.json')
+    terminal=filehash((w.completed(k) if completed is None else completed)/'COMPLETE.json')
     record=read(receipt)
     if (p['terminal']==terminal==record['terminal_sha256'] and p['record']==filehash(receipt)
             and p['report']==filehash(report) and p['table']==filehash(table)==record['table_sha256']):
         return p['revision']
     return None
+
+
+def shape_status(lines,new,review):
+    """Three accounting receipts feed one separately reported sensitivity check."""
+    if not (w.RAW/'W17-PERSON-1-shape-part0'/'RESERVATION.json').is_file():
+        return
+    from types import SimpleNamespace
+    from runners.drive.cards import week17_shape as shape
+    local=SimpleNamespace(RAW=w.RAW,STATE=w.STATE,completed=lambda k:shape.terminal('W17-'+k))
+    parts=[inspect(u[4:],local)[0] for u in shape.PARTS]
+    joined,detail=inspect(shape.UNIT[4:],local)
+    running=parts.count('running')
+    done=parts.count('file')
+    if joined=='file':
+        path=shape.terminal(shape.UNIT)
+        if publication(shape.UNIT[4:],path):
+            joined,detail='closed','[GitHub verified](r48/'+shape.UNIT+'.md)'
+        else:
+            detail='Verified locally, joined report pending'
+    elif joined=='build':
+        if any(s in ('build','recover') for s in parts):
+            joined,detail='recover','Inspect the incomplete partition and cost record'
+        else:
+            joined='running' if running else 'waiting'
+            detail=f'{running} partitions running, {done} verified. Join all three before filing.'
+            if done==3:
+                block=read(w.RAW/shape.PARTS[0]/'RESERVATION.json')['block']
+                if not is_same_live_process(read(w.STATE/'blocks'/block/'PLAN.json')['owner']):
+                    joined,detail='recover','Check the reducer after all three partitions finished'
+    new.append(dict(host='local',card=shape.UNIT,state=joined,evidence=detail,review_by=review,
+                    admitted=joined=='waiting'))
+    lines.extend(['','## Additional Stage 2 calibration','',
+        f'[{shape.UNIT}](../design/stage-15/week17/PERSON_SHAPE.md) · {detail}',
+        'The diary size check counts once outside the sheet and addendum. '
+        'It leaves the six protected comparisons unchanged.'])
+
+
+def reader_status(lines,new,review):
+    """Four implementation checks support one comparison. They are not study rows."""
+    from types import SimpleNamespace
+    from runners.drive.cards import week17_readers as readers
+    from tools.week17_readers import terminal
+    if not any((w.RAW/u/'RESERVATION.json').is_file() for u in readers.UNITS):
+        return
+    local=SimpleNamespace(RAW=w.RAW,STATE=w.STATE,completed=lambda k:terminal('W17-'+k))
+    counts=Counter()
+    for u in readers.UNITS:
+        status,detail=inspect(u[4:],local)
+        if status=='file' and (w.STATE/'reader-checks'/'filed'/(u+'.json')).is_file():
+            proof=read(w.STATE/'reader-checks'/'filed'/(u+'.json'))
+            require(proof['terminal']==filehash(terminal(u)/'COMPLETE.json'),'Different reader receipt')
+            status='closed'
+        counts[status]+=1
+        new.append(dict(host='local',card=u,state=status,evidence=detail,review_by=review,
+                        admitted=status=='waiting'))
+    lines.extend(['','## Speech reader qualification','',
+        '[Four source checks](../design/stage-15/week17/SOCIAL_READERS.md) support SOCIAL-1. '
+        f'{counts["waiting"]} queued, {counts["running"]} running, {counts["file"]} awaiting review, '
+        f'{counts["closed"]} recorded and {counts["build"]+counts["recover"]} needing work. '
+        'They do not open a human test fold or change the study count.'])
 
 
 def addendum(lines,new,review):
@@ -105,7 +165,8 @@ def addendum(lines,new,review):
         if k==ld.OTHER:
             group='Unconditional replay'
         lines.append(f'| {card} | {group} | {label} | — | {detail} |')
-        new.append(dict(host='local',card=card,state=state,evidence=detail,review_by=review))
+        new.append(dict(host='local',card=card,state=state,evidence=detail,review_by=review,
+                        admitted=state=='waiting' and status[k][0]=='waiting'))
     if n==len(status):
         lines+=['','Both additional leads retain their positions without a protected estimate. '
                 'Recovery failed on constructed data. The independent checks cover the permitted descriptions. '
@@ -147,7 +208,13 @@ def refresh(coverage=False):
         if doc.get('pending') and is_same_live_process(doc['native']):
             for unit in doc.get('keys',[]):
                 if states[unit][0]=='build':
-                    queued[unit]=dict(supervisor=path.stem,pending=doc['pending'],hold_only=doc.get('hold_only',False))
+                    # A prospective supervisor may predate its own calibration.
+                    # Reflect the terminal decision without changing its admission.
+                    bank=unit.removeprefix('CHECK17-')+'-cal'
+                    held=doc.get('hold_only',False)
+                    if states.get(bank,('build',))[0]=='file':
+                        held=held or not read(w.completed(bank)/'RESULT.json')['decision']['passed']
+                    queued[unit]=dict(supervisor=path.stem,pending=doc['pending'],hold_only=held)
     info=dict(at=at,states=states,handoff=handoff,dry=False,prospective=queued)
     atomic(w.STATE/'stage-status.json',info)
     closure_count=sum(entry['hold_only'] for entry in queued.values())
@@ -199,7 +266,7 @@ def refresh(coverage=False):
         if k in ('PERSON-1','CHECK17-PERSON-1') and k in queued:
             e+=' · [Conditional trait pair](../design/stage-15/week17/PERSON_1.md)'
         if k in ('SOCIAL-1','CHECK17-SOCIAL-1') and k not in queued and s in ('waiting','build'):
-            e+=' · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Data Collection and Sounding Line'
+            e+=' · [Source checks and timed words](../design/stage-15/week17/SOCIAL_1.md) · Sounding Line reader review'
         if k in ('NONFUNG-1','CHECK17-NONFUNG-1') and s=='waiting':
             e+=' · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md)'
         if k=='DERIVE-cremad' and s=='waiting':
@@ -220,7 +287,8 @@ def refresh(coverage=False):
             s='closed'
         check=('W17-CHECK17-'+k+' · ' if k in w.LEADS else '')+e
         lines.append(f'| W17-{k} | {k.split("-")[0]} | {word} | — | {check} |')
-        new.append(dict(host='local',card='W17-'+k,state=s,evidence=e,review_by=review))
+        new.append(dict(host='local',card='W17-'+k,state=s,evidence=e,review_by=review,
+                        admitted=s=='waiting' and states[k][0]=='waiting'))
     lines+=['','## Calibration timing','',
         'Each row is a complete synthetic bank. The first column of numbers measures the first panel of the first world in CPU seconds. The forecast adds 200 times the pilot of each world. The last column is measured CPU time including verification. These times do not stop any job.','',
         '| Bank | First panel | Forecast seconds | Actual seconds |','|---|---:|---:|---:|']
@@ -244,6 +312,8 @@ def refresh(coverage=False):
                         evidence=owner+' · '+decision,review_by=review))
     done,total=addendum(lines,new,review)
     published=sum(item['state']=='closed' for item in new)
+    shape_status(lines,new,review)
+    reader_status(lines,new,review)
     lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published} reports. The following summary covers KL through KQ.')
     DEST.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     if coverage:

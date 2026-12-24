@@ -29608,5 +29608,22 @@
     "status": "Support",
     "withheld": "A documented game-end join or page and attack label join is required to open a human comparison. No personal data are released.",
     "class": "P"
+  },
+  "W17-PERSON-1-cal": {
+    "week": 17,
+    "question": "Can aspect effects survive halo adjustment and floor censoring?",
+    "short": "Can aspect effects survive halo adjustment and floor censoring?",
+    "record": "results/phase_2_4_stage_15/WEEK17/PERSON-1-cal.json",
+    "prediction": "Allow at most 12 false calls per 200 domain-only panels, 10 per 200 halo panels and 20 across both. Require at least 165 recoveries per 200 panels at 0.22 SD on both transfer and diary. The implementation also checks the joint series. Recovery must be nondecreasing with dose.",
+    "source": "Constructed data under the registered worlds. No human outcome enters the test.",
+    "sample": "Each row names a control or dose. Calls count panels that meet the detection rule.",
+    "method": "Clip endpoint proportions before logit conversion, remove a training-only factor and compare two-block prediction on held respondents and original cohort boundaries. Integrate new-person effects over a random intercept with estimated log standard deviation. Each panel has 706 synthetic survey respondents and 1,645 synthetic diarists with 61,957 prompts. Require at least 0.005 nats and a positive lower bound from 2,000 whole-person draws. The joint control equally weights survey cross-validation and diary. Transfer is checked separately.",
+    "verdict": "calibration failed",
+    "basis": "At 0.22 SD the method recovered 40 of 200 planted splits on transfer, 0 on diary and 8 on the joint check. All three passed the false-call limits and dose ordering, but missed recovery. Independent recounts agree. Keep the protected human comparison closed and retain its Holm position.",
+    "limit": "Constructed noisy aspect and diary panels. The two instruments must qualify separately. A simulated effect cannot establish a human trait mechanism.",
+    "headline": "transfer · 0.22 SD recoveries",
+    "status": "Simulation only",
+    "withheld": "No individual observations, group identifiers or private estimates are released.",
+    "class": "P"
   }
 }

@@ -247,3 +247,11 @@ Does retaining stops identify next actions after losses or unrelated-page attack
 Count stops, fast clean returns, fast returns with a material loss and slower returns jointly on simulated histories. Keep a prior-game check on all origins with a previous game. Inspect the two full monthly header inventories and Wikipedia metadata before forming human outcomes. A game start and the remaining playing clocks cannot date the end of the game. A conversation identifier does not establish a distinct page.
 
 [Report and table](../../../docs/exchange/r48/W17-NONFUNG-2b.md) · [Receipt](NONFUNG-2b.json)
+
+### S15-W17-PERSON-1-cal
+
+Can aspect effects survive halo adjustment and floor censoring? Allow at most 12 false calls per 200 domain-only panels, 10 per 200 halo panels and 20 across both. Require at least 165 recoveries per 200 panels at 0.22 SD on both transfer and diary. The implementation also checks the joint series. Recovery must be nondecreasing with dose.
+
+Clip endpoint proportions before logit conversion, remove a training-only factor and compare two-block prediction on held respondents and original cohort boundaries. Integrate new-person effects over a random intercept with estimated log standard deviation. Each panel has 706 synthetic survey respondents and 1,645 synthetic diarists with 61,957 prompts. Require at least 0.005 nats and a positive lower bound from 2,000 whole-person draws. The joint control equally weights survey cross-validation and diary. Transfer is checked separately. Constructed noisy aspect and diary panels. The two instruments must qualify separately. A simulated effect cannot establish a human trait mechanism.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-1-cal.md) · [Receipt](PERSON-1-cal.json)

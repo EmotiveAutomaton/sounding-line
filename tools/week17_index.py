@@ -45,7 +45,9 @@ def build():
         status='No new theoretical claim'
         change='Infrastructure' if rec['scope'] in ('fixture','synthetic','support','replay') else 'Descriptive evidence'
         action='Apply the source and calibration gates before interpretation. Keep the six positions in Holm.'
-        if k in {'W17-NONFUNG-3','W17-NONFUNG-4'}:
+        if k=='W17-PERSON-1-cal' and not rec['decision']['passed']:
+            action='File paired control refusals after all sixteen banks. Keep the diary sensitivity separate.'
+        elif k in {'W17-NONFUNG-3','W17-NONFUNG-4'}:
             action='Retain descriptive arms only. A protected estimate requires a newly qualified method.'
         elif k=='W17-NONFUNG-2b':
             action='Require an authenticated endpoint or a labelled page join before reopening.'
@@ -66,7 +68,7 @@ def build():
         details=[anchor,'',s['question']+' '+s['prediction'],'','**Method.** '+s['method'],'',
                  'Selected quantities from the full report. Brackets give the interval where available.','',
                  '| Quantity | Estimate | Size |','|---|---:|---:|']
-        selected=t[:4]
+        selected=t[:3] if k=='W17-PERSON-1-cal' else t[:4]
         for r in selected:
             details.append(f"| {r['quantity']} | {rr.effect(r)} | {r['size']} {r['unit']} |")
         details.extend(['',s['verdict'].capitalize()+'. '+s['basis']+' '+s['limit'],'',

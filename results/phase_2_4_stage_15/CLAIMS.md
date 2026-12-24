@@ -4012,4 +4012,5 @@ One line per released estimate, check or inventory.
 | [S15-W17-CHECK17-NONFUNG-4](../../docs/exchange/r48/W17-CHECK17-NONFUNG-4.md) | verification passed |
 | [S15-W17-CHECK17-addendum-holm](../../docs/exchange/r48/W17-CHECK17-addendum-holm.md) | verification passed |
 | [S15-W17-NONFUNG-2b](../../docs/exchange/r48/W17-NONFUNG-2b.md) | source hold |
+| [S15-W17-PERSON-1-cal](../../docs/exchange/r48/W17-PERSON-1-cal.md) | calibration failed |
 <!-- End Week 17 evidence -->

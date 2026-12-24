@@ -111729,4 +111729,22 @@ Selected quantities from the full report. Brackets give the interval where avail
 Source hold. The unconditional prior controls passed. The archive lacks the event fields required to score the human replay. A game start and the remaining playing clocks cannot date the end of the game. A conversation identifier does not establish a distinct page.
 
 NONFUNG · Infrastructure. No new theoretical claim. Require an authenticated endpoint or a labelled page join before reopening. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-2b.md).
+
+### S15-W17-PERSON-1-cal
+
+Can aspect effects survive halo adjustment and floor censoring? Allow at most 12 false calls per 200 domain-only panels, 10 per 200 halo panels and 20 across both. Require at least 165 recoveries per 200 panels at 0.22 SD on both transfer and diary. The implementation also checks the joint series. Recovery must be nondecreasing with dose.
+
+**Method.** Clip endpoint proportions before logit conversion, remove a training-only factor and compare two-block prediction on held respondents and original cohort boundaries. Integrate new-person effects over a random intercept with estimated log standard deviation. Each panel has 706 synthetic survey respondents and 1,645 synthetic diarists with 61,957 prompts. Require at least 0.005 nats and a positive lower bound from 2,000 whole-person draws. The joint control equally weights survey cross-validation and diary. Transfer is checked separately.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| transfer · 0.22 SD recoveries | 40 | 200 panels |
+| diary · 0.22 SD recoveries | 0 | 200 panels |
+| joint · 0.22 SD recoveries | 8 | 200 panels |
+
+Calibration failed. At 0.22 SD the method recovered 40 of 200 planted splits on transfer, 0 on diary and 8 on the joint check. All three passed the false-call limits and dose ordering, but missed recovery. Independent recounts agree. Keep the protected human comparison closed and retain its Holm position. Constructed noisy aspect and diary panels. The two instruments must qualify separately. A simulated effect cannot establish a human trait mechanism.
+
+PERSON · Infrastructure. No new theoretical claim. File paired control refusals after all sixteen banks. Keep the diary sensitivity separate. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-1-cal.md).
 <!-- End Week 17 evidence -->
