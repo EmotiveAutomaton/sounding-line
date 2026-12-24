@@ -51,7 +51,11 @@ def proof(k):
     require(checks['replayed'] and checks['files'] and all(filehash(d/p)==h for p,h in checks['files'].items()),
             'Checkpoint drift')
     require(all(n==1 for _,n in read(d/'THREADS.json')['pools']),'Thread policy')
-    return dict(completed=terminal['at'],review=terminal['review'],cpu_seconds=cost['cpu_seconds'],
+    charge = dict(cpu_seconds=cost['cpu_seconds'])
+    if k=='DERIVE-2-cal' and d.name!='W17-'+k:
+        from tools.week17_recovery_cost import breakdown
+        charge = breakdown(d)
+    return dict(completed=terminal['at'],review=terminal['review'],**charge,
                 terminal_sha256=filehash(d/'COMPLETE.json'),checkpoints=len(checks['files'])),read(d/'RESULT.json')
 
 

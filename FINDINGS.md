@@ -111768,4 +111768,99 @@ Selected quantities from the full report. Brackets give the interval where avail
 Sensitivity decisions unchanged. Both banks missed the recovery requirement on all three measures. At 0.22 SD, comparing the original and uneven diaries in that order, transfer detected 40 and 35 splits per 200 panels, diary detected 0 and 0 and the joint check detected 8 and 12. Both banks met the false-call limits and preserved dose ordering. Size and imbalance change together. Simulation noise can also change a decision. This check cannot rescue a failed gate or establish a human effect.
 
 PERSON · Infrastructure. No new theoretical claim. Preserve the original gate and count this sensitivity outside the six tests. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-1-shape.md).
+
+### S15-W17-DERIVE-2-cal
+
+Which channel estimators can outperform smooth drift without spurious gains? Each method and horizon must give at most ten false gains of 0.005 nats per 200 panels under each rival. Compare low and high doses for each rank and retain the short minus sustained difference.
+
+**Method.** Compare fifteen unwhitened feature operators against full-rank drift and a two-axis model with a common Student noise scale. Hold out whole groups. Hold out both film and annotator in crossed panels. Compare the short and sustained horizons on the same constructed histories. A workstation restart preserved 10,090 panels. Five workers completed the remaining 1,910 with the original seeds. All 12,000 passed replay. The recorded CPU time is a lower bound because the first attempt has only its last sample.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| burst1-M01 smooth false calls | 2 | 200 panels |
+| burst1-M01 two axes false calls | 0 | 200 panels |
+| burst1-M02 smooth false calls | 0 | 200 panels |
+| burst1-M02 two axes false calls | 0 | 200 panels |
+
+Calibration control. 1 of 90 method and horizon combinations exceeded a null limit. Exclude each failing combination from the corresponding comparison. Recovery and localization remain separate diagnostics. Artificial histories with one prediction origin per sampled unit. The null decision is specific to a method and horizon. Static targets cannot establish temporal localization.
+
+DERIVE · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-2-cal.md).
+
+### S15-W17-PERSON-1
+
+Did calibration permit the test of trait aspects? The method needs at least 165 detections per 200 planted panels at 0.22 SD in each required component.
+
+**Method.** The target is aspect prediction after controlling for broad traits. Recount decisions from the complete bank and check the admission limits before any human comparison.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Unmet calibration requirements | 3 | 1 bank |
+| call medium recovery · unmet | 1 | 1 check |
+| transfer_call medium recovery · unmet | 1 | 1 check |
+| diary_call medium recovery · unmet | 1 | 1 check |
+
+Held by calibration. Recovery fell short in transfer, diary and joint checks. The same hold applies under the uneven diary design. The pair agrees. Retain this position in the six-test Holm correction with no estimated effect. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-1.md).
+
+### S15-W17-CHECK17-PERSON-1
+
+Does the second check confirm the hold on trait aspects? The method needs at least 165 detections per 200 planted panels at 0.22 SD in each required component.
+
+**Method.** The target is aspect prediction after controlling for broad traits. Reconstruct the refusal in the independent module and compare its identifiers and decision with the primary record.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Unmet calibration requirements | 3 | 1 bank |
+| call medium recovery · unmet | 1 | 1 check |
+| transfer_call medium recovery · unmet | 1 | 1 check |
+| diary_call medium recovery · unmet | 1 | 1 check |
+
+Independent hold verified. Recovery fell short in transfer, diary and joint checks. The same hold applies under the uneven diary design. The pair agrees. Retain this position in the six-test Holm correction with no estimated effect. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+CHECK17 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-PERSON-1.md).
+
+### S15-W17-WASH-1
+
+Did calibration permit the test of feedback? Allow at most ten false calls per 200 panels under the pupil rival. Check the other null, pooled count and recovery separately.
+
+**Method.** The target is the next decision following feedback. Recount decisions from the complete bank and check the admission limits before any human comparison.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Unmet calibration requirements | 1 | 1 bank |
+| arm · calls | 1 | 200 panels |
+| pupil · calls | 11 | 200 panels |
+| small · calls | 197 | 200 panels |
+
+Held by calibration. At least one false-call count exceeded its registered limit. Withhold the human comparison. The pair agrees. Retain this position in the six-test Holm correction with no estimated effect. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-WASH-1.md).
+
+### S15-W17-CHECK17-WASH-1
+
+Does the second check confirm the hold on feedback? Allow at most ten false calls per 200 panels under the pupil rival. Check the other null, pooled count and recovery separately.
+
+**Method.** The target is the next decision following feedback. Reconstruct the refusal in the independent module and compare its identifiers and decision with the primary record.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Unmet calibration requirements | 1 | 1 bank |
+| arm · calls | 1 | 200 panels |
+| pupil · calls | 11 | 200 panels |
+| small · calls | 197 | 200 panels |
+
+Independent hold verified. At least one false-call count exceeded its registered limit. Withhold the human comparison. The pair agrees. Retain this position in the six-test Holm correction with no estimated effect. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+CHECK17 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-WASH-1.md).
 <!-- End Week 17 evidence -->

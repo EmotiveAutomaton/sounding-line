@@ -112,6 +112,10 @@ def report(k):
         'SOCIAL-2':' Require 160 at .12.','SOCIAL-3':' Require 165 at .20.','NONFUNG-1':' Require 165 at .16.'}).get(unit,'')
     if unit=='DERIVE-2':
         prediction='Each method and horizon must give at most ten false gains of 0.005 nats per 200 panels under each rival. Compare low and high doses for each rank and retain the short minus sustained difference.'
+        if rec.get('final_total_known') is False:
+            method+=(' A workstation restart preserved 10,090 panels. Five workers completed the remaining '
+                     '1,910 with the original seeds. All 12,000 passed replay. The recorded CPU time is a '
+                     'lower bound because the first attempt has only its last sample.')
         verdict='calibration control'
         disqualified=sum(r['status']=='DISQUALIFIED_ON_NULL' for r in methods.values())
         basis=(str(disqualified)+' of 90 method and horizon combinations exceeded a null limit. Exclude each failing combination from the corresponding comparison. Recovery and localization remain separate diagnostics.')
@@ -130,7 +134,10 @@ def report(k):
 if __name__=='__main__':
     from tools import week17_index
     for k in w.CALS:
-        if k.removesuffix('-cal') in LABELS and list(w.RAW.glob('W17-'+k+'*/COMPLETE.json')):
+        name='W17-'+k
+        if k.removesuffix('-cal') in LABELS and any(
+                p.parent.name==name or p.parent.name.removeprefix(name+'-repair').isdigit()
+                for p in w.RAW.glob(name+'*/COMPLETE.json')):
             report(k)
     rr.build()
     rr.build(check=True)

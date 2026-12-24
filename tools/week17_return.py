@@ -27,6 +27,25 @@ def inspect(k,w=w):
         return 'file',d.name
     if (last/'FAILED.json').exists():
         require(filehash(last/'COST.json')==read(last/'FAILED.json')['cost_sha256'],'Missing cost')
+        if k=='DERIVE-2-cal' and last.name==name and (last/'INTERRUPTED.json').exists():
+            from runners.drive.cards import week17_restore as op
+            from tools.week17_restore_pairs import stable
+            paths = [w.RAW/u for u in op.PARTS]
+            if all((p/'RESERVATION.json').exists() for p in paths):
+                blocks = {read(p/'RESERVATION.json')['block'] for p in paths}
+                if len(blocks)==1:
+                    folder = w.STATE/'blocks'/blocks.pop()
+                    state = stable(folder/'STATUS.json')
+                    plan = read(folder/'PLAN.json')
+                    if (plan.get('join')==name and plan['owner']==state['native']
+                            and is_same_live_process(plan['owner']) and not (folder/'BLOCK_DONE.json').exists()
+                            and not any((p/'FAILED.json').exists() for p in paths)):
+                        live = sum((p/'CHILD.json').exists() and
+                                   is_same_live_process(read(p/'CHILD.json')['native']) for p in paths)
+                        completed = sum((p/'COMPLETE.json').exists() for p in paths)
+                        if live or completed==len(paths):
+                            return 'running',f'Continuation · {live} active, {completed} complete of five parts'
+                        return 'waiting','Continuation admitted, awaiting a shared slot'
         return 'recover',last.name
     if (last/'CHILD.json').exists() and is_same_live_process(read(last/'CHILD.json')['native']):
         return 'running',last.name
@@ -298,7 +317,13 @@ def refresh(coverage=False):
         d=w.completed(k)
         rows=read(d/'RESULT.json')['rows']
         values=[rows[0]['timing'],sum(t['forecast'] for t in rows),read(d/'COST.json')['cpu_seconds']]
-        lines.append('| W17-'+k+' | '+' | '.join(f'{v:.4f}' for v in values)+' |')
+        shown = [f'{v:.4f}' for v in values]
+        if k=='DERIVE-2-cal' and d.name!='W17-'+k:
+            from tools.week17_recovery_cost import breakdown
+            shown[-1] = f"≥ {breakdown(d)['cpu_seconds']:.4f}"
+        lines.append('| W17-'+k+' | '+' | '.join(shown)+' |')
+    if (w.RAW/'W17-DERIVE-2-cal'/'INTERRUPTED.json').exists():
+        lines+=['','[DERIVE-2 continuation](../design/stage-15/week17/DERIVE_RECOVERY.md) · The workstation restarted after 10,090 saved panels. The original charge is a lower bound. The total includes the five partitions and the join once verified.']
     lines+=['','## Conditional studies','',
        'The R47 intake lists '+str(len(handoff['slugs']))+' promoted sources. A source name triggers a review of its files, keys and terms. Conditional work joins the denominator on verified admission.','',
        '| Unit | Admission state | Dependency owner |','|---|---|---|']

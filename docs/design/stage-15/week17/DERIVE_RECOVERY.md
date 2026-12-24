@@ -1,0 +1,7 @@
+# DERIVE-2 calibration continuation · 24 December 2026
+
+The workstation restarted after the last progress sample at 06:59:08 UTC. Preserve the original attempt, its failed terminal and 22,364 observed CPU seconds. The exact total is unknown. This repair changes only the distribution of work on W. No new tests, participants, outcomes, time limits or CPU ceilings.
+
+Match the original review, source pins and incident inventory before reusing the contiguous first 1,060 chunks (10,090 panels). Split the last 200 chunks in the registered world and panel order by position modulo five. Expect 1,910 additional panels. Keep the original unit, world and zero-based panel index in every random seed. Use one numerical thread per job under the shared Gear 2 admission lock. Each part reports only execution metadata. Its completion cannot unlock a comparison.
+
+Verify all five terminals, costs, source and cell hashes. Materialize a separate repair attempt with the original test vectors, preserving the source of each chunk. Recompute the registered decision twice with the original reducer over 60 worlds of 200. Reject changed inputs, nonfinite diagnostics, mismatched seeds or counts, missing or duplicate cells. Keep the original observed charge separate from measured partition and reducer costs. No new Holm position or roster credit. All prospective pairs still wait for every required calibration, their own controls and their pinned approvals.

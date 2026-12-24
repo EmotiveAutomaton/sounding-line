@@ -1,0 +1,5 @@
+# DERIVE-2 reduction repair · December 24
+
+All five continuation parts finished. The first terminal check reused the name of the chunk filename function as a string. This raised a type error before any join reservation or dependent dispatch. Keep the five original approvals and output directories immutable. The [reduction-only module](../../../../runners/drive/cards/week17_rejoin.py) verifies each terminal with distinct variable names. A constructed forty-file fixture must accept a complete partition and reject one altered cell. The native review then traverses the entire 12,000-panel input before admission.
+
+The [original continuation contract](DERIVE_RECOVERY.md) still applies. Read only recorded simulations and existing bind metadata. Preserve source hashes, panel order, seed identity, measured charges and the interrupted lower bound. Run the registered reducer twice. Only a complete join and the original sixteen-bank audit release the five existing prospective pairs through their original dispatchers. No permission flows from a partial bank.

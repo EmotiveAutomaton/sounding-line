@@ -263,3 +263,43 @@ Does the trait calibration decision survive the smaller, uneven diary? Allow at 
 Compare transfer, diary and joint detection counts with 2,000 whole-person draws per panel. A detection requires a gain of at least .005 nats and a positive lower bound. Size and imbalance change together. Simulation noise can also change a decision. This check cannot rescue a failed gate or establish a human effect.
 
 [Report and table](../../../docs/exchange/r48/W17-PERSON-1-shape.md) · [Receipt](PERSON-1-shape.json)
+
+### S15-W17-DERIVE-2-cal
+
+Which channel estimators can outperform smooth drift without spurious gains? Each method and horizon must give at most ten false gains of 0.005 nats per 200 panels under each rival. Compare low and high doses for each rank and retain the short minus sustained difference.
+
+Compare fifteen unwhitened feature operators against full-rank drift and a two-axis model with a common Student noise scale. Hold out whole groups. Hold out both film and annotator in crossed panels. Compare the short and sustained horizons on the same constructed histories. A workstation restart preserved 10,090 panels. Five workers completed the remaining 1,910 with the original seeds. All 12,000 passed replay. The recorded CPU time is a lower bound because the first attempt has only its last sample. Artificial histories with one prediction origin per sampled unit. The null decision is specific to a method and horizon. Static targets cannot establish temporal localization.
+
+[Report and table](../../../docs/exchange/r48/W17-DERIVE-2-cal.md) · [Receipt](DERIVE-2-cal.json)
+
+### S15-W17-PERSON-1
+
+Did calibration permit the test of trait aspects? The method needs at least 165 detections per 200 planted panels at 0.22 SD in each required component.
+
+The target is aspect prediction after controlling for broad traits. Recount decisions from the complete bank and check the admission limits before any human comparison. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-1.md) · [Receipt](PERSON-1.json)
+
+### S15-W17-CHECK17-PERSON-1
+
+Does the second check confirm the hold on trait aspects? The method needs at least 165 detections per 200 planted panels at 0.22 SD in each required component.
+
+The target is aspect prediction after controlling for broad traits. Reconstruct the refusal in the independent module and compare its identifiers and decision with the primary record. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-PERSON-1.md) · [Receipt](CHECK17-PERSON-1.json)
+
+### S15-W17-WASH-1
+
+Did calibration permit the test of feedback? Allow at most ten false calls per 200 panels under the pupil rival. Check the other null, pooled count and recovery separately.
+
+The target is the next decision following feedback. Recount decisions from the complete bank and check the admission limits before any human comparison. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+[Report and table](../../../docs/exchange/r48/W17-WASH-1.md) · [Receipt](WASH-1.json)
+
+### S15-W17-CHECK17-WASH-1
+
+Does the second check confirm the hold on feedback? Allow at most ten false calls per 200 panels under the pupil rival. Check the other null, pooled count and recovery separately.
+
+The target is the next decision following feedback. Reconstruct the refusal in the independent module and compare its identifiers and decision with the primary record. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-WASH-1.md) · [Receipt](CHECK17-WASH-1.json)

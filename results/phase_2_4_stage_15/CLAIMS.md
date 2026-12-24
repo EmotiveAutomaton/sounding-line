@@ -4014,4 +4014,9 @@ One line per released estimate, check or inventory.
 | [S15-W17-NONFUNG-2b](../../docs/exchange/r48/W17-NONFUNG-2b.md) | source hold |
 | [S15-W17-PERSON-1-cal](../../docs/exchange/r48/W17-PERSON-1-cal.md) | calibration failed |
 | [S15-W17-PERSON-1-shape](../../docs/exchange/r48/W17-PERSON-1-shape.md) | Sensitivity decisions unchanged |
+| [S15-W17-DERIVE-2-cal](../../docs/exchange/r48/W17-DERIVE-2-cal.md) | calibration control |
+| [S15-W17-PERSON-1](../../docs/exchange/r48/W17-PERSON-1.md) | Held by calibration |
+| [S15-W17-CHECK17-PERSON-1](../../docs/exchange/r48/W17-CHECK17-PERSON-1.md) | Independent hold verified |
+| [S15-W17-WASH-1](../../docs/exchange/r48/W17-WASH-1.md) | Held by calibration |
+| [S15-W17-CHECK17-WASH-1](../../docs/exchange/r48/W17-CHECK17-WASH-1.md) | Independent hold verified |
 <!-- End Week 17 evidence -->
