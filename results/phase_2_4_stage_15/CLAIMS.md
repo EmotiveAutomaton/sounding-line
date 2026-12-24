@@ -4001,4 +4001,15 @@ One line per released estimate, check or inventory.
 | [S15-W17-NONFUNG-2-cal](../../docs/exchange/r48/W17-NONFUNG-2-cal.md) | calibration failed |
 | [S15-W17-WASH-1-cal](../../docs/exchange/r48/W17-WASH-1-cal.md) | calibration failed |
 | [S15-W17-WASH-2-cal](../../docs/exchange/r48/W17-WASH-2-cal.md) | calibration failed |
+| [S15-W17-NONFUNG-3-bind](../../docs/exchange/r48/W17-NONFUNG-3-bind.md) | description |
+| [S15-W17-NONFUNG-4-bind](../../docs/exchange/r48/W17-NONFUNG-4-bind.md) | description |
+| [S15-W17-NONFUNG-4-cal](../../docs/exchange/r48/W17-NONFUNG-4-cal.md) | calibration failed |
+| [S15-W17-NONFUNG-2b-cal](../../docs/exchange/r48/W17-NONFUNG-2b-cal.md) | calibration passed |
+| [S15-W17-NONFUNG-3-cal](../../docs/exchange/r48/W17-NONFUNG-3-cal.md) | calibration failed |
+| [S15-W17-NONFUNG-3](../../docs/exchange/r48/W17-NONFUNG-3.md) | descriptive fallback |
+| [S15-W17-CHECK17-NONFUNG-3](../../docs/exchange/r48/W17-CHECK17-NONFUNG-3.md) | verification passed |
+| [S15-W17-NONFUNG-4](../../docs/exchange/r48/W17-NONFUNG-4.md) | descriptive fallback |
+| [S15-W17-CHECK17-NONFUNG-4](../../docs/exchange/r48/W17-CHECK17-NONFUNG-4.md) | verification passed |
+| [S15-W17-CHECK17-addendum-holm](../../docs/exchange/r48/W17-CHECK17-addendum-holm.md) | verification passed |
+| [S15-W17-NONFUNG-2b](../../docs/exchange/r48/W17-NONFUNG-2b.md) | source hold |
 <!-- End Week 17 evidence -->

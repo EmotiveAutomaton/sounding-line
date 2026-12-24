@@ -111528,4 +111528,205 @@ Selected quantities from the full report. Brackets give the interval where avail
 Calibration failed. At least one control missed its registered gate. Keep the affected comparison closed. This is a test of the method. Visit-order and repeated-date randomization controls by source. Only artificial outcomes are tested.
 
 WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-WASH-2-cal.md).
+
+### S15-W17-NONFUNG-3-bind
+
+Which sources distinguish agency, confrontation, calling, care and withdrawal? Each source must provide the registered fields and distinct sampling units.
+
+**Method.** Verify each physical field and the seven SPSS episode maps. Count unique respondents with unambiguous country and subject keys. Check film and rater coverage per item.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 · independent groups | 2272 | 2272 people |
+| 0057 · verified fields | 38 | 2272 people |
+| 0056 · independent groups | 327 | 327 people |
+| 0056 · verified fields | 28 | 327 people |
+
+Description. The listed source schemas passed the strict header checks. Clock and item support differ by cohort. The film rater design lacks a common complete item set. Complete timestamps cannot establish the event order within an episode.
+
+NONFUNG · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-3-bind.md).
+
+### S15-W17-NONFUNG-4-bind
+
+Which diaries contain the fields needed to compare equally sized gains? Each source must provide the registered fields and distinct sampling units.
+
+**Method.** Verify both domains and their clocks in the deposited headers. Keep all scheduled rows before checking missing measurements.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0075 · independent groups | 1284 | 1284 people |
+| 0075 · verified fields | 12 | 1284 people |
+| neubauer · independent groups | 1102 | 1102 people |
+| neubauer · verified fields | 30 | 1102 people |
+
+Description. The listed source schemas passed the strict header checks. Clock and item support differ by cohort. Diary 0076 has no joint support for all required domain items. A header cannot establish a viable caliper match.
+
+NONFUNG · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-4-bind.md).
+
+### S15-W17-NONFUNG-4-cal
+
+Can matched gains identify source-specific restoration without reverse-time effects? At most ten calls per two hundred synthetic panels in each null. Require at most eighteen pooled, nondecreasing recovery and at least 170 detections at the middle dose.
+
+**Method.** Form three gain categories after a high deficit. Match on domain, size, opportunity and ordinal starting state within the registered caliper, without replacement. Adjust for noisy mood with a second reading. Compare forward and earlier observations on the same synthetic histories.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| fungible · null · calls | 0 | 200 panels |
+| fungible · null · mean estimable | 0.185 | 200 panels |
+| fungible · null · mean imbalance | 0.005 | 200 panels |
+| fungible · null · mean pairs | 385.76 | 200 panels |
+
+Calibration failed. The method missed the following requirements. recovery, support. No confirmatory reading is available. A sparse pool cannot validate the method. The control checks the design, not the mechanisms behind a diary response.
+
+NONFUNG · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-4-cal.md).
+
+### S15-W17-NONFUNG-2b-cal
+
+Does retaining stops protect the earlier-game placebo from selection? At most ten calls per two hundred synthetic panels in each null.
+
+**Method.** Replay the original artificial histories and vary how directly fatigue affects stopping. Test the prior observation without conditioning on another game. Match player and rating loss and adjust for clock phase, order and rating gap. Check that the four next actions partition every origin. Resample whole players.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| preceding · null · calls | 10 | 200 panels |
+| preceding · null · mean full | 9600 | 200 panels |
+| preceding · null · mean prior | 8800 | 200 panels |
+| preceding · null · selected calls | 14 | 200 panels |
+
+Calibration passed. All registered controls passed. Both unrestricted readings share the same past. They are a consistency check, not independent replications. A difference in call rates cannot identify the cause of the earlier failure.
+
+NONFUNG · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-2b-cal.md).
+
+### S15-W17-NONFUNG-3-cal
+
+Can matched observations separate action types beyond two or three common dimensions? At most ten calls per two hundred synthetic panels in each null. Require at most eighteen pooled, nondecreasing recovery and at least 170 detections at the middle dose.
+
+**Method.** Create repeated episodes at the verified cluster sizes. Pair within person and coarsened state. Adjust paired responses using natural splines and a second noisy reading as an instrument. Require balance and positive lower limits on control, action, calling and the combined contrast across whole-group draws.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| circumplex · null · calls | 0 | 200 panels |
+| circumplex · null · mean estimable | 0.295 | 200 panels |
+| circumplex · null · mean imbalance | 0.83 | 200 panels |
+| circumplex · null · mean pairs | 6453.43 | 200 panels |
+
+Calibration failed. The method missed the following requirements. ordered, recovery. No confirmatory reading is available. Synthetic proxies are conditionally independent across measurements. The human diaries cannot establish that condition.
+
+NONFUNG · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-3-cal.md).
+
+### S15-W17-NONFUNG-3
+
+Do equally unpleasant episodes differ in agency, confrontation, requests, care and withdrawal? Contest episodes should show more agency and confrontation. Non-shamed distress should show more contact seeking than shame.
+
+**Method.** Match episodes within respondents in the same measured state and opportunity. Report signed standardized differences in the first two matching axes and separate arm means. An absolute imbalance of .05 or more fails the balance criterion. Agency and confrontation in the interaction diaries use averaged standardized items. Giving help, asking, disclosure and stepping back remain distinct. The deposited coping codes compare positive influence with powerlessness. The couple measure is disclosure, and low shame alone does not identify a belonging loss.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 pairs | 538 | 300 people |
+| 0057 signed imbalance in pleasantness or distress | 0.00950237 | 300 people |
+| 0057 signed imbalance in activity or intensity | 0.0106867 | 300 people |
+| 0057 · contest · agency | 0.0147878 [-0.0692081, 0.1019] | 300 people |
+
+Descriptive fallback. The independent rebuild agreed. Failed calibration precludes a protected estimate or conclusion. Only supported arm summaries appear. The control failed dose ordering and recovery. Film items lack common rater support. These conditional summaries cannot identify a causal response or support the protected joint comparison.
+
+NONFUNG · Infrastructure. No new theoretical claim. Retain descriptive arms only. A protected estimate requires a newly qualified method. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-3.md).
+
+### S15-W17-CHECK17-NONFUNG-3
+
+Did an independent implementation reproduce the action descriptions? Require identical records of support and numerical agreement to one hundred-millionth.
+
+**Method.** Reopen the raw tables, reconstruct the matched occasions, compute group-weighted bootstrap draws by multiplicity, and compare counts, links, balances, means and interval endpoints.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Reconstructed rows including holds | 7 | 7 checks |
+
+Verification passed. The independent reader agreed with the primary fallback on all checked rows. This checks implementation. It cannot rescue a failed calibration.
+
+CHECK17 · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-NONFUNG-3.md).
+
+### S15-W17-NONFUNG-4
+
+Does recovery depend on which need improves after a deficit? At equal gain, improvement in the affected domain should leave less frustration than improvement elsewhere.
+
+**Method.** At upper-quartile deficit origins, classify gains of at least .75 SD with the other change below .25 SD in absolute value. Both small changes define no gain. Show separate arm means before matching, standardizing mood within source and retaining frustration on the response scale. Magnitude is the Euclidean size of the two standardized changes. Missing follow-up includes series ends. Require a joint .10 SD match for a paired comparison.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0075 · competence · eligible starting occasions | 5094 | 903 people |
+| 0075 · competence · fraction without complete next occasion | 0.309187 | 903 people |
+| 0075 · competence · same domain occasions | 146 | 115 people |
+| 0075 · competence · same domain · magnitude | 1.70352 [1.63178, 1.78118] | 115 people |
+
+Descriptive fallback. The independent rebuild agreed. Failed calibration precludes a protected estimate or conclusion. Only supported arm summaries appear. No caliper comparison cleared the support floor. The synthetic procedure missed recovery. Diary 0076 lacks simultaneous measures. Unmatched arm means do not establish source-specific relief.
+
+NONFUNG · Infrastructure. No new theoretical claim. Retain descriptive arms only. A protected estimate requires a newly qualified method. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-4.md).
+
+### S15-W17-CHECK17-NONFUNG-4
+
+Did an independent implementation reproduce the restoration descriptions? Require identical records of support and numerical agreement to one hundred-millionth.
+
+**Method.** Reopen the raw tables, reconstruct the matched occasions, compute group-weighted bootstrap draws by multiplicity, and compare counts, links, balances, means and interval endpoints.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Reconstructed rows including holds | 41 | 41 checks |
+
+Verification passed. The independent reader agreed with the primary fallback on all checked rows. This checks implementation. It cannot rescue a failed calibration.
+
+CHECK17 · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-NONFUNG-4.md).
+
+### S15-W17-CHECK17-addendum-holm
+
+Did both independent rebuilds agree under the separate two-test correction? Both checks must agree. No failed method can supply a protected conclusion.
+
+**Method.** Compare source signatures, support, balance, arm means and whole-cluster intervals with a tolerance of one hundred-millionth. Keep missing test positions in the step-down correction with unit placeholders.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| NONFUNG-3 · rows compared | 7 | 7 checks |
+| NONFUNG-4 · rows compared | 41 | 41 checks |
+
+Verification passed. Both pairs agreed. Neither procedure qualified for a protected human test. A placeholder is not a measured probability. The separate six-test family is unchanged.
+
+CHECK17 · Infrastructure. No new theoretical claim. Keep the separate two-test family and its source, recovery and publication requirements. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-addendum-holm.md).
+
+### S15-W17-NONFUNG-2b
+
+Does retaining stops identify next actions after losses or unrelated-page attacks? The prior control must make at most ten calls per two hundred panels. A human comparison requires elapsed time from the end of the prior game or verified distinct pages and an attack label.
+
+**Method.** Count stops, fast clean returns, fast returns with a material loss and slower returns jointly on simulated histories. Keep a prior-game check on all origins with a previous game. Inspect the two full monthly header inventories and Wikipedia metadata before forming human outcomes.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Earlier game calls · original histories | 10 | 200 panels |
+| Earlier game calls · direct fatigue effect | 10 | 200 panels |
+| 2017-05 · game end fields | 0 | 17 header types |
+| 2017-06 · game end fields | 0 | 17 header types |
+
+Source hold. The unconditional prior controls passed. The archive lacks the event fields required to score the human replay. A game start and the remaining playing clocks cannot date the end of the game. A conversation identifier does not establish a distinct page.
+
+NONFUNG · Infrastructure. No new theoretical claim. Require an authenticated endpoint or a labelled page join before reopening. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-2b.md).
 <!-- End Week 17 evidence -->

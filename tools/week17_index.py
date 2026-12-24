@@ -45,6 +45,12 @@ def build():
         status='No new theoretical claim'
         change='Infrastructure' if rec['scope'] in ('fixture','synthetic','support','replay') else 'Descriptive evidence'
         action='Apply the source and calibration gates before interpretation. Keep the six positions in Holm.'
+        if k in {'W17-NONFUNG-3','W17-NONFUNG-4'}:
+            action='Retain descriptive arms only. A protected estimate requires a newly qualified method.'
+        elif k=='W17-NONFUNG-2b':
+            action='Require an authenticated endpoint or a labelled page join before reopening.'
+        elif k.startswith(('W17-CHECK17-NONFUNG-3','W17-CHECK17-NONFUNG-4','W17-CHECK17-addendum-','W17-NONFUNG-3-','W17-NONFUNG-4-','W17-NONFUNG-2b-')):
+            action='Keep the separate two-test family and its source, recovery and publication requirements.'
         row=dict(id=cid,at=rec['completed'],card=card,record_kind=kind,estimand=s['question'],
                  estimate=note,outcome=s['verdict'],control_status=s['status'],strongest_rival=s['limit'],
                  scope=s['source'],scope_qualifiers=dict(population=s['sample'],role='Week 17 '+s['verdict']),

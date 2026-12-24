@@ -15,7 +15,7 @@ COVER=REPO/'.agent-state/work-coverage.json'
 HISTORY=w.STATE/'coverage-pre-entry.json'
 
 
-def inspect(k):
+def inspect(k,w=w):
     name='W17-'+k
     dirs=[v for v in w.RAW.glob(name+'*') if v.name==name or v.name.removeprefix(name+'-repair').isdigit()]
     if not dirs:
@@ -37,6 +37,60 @@ def inspect(k):
     return 'recover','Check reservation '+last.name
 
 
+def addendum(lines,new,review):
+    from runners.drive.cards import week17_addendum as ld
+    status={k:inspect(k,ld) for k in ld.BASE}
+    n=sum(v[0]=='file' for v in status.values())
+    lines+=['','## Addendum (LD..LE)','',
+        f'{n} of {len(status)} records verified locally ({n/len(status):.1%}). '
+        'These comparisons use a separate two-test correction. The earlier six positions stay fixed. '
+        'A dash means no checked human estimate is available. Controls refer only to constructed data.','',
+        '| Unit | Family | Status | Estimate and 95% interval | Independent check or dependency |',
+        '|---|---|---|---|---|']
+    for k,(state,detail) in status.items():
+        need=[p for p in ld.parents(k) if status[p][0]!='file']
+        card='W17-'+k
+        group='Nonfungibility'
+        label=dict(running='Running',waiting='Queued',recover='Inspect attempt',file='Verified locally',build='Build')[state]
+        if state=='build' and need:
+            label='Waiting'
+            detail='Needs '+', '.join('W17-'+v for v in need)
+            state='waiting'
+        if state=='file':
+            d=ld.completed(k)
+            result=read(d/'RESULT.json')
+            if k in ld.BINDS:
+                label='Bound locally'
+            if k in ld.CALS:
+                label='Calibration passed' if result['decision']['passed'] else 'Calibration failed'
+            if k in ld.LEADS and result.get('held'):
+                label='Descriptive arms only'
+            elif k==ld.OTHER and result.get('held'):
+                label='Source hold'
+            elif k==ld.HOLM:
+                label='Separate positions verified'
+            elif k in ld.PAIRS and k.startswith('CHECK17-'):
+                label='Descriptive rebuild verified'
+            path=ld.STATE/'published'/(k+'.json')
+            if path.exists() and read(path)['terminal']==filehash(d/'COMPLETE.json'):
+                label+=' · GitHub verified'
+                state='closed'
+            report='r48/'+card+'.md'
+            detail=f'[Report]({report})' if (DEST.parent/report).exists() else 'Report pending'
+        if k in ld.LEADS:
+            detail='W17-CHECK17-'+k+' · '+detail
+        if k==ld.OTHER:
+            group='Unconditional replay'
+        lines.append(f'| {card} | {group} | {label} | — | {detail} |')
+        new.append(dict(host='local',card=card,state=state,evidence=detail,review_by=review))
+    if n==len(status):
+        lines+=['','Both additional leads retain their positions without a protected estimate. '
+                'Recovery failed on constructed data. The independent checks cover the permitted descriptions. '
+                'The unconditional replay passed the prior controls but lacks game-end times or verified attack and page links.']
+    lines+=['','[Addendum](../design/stage-15/week17/ADDENDUM_2026-12-23.md) · [Source and control audit](../design/stage-15/week17/LD_LE_PREFLIGHT.md)']
+    return n,len(status)
+
+
 def refresh(coverage=False):
     handoff=w.poll()
     active=list(w.BASE)
@@ -54,16 +108,17 @@ def refresh(coverage=False):
         if doc.get('pending') and is_same_live_process(doc['native']):
             for unit in doc.get('keys',[]):
                 if states[unit][0]=='build':
-                    queued[unit]=dict(supervisor=path.stem,pending=doc['pending'])
+                    queued[unit]=dict(supervisor=path.stem,pending=doc['pending'],hold_only=doc.get('hold_only',False))
     info=dict(at=at,states=states,handoff=handoff,dry=False,prospective=queued)
     atomic(w.STATE/'stage-status.json',info)
+    closure_count=sum(entry['hold_only'] for entry in queued.values())
     label=dict(file='Verified locally, filing pending',recover='Inspect attempt',running='Running',
                waiting='Admitted',build='Build')
     lines=['# Week 17 · Stage 15 · KL through KQ','',
       'The roster remains open. No dry time has been recorded. Updated '+at+'.','',
       f'{n}/{len(active)} registered records verified locally ({n/len(active):.1%}). '
-      f'{counts["running"]} running, {counts["waiting"]} admitted and {len(queued)} queued behind prerequisites. '
-      'GitHub verification is a separate requirement. No Week 17 claim is released here.','',
+      f'{counts["running"]} running, {counts["waiting"]} admitted and {len(queued)-closure_count} queued for paired analysis and {closure_count} queued for control-only review. '
+      'GitHub verification is a separate requirement. No protected Week 17 result is claimed.','',
       '[Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)','',
       '## Protected comparisons','',
       'Each comparison keeps its original place in the six-test Holm correction. A dash means no checked estimate is available.','',
@@ -99,14 +154,18 @@ def refresh(coverage=False):
         else:
             word=label[s]
         if k in queued:
-            word='Tested on invented data, queued'
+            word='Control-only verification queued' if queued[k]['hold_only'] else 'Tested on invented data, queued'
             e='Awaiting '+', '.join('W17-'+tag for tag in queued[k]['pending'])
             s='waiting'
+        if k in ('NONFUNG-1','CHECK17-NONFUNG-1') and s=='waiting':
+            e+=' · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md)'
         if s=='file':
             word='Bound locally' if k in w.BINDS else 'Verified locally'
             if k in w.CALS:
                 gate=read(w.completed(k)/'RESULT.json')['decision']
                 word='Calibration passed locally' if gate['passed'] else 'Calibration failed locally'
+            if k in w.PAIRS and read(w.completed(k)/'RESULT.json')['primary']['status']=='held':
+                word='Closed locally on failed calibration'
             e='Local report · publication pending' if (DEST.parent/'r48'/('W17-'+k+'.md')).is_file() else 'Verified · report pending'
         if s=='file' and (DEST.parent/'r48'/('W17-'+k+'.md')).is_file():
             e='[Local report](r48/W17-'+k+'.md) · publication pending'
@@ -134,6 +193,8 @@ def refresh(coverage=False):
         lines.append(f'| W17-{k} | {decision} | {owner} |')
         new.append(dict(host='local',card='W17-'+k,state='admit' if k in handoff['candidates'] else 'waiting',
                         evidence=owner+' · '+decision,review_by=review))
+    done,total=addendum(lines,new,review)
+    lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). Public verification is counted separately. The following summary covers KL through KQ.')
     DEST.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     if coverage:
         old=read(COVER)

@@ -1,0 +1,423 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-24T01:55:11.529039+00:00",
+  "review": "c89ab95e2aca6f048a767ac2f612b05d6c4b2fe6e470c0dc177d4af530ed10e5",
+  "cpu_seconds": 102.390625,
+  "terminal_sha256": "8db2af450253edbac4c8c39df4849e66bca146bceee6d850bf3457496bf9b42f",
+  "checkpoints": 105,
+  "decision": {
+    "checks": {
+      "nulls": true,
+      "ordered": true,
+      "pooled": true,
+      "recovery": false,
+      "support": false
+    },
+    "passed": false
+  },
+  "worlds": [
+    {
+      "calls": 0,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.185,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 1.0,
+          "mean": 0.005,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 430.0,
+          "mean": 385.76,
+          "min": 330.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 0.19,
+          "min": 0.0
+        }
+      },
+      "dose": 0,
+      "forecast": 21.875,
+      "panels": 200,
+      "timing": 0.109375,
+      "world": "fungible"
+    },
+    {
+      "calls": 2,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.185,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 1.0,
+          "mean": 0.005,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 430.0,
+          "mean": 385.76,
+          "min": 330.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 0.19,
+          "min": 0.0
+        }
+      },
+      "dose": 0,
+      "forecast": 15.625,
+      "panels": 200,
+      "timing": 0.078125,
+      "world": "preceding"
+    },
+    {
+      "calls": 3,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.15,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 434.0,
+          "mean": 384.065,
+          "min": 323.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 0.15,
+          "min": 0.0
+        }
+      },
+      "dose": 0.1,
+      "forecast": 18.75,
+      "panels": 200,
+      "timing": 0.09375,
+      "world": "small"
+    },
+    {
+      "calls": 17,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.16,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 430.0,
+          "mean": 384.145,
+          "min": 327.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 0.16,
+          "min": 0.0
+        }
+      },
+      "dose": 0.2,
+      "forecast": 21.875,
+      "panels": 200,
+      "timing": 0.109375,
+      "world": "middle"
+    },
+    {
+      "calls": 31,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.165,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 0.0,
+          "mean": 0.0,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 431.0,
+          "mean": 383.715,
+          "min": 344.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 0.165,
+          "min": 0.0
+        }
+      },
+      "dose": 0.35,
+      "forecast": 21.875,
+      "panels": 200,
+      "timing": 0.109375,
+      "world": "large"
+    }
+  ],
+  "released": [
+    {
+      "quantity": "fungible · null · calls",
+      "estimate": 0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "fungible · null · mean estimable",
+      "estimate": 0.185,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "fungible · null · mean imbalance",
+      "estimate": 0.005,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "fungible · null · mean pairs",
+      "estimate": 385.76,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "fungible · null · mean supported",
+      "estimate": 0.19,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "preceding · null · calls",
+      "estimate": 2,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "preceding · null · mean estimable",
+      "estimate": 0.185,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "preceding · null · mean imbalance",
+      "estimate": 0.005,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "preceding · null · mean pairs",
+      "estimate": 385.76,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "preceding · null · mean supported",
+      "estimate": 0.19,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.1 · calls",
+      "estimate": 3,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.1 · mean estimable",
+      "estimate": 0.15,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.1 · mean imbalance",
+      "estimate": 0.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.1 · mean pairs",
+      "estimate": 384.065,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.1 · mean supported",
+      "estimate": 0.15,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.2 · calls",
+      "estimate": 17,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.2 · mean estimable",
+      "estimate": 0.16,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.2 · mean imbalance",
+      "estimate": 0.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.2 · mean pairs",
+      "estimate": 384.145,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.2 · mean supported",
+      "estimate": 0.16,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.35 · calls",
+      "estimate": 31,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.35 · mean estimable",
+      "estimate": 0.165,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.35 · mean imbalance",
+      "estimate": 0.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.35 · mean pairs",
+      "estimate": 383.715,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.35 · mean supported",
+      "estimate": 0.165,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "c21be1a2e292f002721c718a3405dea6b635098be93cd35e6d2d4f55e216bd82"
+}

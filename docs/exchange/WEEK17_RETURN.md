@@ -1,8 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-24T01:12:56.711309+00:00.
+The roster remains open. No dry time has been recorded. Updated 2026-12-24T02:25:12.631025+00:00.
+Including the addendum, 31/67 records have a local terminal (46.3%). Public verification is counted separately. The following summary covers KL through KQ.
 
-20/56 registered records verified locally (35.7%). 2 running, 0 admitted and 4 queued behind prerequisites. GitHub verification is a separate requirement. No Week 17 claim is released here.
+20/56 registered records verified locally (35.7%). 2 running, 0 admitted and 6 queued for paired analysis and 2 queued for control-only review. GitHub verification is a separate requirement. No protected Week 17 result is claimed.
 
 [Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
 
@@ -16,7 +17,7 @@ Each comparison keeps its original place in the six-test Holm correction. A dash
 | 2 | Do hesitations help understanding and cost standing in different contexts? | W17-SOCIAL-1 | W17-CHECK17-SOCIAL-1 | — | Pending |
 | 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Pair queued |
 | 4 | Do aspects improve on broad traits? | W17-PERSON-1 | W17-CHECK17-PERSON-1 | — | Pending |
-| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Pending |
+| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Pair queued |
 | 6 | Does feedback change the next decision under uncertainty? | W17-WASH-1 | W17-CHECK17-WASH-1 | — | Calibration hold, position retained |
 
 ## Work roster
@@ -55,10 +56,10 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-CHECK17-SOCIAL-2 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
 | W17-PERSON-1 | PERSON | Waiting | — | W17-CHECK17-PERSON-1 · Needs W17-DERIVE-2-cal and 1 more |
 | W17-CHECK17-PERSON-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
-| W17-NONFUNG-1 | NONFUNG | Waiting | — | W17-CHECK17-NONFUNG-1 · Needs W17-DERIVE-2-cal and 1 more |
-| W17-CHECK17-NONFUNG-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
-| W17-WASH-1 | WASH | Held by calibration | — | W17-CHECK17-WASH-1 · Review the registered fallback before use |
-| W17-CHECK17-WASH-1 | CHECK17 | Waiting | — | Needs W17-DERIVE-2-cal and 1 more |
+| W17-NONFUNG-1 | NONFUNG | Tested on invented data, queued | — | W17-CHECK17-NONFUNG-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md) |
+| W17-CHECK17-NONFUNG-1 | CHECK17 | Tested on invented data, queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal · [Diary clocks and partner exclusion](../design/stage-15/week17/NONFUNG_KEYS.md) |
+| W17-WASH-1 | WASH | Control-only verification queued | — | W17-CHECK17-WASH-1 · Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
+| W17-CHECK17-WASH-1 | CHECK17 | Control-only verification queued | — | Awaiting W17-DERIVE-2-cal, W17-PERSON-1-cal |
 | W17-CHECK17-holm | CHECK17 | Waiting | — | Needs W17-DERIVE-1 and 11 more |
 | W17-DERIVE-2 | DERIVE | Waiting | — | Needs W17-CHECK17-holm |
 | W17-SOCIAL-3 | SOCIAL | Waiting | — | Needs W17-CHECK17-holm |
@@ -114,3 +115,25 @@ The R47 intake lists 7 promoted sources. A source name triggers a review of its 
 | W17-DERIVE-cremad | Awaiting prerequisites | Data Collection |
 | W17-PERSON-bfas-beh | Awaiting prerequisites | Data Collection |
 | W17-PERSON-ghost-v39 | Awaiting prerequisites | Ghost Scale |
+
+## Addendum (LD..LE)
+
+11 of 11 records verified locally (100.0%). These comparisons use a separate two-test correction. The earlier six positions stay fixed. A dash means no checked human estimate is available. Controls refer only to constructed data.
+
+| Unit | Family | Status | Estimate and 95% interval | Independent check or dependency |
+|---|---|---|---|---|
+| W17-NONFUNG-3-bind | Nonfungibility | Bound locally · GitHub verified | — | [Report](r48/W17-NONFUNG-3-bind.md) |
+| W17-NONFUNG-4-bind | Nonfungibility | Bound locally · GitHub verified | — | [Report](r48/W17-NONFUNG-4-bind.md) |
+| W17-NONFUNG-3-cal | Nonfungibility | Calibration failed · GitHub verified | — | [Report](r48/W17-NONFUNG-3-cal.md) |
+| W17-NONFUNG-4-cal | Nonfungibility | Calibration failed · GitHub verified | — | [Report](r48/W17-NONFUNG-4-cal.md) |
+| W17-NONFUNG-2b-cal | Nonfungibility | Calibration passed · GitHub verified | — | [Report](r48/W17-NONFUNG-2b-cal.md) |
+| W17-NONFUNG-3 | Nonfungibility | Descriptive arms only · GitHub verified | — | W17-CHECK17-NONFUNG-3 · [Report](r48/W17-NONFUNG-3.md) |
+| W17-CHECK17-NONFUNG-3 | Nonfungibility | Descriptive rebuild verified · GitHub verified | — | [Report](r48/W17-CHECK17-NONFUNG-3.md) |
+| W17-NONFUNG-4 | Nonfungibility | Descriptive arms only · GitHub verified | — | W17-CHECK17-NONFUNG-4 · [Report](r48/W17-NONFUNG-4.md) |
+| W17-CHECK17-NONFUNG-4 | Nonfungibility | Descriptive rebuild verified · GitHub verified | — | [Report](r48/W17-CHECK17-NONFUNG-4.md) |
+| W17-CHECK17-addendum-holm | Nonfungibility | Separate positions verified · GitHub verified | — | [Report](r48/W17-CHECK17-addendum-holm.md) |
+| W17-NONFUNG-2b | Unconditional replay | Source hold · GitHub verified | — | [Report](r48/W17-NONFUNG-2b.md) |
+
+Both additional leads retain their positions without a protected estimate. Recovery failed on constructed data. The independent checks cover the permitted descriptions. The unconditional replay passed the prior controls but lacks game-end times or verified attack and page links.
+
+[Addendum](../design/stage-15/week17/ADDENDUM_2026-12-23.md) · [Source and control audit](../design/stage-15/week17/LD_LE_PREFLIGHT.md)

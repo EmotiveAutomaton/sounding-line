@@ -159,3 +159,91 @@ Can visit order or repeated dates produce false crossover effects? At most ten c
 Move assigned labels within artificial participants while retaining session drift. Shuffle hormone measurements across distinct dates within participant after removing row duplication. The crossover tasks remain separate. Visit-order and repeated-date randomization controls by source. Only artificial outcomes are tested.
 
 [Report and table](../../../docs/exchange/r48/W17-WASH-2-cal.md) · [Receipt](WASH-2-cal.json)
+
+### S15-W17-NONFUNG-3-bind
+
+Which sources distinguish agency, confrontation, calling, care and withdrawal? Each source must provide the registered fields and distinct sampling units.
+
+Verify each physical field and the seven SPSS episode maps. Count unique respondents with unambiguous country and subject keys. Check film and rater coverage per item. The film rater design lacks a common complete item set. Complete timestamps cannot establish the event order within an episode.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-3-bind.md) · [Receipt](NONFUNG-3-bind.json)
+
+### S15-W17-NONFUNG-4-bind
+
+Which diaries contain the fields needed to compare equally sized gains? Each source must provide the registered fields and distinct sampling units.
+
+Verify both domains and their clocks in the deposited headers. Keep all scheduled rows before checking missing measurements. Diary 0076 has no joint support for all required domain items. A header cannot establish a viable caliper match.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-4-bind.md) · [Receipt](NONFUNG-4-bind.json)
+
+### S15-W17-NONFUNG-4-cal
+
+Can matched gains identify source-specific restoration without reverse-time effects? At most ten calls per two hundred synthetic panels in each null. Require at most eighteen pooled, nondecreasing recovery and at least 170 detections at the middle dose.
+
+Form three gain categories after a high deficit. Match on domain, size, opportunity and ordinal starting state within the registered caliper, without replacement. Adjust for noisy mood with a second reading. Compare forward and earlier observations on the same synthetic histories. A sparse pool cannot validate the method. The control checks the design, not the mechanisms behind a diary response.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-4-cal.md) · [Receipt](NONFUNG-4-cal.json)
+
+### S15-W17-NONFUNG-2b-cal
+
+Does retaining stops protect the earlier-game placebo from selection? At most ten calls per two hundred synthetic panels in each null.
+
+Replay the original artificial histories and vary how directly fatigue affects stopping. Test the prior observation without conditioning on another game. Match player and rating loss and adjust for clock phase, order and rating gap. Check that the four next actions partition every origin. Resample whole players. Both unrestricted readings share the same past. They are a consistency check, not independent replications. A difference in call rates cannot identify the cause of the earlier failure.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-2b-cal.md) · [Receipt](NONFUNG-2b-cal.json)
+
+### S15-W17-NONFUNG-3-cal
+
+Can matched observations separate action types beyond two or three common dimensions? At most ten calls per two hundred synthetic panels in each null. Require at most eighteen pooled, nondecreasing recovery and at least 170 detections at the middle dose.
+
+Create repeated episodes at the verified cluster sizes. Pair within person and coarsened state. Adjust paired responses using natural splines and a second noisy reading as an instrument. Require balance and positive lower limits on control, action, calling and the combined contrast across whole-group draws. Synthetic proxies are conditionally independent across measurements. The human diaries cannot establish that condition.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-3-cal.md) · [Receipt](NONFUNG-3-cal.json)
+
+### S15-W17-NONFUNG-3
+
+Do equally unpleasant episodes differ in agency, confrontation, requests, care and withdrawal? Contest episodes should show more agency and confrontation. Non-shamed distress should show more contact seeking than shame.
+
+Match episodes within respondents in the same measured state and opportunity. Report signed standardized differences in the first two matching axes and separate arm means. An absolute imbalance of .05 or more fails the balance criterion. Agency and confrontation in the interaction diaries use averaged standardized items. Giving help, asking, disclosure and stepping back remain distinct. The deposited coping codes compare positive influence with powerlessness. The couple measure is disclosure, and low shame alone does not identify a belonging loss. The control failed dose ordering and recovery. Film items lack common rater support. These conditional summaries cannot identify a causal response or support the protected joint comparison.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-3.md) · [Receipt](NONFUNG-3.json)
+
+### S15-W17-CHECK17-NONFUNG-3
+
+Did an independent implementation reproduce the action descriptions? Require identical records of support and numerical agreement to one hundred-millionth.
+
+Reopen the raw tables, reconstruct the matched occasions, compute group-weighted bootstrap draws by multiplicity, and compare counts, links, balances, means and interval endpoints. This checks implementation. It cannot rescue a failed calibration.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-NONFUNG-3.md) · [Receipt](CHECK17-NONFUNG-3.json)
+
+### S15-W17-NONFUNG-4
+
+Does recovery depend on which need improves after a deficit? At equal gain, improvement in the affected domain should leave less frustration than improvement elsewhere.
+
+At upper-quartile deficit origins, classify gains of at least .75 SD with the other change below .25 SD in absolute value. Both small changes define no gain. Show separate arm means before matching, standardizing mood within source and retaining frustration on the response scale. Magnitude is the Euclidean size of the two standardized changes. Missing follow-up includes series ends. Require a joint .10 SD match for a paired comparison. No caliper comparison cleared the support floor. The synthetic procedure missed recovery. Diary 0076 lacks simultaneous measures. Unmatched arm means do not establish source-specific relief.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-4.md) · [Receipt](NONFUNG-4.json)
+
+### S15-W17-CHECK17-NONFUNG-4
+
+Did an independent implementation reproduce the restoration descriptions? Require identical records of support and numerical agreement to one hundred-millionth.
+
+Reopen the raw tables, reconstruct the matched occasions, compute group-weighted bootstrap draws by multiplicity, and compare counts, links, balances, means and interval endpoints. This checks implementation. It cannot rescue a failed calibration.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-NONFUNG-4.md) · [Receipt](CHECK17-NONFUNG-4.json)
+
+### S15-W17-CHECK17-addendum-holm
+
+Did both independent rebuilds agree under the separate two-test correction? Both checks must agree. No failed method can supply a protected conclusion.
+
+Compare source signatures, support, balance, arm means and whole-cluster intervals with a tolerance of one hundred-millionth. Keep missing test positions in the step-down correction with unit placeholders. A placeholder is not a measured probability. The separate six-test family is unchanged.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-addendum-holm.md) · [Receipt](CHECK17-addendum-holm.json)
+
+### S15-W17-NONFUNG-2b
+
+Does retaining stops identify next actions after losses or unrelated-page attacks? The prior control must make at most ten calls per two hundred panels. A human comparison requires elapsed time from the end of the prior game or verified distinct pages and an attack label.
+
+Count stops, fast clean returns, fast returns with a material loss and slower returns jointly on simulated histories. Keep a prior-game check on all origins with a previous game. Inspect the two full monthly header inventories and Wikipedia metadata before forming human outcomes. A game start and the remaining playing clocks cannot date the end of the game. A conversation identifier does not establish a distinct page.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-2b.md) · [Receipt](NONFUNG-2b.json)

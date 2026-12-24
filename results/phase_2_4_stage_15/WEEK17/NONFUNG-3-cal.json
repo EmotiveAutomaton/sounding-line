@@ -1,0 +1,423 @@
+{
+  "scope": "synthetic",
+  "completed": "2026-12-24T02:02:06.314724+00:00",
+  "review": "17372a91dc16c93cbf4f79fedcdf2ea562252b66f6828e674be0c00352abb81a",
+  "cpu_seconds": 356.09375,
+  "terminal_sha256": "d3565cec42be691fb1653ffea91710864b27331d0daa8e30778a4555f3363fbb",
+  "checkpoints": 105,
+  "decision": {
+    "checks": {
+      "nulls": true,
+      "ordered": false,
+      "pooled": true,
+      "recovery": false,
+      "support": true
+    },
+    "passed": false
+  },
+  "worlds": [
+    {
+      "calls": 0,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.295,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 3.0,
+          "mean": 0.83,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 6652.0,
+          "mean": 6453.43,
+          "min": 6239.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0
+        }
+      },
+      "dose": 0,
+      "forecast": 68.75,
+      "panels": 200,
+      "timing": 0.34375,
+      "world": "circumplex"
+    },
+    {
+      "calls": 3,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.365,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 3.0,
+          "mean": 0.8,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 6623.0,
+          "mean": 6433.835,
+          "min": 6207.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0
+        }
+      },
+      "dose": 0,
+      "forecast": 65.625,
+      "panels": 200,
+      "timing": 0.328125,
+      "world": "dominance"
+    },
+    {
+      "calls": 9,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.425,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 2.0,
+          "mean": 0.69,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 6627.0,
+          "mean": 6435.475,
+          "min": 6274.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0
+        }
+      },
+      "dose": 0.08,
+      "forecast": 71.875,
+      "panels": 200,
+      "timing": 0.359375,
+      "world": "small"
+    },
+    {
+      "calls": 7,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.41,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 3.0,
+          "mean": 0.71,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 6671.0,
+          "mean": 6423.345,
+          "min": 6260.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0
+        }
+      },
+      "dose": 0.15,
+      "forecast": 68.75,
+      "panels": 200,
+      "timing": 0.34375,
+      "world": "middle"
+    },
+    {
+      "calls": 20,
+      "diagnostics": {
+        "estimable": {
+          "max": 1.0,
+          "mean": 0.335,
+          "min": 0.0
+        },
+        "imbalance": {
+          "max": 2.0,
+          "mean": 0.835,
+          "min": 0.0
+        },
+        "pairs": {
+          "max": 6609.0,
+          "mean": 6436.43,
+          "min": 6260.0
+        },
+        "supported": {
+          "max": 1.0,
+          "mean": 1.0,
+          "min": 1.0
+        }
+      },
+      "dose": 0.25,
+      "forecast": 81.25,
+      "panels": 200,
+      "timing": 0.40625,
+      "world": "large"
+    }
+  ],
+  "released": [
+    {
+      "quantity": "circumplex · null · calls",
+      "estimate": 0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "circumplex · null · mean estimable",
+      "estimate": 0.295,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "circumplex · null · mean imbalance",
+      "estimate": 0.83,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "circumplex · null · mean pairs",
+      "estimate": 6453.43,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "circumplex · null · mean supported",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "dominance · null · calls",
+      "estimate": 3,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "dominance · null · mean estimable",
+      "estimate": 0.365,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "dominance · null · mean imbalance",
+      "estimate": 0.8,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "dominance · null · mean pairs",
+      "estimate": 6433.835,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "dominance · null · mean supported",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.08 · calls",
+      "estimate": 9,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.08 · mean estimable",
+      "estimate": 0.425,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.08 · mean imbalance",
+      "estimate": 0.69,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.08 · mean pairs",
+      "estimate": 6435.475,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "small · plant 0.08 · mean supported",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.15 · calls",
+      "estimate": 7,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.15 · mean estimable",
+      "estimate": 0.41,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.15 · mean imbalance",
+      "estimate": 0.71,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.15 · mean pairs",
+      "estimate": 6423.345,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "middle · plant 0.15 · mean supported",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.25 · calls",
+      "estimate": 20,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.25 · mean estimable",
+      "estimate": 0.335,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.25 · mean imbalance",
+      "estimate": 0.835,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.25 · mean pairs",
+      "estimate": 6436.43,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    },
+    {
+      "quantity": "large · plant 0.25 · mean supported",
+      "estimate": 1.0,
+      "lower": "",
+      "upper": "",
+      "size": 200,
+      "unit": "panels",
+      "observations": "",
+      "reading": "control"
+    }
+  ],
+  "table_sha256": "d1bfde774514fe6f84e5f2f8310bcf0c9ba2a6d68a07d1f4e755bd8e0c861de8"
+}

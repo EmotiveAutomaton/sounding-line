@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 23 Pacific · LD and LE
+
+The [combined roster](exchange/WEEK17_RETURN.md) includes eleven [published addendum dispositions](https://github.com/EmotiveAutomaton/sounding-line/blob/7e1eeeab2dbd2c88fbbeadd545d294b33a01cd14/docs/exchange/WEEK17_RETURN.md). The two additional leads permit descriptions only. The prior-game control passed with stops retained. A human replay needs observed game ends or labelled, distinct page links. Keep the original six positions unchanged. See the [receipt and monitor log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) and [preflight appendix](design/stage-15/week17/LD_LE_PREFLIGHT.md).
+
 ## December 23 Pacific · Week 17 · KL through KQ
 
 The [new registration](design/stage-15/week17/DESIGN.md) opened at 23:48:08 UTC. The [cross-family review](design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) preceded all tests. The [live return](exchange/WEEK17_RETURN.md) distinguishes local verification from publication. Gear 2 allows five workstation CPU jobs at one numerical thread each. Only dependency, source, equipment and privacy gates apply. Keep the earlier CANDOR hold and earlier receipts intact. Week 17 excludes the unkeyed attention item. All Class S work stays on the workstation.

@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 23 Pacific · LD and LE
+
+Verify DERIVE-2 and PERSON-1 on completion. Four prospective pairs are waiting behind all sixteen controls. The NONFUNG-1 monitor now uses the verified retry. Keep the original preflight bytes intact while any admission depends on them. The [LD and LE appendix](docs/design/stage-15/week17/LD_LE_PREFLIGHT.md) is frozen in the combined review. Reopen [2b](docs/exchange/r48/W17-NONFUNG-2b.md) only on the documented source joins. Include 1,000 fresh panels for the new comparisons and the [selection check](results/phase_2_4_stage_15/WEEK17/W17-EXT-NONFUNG-selection.md), with the .05, .10, .15 and .25 SD grid in R1. Preserve both failed recovery decisions.
+
 ## December 23 · Week 17 · KL through KQ
 
 Use the [live unit roster](docs/exchange/WEEK17_RETURN.md). Require all six binds before the sixteen synthetic banks, then all sixteen terminal calibration records before opening any human lead. Require separate independent implementations and preserve every place in Holm. Keep calibration refusals and missing support visible. Poll the R47 receipt between stages, verify each source before admission and complete the reserve in order. Verify newly released tables and reports on the remote revision before acknowledging their receipts.

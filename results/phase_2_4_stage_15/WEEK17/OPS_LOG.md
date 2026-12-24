@@ -35,3 +35,32 @@ The roster remains open. The third and later stages cannot count as landed durin
 ## December 24 at 01:12 UTC
 
 Verified two active leases, two prospective pair supervisors, the local delivery service and the remaining six-hour or earlier block trigger. Both workers had recent checkpoints, positive CPU increments and one numerical thread. Workstation headroom was 47.8 GiB of RAM, 33.4 GiB of commit and 588.1 GiB of disk. No new failure or notification error was present. The other three slots have no eligible numerical work until the last two synthetic controls finish. From registration to this sample the five slots had 5.337 gross unoccupied slot-hours, including preparation, staggered admission, source validation and the bank dependency. This is an upper bound on idle capacity and does not establish that a qualified job waited. No Class S job is delegated. The next inspection checks the two final calibration records, the paired admissions and new source receipts.
+
+## December 24 at 02:25 UTC · LD and LE
+
+The roster remains open. At this inspection 31 of 67 registered records had a verified local terminal, including eleven addendum dispositions and twenty earlier records. Two base calibration workers were live. Open slots have no independent numerical job with its dependencies satisfied. R47 still lists seven sources. The reviewed EmoGator projection is already in the count. No additional intake condition was satisfied.
+
+The [addendum](../../../docs/design/stage-15/week17/ADDENDUM_2026-12-23.md) opened at 01:39:45 UTC in Gear 2, with no clock, stop ladder or CPU ceiling. At 01:47:45 UTC the review joined the original preflight and [LD and LE audit](../../../docs/design/stage-15/week17/LD_LE_PREFLIGHT.md) before either bind. The exact combined GPT_PREFLIGHT_REVIEW.md digest is 45432b1d8170c85d76f6f846fed9375c47bea44c8f55b32aa4480365b478b64a. The active KL through KQ admission still requires the original digest 1981d5a98d5767bfe652a4ca416ab8d01d08c12654b697f45f32b782a3cb4e8b. Keep those bytes intact through every dependent verification. The addendum review and a separate checkout carry the appended document.
+
+The seven blocks completed in the following order by dependency.
+
+| Block | Terminals |
+|---|---|
+| 1798076991785733500 | 3 and 4 source checks |
+| 1798077186520639900 | 3, 4 and 2b synthetic banks |
+| 1798078048935664800 and 1798078092024454500 | 3 and 4 descriptive fallbacks |
+| 1798078232232184900 | Independent implementations for 3 and 4 |
+| 1798078314001524900 | Separate two-position correction |
+| 1798078808758228200 | Unconditional replay and final source check |
+
+All eleven attempts passed integrity and replay checks in 504.5625 worker CPU seconds plus 43.21875 recorded supervisor and verification CPU seconds. Each numerical pool used one thread. The [published return](https://github.com/EmotiveAutomaton/sounding-line/blob/7e1eeeab2dbd2c88fbbeadd545d294b33a01cd14/docs/exchange/WEEK17_RETURN.md) and all eleven report, table and receipt sets were compared with the reviewed local files. The four report revisions end at 7e1eeeab2. Earlier unpublished work remains separate.
+
+The curator resolved ISEAR COPE using the SPSS labels, positive influence (5) minus powerlessness (1). Code 2 means escape. The two addendum tests failed planted recovery. The independent modules checked the [permitted descriptive results](../../../docs/design/stage-15/week17/LD_LE_FALLBACKS.md), including unsupported strata. No leading contrast was tested as confirmatory. All six places in the original correction remain unchanged. The [selection check](W17-EXT-NONFUNG-selection.md) uses constructed records. Data Collection's DC-20261223-W17-2B reply and the local archive checks agree. The May and June files have no observed game end. The Wikipedia source lacks page identity and attack labels. Reopen the relevant branch only on an authenticated join for the registered source. No human replay estimate was produced.
+
+The prospective NONFUNG-1 monitor, PID 226116, ended at 02:00:02 UTC on a sharing error reading the PERSON-1 calibration status. No diary worker had launched. Verified the dead identity, original review, live prerequisites, absence of another admission and retained hold. The replacement monitor, PID 235288, records a separate attempt, retries only transient status reads and dispatches through the original gate. It was live alongside 233956, 233720 and 236096. None of the four monitors could have admitted a unit during the interruption.
+
+At 02:25 UTC the DERIVE-2 and PERSON-1 workers had 368 and 36 saved checkpoints. Their latest outputs were 9 and 68 seconds old. Two local leases and one live peer lease occupied three of eight shared slots. Gear 2 permits five local jobs. Available RAM was 46.64 GiB, commit headroom 29.08 GiB and free disk 585.18 GiB. No worker failure or unresolved lock was found. Gross unoccupied local capacity since the original registration was 8.802 slot-hours, including preparation and dependency waits. The watcher matched the owner, had scanned 26 seconds earlier and showed no new delivery fault. Check again at the earlier terminal or 05:51:38 UTC. Verify both final gates and the four waiting pairs, inspect R47 and continue the remaining pairs ahead of reserve work. Class S remains local. No external compute is in scope.
+
+## December 24 at 02:35 UTC · delivery reconciliation
+
+After the report, ledger, view and lock checks, the watcher acknowledged the eleven LD and LE terminals, seven matching blocks and one resolved monitor hold. The remaining 42 receipts cover the preceding Week 16 and base Week 17 work. The [reserve grid](../../../docs/design/stage-15/week17/R1_ADDENDUM.md) passed constructed checks. No production reserve scenario has opened. The next steps are the SOCIAL-1 and PERSON-1 pairs under the original dependency order and verification of the queued pairs. Preserve original baselines, separate attempt receipts and release conditions.

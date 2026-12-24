@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## December 23, 2026 · Week 17 LD and LE instruments
+
+The [preflight appendix](design/stage-15/week17/LD_LE_PREFLIGHT.md) specifies the source fields, label checks, distinct actions and matched samples. The [independent reconstruction](exchange/r48/W17-CHECK17-addendum-holm.md) verified the supported descriptive estimates and the decisions to withhold others. Both methods failed to recover planted effects at the required rate. Treat the two tests as unavailable in their own correction. The [preceding-game control](exchange/r48/W17-NONFUNG-2b-cal.md) passed when stops stayed in the sample. The [behavioral replay](exchange/r48/W17-NONFUNG-2b.md) still requires an end clock or verified page and attack keys. Game starts and conversation identifiers cannot supply them.
+
 ## December 22, 2026 · Week 16 diary verification
 
 The [timing and derivative checks](design/stage-15/week16/PERSON_2_CLOCK.md) cover two independent readers for diary 0057. The primary differentiates the adaptive integration points through the mode equations. CHECK16 uses a separate forward calculation in scaled coordinates. Run `python -m pytest tests/test_week16.py -k diary` in the project environment to compare them against the frozen seven-node likelihood. These checks cannot supply missing scheduled prompt numbers.
