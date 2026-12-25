@@ -6,7 +6,7 @@ import json
 import argparse
 
 from runners.drive.cards import week17 as w
-from runners.drive.cards.week15 import require
+from runners.drive.cards.week15 import require,digest
 from runners.stage14.common import REPO, filehash, read, now, atomic
 from runners.stage9.process_identity import is_same_live_process
 
@@ -247,6 +247,30 @@ def component_status(lines):
         ('DERIVE-2','Partner turns','annomi','DIALOGUE_FORECAST'),
         ('DERIVE-2','Five-turn controls','turn_lag','FIVE_TURNS'),
         ('DERIVE-2','Five-turn forecasts','turn_endpoint','LAG_FORECASTS'),
+        ('DERIVE-2','Linked dyad controls','dyad_control','DYAD_CLOCKS'),
+        ('DERIVE-2','Paired acoustic measurements','dyad_clock','DYAD_MEASURE'),
+        ('DERIVE-2','Paired acoustic forecasts','dyad_forecast','DYAD_MEASURE'),
+        ('DERIVE-2','Words and voice controls','modal_control','DYAD_MODAL'),
+        ('DERIVE-2','Timed words','modal_words','DYAD_MODAL'),
+        ('DERIVE-2','Words and voice forecasts','modal_signal','DYAD_MODAL'),
+        ('DERIVE-2','Meeting words and voice controls','room_modal','ROOM_MODAL'),
+        ('DERIVE-2','Meeting word clocks','room_words','ROOM_WORDS'),
+        ('DERIVE-2','Meeting words and voice forecasts','room_signal','ROOM_WORDS'),
+        ('DERIVE-2','Call prosody controls','call_control','CALL_CONTROLS'),
+        ('DERIVE-2','Call clock alignment','call_clock','CALL_CLOCK'),
+        ('DERIVE-2','Paired call forecasts','call_signal','CALL_SIGNAL'),
+        ('DERIVE-2','Call measurement support','call_support','CALL_SUPPORT'),
+        ('DERIVE-2','Observed call controls','observed_bank','CALL_OBSERVED'),
+        ('DERIVE-emogator','R47 preparation for A4 and C1','intake_bank','R47_COMPARISONS'),
+        ('PERSON-4','Event dates and respondent roles','family_event','FAMILY_EVENT'),
+        ('DERIVE-2','Linked speech and diary contrasts','meeting_board','SECOND_COMPARISONS'),
+        ('DERIVE-candor','Ordered speech source','candor_text','CANDOR_TEXT'),
+        ('DERIVE-2','Paired archive contrasts','comparisons','COMPARISONS'),
+        ('DERIVE-candor','Full-call acoustic support','derive_table','CALL_VOICE'),
+        ('SOCIAL-3','Video turn support','video_support','VIDEO_SUPPORT'),
+        ('SOCIAL-3','Video reply comparison','social_video','SOCIAL_VIDEO'),
+        ('PERSON-4','Three-wave dictionary','family_source','FAMILY_SOURCE'),
+        ('DERIVE-2','Observed call sensitivity','observed_fit','CALL_OBSERVED_FIT'),
         ('DERIVE-2','Short diary controls','diary_temporal','EPISODE_SHORT'),
         ('DERIVE-2','Diary forecasts','panel_series','DIARY_SERIES'),
         ('SOCIAL-3','Discussion sites','forums','FORUMS'),
@@ -301,8 +325,70 @@ def component_status(lines):
             'These local partitions share the worker pool. They add no studies to the denominator. A reservation becomes running only after native identity verification. Finished partitions still require their parent analysis and publication.','',
             '| Parent | Component | Completed | Running | Reserved | To start | Inspect |',
             '|---|---|---:|---:|---:|---:|---:|',*rows])
-        lines.insert(3,f'At the last check, companion work had {total["live"]} live workers, {total["reserved"]} reserved jobs, {total["done"]} completed jobs and {total["inspect"]} needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.')
+        private=w.RAW/'W17-DERIVE-2-call4-forecast'
+        if (private/'COMPLETE.json').is_file():
+            check=auth.engineering(private.name)
+            flag,=read(check/'RESULT.json')['rows']
+            if flag.get('support') is False:
+                lines.extend(['','The paired call forecast stopped before fitting. The completed partition records the [measurement check](../design/stage-15/week17/CALL_SIGNAL.md). The original timing and measurement rules stay fixed.'])
+        lines.insert(3,f'Preparation jobs alone had {total["live"]} live workers, {total["reserved"]} reserved jobs, {total["done"]} completed jobs and {total["inspect"]} needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.')
     return families
+
+
+def reserve_progress():
+    """Show an active R1 component batch without crediting a finished tier."""
+    for base, marker, count in [(w.STATE/'r1'/'plans', 'APPROVED.json', 407),
+                                (w.STATE/'successors', 'BANKS.json', 97)]:
+        for flag in base.glob('*/'+marker):
+            root = flag.parent
+            if (root/'DONE.json').exists() or (root/'HOLD.json').exists():
+                continue
+            approved = read(flag)
+            items = approved['items']
+            if len(items) != count or not all(i['unit'].startswith('W17-R1-') for i in items):
+                continue
+            schedule = read(root/'PLAN.json')
+            wait = read(root/'WAITING.json')
+            if digest(schedule) != root.name or wait['key'] != root.name:
+                return 'recover', 'Reserve plan identity changed'
+            first = w.RAW/items[0]['attempt']/'RESERVATION.json'
+            if not first.exists():
+                continue
+            block = w.STATE/'blocks'/read(first)['block']
+            plan = read(block/'PLAN.json')
+            if (plan['items'] != items or digest(items) != plan['approval']
+                    or plan['approval'] != approved.get('digest', approved.get('key'))
+                    or plan['owner']['pid'] != wait['native']['pid'] or not is_same_live_process(wait['native'])
+                    or not is_same_live_process(plan['owner'])):
+                return 'recover', 'Inspect the reserve supervisor and plan'
+            if not (block/'STATUS.json').exists():
+                return 'waiting', 'Reserve admission in progress'
+            status = read(block/'STATUS.json')
+            if status['native'] != plan['owner'] or set(status['states']) != {i['unit'] for i in items}:
+                return 'recover', 'Inspect the reserve block identity'
+            tally = Counter()
+            for item in items:
+                folder = w.RAW/item['attempt']
+                state = status['states'][item['unit']]
+                if state in ('failed','held') or (folder/'FAILED.json').exists():
+                    return 'recover', 'Inspect '+item['unit']
+                if (folder/'COMPLETE.json').exists():
+                    end = read(folder/'COMPLETE.json')
+                    if not (end['verified'] and end['review'] == item['hash'] and end['unit'] == item['unit']):
+                        return 'recover', 'Check the terminal for '+item['unit']
+                    tally['finished'] += 1
+                elif (folder/'CHILD.json').exists() and is_same_live_process(read(folder/'CHILD.json')['native']):
+                    tally['running'] += 1
+                elif state in ('ready','running'):
+                    tally['reserved'] += 1
+                else:
+                    return 'recover', 'Inspect the reservation for '+item['unit']
+            phase = 'reliability and resampling' if count == 407 else 'control continuation'
+            return ('running' if tally['running'] else 'waiting',
+                    f"R1 {phase} · {tally['finished']}/{count} finished, "
+                    f"{tally['running']} native workers, {tally['reserved']} reserved. "
+                    "The full tier also requires the addendum grid.")
+    return None
 
 
 def refresh(coverage=False):
@@ -329,6 +415,8 @@ def refresh(coverage=False):
                 (7404,38,91,2443,3),'Review C1')
         active.insert(active.index(w.RESERVE[0]),'DERIVE-cremad')
     states={k:inspect(k) for k in active}
+    if states[w.RESERVE[0]][0]=='build' and (progress:=reserve_progress()):
+        states[w.RESERVE[0]]=progress
     counts=Counter(a for a,b in states.values())
     at=now()
     n=counts['file']
@@ -407,8 +495,17 @@ def refresh(coverage=False):
             if k in w.CALS:
                 gate=read(w.completed(k)/'RESULT.json')['decision']
                 word='Calibration passed locally' if gate['passed'] else 'Calibration failed locally'
-            if k in w.COMPANIONS and read(w.completed(k)/'RESULT.json').get('status')=='held':
-                word='Closed locally on failed calibration'
+            if k in w.COMPANIONS or k in w.CONDITIONAL:
+                outcome=read(w.completed(k)/'RESULT.json')
+                if outcome.get('status')=='held':
+                    if k=='PERSON-4' and outcome.get('rows',[{}])[0].get('scope')=='source timing':
+                        word='Source hold, assessment dates unavailable'
+                    elif k in w.STUDIES and not read(w.completed(k+'-cal')/'RESULT.json')['decision']['passed']:
+                        word='Closed locally on failed calibration'
+                    elif k in w.CONDITIONAL and outcome.get('limit','').startswith('Descriptive only. Controls'):
+                        word='Local hold, see source and interval controls'
+                    else:
+                        word='Local hold pending support review'
             if k in w.PAIRS and read(w.completed(k)/'RESULT.json')['primary']['status']=='held':
                 word='Closed locally on failed calibration'
             e='Local report · publication pending' if (DEST.parent/'r48'/('W17-'+k+'.md')).is_file() else 'Verified · report pending'
@@ -418,6 +515,10 @@ def refresh(coverage=False):
             e='Protected report pending'
             if lead=='DERIVE-1' and word=='Interval review required':
                 e+=' · [Fit diagnostic](../design/stage-15/week17/VOICE_FIT_AUDIT.md)'
+        if s=='file' and k=='DERIVE-candor':
+            word='Home-only comparison, figures withheld'
+        if s=='file' and k=='DERIVE-emogator' and read(w.completed(k)/'RESULT.json')['status']=='held':
+            word='Calibration hold, no human scoring'
         if s=='file' and (DEST.parent/'r48'/('W17-'+k+'.md')).is_file():
             e='[Local report](r48/W17-'+k+'.md) · publication pending'
         if s=='file' and (revision:=publication(k)):
@@ -472,7 +573,41 @@ def refresh(coverage=False):
         for entry in new:
             if entry['card']=='W17-'+key and entry['state']=='build':
                 entry['evidence']=detail
-    lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published} reports. The following summary covers KL through KQ.')
+    live_studies=[k for k in active if states[k][0]=='running']
+    lines.insert(3,'Active study records at this check numbered '+str(len(live_studies))+
+                   (', including '+', '.join('W17-'+k for k in live_studies) if live_studies else '')+'.')
+    for directory in sorted((w.STATE/'r1'/'plans').glob('*/PULSE.json'),reverse=True):
+        root=directory.parent
+        if any((root/name).exists() for name in ('DONE.json','HOLD.json')):
+            continue
+        native=read(root/'WAITING.json')
+        if native.get('key')!=root.name or not is_same_live_process(native['native']):
+            continue
+        job=read(root/'PLAN.json')
+        if digest(job)!=root.name:
+            continue
+        count=len(job['jobs'])
+        if (root/'APPROVED.json').exists():
+            detail=f'Reviewed {count} sensitivity jobs for admission. Only native executions count as running.'
+        else:
+            detail=f'{count} sensitivity jobs depend on the verified control worlds. No participant contrast is added.'
+        lines.insert(4,'The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. '+detail)
+        break
+    for path in sorted((w.STATE/'successors').glob('*/PULSE.json'), reverse=True):
+        if not (path.parent/'PLAN.json').is_file() or any((path.parent/n).exists() for n in ('DONE.json','HOLD.json')):
+            continue
+        plan=read(path.parent/'PLAN.json')
+        if 'prefixes' not in plan or not is_same_live_process(read(path.parent/'WAITING.json')['native']):
+            continue
+        if (path.parent/'BANKS.json').exists():
+            note='The [coordinator](../design/stage-15/week17/ADVANCE.md) verified both intake terminals. '+states[w.RESERVE[0]][1]
+        elif not (path.parent/'INTAKE.json').exists():
+            note='The [verified coordinator](../design/stage-15/week17/ADVANCE.md) is waiting for the last companion. Two intake decisions and 97 reserve worlds are conditional. They count only when executed and verified.'
+        else:
+            note='The [coordinator](../design/stage-15/week17/ADVANCE.md) has reached intake. Deep banks require both intake terminals and an unchanged handoff.'
+        lines.insert(4,note)
+        break
+    lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published}/{len(active)+total} reports ({published/(len(active)+total):.1%}). The following summary covers KL through KQ.')
     DEST.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     if coverage:
         old=read(COVER)

@@ -455,3 +455,27 @@ Can a separate diary reader reproduce the registered play comparison? Playfulnes
 Walk prompts in clock order and use a separate linear algebra implementation. Compare eligibility, resampling groups and the protected comparison with the original reader. The [registered comparison](../../design/stage-15/week17/PLAY.md) also requires transitions to a less playful prompt or a non-gaming day. Wanting company can reflect unmet need. The concurrent relationship cannot establish a lasting effect of play. The original six-test correction remains in force.
 
 [Report and table](../../../docs/exchange/r48/W17-CHECK17-SOCIAL-2.md) · [Receipt](CHECK17-SOCIAL-2.json)
+
+### S15-W17-DERIVE-candor
+
+Does vocal delivery add information beyond words in conversations between strangers? The registered expectation was better prediction when vocal cues accompany the words. This comparison was descriptive.
+
+Compare a text model with a model that also uses one-second vocal measurements. Keep speakers and their conversation partners together in the same test fold. Evaluate changes in affect, other self-reports and partner ratings separately. The measurements lack the original waveform detail. The execution check establishes no direction or size for the comparison.
+
+[Report and table](../../../docs/exchange/r48/W17-DERIVE-candor.md) · [Receipt](DERIVE-candor.json)
+
+### S15-W17-DERIVE-emogator
+
+Do short vocal sounds resemble their intended category across speakers? A held-out sound should fall closer to its own category than to competing categories.
+
+Hold out whole speakers. Compare squared distances to the intended category and the average rival using category means learned from other speakers. Count a positive call when the lower speaker bound exceeds zero. Each control used 200 simulated panels. Admission required at most ten positive calls under the null and at least 160 with the planted signal. The controls test the measurement procedure. The human prediction remains open.
+
+[Report and table](../../../docs/exchange/r48/W17-DERIVE-emogator.md) · [Receipt](DERIVE-emogator.json)
+
+### S15-W17-DERIVE-cremad
+
+Do clearer acoustic cues predict more agreement from voices than from faces? Acoustic resemblance to the intended emotion should track agreement more strongly in the voice condition. This is descriptive.
+
+Measure resemblance by the squared distance advantage of the intended emotion over other emotions, using duration, root mean square amplitude, peak amplitude and sign changes. Learn category means on other actors. For each clip, a scoring judge earns the fraction of independent reference judges who chose the same label. Center resemblance within actor, multiply by agreement and average equally across actors. The first contrast uses voice agreement minus face agreement. Each 95% interval uses 2,000 draws on the named axis. Each control used 200 simulated panels. Admission required at most ten positive calls under the null and at least 160 with the planted signal. The reference panel stays fixed. Neither interval captures both actor and judge variation together. Agreement can reflect a shared mistake.
+
+[Report and table](../../../docs/exchange/r48/W17-DERIVE-cremad.md) · [Receipt](DERIVE-cremad.json)

@@ -1,0 +1,21 @@
+# R47 comparison controls on the workstation
+
+## DESIGN CHECK (2026-12-25)
+
+Lessons read: LESSONS sections 2 to 5 and CONTROLS sections 1 and 6.
+
+Gates, null/alternative/direction: under the null, splitting a speaker or repeating judges across the two scoring roles could inflate agreement. Under the alternative, mixing channels dilutes voice specificity. Use no demographic information, timing inference, new scores on people, additional Holm positions or cross-source links.
+
+Verdict bands per arm, exhaustive: changed keys, sources, role assignments, null references, nonfinite or missing signals stop that source. Hold the descriptive comparison if its null makes over 10 positive calls or its planted world makes fewer than 160 in 200 panels. A control does not validate the individual estimates. Withhold collapsed intervals or fewer than eleven distinct people. Record every result on its original denominator.
+
+## Before outcome work
+
+The [control runner](../../../../runners/drive/cards/week17_intake_bank.py) uses the two verified intake receipts, the combined DERIVE comparison and the existing bind. Use only grouping keys, categories defining the prompt and channel assignment. No waveform, acoustic feature value or survey answer enters the constructed tests. The controlled jobs are implementation checks while the other companions finish. They do not open an R47 outcome early. Use the [dispatcher](../../../../tools/week17_final_slots.py), one numerical thread per process, 4 GiB and an initial forecast of 1,800 CPU seconds per world. No time or CPU limit. Record first-panel cost, checkpoint every ten, keep distinct seeds and revalidate every checkpoint.
+
+A4 covers 32,090 projected calls from 357 speakers across 30 requested categories. C1 has 7,404 available clips from 91 actors and 218,565 ratings from 2,443 judges. Preserve all submitted keys. On each source preassign five whole-speaker folds by sorted speaker index modulo five. Use four fixed measurements in the human description, duration in seconds mapped to duration divided by one plus duration, full-scale RMS, full-scale peak magnitude and adjacent-sample sign-change fraction. Compute category means on other folds only. Subtract squared distance from the intended prompt mean from the average squared distance to each other prompt mean. No fit to the ratings, fitted scale, tuned weights, pooled cross-source comparison or winner selection.
+
+A4 averages this difference first within each held speaker and then over speakers. For C1, assign whole judges to one fixed reference half or scoring half by sorted key parity. Use the same clips in voice, face and audiovisual, requiring both halves in each. Compare each scoring response with the fraction of reference judges giving that response to that clip in that modality. Average within modality and clip. Take the product of the within-actor centered acoustic difference and voice agreement less face agreement, then average clips equally within actors and actors equally. Preserve each channel separately as context. Conditioning on the independent reference half, also resample whole scoring judges on their fixed weighted contributions. Keep shared paired draws for contrasts within each axis. Neither axis is a joint interval. No use of log order as elapsed time.
+
+Each world uses 200 independent panels under the observed speaker, reference and scoring layouts. Each call requires the lower end of the 2,000-draw central 95% whole-speaker interval to exceed zero, and separately the lower judge bound on C1. The A4 null retains shared speaker offset without category structure. The alternative adds a 0.55 SD category shift. C1 retains both acoustic structure and difficulty shared across channels, with actor and judge variation. Its null has no modality advantage. Its alternative shifts voice agreement probability by 0.31 times latent clip clarity. These broad recovery checks do not set effect-size thresholds for people.
+
+The outcome jobs must independently wait for all companions, source verification and the two controls for their own source. Class P terms on both archives require local operation. Attribute EmoGator and CREMA-D under their retained terms. Hold quantitative output pending the full release review.

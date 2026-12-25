@@ -112193,4 +112193,52 @@ Selected quantities from the full report. Brackets give the interval where avail
 Check complete. Both readers agreed on the transition fingerprints, contributor sets and protected calculation. The earlier inventory supplies no independent replication. Wanting company can reflect unmet need. The concurrent relationship cannot establish a lasting effect of play. The original six-test correction remains in force.
 
 CHECK17 · Infrastructure. No new theoretical claim. Keep the concurrent description separate. No carry or composite release without safe historical partitions. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-SOCIAL-2.md).
+
+### S15-W17-DERIVE-candor
+
+Does vocal delivery add information beyond words in conversations between strangers? The registered expectation was better prediction when vocal cues accompany the words. This comparison was descriptive.
+
+**Method.** Compare a text model with a model that also uses one-second vocal measurements. Keep speakers and their conversation partners together in the same test fold. Evaluate changes in affect, other self-reports and partner ratings separately.
+
+No numerical release.
+
+Withheld. The repeated local computation passed its integrity check. The registered operator returned a closed release flag. The measurements lack the original waveform detail. The execution check establishes no direction or size for the comparison.
+
+DERIVE · Infrastructure. No new theoretical claim. Keep results home-only. Require prospective forms and historical disclosure review for any numerical release. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-candor.md).
+
+### S15-W17-DERIVE-emogator
+
+Do short vocal sounds resemble their intended category across speakers? A held-out sound should fall closer to its own category than to competing categories.
+
+**Method.** Hold out whole speakers. Compare squared distances to the intended category and the average rival using category means learned from other speakers. Count a positive call when the lower speaker bound exceeds zero. Each control used 200 simulated panels. Admission required at most ten positive calls under the null and at least 160 with the planted signal.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Positive calls without a signal | 15 | 200 simulated panels |
+| Positive calls with a known signal | 200 | 200 simulated panels |
+
+Calibration hold. The comparison stopped before human acoustic scoring because the null exceeded its false-call limit. The controls test the measurement procedure. The human prediction remains open.
+
+DERIVE · Infrastructure. No new theoretical claim. Preserve the failed synthetic control and the unscored human comparison. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-emogator.md).
+
+### S15-W17-DERIVE-cremad
+
+Do clearer acoustic cues predict more agreement from voices than from faces? Acoustic resemblance to the intended emotion should track agreement more strongly in the voice condition. This is descriptive.
+
+**Method.** Measure resemblance by the squared distance advantage of the intended emotion over other emotions, using duration, root mean square amplitude, peak amplitude and sign changes. Learn category means on other actors. For each clip, a scoring judge earns the fraction of independent reference judges who chose the same label. Center resemblance within actor, multiply by agreement and average equally across actors. The first contrast uses voice agreement minus face agreement. Each 95% interval uses 2,000 draws on the named axis. Each control used 200 simulated panels. Admission required at most ten positive calls under the null and at least 160 with the planted signal.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Voice minus face · resampling actors | 0.00265755 [0.00145173, 0.00387727] | 91 actors |
+| Voice minus face · resampling judges | 0.00265755 [0.00124053, 0.00405451] | 1221 scoring judges |
+| Voice and face · resampling actors | 0.00368447 [0.00280637, 0.00463207] | 91 actors |
+| Voice and face · resampling judges | 0.00368447 [0.00247063, 0.00497699] | 1221 scoring judges |
+
+Descriptive. Both controls passed. The two resampling schemes estimate the same contrast while varying different groups. The reference panel stays fixed. Neither interval captures both actor and judge variation together. Agreement can reflect a shared mistake.
+
+DERIVE · Descriptive evidence. No new theoretical claim. Keep the two resampling axes distinct. Withhold individual modalities together to prevent subtraction. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-cremad.md).
 <!-- End Week 17 evidence -->

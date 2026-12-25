@@ -43,8 +43,9 @@ def build():
             main=next(v for v in t if v['quantity']==s['headline'])
             note=main['quantity']+' = '+rr.effect(main)+'. '+s['basis']
         else:
-            if (k!='W17-PERSON-4' or s.get('headline') is not None or s['class']!='S'
+            if (k not in {'W17-PERSON-4', 'W17-DERIVE-candor'} or s.get('headline') is not None or s['class']!='S'
                     or rec['scope']!='support' or rec['released_rows']!=0
+                    or (k=='W17-DERIVE-candor' and s['verdict']!='Withheld')
                     or rec['table_sha256']!=filehash(rr.OUT/(k+'.csv'))):
                 raise ValueError('Unexpected empty Week 17 report')
             note=s['no_headline']+'. '+s['basis']
@@ -58,6 +59,12 @@ def build():
             action='Keep the concurrent description separate. No carry or composite release without safe historical partitions.'
         elif k in ('W17-NONFUNG-1','W17-CHECK17-NONFUNG-1'):
             action='Retain the unsupported position. Require the full measurement design and separate contributor checks for any new comparison.'
+        elif k=='W17-DERIVE-candor':
+            action='Keep results home-only. Require prospective forms and historical disclosure review for any numerical release.'
+        elif k=='W17-DERIVE-emogator':
+            action='Preserve the failed synthetic control and the unscored human comparison.'
+        elif k=='W17-DERIVE-cremad':
+            action='Keep the two resampling axes distinct. Withhold individual modalities together to prevent subtraction.'
         elif k=='W17-SOCIAL-3':
             action='Keep each setting separate. Require evidence of participation for any additional disclosure.'
         elif k=='W17-DERIVE-2':

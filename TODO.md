@@ -1,5 +1,11 @@
 # TODO: the study queue
 
+## W17-DERIVE · Workstation and public sources
+
+- [x] Verify the CANDOR retry and both R47 intake dispositions. Preserve the original failed attempt and its charge.
+- [x] Recheck the reference and scoring panels jointly before releasing the [matched channel report](docs/exchange/r48/W17-DERIVE-cremad.md).
+- [ ] Finish all 97 continuations, review the 407 measurement and resampling settings, and include the [addendum controls](docs/design/stage-15/week17/R1_ADDENDUM.md) before closing R1. Keep R2, R3 and the five extensions in dependency order.
+
 ## Week 17 · Earlier diary pairs
 
 - [x] Match linked occasions and independent contributors for the two diary pairs. Preserve the original six positions.

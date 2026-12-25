@@ -4038,4 +4038,7 @@ One line per released estimate, check or inventory.
 | [S15-W17-CHECK17-NONFUNG-1](../../docs/exchange/r48/W17-CHECK17-NONFUNG-1.md) | Unsupported |
 | [S15-W17-SOCIAL-2](../../docs/exchange/r48/W17-SOCIAL-2.md) | Descriptive |
 | [S15-W17-CHECK17-SOCIAL-2](../../docs/exchange/r48/W17-CHECK17-SOCIAL-2.md) | Check complete |
+| [S15-W17-DERIVE-candor](../../docs/exchange/r48/W17-DERIVE-candor.md) | Withheld |
+| [S15-W17-DERIVE-emogator](../../docs/exchange/r48/W17-DERIVE-emogator.md) | Calibration hold |
+| [S15-W17-DERIVE-cremad](../../docs/exchange/r48/W17-DERIVE-cremad.md) | Descriptive |
 <!-- End Week 17 evidence -->

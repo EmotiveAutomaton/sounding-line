@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## Week 17 · Joint voice disclosure check
+
+The [voice reporting adapter](../tools/week17_intake_reports.py) verifies both terminal blocks, source terms, channels and the synthetic decisions. It checks joint membership and complements separately for actors, reference judges and scoring judges. Given a difference and one component, subtraction recovers the other. The [constructed checks](../tests/test_week17_intake_reports.py) therefore withhold both components if either fails. The CANDOR path accepts only a status table without numbers. A live fixture caught an incorrect lookup of the channel dictionary. The reader now checks the nested mapping against the provider documentation.
+
 ## Week 17 · Paired diary filing
 
 The [diary report verifier](../tools/week17_diary_reports.py) authenticates each original primary and independent check against the unchanged family. It verifies retained inventory separately from estimates. The [transition audit](design/stage-15/week17/DIARY_DISCLOSURE.md), [play eligibility](design/stage-15/week17/PLAY_SUPPORT.md), [exact roster comparison](design/stage-15/week17/PLAY_HISTORY.md) and [group test](design/stage-15/week17/PLAY_SIZE.md) govern the two releases.

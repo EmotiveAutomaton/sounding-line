@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3900 legacy records retained; 12 reviewed annotations; 3888 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3903 legacy records retained; 12 reviewed annotations; 3891 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2860,6 +2860,9 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W17-DERIVE-2](../../results/phase_2_4_stage_15/WEEK17/DERIVE-2.json) | unknown / unreviewed | unknown | Descriptive / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L411) |
 | [S15-W17-DERIVE-2-cal](../../results/phase_2_4_stage_15/WEEK17/DERIVE-2-cal.json) | unknown / unreviewed | unknown | calibration control / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L267) |
 | [S15-W17-DERIVE-bind](../../results/phase_2_4_stage_15/WEEK17/DERIVE-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L11) |
+| [S15-W17-DERIVE-candor](../../results/phase_2_4_stage_15/WEEK17/DERIVE-candor.json) | unknown / unreviewed | unknown | Withheld / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L459) |
+| [S15-W17-DERIVE-cremad](../../results/phase_2_4_stage_15/WEEK17/DERIVE-cremad.json) | unknown / unreviewed | unknown | Descriptive / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L475) |
+| [S15-W17-DERIVE-emogator](../../results/phase_2_4_stage_15/WEEK17/DERIVE-emogator.json) | unknown / unreviewed | unknown | Calibration hold / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L467) |
 | [S15-W17-NONFUNG-1](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-1.json) | unknown / unreviewed | unknown | Unsupported / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L427) |
 | [S15-W17-NONFUNG-1-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-1-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L131) |
 | [S15-W17-NONFUNG-2](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-2.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L355) |

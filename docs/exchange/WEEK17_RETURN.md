@@ -1,13 +1,13 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-25T16:41:01.154863+00:00.
-Including the addendum, 56/68 records have a local terminal (82.4%). GitHub verification covers 56/68 reports (82.4%). The following summary covers KL through KQ.
-Active study records at this check numbered 1, including W17-DERIVE-candor.
-The [verified coordinator](../design/stage-15/week17/ADVANCE.md) is waiting for the last companion. Two intake decisions and 97 reserve worlds are conditional. They count only when executed and verified.
+The roster remains open. No dry time has been recorded. Updated 2026-12-25T17:35:30.296369+00:00.
+Including the addendum, 59/68 records have a local terminal (86.8%). GitHub verification covers 56/68 reports (82.4%). The following summary covers KL through KQ.
+Active study records at this check numbered 1, including W17-R1-DEEP-1000-BANKS.
+The [coordinator](../design/stage-15/week17/ADVANCE.md) verified both intake terminals. R1 control continuation · 5/97 finished, 5 native workers, 87 reserved. The full tier also requires the addendum grid.
 The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. 407 sensitivity jobs depend on the verified control worlds. No participant contrast is added.
 Preparation jobs alone had 0 live workers, 0 reserved jobs, 380 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
 
-45/57 registered records have local terminals (78.9%). Whole records in execution or admission total 1. An additional 0 await paired analysis and 0 await control review. The [six-position correction](r48/W17-CHECK17-holm.md) is separate from permission to publish the individual estimates.
+48/57 registered records have local terminals (84.2%). Whole records in execution or admission total 1. An additional 0 await paired analysis and 0 await control review. The [six-position correction](r48/W17-CHECK17-holm.md) is separate from permission to publish the individual estimates.
 
 [Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)
 
@@ -75,10 +75,10 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-PERSON-6 | PERSON | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-PERSON-6.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-NONFUNG-2 | NONFUNG | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-NONFUNG-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-WASH-2 | WASH | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-WASH-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
-| W17-DERIVE-candor | DERIVE | Running | — | W17-DERIVE-candor-repair1 |
-| W17-DERIVE-emogator | DERIVE | Waiting | — | Needs W17-DERIVE-candor |
-| W17-DERIVE-cremad | DERIVE | Waiting | — | Needs W17-DERIVE-candor · 7,404 paired clips of 7,442, 91 actors and 2,443 rater tokens. Local use only. |
-| W17-R1-DEEP-1000-BANKS | R1 | Waiting | — | Needs W17-DERIVE-candor |
+| W17-DERIVE-candor | DERIVE | Home-only comparison, figures withheld | — | [Local report](r48/W17-DERIVE-candor.md) · publication pending |
+| W17-DERIVE-emogator | DERIVE | Calibration hold, no human scoring | — | [Local report](r48/W17-DERIVE-emogator.md) · publication pending |
+| W17-DERIVE-cremad | DERIVE | Verified locally | — | [Local report](r48/W17-DERIVE-cremad.md) · publication pending |
+| W17-R1-DEEP-1000-BANKS | R1 | Running | — | R1 control continuation · 5/97 finished, 5 native workers, 87 reserved. The full tier also requires the addendum grid. |
 | W17-R2-FULL-CHESS-AND-SPEECH-SWEEP | R2 | Waiting | — | Needs W17-R1-DEEP-1000-BANKS |
 | W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY | R3 | Waiting | — | Needs W17-R2-FULL-CHESS-AND-SPEECH-SWEEP |
 | W17-EXT-VOICE | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |

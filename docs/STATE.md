@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## Week 17 · Speech and reserve handoff
+
+The [last call comparison](exchange/r48/W17-DERIVE-candor.md) completed its two local passes after the grouping repair. All CANDOR numbers remain on the workstation. The [EmoGator report](exchange/r48/W17-DERIVE-emogator.md) records a calibration stop before human scoring. The [CREMA-D report](exchange/r48/W17-DERIVE-cremad.md) gives the supported paired and audiovisual descriptions. The first reserve now has the occupied slots. Its 97 continuation jobs and 407 conditional sensitivities count toward a single tier. See the [live roster](exchange/WEEK17_RETURN.md).
+
 ## Week 17 · Diary filing
 
 The [play report](exchange/r48/W17-SOCIAL-2.md) distinguishes the exact earlier interaction population from later responses. The [cross-domain report](exchange/r48/W17-NONFUNG-1.md) retains the unsupported protected position and distinguishes inventory from fitted samples. See the [return](exchange/WEEK17_RETURN.md) for independent checks and publication status.

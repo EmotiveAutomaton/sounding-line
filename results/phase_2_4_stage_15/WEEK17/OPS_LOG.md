@@ -537,3 +537,11 @@ Block 1798216273710070000 consumed 2.562500 CPU seconds. A new split of a releas
 The [four diary releases](https://github.com/EmotiveAutomaton/sounding-line/commit/38416664c8de72c6ead646187a8d60f24955dc98) matched GitHub main together with the registered evidence, ledgers and digest. The four original study acknowledgements and the separate supporting checks are reconciled. The registered denominator remains six. Eligibility checks for reporting contributed no new study.
 
 At 2026-12-25T16:41:11.761558+00:00 cumulative unused Gear 2 capacity from 14:32:23 UTC was approximately 8.62 slot-hours at the nominal five-slot width, estimated from local starts and terminal times. The next admissions depend on the remaining companion and the intake gates. Local filing work and the membership checks filled part of the interval. The [return](../../../docs/exchange/WEEK17_RETURN.md) records the actual readiness of the remaining work.
+
+## Week 17 · Speech handoff and first reserve
+
+At 2026-12-25T17:35:28.455394+00:00 the filing review verified the completed CANDOR repair against its original reservation, two passes, immutable checkpoint, usage and controller exit. The original attempt stopped when a compound component key expanded into several columns. The repair kept each component intact. Both charges remain in the [receipt](DERIVE-candor.json). No home-only estimate, count or fitted artifact was released.
+
+The handoff verified the last companion and completed both intake decisions in block 1798218976134990400. The two source-specific null and planted checks were replayed from their saved decisions. The first source stopped at calibration. The second passed the channel and paired-sample checks. A disclosure review retained the difference and audiovisual estimates and withheld the two components together. Neither the protected family nor the raw files changed.
+
+The same coordinator started block 1798219147366401000 at five local CPU slots. At review 5 continuation receipts had valid admissions, original prefixes, 80 new checkpoints each, exact replay and 329.188 CPU seconds in total. Each proof is preserved locally by terminal digest. The simulation counts describe operations only. R1 requires the entire bank, its sensitivity batch and the addendum. The existing watcher covers this work.
