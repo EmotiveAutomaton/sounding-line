@@ -1,8 +1,8 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-25T07:23:40.209800+00:00.
-Including the addendum, 53/68 records have a local terminal (77.9%). GitHub verification covers 37 reports. The following summary covers KL through KQ.
-At the last check, companion work had 5 live workers, 10 reserved jobs, 201 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
+The roster remains open. No dry time has been recorded. Updated 2026-12-25T07:34:12.653221+00:00.
+Including the addendum, 53/68 records have a local terminal (77.9%). GitHub verification covers 47 reports. The following summary covers KL through KQ.
+At the last check, companion work had 5 live workers, 5 reserved jobs, 206 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
 
 42/57 registered records have local terminals (73.7%). Whole records in execution or admission total 0. An additional 0 await paired analysis and 0 await control review. The [six-position correction](r48/W17-CHECK17-holm.md) is separate from permission to publish the individual estimates.
 
@@ -51,8 +51,8 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-WASH-2-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-DERIVE-1 | DERIVE | Interval withheld, position retained | — | W17-CHECK17-DERIVE-1 · Protected report pending |
 | W17-CHECK17-DERIVE-1 | CHECK17 | Interval withheld, position retained | — | Protected report pending |
-| W17-SOCIAL-1 | SOCIAL | Fewer than four eligible sources, position retained | — | W17-CHECK17-SOCIAL-1 · [Local report](r48/W17-SOCIAL-1.md) · publication pending |
-| W17-CHECK17-SOCIAL-1 | CHECK17 | Fewer than four eligible sources, position retained | — | [Local report](r48/W17-CHECK17-SOCIAL-1.md) · publication pending |
+| W17-SOCIAL-1 | SOCIAL | Fewer than four eligible sources, position retained · GitHub verified | — | W17-CHECK17-SOCIAL-1 · [Report](r48/W17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-CHECK17-SOCIAL-1 | CHECK17 | Fewer than four eligible sources, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-SOCIAL-2 | SOCIAL | Pair and correction checked, disclosure pending | — | W17-CHECK17-SOCIAL-2 · Protected report pending |
 | W17-CHECK17-SOCIAL-2 | CHECK17 | Pair and correction checked, disclosure pending | — | Protected report pending |
 | W17-PERSON-1 | PERSON | Closed on failed calibration · GitHub verified | — | W17-CHECK17-PERSON-1 · [Report](r48/W17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
@@ -61,17 +61,17 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-CHECK17-NONFUNG-1 | CHECK17 | Primary unsupported, descriptions under review | — | Protected report pending |
 | W17-WASH-1 | WASH | Closed on failed calibration · GitHub verified | — | W17-CHECK17-WASH-1 · [Report](r48/W17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-WASH-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
-| W17-CHECK17-holm | CHECK17 | Verified locally | — | [Local report](r48/W17-CHECK17-holm.md) · publication pending |
-| W17-DERIVE-2 | DERIVE | Running components | — | 5 live, 10 reserved, 179 completed and 0 held across the built components. Additional preparation remains. |
+| W17-CHECK17-holm | CHECK17 | Verified · GitHub verified | — | [Report](r48/W17-CHECK17-holm.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-DERIVE-2 | DERIVE | Running components | — | 5 live, 5 reserved, 184 completed and 0 held across the built components. Additional preparation remains. |
 | W17-SOCIAL-3 | SOCIAL | Build remaining sources | — | 0 live, 0 reserved, 12 completed and 0 held across the built components. Additional preparation remains. |
-| W17-SOCIAL-4 | SOCIAL | Verified locally | — | [Local report](r48/W17-SOCIAL-4.md) · publication pending |
-| W17-PERSON-2 | PERSON | Closed locally on failed calibration | — | [Local report](r48/W17-PERSON-2.md) · publication pending |
-| W17-PERSON-3 | PERSON | Verified locally | — | [Local report](r48/W17-PERSON-3.md) · publication pending |
+| W17-SOCIAL-4 | SOCIAL | Verified · GitHub verified | — | [Report](r48/W17-SOCIAL-4.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-PERSON-2 | PERSON | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-PERSON-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-PERSON-3 | PERSON | Verified · GitHub verified | — | [Report](r48/W17-PERSON-3.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-PERSON-4 | PERSON | Build | — | Awaiting implementation or inputs |
-| W17-PERSON-5 | PERSON | Closed locally on failed calibration | — | [Local report](r48/W17-PERSON-5.md) · publication pending |
-| W17-PERSON-6 | PERSON | Closed locally on failed calibration | — | [Local report](r48/W17-PERSON-6.md) · publication pending |
-| W17-NONFUNG-2 | NONFUNG | Closed locally on failed calibration | — | [Local report](r48/W17-NONFUNG-2.md) · publication pending |
-| W17-WASH-2 | WASH | Closed locally on failed calibration | — | [Local report](r48/W17-WASH-2.md) · publication pending |
+| W17-PERSON-5 | PERSON | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-PERSON-5.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-PERSON-6 | PERSON | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-PERSON-6.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-NONFUNG-2 | NONFUNG | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-NONFUNG-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
+| W17-WASH-2 | WASH | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-WASH-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-DERIVE-candor | DERIVE | Build | — | Awaiting implementation or inputs |
 | W17-DERIVE-emogator | DERIVE | Waiting | — | Needs W17-DERIVE-2 and 3 more |
 | W17-DERIVE-cremad | DERIVE | Waiting | — | Needs W17-DERIVE-2 and 3 more · 7,404 paired clips of 7,442, 91 actors and 2,443 rater tokens. Local use only. |
@@ -171,7 +171,7 @@ These local partitions share the worker pool. They add no studies to the denomin
 | W17-DERIVE-2 | [Stimulus timing](../design/stage-15/week17/STIMULUS.md) | 10 | 0 | 0 | 0 | 0 |
 | W17-DERIVE-2 | [Disjoint viewer forecasts](../design/stage-15/week17/TRANSFER.md) | 45 | 0 | 0 | 0 | 0 |
 | W17-DERIVE-2 | [Partner turns](../design/stage-15/week17/DIALOGUE_FORECAST.md) | 8 | 0 | 0 | 0 | 0 |
-| W17-DERIVE-2 | [Five-turn controls](../design/stage-15/week17/FIVE_TURNS.md) | 5 | 5 | 10 | 0 | 0 |
+| W17-DERIVE-2 | [Five-turn controls](../design/stage-15/week17/FIVE_TURNS.md) | 10 | 5 | 5 | 0 | 0 |
 | W17-DERIVE-2 | [Five-turn forecasts](../design/stage-15/week17/LAG_FORECASTS.md) | 0 | 0 | 0 | 8 | 0 |
 | W17-DERIVE-2 | [Short diary controls](../design/stage-15/week17/EPISODE_SHORT.md) | 20 | 0 | 0 | 0 | 0 |
 | W17-DERIVE-2 | [Diary forecasts](../design/stage-15/week17/DIARY_SERIES.md) | 5 | 0 | 0 | 0 | 0 |
