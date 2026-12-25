@@ -1,7 +1,7 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-25T16:34:01.387238+00:00.
-Including the addendum, 56/68 records have a local terminal (82.4%). GitHub verification covers 52/68 reports (76.5%). The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-25T16:41:01.154863+00:00.
+Including the addendum, 56/68 records have a local terminal (82.4%). GitHub verification covers 56/68 reports (82.4%). The following summary covers KL through KQ.
 Active study records at this check numbered 1, including W17-DERIVE-candor.
 The [verified coordinator](../design/stage-15/week17/ADVANCE.md) is waiting for the last companion. Two intake decisions and 97 reserve worlds are conditional. They count only when executed and verified.
 The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. 407 sensitivity jobs depend on the verified control worlds. No participant contrast is added.
@@ -56,12 +56,12 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-CHECK17-DERIVE-1 | CHECK17 | Interval withheld, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-DERIVE-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/237a327035652be97f8512a872f335ac4aaf6d7e) |
 | W17-SOCIAL-1 | SOCIAL | Fewer than four eligible sources, position retained · GitHub verified | — | W17-CHECK17-SOCIAL-1 · [Report](r48/W17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-CHECK17-SOCIAL-1 | CHECK17 | Fewer than four eligible sources, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
-| W17-SOCIAL-2 | SOCIAL | Combined result withheld, concurrent description only | — | W17-CHECK17-SOCIAL-2 · [Local report](r48/W17-SOCIAL-2.md) · publication pending |
-| W17-CHECK17-SOCIAL-2 | CHECK17 | Combined result withheld, concurrent description only | — | [Local report](r48/W17-CHECK17-SOCIAL-2.md) · publication pending |
+| W17-SOCIAL-2 | SOCIAL | Combined result withheld, concurrent description only · GitHub verified | — | W17-CHECK17-SOCIAL-2 · [Report](r48/W17-SOCIAL-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/38416664c8de72c6ead646187a8d60f24955dc98) |
+| W17-CHECK17-SOCIAL-2 | CHECK17 | Combined result withheld, concurrent description only · GitHub verified | — | [Report](r48/W17-CHECK17-SOCIAL-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/38416664c8de72c6ead646187a8d60f24955dc98) |
 | W17-PERSON-1 | PERSON | Closed on failed calibration · GitHub verified | — | W17-CHECK17-PERSON-1 · [Report](r48/W17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-PERSON-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
-| W17-NONFUNG-1 | NONFUNG | Primary unsupported, descriptive estimates withheld | — | W17-CHECK17-NONFUNG-1 · [Local report](r48/W17-NONFUNG-1.md) · publication pending |
-| W17-CHECK17-NONFUNG-1 | CHECK17 | Primary unsupported, descriptive estimates withheld | — | [Local report](r48/W17-CHECK17-NONFUNG-1.md) · publication pending |
+| W17-NONFUNG-1 | NONFUNG | Primary unsupported, descriptive estimates withheld · GitHub verified | — | W17-CHECK17-NONFUNG-1 · [Report](r48/W17-NONFUNG-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/38416664c8de72c6ead646187a8d60f24955dc98) |
+| W17-CHECK17-NONFUNG-1 | CHECK17 | Primary unsupported, descriptive estimates withheld · GitHub verified | — | [Report](r48/W17-CHECK17-NONFUNG-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/38416664c8de72c6ead646187a8d60f24955dc98) |
 | W17-WASH-1 | WASH | Closed on failed calibration · GitHub verified | — | W17-CHECK17-WASH-1 · [Report](r48/W17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-WASH-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-holm | CHECK17 | Verified · GitHub verified | — | [Report](r48/W17-CHECK17-holm.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |

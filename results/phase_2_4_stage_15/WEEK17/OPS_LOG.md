@@ -531,3 +531,9 @@ The [prior category screen](../../../docs/design/stage-15/week17/PLAY_SIZE.md) p
 ## December 25 UTC · Historical comparison and pair filing
 
 Block 1798216273710070000 consumed 2.562500 CPU seconds. A new split of a released interaction group would be below eleven. The identical concurrent roster creates no new partition. The independent readers agreed on the paired checks. The earlier cross-domain disclosure audit verified that no narrower description was eligible. The response estimates under hold remain local. Ten targeted tests passed. The earlier failed reader and its charged retry remain in the record. Neither pair changes the original six-test family.
+
+## December 25 UTC · Both diary pairs verified
+
+The [four diary releases](https://github.com/EmotiveAutomaton/sounding-line/commit/38416664c8de72c6ead646187a8d60f24955dc98) matched GitHub main together with the registered evidence, ledgers and digest. The four original study acknowledgements and the separate supporting checks are reconciled. The registered denominator remains six. Eligibility checks for reporting contributed no new study.
+
+At 2026-12-25T16:41:11.761558+00:00 cumulative unused Gear 2 capacity from 14:32:23 UTC was approximately 8.62 slot-hours at the nominal five-slot width, estimated from local starts and terminal times. The next admissions depend on the remaining companion and the intake gates. Local filing work and the membership checks filled part of the interval. The [return](../../../docs/exchange/WEEK17_RETURN.md) records the actual readiness of the remaining work.
