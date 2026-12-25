@@ -1,9 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-25T17:35:30.296369+00:00.
-Including the addendum, 59/68 records have a local terminal (86.8%). GitHub verification covers 56/68 reports (82.4%). The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-25T17:43:27.025745+00:00.
+Including the addendum, 59/68 records have a local terminal (86.8%). GitHub verification covers 59/68 reports (86.8%). The following summary covers KL through KQ.
 Active study records at this check numbered 1, including W17-R1-DEEP-1000-BANKS.
-The [coordinator](../design/stage-15/week17/ADVANCE.md) verified both intake terminals. R1 control continuation · 5/97 finished, 5 native workers, 87 reserved. The full tier also requires the addendum grid.
+The [coordinator](../design/stage-15/week17/ADVANCE.md) verified both intake terminals. R1 control continuation · 7/97 finished, 5 native workers, 85 reserved. The full tier also requires the addendum grid.
 The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. 407 sensitivity jobs depend on the verified control worlds. No participant contrast is added.
 Preparation jobs alone had 0 live workers, 0 reserved jobs, 380 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
 
@@ -75,10 +75,10 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-PERSON-6 | PERSON | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-PERSON-6.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-NONFUNG-2 | NONFUNG | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-NONFUNG-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-WASH-2 | WASH | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-WASH-2.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
-| W17-DERIVE-candor | DERIVE | Home-only comparison, figures withheld | — | [Local report](r48/W17-DERIVE-candor.md) · publication pending |
-| W17-DERIVE-emogator | DERIVE | Calibration hold, no human scoring | — | [Local report](r48/W17-DERIVE-emogator.md) · publication pending |
-| W17-DERIVE-cremad | DERIVE | Verified locally | — | [Local report](r48/W17-DERIVE-cremad.md) · publication pending |
-| W17-R1-DEEP-1000-BANKS | R1 | Running | — | R1 control continuation · 5/97 finished, 5 native workers, 87 reserved. The full tier also requires the addendum grid. |
+| W17-DERIVE-candor | DERIVE | Home-only comparison, figures withheld · GitHub verified | — | [Report](r48/W17-DERIVE-candor.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/b9ef8a002274e9a09083dcdd2ed4f6f84d52a830) |
+| W17-DERIVE-emogator | DERIVE | Calibration hold, no human scoring · GitHub verified | — | [Report](r48/W17-DERIVE-emogator.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/b9ef8a002274e9a09083dcdd2ed4f6f84d52a830) |
+| W17-DERIVE-cremad | DERIVE | Verified · GitHub verified | — | [Report](r48/W17-DERIVE-cremad.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/b9ef8a002274e9a09083dcdd2ed4f6f84d52a830) |
+| W17-R1-DEEP-1000-BANKS | R1 | Running | — | R1 control continuation · 7/97 finished, 5 native workers, 85 reserved. The full tier also requires the addendum grid. |
 | W17-R2-FULL-CHESS-AND-SPEECH-SWEEP | R2 | Waiting | — | Needs W17-R1-DEEP-1000-BANKS |
 | W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY | R3 | Waiting | — | Needs W17-R2-FULL-CHESS-AND-SPEECH-SWEEP |
 | W17-EXT-VOICE | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
