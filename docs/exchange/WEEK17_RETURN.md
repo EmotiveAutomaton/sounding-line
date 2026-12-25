@@ -1,7 +1,7 @@
 # Week 17 · Stage 15 · KL through KQ
 
 The roster remains open. No dry time has been recorded. Updated 2026-12-25T07:34:12.653221+00:00.
-Including the addendum, 53/68 records have a local terminal (77.9%). GitHub verification covers 47 reports. The following summary covers KL through KQ.
+Including the addendum, 53/68 records have a local terminal (77.9%). GitHub verification covers 49 reports. The following summary covers KL through KQ.
 At the last check, companion work had 5 live workers, 5 reserved jobs, 206 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
 
 42/57 registered records have local terminals (73.7%). Whole records in execution or admission total 0. An additional 0 await paired analysis and 0 await control review. The [six-position correction](r48/W17-CHECK17-holm.md) is separate from permission to publish the individual estimates.
@@ -49,8 +49,8 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-NONFUNG-2-cal | NONFUNG | Calibration failed · GitHub verified | — | [Report](r48/W17-NONFUNG-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-WASH-1-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-1-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
 | W17-WASH-2-cal | WASH | Calibration failed · GitHub verified | — | [Report](r48/W17-WASH-2-cal.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/7010cce9f441b12f5096560d54446481b790e1fd) |
-| W17-DERIVE-1 | DERIVE | Interval withheld, position retained | — | W17-CHECK17-DERIVE-1 · [Local report](r48/W17-DERIVE-1.md) · publication pending |
-| W17-CHECK17-DERIVE-1 | CHECK17 | Interval withheld, position retained | — | [Local report](r48/W17-CHECK17-DERIVE-1.md) · publication pending |
+| W17-DERIVE-1 | DERIVE | Interval withheld, position retained · GitHub verified | — | W17-CHECK17-DERIVE-1 · [Report](r48/W17-DERIVE-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/237a327035652be97f8512a872f335ac4aaf6d7e) |
+| W17-CHECK17-DERIVE-1 | CHECK17 | Interval withheld, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-DERIVE-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/237a327035652be97f8512a872f335ac4aaf6d7e) |
 | W17-SOCIAL-1 | SOCIAL | Fewer than four eligible sources, position retained · GitHub verified | — | W17-CHECK17-SOCIAL-1 · [Report](r48/W17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-CHECK17-SOCIAL-1 | CHECK17 | Fewer than four eligible sources, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-SOCIAL-2 | SOCIAL | Pair and correction checked, disclosure pending | — | W17-CHECK17-SOCIAL-2 · Protected report pending |
