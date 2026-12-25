@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## Week 17 · Paired diary filing
+
+The [diary report verifier](../tools/week17_diary_reports.py) authenticates each original primary and independent check against the unchanged family. It verifies retained inventory separately from estimates. The [transition audit](design/stage-15/week17/DIARY_DISCLOSURE.md), [play eligibility](design/stage-15/week17/PLAY_SUPPORT.md), [exact roster comparison](design/stage-15/week17/PLAY_HISTORY.md) and [group test](design/stage-15/week17/PLAY_SIZE.md) govern the two releases.
+
 ## W17-SOCIAL-3 · Discussion audits
 
 The [paired report checks](../tools/week17_companion_reports.py) verify the fourteen component receipts. The [support audit](design/stage-15/week17/PUBLIC_SUPPORT.md) and [history audit](design/stage-15/week17/PUBLIC_HISTORY.md) reconcile contributing accounts, opportunities and previous groups. Run `python -m tools.week17_companion_reports` on the workstation. The default verifies without preparing a release.

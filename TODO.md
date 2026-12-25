@@ -1,5 +1,10 @@
 # TODO: the study queue
 
+## Week 17 · Earlier diary pairs
+
+- [x] Match linked occasions and independent contributors for the two diary pairs. Preserve the original six positions.
+- [ ] Require safe historical intersections and the original measurement requirements for any broader return. Do not reopen held rows by renaming a subset.
+
 ## W17-SOCIAL-3 · Source boundaries
 
 - [x] Verify the original discussion table and replay the public roster checks for the [eligible cohort](docs/exchange/r48/W17-SOCIAL-3.md).

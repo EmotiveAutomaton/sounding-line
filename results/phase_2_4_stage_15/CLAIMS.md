@@ -4034,4 +4034,8 @@ One line per released estimate, check or inventory.
 | [S15-W17-PERSON-4](../../docs/exchange/r48/W17-PERSON-4.md) | Source hold |
 | [S15-W17-DERIVE-2](../../docs/exchange/r48/W17-DERIVE-2.md) | Descriptive |
 | [S15-W17-SOCIAL-3](../../docs/exchange/r48/W17-SOCIAL-3.md) | Descriptive |
+| [S15-W17-NONFUNG-1](../../docs/exchange/r48/W17-NONFUNG-1.md) | Unsupported |
+| [S15-W17-CHECK17-NONFUNG-1](../../docs/exchange/r48/W17-CHECK17-NONFUNG-1.md) | Unsupported |
+| [S15-W17-SOCIAL-2](../../docs/exchange/r48/W17-SOCIAL-2.md) | Descriptive |
+| [S15-W17-CHECK17-SOCIAL-2](../../docs/exchange/r48/W17-CHECK17-SOCIAL-2.md) | Check complete |
 <!-- End Week 17 evidence -->

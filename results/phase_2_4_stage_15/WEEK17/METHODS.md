@@ -423,3 +423,35 @@ Do other authors join sooner when a comment echoes earlier discussion? If a comm
 Each row gives the adjusted change in outcome standard deviations for a one standard deviation increase in one cue within this archive. Context overlap measures how much the current words help predict the preceding words. Word surprise measures how unexpected the current words are. Enter both with explicit links, controlling for thread, recent activity, emphatic language, size, clock time, last gap and position. Response speed is minus the log of one plus seconds to the next other author. Higher values mean faster replies. Count distinct other authors who ask a question or propose a hypothesis, who are new to the discussion, or who contribute at all. Brackets cover the middle 95% of 2,000 whole-thread resamples with nuisance adjustments fixed. The design conditions on participation. It cannot estimate the probability of a reply, identify who read a comment or establish a causal effect. These are overlapping opportunities and descriptive intervals.
 
 [Report and table](../../../docs/exchange/r48/W17-SOCIAL-3.md) · [Receipt](SOCIAL-3.json)
+
+### S15-W17-NONFUNG-1
+
+Can relief in one area substitute for relief in another? Relief in an unrelated area should have little effect on the next need rating after accounting for mood and the prior rating.
+
+Construct the next occasion before considering missing items. Hold out people or couples together. The full index requires separate domains and two mood controls. For narrower descriptions use training scales, adjust within person and resample whole groups 2,000 times. See the [measurement record](../../design/stage-15/week17/NONFUNG_KEYS.md). No conclusion about substitution or its absence follows. The narrower descriptions cannot replace the protected comparison.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-1.md) · [Receipt](NONFUNG-1.json)
+
+### S15-W17-CHECK17-NONFUNG-1
+
+Does a second implementation reproduce the limits of the cross-domain comparison? Relief in an unrelated area should have little effect on the next need rating after accounting for mood and the prior rating.
+
+Independently reconstruct the next occasion in time order, compare eligible groups, held folds and all paired draws. The full index requires separate domains and two mood controls. For narrower descriptions use training scales, adjust within person and resample whole groups 2,000 times. See the [measurement record](../../design/stage-15/week17/NONFUNG_KEYS.md). No conclusion about substitution or its absence follows. The narrower descriptions cannot replace the protected comparison.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-NONFUNG-1.md) · [Receipt](CHECK17-NONFUNG-1.json)
+
+### S15-W17-SOCIAL-2
+
+Does play change the link between wanting company and reporting meaning? Playfulness should weaken the concurrent link between desire for company and meaning. Benefits of play might persist into the next less playful occasion.
+
+The coefficient gives the change in the slope of standardized meaning on standardized desire for company per standard deviation of playfulness. Account for person, both main effects, cubic pleasantness and squared desire. Brackets span the central 95% of 2,000 whole-person resamples with nuisance terms fixed. The [registered comparison](../../design/stage-15/week17/PLAY.md) also requires transitions to a less playful prompt or a non-gaming day. Wanting company can reflect unmet need. The concurrent relationship cannot establish a lasting effect of play. The original six-test correction remains in force.
+
+[Report and table](../../../docs/exchange/r48/W17-SOCIAL-2.md) · [Receipt](SOCIAL-2.json)
+
+### S15-W17-CHECK17-SOCIAL-2
+
+Can a separate diary reader reproduce the registered play comparison? Playfulness should weaken the concurrent link between desire for company and meaning. Benefits of play might persist into the next less playful occasion.
+
+Walk prompts in clock order and use a separate linear algebra implementation. Compare eligibility, resampling groups and the protected comparison with the original reader. The [registered comparison](../../design/stage-15/week17/PLAY.md) also requires transitions to a less playful prompt or a non-gaming day. Wanting company can reflect unmet need. The concurrent relationship cannot establish a lasting effect of play. The original six-test correction remains in force.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-SOCIAL-2.md) · [Receipt](CHECK17-SOCIAL-2.json)

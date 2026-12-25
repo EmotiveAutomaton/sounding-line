@@ -507,3 +507,27 @@ From 14:32:23 UTC to this review an estimated 6.37 slot-hours were unused across
 ## December 25 UTC · Three companion releases verified
 
 The GitHub revision [4669ccac1](https://github.com/EmotiveAutomaton/sounding-line/commit/4669ccac16ec71a7235650c8f2fd76cd71b81fa2) matched the three Markdown reports, tables and aggregate records, the release digest and its backing registers, findings, methods and ledgers. The local publication markers match the participant timing hold and both partial descriptions. Rechecked all four block acknowledgements. The four blocks, four original attempt receipts and 28 supporting receipts are reconciled. The two earlier diary pairs still need separate disclosure work. Their acknowledgements remain open. CANDOR progressed from the first lexical pass into the second. Both conditional supervisors remained live.
+
+## December 25 UTC · PLAY membership verification
+
+At 2026-12-25T16:22:35.324680+00:00 the existing paired diary analysis and its predeclared eligibility rules passed four constructed filing checks. The [contributor review](../../../docs/design/stage-15/week17/PLAY_SUPPORT.md) compares independent membership sets and prior addendum groups. Only exposure support is calculated, with no new response model, scientific test or protected position. Review 14e0ee564b00.
+
+## December 25 UTC · Paired diary eligibility verified
+
+Block 1798215757858309500 finished with a single CPU worker and 8.343750 CPU seconds. Both membership readers and both independent partition checks agreed. The joint carry analysis cannot be disclosed. The remaining interaction diary needs a separate comparison to the earlier reported set. This is a filing check with no released effect or new study.
+
+## December 25 UTC · Interaction roster reconciliation
+
+The [historical comparison](../../../docs/design/stage-15/week17/PLAY_HISTORY.md) is restricted to the earlier published interaction diary. Two constructed tests passed. Only exact membership reuse can clear this step. No new estimate, data transfer or multiplicity position. Review e0189004f759.
+
+## December 25 UTC · Earlier interaction inventory verified
+
+Block 1798216097314576300 used 2.484375 CPU seconds. Replaying the [full set check](../../../docs/design/stage-15/week17/PLAY_HISTORY.md) confirmed an exact match for concurrent eligibility. The later-response population is distinct. Preserve the earlier table and require a separate check against its subsets before any filing.
+
+## December 25 UTC · Earlier interaction group checks
+
+The [prior category screen](../../../docs/design/stage-15/week17/PLAY_SIZE.md) passed two constructed tests. Compare published interaction groups for the distinct carry roster only. A failure to find a small split cannot clear a new population. Review b5cece282411.
+
+## December 25 UTC · Historical comparison and pair filing
+
+Block 1798216273710070000 consumed 2.562500 CPU seconds. A new split of a released interaction group would be below eleven. The identical concurrent roster creates no new partition. The independent readers agreed on the paired checks. The earlier cross-domain disclosure audit verified that no narrower description was eligible. The response estimates under hold remain local. Ten targeted tests passed. The earlier failed reader and its charged retry remain in the record. Neither pair changes the original six-test family.

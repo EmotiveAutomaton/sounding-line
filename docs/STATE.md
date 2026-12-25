@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## Week 17 · Diary filing
+
+The [play report](exchange/r48/W17-SOCIAL-2.md) distinguishes the exact earlier interaction population from later responses. The [cross-domain report](exchange/r48/W17-NONFUNG-1.md) retains the unsupported protected position and distinguishes inventory from fitted samples. See the [return](exchange/WEEK17_RETURN.md) for independent checks and publication status.
+
 ## Week 17 · Discussion support
 
 The [discussion report](exchange/r48/W17-SOCIAL-3.md) covers the eligible public forum only. Each observation requires participation from another author. Site histories, distinct speakers, clocks and private disclosure are separate dependencies. See the [return](exchange/WEEK17_RETURN.md) for remote status.

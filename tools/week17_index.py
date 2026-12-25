@@ -54,6 +54,10 @@ def build():
         action='Apply the source and calibration gates before interpretation. Keep the six positions in Holm.'
         if k=='W17-PERSON-4':
             action='Require matched questionnaire dates for a usable adjacent interval, then verify the event and comparison group.'
+        elif k in ('W17-SOCIAL-2','W17-CHECK17-SOCIAL-2'):
+            action='Keep the concurrent description separate. No carry or composite release without safe historical partitions.'
+        elif k in ('W17-NONFUNG-1','W17-CHECK17-NONFUNG-1'):
+            action='Retain the unsupported position. Require the full measurement design and separate contributor checks for any new comparison.'
         elif k=='W17-SOCIAL-3':
             action='Keep each setting separate. Require evidence of participation for any additional disclosure.'
         elif k=='W17-DERIVE-2':

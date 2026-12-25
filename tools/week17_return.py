@@ -214,6 +214,10 @@ def pair_note(lead, states):
         return 'Independent review required'
     if a['status']=='held':
         return 'Calibration hold, position retained'
+    if lead in ('SOCIAL-2','NONFUNG-1') and all((w.PUB/(key+'.json')).is_file() for key in keys):
+        if lead=='NONFUNG-1':
+            return 'Primary unsupported, descriptive estimates withheld'
+        return 'Combined result withheld, concurrent description only'
     if a['status']=='unsupported':
         if lead=='SOCIAL-1':
             return 'Fewer than four eligible sources, position retained'

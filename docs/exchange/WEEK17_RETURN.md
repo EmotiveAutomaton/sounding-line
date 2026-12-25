@@ -1,6 +1,6 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-25T16:17:40.323904+00:00.
+The roster remains open. No dry time has been recorded. Updated 2026-12-25T16:34:01.387238+00:00.
 Including the addendum, 56/68 records have a local terminal (82.4%). GitHub verification covers 52/68 reports (76.5%). The following summary covers KL through KQ.
 Active study records at this check numbered 1, including W17-DERIVE-candor.
 The [verified coordinator](../design/stage-15/week17/ADVANCE.md) is waiting for the last companion. Two intake decisions and 97 reserve worlds are conditional. They count only when executed and verified.
@@ -19,9 +19,9 @@ Each comparison keeps its original place in the six-test Holm correction. A dash
 |---:|---|---|---|---|---|
 | 1 | Does voice improve prediction beyond the words? | W17-DERIVE-1 | W17-CHECK17-DERIVE-1 | — | Interval withheld, position retained |
 | 2 | Do hesitations help understanding and cost standing in different contexts? | W17-SOCIAL-1 | W17-CHECK17-SOCIAL-1 | — | Fewer than four eligible sources, position retained |
-| 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Pair and correction checked, disclosure pending |
+| 3 | Does play reduce immediate Meaning while carrying forward other changes? | W17-SOCIAL-2 | W17-CHECK17-SOCIAL-2 | — | Combined result withheld, concurrent description only |
 | 4 | Do aspects improve on broad traits? | W17-PERSON-1 | W17-CHECK17-PERSON-1 | — | Calibration hold, position retained |
-| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Primary unsupported, descriptions under review |
+| 5 | Can relief in one domain substitute for relief in another? | W17-NONFUNG-1 | W17-CHECK17-NONFUNG-1 | — | Primary unsupported, descriptive estimates withheld |
 | 6 | Does feedback change the next decision under uncertainty? | W17-WASH-1 | W17-CHECK17-WASH-1 | — | Calibration hold, position retained |
 
 ## Work roster
@@ -56,12 +56,12 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-CHECK17-DERIVE-1 | CHECK17 | Interval withheld, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-DERIVE-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/237a327035652be97f8512a872f335ac4aaf6d7e) |
 | W17-SOCIAL-1 | SOCIAL | Fewer than four eligible sources, position retained · GitHub verified | — | W17-CHECK17-SOCIAL-1 · [Report](r48/W17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
 | W17-CHECK17-SOCIAL-1 | CHECK17 | Fewer than four eligible sources, position retained · GitHub verified | — | [Report](r48/W17-CHECK17-SOCIAL-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |
-| W17-SOCIAL-2 | SOCIAL | Pair and correction checked, disclosure pending | — | W17-CHECK17-SOCIAL-2 · Protected report pending |
-| W17-CHECK17-SOCIAL-2 | CHECK17 | Pair and correction checked, disclosure pending | — | Protected report pending |
+| W17-SOCIAL-2 | SOCIAL | Combined result withheld, concurrent description only | — | W17-CHECK17-SOCIAL-2 · [Local report](r48/W17-SOCIAL-2.md) · publication pending |
+| W17-CHECK17-SOCIAL-2 | CHECK17 | Combined result withheld, concurrent description only | — | [Local report](r48/W17-CHECK17-SOCIAL-2.md) · publication pending |
 | W17-PERSON-1 | PERSON | Closed on failed calibration · GitHub verified | — | W17-CHECK17-PERSON-1 · [Report](r48/W17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-PERSON-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-PERSON-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
-| W17-NONFUNG-1 | NONFUNG | Primary unsupported, descriptions under review | — | W17-CHECK17-NONFUNG-1 · Protected report pending |
-| W17-CHECK17-NONFUNG-1 | CHECK17 | Primary unsupported, descriptions under review | — | Protected report pending |
+| W17-NONFUNG-1 | NONFUNG | Primary unsupported, descriptive estimates withheld | — | W17-CHECK17-NONFUNG-1 · [Local report](r48/W17-NONFUNG-1.md) · publication pending |
+| W17-CHECK17-NONFUNG-1 | CHECK17 | Primary unsupported, descriptive estimates withheld | — | [Local report](r48/W17-CHECK17-NONFUNG-1.md) · publication pending |
 | W17-WASH-1 | WASH | Closed on failed calibration · GitHub verified | — | W17-CHECK17-WASH-1 · [Report](r48/W17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-WASH-1 | CHECK17 | Closed on failed calibration · GitHub verified | — | [Report](r48/W17-CHECK17-WASH-1.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/8fe6adfec5c2d5781017e01a13b0720e67f9b3ea) |
 | W17-CHECK17-holm | CHECK17 | Verified · GitHub verified | — | [Report](r48/W17-CHECK17-holm.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/014a7494fe6abeda520133742daacda246f23465) |

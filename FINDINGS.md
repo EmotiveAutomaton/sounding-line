@@ -112123,4 +112123,74 @@ Selected quantities from the full report. Brackets give the interval where avail
 Descriptive. Of 12 eligible intervals, 3 lie above zero, 1 lie below and 8 include zero. Each compares one cue and one response within a single forum. The design conditions on participation. It cannot estimate the probability of a reply, identify who read a comment or establish a causal effect. These are overlapping opportunities and descriptive intervals.
 
 SOCIAL · Descriptive evidence. No new theoretical claim. Keep each setting separate. Require evidence of participation for any additional disclosure. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-3.md).
+
+### S15-W17-NONFUNG-1
+
+Can relief in one area substitute for relief in another? Relief in an unrelated area should have little effect on the next need rating after accounting for mood and the prior rating.
+
+**Method.** Construct the next occasion before considering missing items. Hold out people or couples together. The full index requires separate domains and two mood controls. For narrower descriptions use training scales, adjust within person and resample whole groups 2,000 times. See the [measurement record](../../design/stage-15/week17/NONFUNG_KEYS.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source inventory only · Gaming diary before linking | 1284 | 1284 people |
+| Source inventory only · Diarists with adjacent study days | 961 | 961 people |
+| Source inventory only · Daily hassles | 100 | 100 couples |
+| Source inventory only · Daily needs records | 1102 | 1102 people |
+
+Unsupported. The four diaries did not support the full registered index. The same position remains in the six-test correction. Both implementations matched on the separate descriptions. No conclusion about substitution or its absence follows. The narrower descriptions cannot replace the protected comparison.
+
+NONFUNG · Infrastructure. No new theoretical claim. Retain the unsupported position. Require the full measurement design and separate contributor checks for any new comparison. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-1.md).
+
+### S15-W17-CHECK17-NONFUNG-1
+
+Does a second implementation reproduce the limits of the cross-domain comparison? Relief in an unrelated area should have little effect on the next need rating after accounting for mood and the prior rating.
+
+**Method.** Independently reconstruct the next occasion in time order, compare eligible groups, held folds and all paired draws. The full index requires separate domains and two mood controls. For narrower descriptions use training scales, adjust within person and resample whole groups 2,000 times. See the [measurement record](../../design/stage-15/week17/NONFUNG_KEYS.md).
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source inventory only · Gaming diary before linking | 1284 | 1284 people |
+| Source inventory only · Diarists with adjacent study days | 961 | 961 people |
+| Source inventory only · Daily hassles | 100 | 100 couples |
+| Source inventory only · Daily needs records | 1102 | 1102 people |
+
+Unsupported. The four diaries did not support the full registered index. The same position remains in the six-test correction. Both implementations matched on the separate descriptions. No conclusion about substitution or its absence follows. The narrower descriptions cannot replace the protected comparison.
+
+CHECK17 · Infrastructure. No new theoretical claim. Retain the unsupported position. Require the full measurement design and separate contributor checks for any new comparison. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-NONFUNG-1.md).
+
+### S15-W17-SOCIAL-2
+
+Does play change the link between wanting company and reporting meaning? Playfulness should weaken the concurrent link between desire for company and meaning. Benefits of play might persist into the next less playful occasion.
+
+**Method.** The coefficient gives the change in the slope of standardized meaning on standardized desire for company per standard deviation of playfulness. Account for person, both main effects, cubic pleasantness and squared desire. Brackets span the central 95% of 2,000 whole-person resamples with nuisance terms fixed. The [registered comparison](../../design/stage-15/week17/PLAY.md) also requires transitions to a less playful prompt or a non-gaming day.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Concurrent playfulness by desire for company | 0.0420485 [0.0130286, 0.0739426] | 174 people |
+
+Descriptive. The concurrent interaction interval is above zero. The protected comparison across three diaries remains withheld. Wanting company can reflect unmet need. The concurrent relationship cannot establish a lasting effect of play. The original six-test correction remains in force.
+
+SOCIAL · Descriptive evidence. No new theoretical claim. Keep the concurrent description separate. No carry or composite release without safe historical partitions. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-2.md).
+
+### S15-W17-CHECK17-SOCIAL-2
+
+Can a separate diary reader reproduce the registered play comparison? Playfulness should weaken the concurrent link between desire for company and meaning. Benefits of play might persist into the next less playful occasion.
+
+**Method.** Walk prompts in clock order and use a separate linear algebra implementation. Compare eligibility, resampling groups and the protected comparison with the original reader. The [registered comparison](../../design/stage-15/week17/PLAY.md) also requires transitions to a less playful prompt or a non-gaming day.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Source inventory only · Social diary with ordered responses | 174 | 174 people |
+
+Check complete. Both readers agreed on the transition fingerprints, contributor sets and protected calculation. The earlier inventory supplies no independent replication. Wanting company can reflect unmet need. The concurrent relationship cannot establish a lasting effect of play. The original six-test correction remains in force.
+
+CHECK17 · Infrastructure. No new theoretical claim. Keep the concurrent description separate. No carry or composite release without safe historical partitions. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-SOCIAL-2.md).
 <!-- End Week 17 evidence -->
