@@ -112038,4 +112038,39 @@ Selected quantities from the full report. Brackets give the interval where avail
 Descriptive only. All four PANDORA intervals include zero. The separate site comparisons describe language variability without personality scores. Writers choose communities. The site comparisons cannot establish a trait interaction or a change in personality.
 
 PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-3.md).
+
+### S15-W17-DERIVE-1
+
+Does a speaker’s voice help predict self-description beyond the transcript? Adding voice to words should improve prediction in new groups of speakers. The expected advantage was larger for especially polite speech.
+
+**Method.** Compare transcript predictions with predictions that also use voice. Hold linked speakers and partners together. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Assigned Holm value for the unsupported position | 1 | 6 tests |
+| Source inventory only · self-descriptions | 132 | 132 people |
+| Source inventory only · observer descriptions | 205 | 205 people |
+
+Unsupported. Both implementations reproduced a collapsed interval. The family correction retained this comparison without treating it as evidence. The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.
+
+DERIVE · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-1.md).
+
+### S15-W17-CHECK17-DERIVE-1
+
+Can an independent reconstruction verify the speech comparison? Adding voice to words should improve prediction in new groups of speakers. A second implementation should reproduce the comparison.
+
+**Method.** Reconstruct the speaker and partner links, training groups and paired resamples independently. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Assigned Holm value for the unsupported position | 1 | 6 tests |
+| Source inventory only · self-descriptions | 132 | 132 people |
+
+Unsupported. Both implementations reproduced a collapsed interval. The family correction retained this comparison without treating it as evidence. The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.
+
+CHECK17 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-DERIVE-1.md).
 <!-- End Week 17 evidence -->

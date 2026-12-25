@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 25 UTC · Protected voice comparison
+
+The original Stage 3 pair and its recovery receipt agree with the independent [fit diagnostic](design/stage-15/week17/VOICE_FIT_AUDIT.md). The [voice report](exchange/r48/W17-DERIVE-1.md) and [independent check](exchange/r48/W17-CHECK17-DERIVE-1.md) carry the interval hold. The public rows reproduce the earlier source inventory and the existing family assignment. No participant estimate was released.
+
 ## December 25 UTC · Week 17 reporting review
 
 The [return](exchange/WEEK17_RETURN.md) separates completed records from verified releases. The [family check](exchange/r48/W17-CHECK17-holm.md) keeps all six positions, including unavailable tests. The [source check](exchange/r48/W17-SOCIAL-1.md) and [independent check](exchange/r48/W17-CHECK17-SOCIAL-1.md) agree on the coverage limit. Five companion calibrations closed without human comparisons. The [couples](exchange/r48/W17-SOCIAL-4.md) and [writers](exchange/r48/W17-PERSON-3.md) reports give only the permitted descriptions. The remaining paired reports need contributor or interval review before release.

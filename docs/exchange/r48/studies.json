@@ -29897,5 +29897,39 @@
     "headline": "PANDORA · predictive R squared difference",
     "record": "results/phase_2_4_stage_15/WEEK17/PERSON-3.json",
     "class": "S"
+  },
+  "W17-DERIVE-1": {
+    "week": 17,
+    "question": "Does a speaker’s voice help predict self-description beyond the transcript?",
+    "short": "Does a speaker’s voice help predict self-description beyond the transcript?",
+    "prediction": "Adding voice to words should improve prediction in new groups of speakers. The expected advantage was larger for especially polite speech.",
+    "source": "Seamless Interaction under CC BY-NC 4.0. Inventory counts below come from the published source check.",
+    "sample": "Observations count recording sides with matching files. Neither inventory row counts the final analysis sample.",
+    "method": "Compare transcript predictions with predictions that also use voice. Hold linked speakers and partners together. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports.",
+    "verdict": "Unsupported",
+    "basis": "Both implementations reproduced a collapsed interval. The family correction retained this comparison without treating it as evidence.",
+    "limit": "The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.",
+    "withheld": "The [fit audit](../../design/stage-15/week17/VOICE_FIT_AUDIT.md) withholds the human estimates. This includes the original split, polite speech, single-cue, word-only and observer comparisons. A new eligible test needs a noncollapsed interval and verified contributor groups. No replacement test enters this family.",
+    "status": "Human estimates withheld · interval collapsed",
+    "headline": "Assigned Holm value for the unsupported position",
+    "record": "results/phase_2_4_stage_15/WEEK17/DERIVE-1.json",
+    "class": "P"
+  },
+  "W17-CHECK17-DERIVE-1": {
+    "week": 17,
+    "question": "Can an independent reconstruction verify the speech comparison?",
+    "short": "Can an independent reconstruction verify the speech comparison?",
+    "prediction": "Adding voice to words should improve prediction in new groups of speakers. A second implementation should reproduce the comparison.",
+    "source": "Seamless Interaction under CC BY-NC 4.0. Inventory counts below come from the published source check.",
+    "sample": "Observations count recording sides with matching files. The fitted sample size remains withheld.",
+    "method": "Reconstruct the speaker and partner links, training groups and paired resamples independently. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports.",
+    "verdict": "Unsupported",
+    "basis": "Both implementations reproduced a collapsed interval. The family correction retained this comparison without treating it as evidence.",
+    "limit": "The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.",
+    "withheld": "The [fit audit](../../design/stage-15/week17/VOICE_FIT_AUDIT.md) withholds the human estimates. The verification supplies no independent effect or additional test. A new eligible test needs a noncollapsed interval and verified contributor groups. No replacement test enters this family.",
+    "status": "Human estimates withheld · interval collapsed",
+    "headline": "Assigned Holm value for the unsupported position",
+    "record": "results/phase_2_4_stage_15/WEEK17/CHECK17-DERIVE-1.json",
+    "class": "P"
   }
 }

@@ -4029,4 +4029,6 @@ One line per released estimate, check or inventory.
 | [S15-W17-WASH-2](../../docs/exchange/r48/W17-WASH-2.md) | Held by calibration |
 | [S15-W17-SOCIAL-4](../../docs/exchange/r48/W17-SOCIAL-4.md) | Descriptive only |
 | [S15-W17-PERSON-3](../../docs/exchange/r48/W17-PERSON-3.md) | Descriptive only |
+| [S15-W17-DERIVE-1](../../docs/exchange/r48/W17-DERIVE-1.md) | Unsupported |
+| [S15-W17-CHECK17-DERIVE-1](../../docs/exchange/r48/W17-CHECK17-DERIVE-1.md) | Unsupported |
 <!-- End Week 17 evidence -->

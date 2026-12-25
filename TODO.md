@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 25 UTC · Voice interval review
+
+The [lead](docs/exchange/r48/W17-DERIVE-1.md) and [independent check](docs/exchange/r48/W17-CHECK17-DERIVE-1.md) reproduce the same interval hold. Keep their single position in the six-test family. Do not use the assigned family value as an effect estimate. The separate CANDOR description and historical contributor checks for the other pairs remain open.
+
 ## December 25 UTC · Week 17 follow-through
 
 Follow the [return](docs/exchange/WEEK17_RETURN.md) for the unfinished units. Verify the five-turn controls before admitting forecasts. Finish the contributor and interval reviews for DERIVE-1, SOCIAL-2 and NONFUNG-1 and their independent checks before filing those pairs. Keep the six original positions and the separate addendum. Check R47 at the next handoff.

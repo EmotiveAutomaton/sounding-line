@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## December 25, 2026 · Checking the original speech approval
+
+The [speech report check](../tools/week17_voice_reports.py) matches the original paired approval to the post-restart controller, both worker receipts, the independent fit diagnostic and the six-test correction. It rejects a changed pair or a digest of the later job list substituted for the original approval. The [tests](../tests/test_week17_voice_reports.py) also check that only prior public inventory and decision rows enter the tables. A reproduced interval collapse leaves the lead unsupported.
+
 ## December 23, 2026 · Trait calibration and speech readers
 
 The [trait calibration](exchange/r48/W17-PERSON-1-cal.md) missed recovery at the required dose on transfer, diary and joint detection. Two recounts agreed on all five conditions, including the false-call and ordering checks. The [diary sensitivity](exchange/r48/W17-PERSON-1-shape.md) replicated the recovery failure with the eligible diary lengths. It changes sample size and imbalance together. Keep the human comparison closed.

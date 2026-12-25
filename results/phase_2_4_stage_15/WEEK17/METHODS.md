@@ -383,3 +383,19 @@ Do traits predict language better under less uniform community norms? Difference
 Remove the focal writer before measuring community norms. Compare five-fold predictive R squared across contexts. Estimate within-writer slopes for openness, extraversion plus agreeableness, and conscientiousness minus neuroticism. Site rows compare within-tag marker variance across the more and less ambiguous halves. Intervals use 2,000 whole-writer draws conditional on fitted predictions and norms. Writers choose communities. The site comparisons cannot establish a trait interaction or a change in personality.
 
 [Report and table](../../../docs/exchange/r48/W17-PERSON-3.md) · [Receipt](PERSON-3.json)
+
+### S15-W17-DERIVE-1
+
+Does a speaker’s voice help predict self-description beyond the transcript? Adding voice to words should improve prediction in new groups of speakers. The expected advantage was larger for especially polite speech.
+
+Compare transcript predictions with predictions that also use voice. Hold linked speakers and partners together. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports. The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.
+
+[Report and table](../../../docs/exchange/r48/W17-DERIVE-1.md) · [Receipt](DERIVE-1.json)
+
+### S15-W17-CHECK17-DERIVE-1
+
+Can an independent reconstruction verify the speech comparison? Adding voice to words should improve prediction in new groups of speakers. A second implementation should reproduce the comparison.
+
+Reconstruct the speaker and partner links, training groups and paired resamples independently. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports. The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-DERIVE-1.md) · [Receipt](CHECK17-DERIVE-1.json)
