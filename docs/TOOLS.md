@@ -1,5 +1,17 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## W17-SOCIAL-3 · Discussion audits
+
+The [paired report checks](../tools/week17_companion_reports.py) verify the fourteen component receipts. The [support audit](design/stage-15/week17/PUBLIC_SUPPORT.md) and [history audit](design/stage-15/week17/PUBLIC_HISTORY.md) reconcile contributing accounts, opportunities and previous groups. Run `python -m tools.week17_companion_reports` on the workstation. The default verifies without preparing a release.
+
+## W17-DERIVE-2 · Paired report verification
+
+The [paired projection](../tools/week17_companion_reports.py) verifies both rivals, retained ballot assignments, earlier membership, interval width and local ties. A complete film inventory did not prove full contribution. Separate stimulus and rating membership checks suppress both panels. Three constructed tests passed. The [report](exchange/r48/W17-DERIVE-2.md) preserves the scope of the eligible sources.
+
+## W17-PERSON-4 · Timing report check
+
+The [source audit](design/stage-15/week17/FAMILY_TIMING.md) found no dated pair. The [report check](../tools/week17_timing_report.py) authenticates the source hold and rejects altered timing coverage, charges, released values and participant counts. The ledger accepts an empty report only for this checked source disposition. Both constructed tests passed.
+
 ## December 25, 2026 · Checking the original speech approval
 
 The [speech report check](../tools/week17_voice_reports.py) matches the original paired approval to the post-restart controller, both worker receipts, the independent fit diagnostic and the six-test correction. It rejects a changed pair or a digest of the later job list substituted for the original approval. The [tests](../tests/test_week17_voice_reports.py) also check that only prior public inventory and decision rows enter the tables. A reproduced interval collapse leaves the lead unsupported.

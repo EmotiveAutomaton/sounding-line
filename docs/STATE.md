@@ -1,5 +1,17 @@
 # STATE: the agent's operational file
 
+## Week 17 · Discussion support
+
+The [discussion report](exchange/r48/W17-SOCIAL-3.md) covers the eligible public forum only. Each observation requires participation from another author. Site histories, distinct speakers, clocks and private disclosure are separate dependencies. See the [return](exchange/WEEK17_RETURN.md) for remote status.
+
+## Week 17 · Within-source reporting
+
+The [paired comparison](exchange/r48/W17-DERIVE-2.md) is descriptive. The eligible public table covers acted speech and annotation. The protected comparisons are unchanged. See the [roster](exchange/WEEK17_RETURN.md) for publication status.
+
+## Week 17 · Assessment timing
+
+The [PERSON-4 report](exchange/r48/W17-PERSON-4.md) records a timing hold. The source audit used only metadata. A new timing release is the resumption event. The [roster](exchange/WEEK17_RETURN.md) tracks publication separately.
+
 ## December 25 UTC · Protected voice comparison
 
 The original Stage 3 pair and its recovery receipt agree with the independent [fit diagnostic](design/stage-15/week17/VOICE_FIT_AUDIT.md). The [voice report](exchange/r48/W17-DERIVE-1.md) and [independent check](exchange/r48/W17-CHECK17-DERIVE-1.md) carry the interval hold. The public rows reproduce the earlier source inventory and the existing family assignment. No participant estimate was released.

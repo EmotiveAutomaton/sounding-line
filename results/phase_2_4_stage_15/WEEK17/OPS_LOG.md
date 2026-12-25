@@ -456,3 +456,50 @@ The [family change checks](../../../docs/design/stage-15/week17/FAMILY_CHANGE.md
 Matched the plans for 1798173422221892100, 1798173384215375200, 1798173413308310900, 1798175233977196900 and 1798175635180340400 to the ten reviewed attempts. The jobs used 931.6875 CPU seconds in Gear 2 with one numerical thread each. This charge is already in the per-job ledger. The review checked the input pins, checkpoints, native exits, cost receipts and completed outputs.
 
 Run `python -m tools.week17_batch_reports` on the workstation to check the reports from saved evidence. The paired source review and five synthetic controls did not open a human comparison. The family check preserved all six positions and reproduced the adjustment across 63 nonempty subsets. The two descriptions retain the approved writer form, separate site summaries and the eligible complete couple panel. Omitted rows need distinct contributors and sufficient overlap and complement counts. None of these receipts clears the separate individual estimates for the three outstanding pairs.
+
+## December 25 UTC · Four companion blocks reconciled
+
+At 2026-12-25T15:29:33.475922+00:00 all four native owners and children had exited. The signed items, launch reservations, charges, terminal digests and eight delivery identities matched. The three successful assemblies replayed their checkpoints. These four attempts used 16.25 CPU seconds in total, excluding the component fits already charged separately.
+
+| Block | Attempt | CPU seconds | Disposition |
+|---|---|---:|---|
+| 1798205932577067100 | SOCIAL-3 | 2.890625 | Component inventory complete. Apply source-specific reporting checks. |
+| 1798206981817730600 | DERIVE-2 | 2.828125 | Exit 1 on the unreduced comment count. No estimate. |
+| 1798207818166279200 | DERIVE-2-repair1 | 5.953125 | Retained denominator verified across the same saved comparisons. |
+| 1798209135536390300 | PERSON-4 | 4.578125 | Source timing check complete. Neither interval has the required pair of questionnaire dates. |
+
+The [retained forecast audit](../../../docs/design/stage-15/week17/DERIVE_RETAINED.md) reconciles the initial and retained comment populations. The unchanged fits and both attempts remain on record. Close only the superseded failure and its failed block on this operational evidence. Successful terminals and their blocks require verified reporting.
+
+## December 25 UTC · Questionnaire timing disposition
+
+Replayed the dictionary-only check against the original module and validated the empty table with two constructed tests. The [PERSON-4 source hold](../../../docs/exchange/r48/W17-PERSON-4.md) contains no sample estimate. No participant rows were requested and no release form was selected.
+
+## December 25 UTC · SOCIAL-3 contributor reconciliation
+
+At 2026-12-25T15:37:55.034438+00:00 six public archive checks passed the constructed timing and membership fixtures. The [support audit](../../../docs/design/stage-15/week17/PUBLIC_SUPPORT.md) compares the original eligible windows with distinct contributors and their complements. No new outcome fit or protected comparison. Admission still requires the shared CPU and memory controls. Review 2fa6e6db6bf4.
+
+## December 25 UTC · Six public membership checks verified
+
+Block 1798213078865976500 passed all six eligibility replays after two constructed tests. All six native children and their supervisor exited. The charges total 166.703125 CPU seconds. Each eligible thread and opportunity count matched the original analysis. Contributor and complement tests passed within the six archives. A separate comparison with earlier release populations remains necessary. These checks add no independent study or model fit.
+
+## December 25 UTC · Earlier public discussion groups
+
+At 2026-12-25T15:53:18.964683+00:00 the [historical checks](../../../docs/design/stage-15/week17/PUBLIC_HISTORY.md) passed three constructed tests for account boundaries and overlapping cells. The review covers the same six archives, compares eligibility with earlier groups and withholds results on incomplete proof. No new outcome contrast. Review 1d008e3a4438.
+
+## December 25 UTC · DERIVE-2 reporting boundary
+
+Replayed the repaired manifest and five saved ballot forecasts. The initial full-panel check refused the film projection. The per-bin contribution check applied the same eleven-person rule to each rating and stimulus mask and their complements. Both film arms remain withheld. The release checks accepted the complete actor and judge rosters. Three constructed tests and the R48 checks passed. Only the original held predictions were used. No protected position or global ordering follows.
+
+## December 25 UTC · History worker profile recovery
+
+All six original workers in 1798214004320697100 failed their device profile assertion before any source computation. Their receipts and 19.296875 CPU seconds remain recorded. Set the CPU profile in the native entry point before loading numerical modules. The original device assertion and live guard remain mandatory for every retry.
+
+## December 25 UTC · Post-import profile check
+
+Setting the device environment on entry did not survive the existing imports. All six second starts in 1798214375828400000 failed before source work and account for 19.593750 additional CPU seconds. Restored the current CPU-only settings after registration. A fresh Python process imported the readers, ran each fixture, checked native numerical pools and passed the original environment guard. The shared dispatcher and attempt limit remain unchanged.
+
+## December 25 UTC · Discussion audit and report
+
+At 2026-12-25T16:07:17.064193+00:00 the original fourteen component checks, six public contributor replays and six historical checks were verified. Two prior sets of six starts stopped at the thread guard. The import changed the thread setting from one to two. The tested post-import profile reports one thread in each native pool. The four auxiliary blocks used 479.125000 CPU seconds including every failed start. The eligible forum passed the membership and historical intersection screens. Three sites failed the writer overlap screen and two produced small groups against the earlier editor tables. All five remain withheld. All fixtures and report checks passed. No new fit or protected position was introduced.
+
+From 14:32:23 UTC to this review an estimated 6.37 slot-hours were unused across the five Gear 2 slots, measured from worker start to terminal or this review. CANDOR remained active. The other slots served release checks when qualified. The profile failure, implementation and verification time and the dependency on CANDOR prevented continuous use. Intake and the reserve chain retain separate supervisor checks.

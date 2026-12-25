@@ -1,5 +1,20 @@
 # TODO: the study queue
 
+## W17-SOCIAL-3 · Source boundaries
+
+- [x] Verify the original discussion table and replay the public roster checks for the [eligible cohort](docs/exchange/r48/W17-SOCIAL-3.md).
+- [ ] Require supported historical groups before any additional site release, speaker evidence for meetings, timestamps for phone calls and the separate disclosure decision for private calls.
+
+## W17-DERIVE-2 · Within-source comparisons
+
+- [x] Reconcile the corrected comment population, both paired rivals and the [verified reporting subset](docs/exchange/r48/W17-DERIVE-2.md).
+- [ ] Require matched contributor evidence and safe historical partitions for any additional release. Retain the original ranking scope and sealed-source controls.
+
+## W17-PERSON-4 · Source timing
+
+- [x] Verify the two adjacent assessment intervals and record the [source hold](docs/exchange/r48/W17-PERSON-4.md).
+- [ ] Reopen only if the archive supplies authenticated questionnaire return dates for an adjacent pair. Check event dates and stable comparisons before any participant analysis.
+
 ## December 25 UTC · Voice interval review
 
 The [lead](docs/exchange/r48/W17-DERIVE-1.md) and [independent check](docs/exchange/r48/W17-CHECK17-DERIVE-1.md) reproduce the same interval hold. Keep their single position in the six-test family. Do not use the assigned family value as an effect estimate. The separate CANDOR description and historical contributor checks for the other pairs remain open.

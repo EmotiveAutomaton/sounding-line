@@ -39,13 +39,26 @@ def build():
         card=k.split('-')[1]
         with (rr.OUT/(k+'.csv')).open(encoding='utf8',newline='') as f:
             t=list(csv.DictReader(f))
-        main=next(v for v in t if v['quantity']==s['headline'])
-        note=main['quantity']+' = '+rr.effect(main)+'. '+s['basis']
+        if t:
+            main=next(v for v in t if v['quantity']==s['headline'])
+            note=main['quantity']+' = '+rr.effect(main)+'. '+s['basis']
+        else:
+            if (k!='W17-PERSON-4' or s.get('headline') is not None or s['class']!='S'
+                    or rec['scope']!='support' or rec['released_rows']!=0
+                    or rec['table_sha256']!=filehash(rr.OUT/(k+'.csv'))):
+                raise ValueError('Unexpected empty Week 17 report')
+            note=s['no_headline']+'. '+s['basis']
         kind='run'
         status='No new theoretical claim'
         change='Infrastructure' if rec['scope'] in ('fixture','synthetic','support','replay') else 'Descriptive evidence'
         action='Apply the source and calibration gates before interpretation. Keep the six positions in Holm.'
-        if k=='W17-PERSON-1-cal' and not rec['decision']['passed']:
+        if k=='W17-PERSON-4':
+            action='Require matched questionnaire dates for a usable adjacent interval, then verify the event and comparison group.'
+        elif k=='W17-SOCIAL-3':
+            action='Keep each setting separate. Require evidence of participation for any additional disclosure.'
+        elif k=='W17-DERIVE-2':
+            action='Keep timescales and observation units separate. Do not use a descriptive ranking to select a protected test.'
+        elif k=='W17-PERSON-1-cal' and not rec['decision']['passed']:
             action='File paired control refusals after all sixteen banks. Keep the diary sensitivity separate.'
         elif k=='W17-PERSON-1-shape':
             action='Preserve the original gate and count this sensitivity outside the six tests.'
@@ -70,6 +83,8 @@ def build():
         details=[anchor,'',s['question']+' '+s['prediction'],'','**Method.** '+s['method'],'',
                  'Selected quantities from the full report. Brackets give the interval where available.','',
                  '| Quantity | Estimate | Size |','|---|---:|---:|']
+        if not t:
+            details=details[:6]+[s['no_headline']+'.']
         selected=t[:3] if k=='W17-PERSON-1-cal' else t[:4]
         if k=='W17-PERSON-1-shape':
             selected=[r for r in t if '0.22 SD plant' in r['quantity']]

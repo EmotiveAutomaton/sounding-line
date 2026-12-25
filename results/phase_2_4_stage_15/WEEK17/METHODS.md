@@ -399,3 +399,27 @@ Can an independent reconstruction verify the speech comparison? Adding voice to 
 Reconstruct the speaker and partner links, training groups and paired resamples independently. Choose separate penalties inside training and compare both fits on the same residual scale. The table repeats one family assignment shared by both reports. The comparison cannot establish whether voice adds information. The separate CANDOR study is outside this decision.
 
 [Report and table](../../../docs/exchange/r48/W17-CHECK17-DERIVE-1.md) · [Receipt](CHECK17-DERIVE-1.json)
+
+### S15-W17-PERSON-4
+
+Do baseline traits predict more change after a major life event? Traits should predict more change following involuntary job loss, retirement or widowhood than over a stable period.
+
+Check the timing fields twice for each adjacent wave pair. A valid comparison requires a baseline assessment before the event and a later assessment after it. Fieldwork periods and telephone interview dates cannot establish when respondents completed their questionnaires. The prediction remains untested.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-4.md) · [Receipt](PERSON-4.json)
+
+### S15-W17-DERIVE-2
+
+Which forecasts improve on simple alternatives within each measurement setting? Fast changes should matter for individual traces. Shared dynamics should matter for interacting groups. The separate annotation task tests whether a mixture predicts another judgment better.
+
+Positive differences in held log score favor the candidate. Forecast speech spectra one second ahead. Compare each method with both rivals on identical clips and rank within outcome by gain over smooth drift, retaining ties. For annotation, compare a mixture with a single latent label and a marginal prior. Give comments equal weight. The first vote draw is primary and four more check sensitivity. Brackets span the central 95% of 2,000 resamples of actors, comments or judges. See the [registered methods](../../design/stage-15/week17/SHEET_2026-12-23.md). Intervals condition on the fitted models. The annotation task measures agreement about comments. These tasks cannot establish a common ranking across time scales.
+
+[Report and table](../../../docs/exchange/r48/W17-DERIVE-2.md) · [Receipt](DERIVE-2.json)
+
+### S15-W17-SOCIAL-3
+
+Do other authors join sooner when a comment echoes earlier discussion? If a comment makes earlier discussion easier to follow, more authors may join sooner. Surprising words or explicit connections might account for that pattern.
+
+Each row gives the adjusted change in outcome standard deviations for a one standard deviation increase in one cue within this archive. Context overlap measures how much the current words help predict the preceding words. Word surprise measures how unexpected the current words are. Enter both with explicit links, controlling for thread, recent activity, emphatic language, size, clock time, last gap and position. Response speed is minus the log of one plus seconds to the next other author. Higher values mean faster replies. Count distinct other authors who ask a question or propose a hypothesis, who are new to the discussion, or who contribute at all. Brackets cover the middle 95% of 2,000 whole-thread resamples with nuisance adjustments fixed. The design conditions on participation. It cannot estimate the probability of a reply, identify who read a comment or establish a causal effect. These are overlapping opportunities and descriptive intervals.
+
+[Report and table](../../../docs/exchange/r48/W17-SOCIAL-3.md) · [Receipt](SOCIAL-3.json)
