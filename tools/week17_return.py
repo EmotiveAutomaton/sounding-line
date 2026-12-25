@@ -205,13 +205,100 @@ def pair_note(lead, states):
         correction.pair(lead,a,b)
     except ValueError as exc:
         if str(exc)=='Collapsed or incomplete bootstrap':
+            if lead=='DERIVE-1' and states.get(w.HOLM,('build',))[0]=='file':
+                rows=read(guard.authenticated(w.HOLM)[0]/'RESULT.json')['rows']
+                item,=[row for row in rows if row['lead']==lead]
+                require(item['status']=='unsupported' and item['tail']==1,'Voice interval audit')
+                return 'Interval withheld, position retained'
             return 'Interval review required'
         return 'Independent review required'
     if a['status']=='held':
         return 'Calibration hold, position retained'
     if a['status']=='unsupported':
+        if lead=='SOCIAL-1':
+            return 'Fewer than four eligible sources, position retained'
         return 'Primary unsupported, descriptions under review'
+    if states.get(w.HOLM,('build',))[0]=='file':
+        return 'Pair and correction checked, disclosure pending'
     return 'Pair matched, awaiting disclosure and Holm'
+
+
+def component_status(lines):
+    """Count preparation work by native assignment, independently of study progress."""
+    from runners.drive.cards import week17_joint_records as auth
+    from runners.stage9.process_identity import is_same_live_process
+    groups=[
+        ('DERIVE-2','Actor folds','burst','BURST'),
+        ('DERIVE-2','Rater controls','distributions','RATER_DISTRIBUTIONS'),
+        ('DERIVE-2','Retained ballot controls','questionnaire','MARKED'),
+        ('DERIVE-2','Shared room controls','group_series','ROOM_CONTROLS'),
+        ('DERIVE-2','Room clocks and acoustic grid','dialogue_series','ROOM_CLOCKS'),
+        ('DERIVE-2','Whole-meeting forecasts','room_forecast','ROOM_FORECASTS'),
+        ('DERIVE-2','Held-out raters','sequence_join','RATER_FORECAST'),
+        ('DERIVE-2','Paired speech','vocal','VOCAL'),
+        ('DERIVE-2','Film and viewer clocks','film','FILM'),
+        ('DERIVE-2','Held films and raters','dialog_temporal','CROSSFILM'),
+        ('DERIVE-2','Stimulus timing','episode','STIMULUS'),
+        ('DERIVE-2','Disjoint viewer forecasts','diffusion','TRANSFER'),
+        ('DERIVE-2','Partner turns','annomi','DIALOGUE_FORECAST'),
+        ('DERIVE-2','Five-turn controls','turn_lag','FIVE_TURNS'),
+        ('DERIVE-2','Five-turn forecasts','turn_endpoint','LAG_FORECASTS'),
+        ('DERIVE-2','Short diary controls','diary_temporal','EPISODE_SHORT'),
+        ('DERIVE-2','Diary forecasts','panel_series','DIARY_SERIES'),
+        ('SOCIAL-3','Discussion sites','forums','FORUMS'),
+        ('SOCIAL-3','Room recordings','discussion','DISCUSSION'),
+        ('SOCIAL-3','Forum and phone clocks','dialogue_sources','CONVERSATION_CLOCKS'),
+        ('SOCIAL-4','Support dialogues','conversation','CONVERSATION'),
+        ('SOCIAL-4','Couple panels','support_pairs','SUPPORT_PAIRS'),
+        ('PERSON-3','Community norms','language','LANGUAGE')]
+    import importlib
+    rows=[]
+    total=Counter()
+    families={}
+    for k,name,source,doc in groups:
+        path=REPO/'runners/drive/cards'/('week17_'+source+'.py')
+        if not path.exists():
+            continue
+        op=importlib.import_module('runners.drive.cards.week17_'+source)
+        counts=Counter()
+        for u in op.UNITS:
+            attempts=sorted([d for d in w.RAW.glob(u+'*') if d.name==u or
+                             d.name.removeprefix(u+'-repair').isdigit()],key=lambda d:len(d.name))
+            if not attempts:
+                counts['new']+=1
+                continue
+            d=attempts[-1]
+            if (d/'COMPLETE.json').exists():
+                if d.name==u:
+                    auth.engineering(u)
+                else:
+                    c=read(d/'COMPLETE.json')
+                    require(c['unit']==u and c['verified'] and all(
+                        filehash(d/(k.upper()+'.json'))==c[k+'_sha256']
+                        for k in ['cost','result','checks']),'Component receipt')
+                counts['done']+=1
+                continue
+            if (d/'FAILED.json').exists():
+                counts['inspect']+=1
+                continue
+            block=w.STATE/'blocks'/read(d/'RESERVATION.json')['block']
+            if (d/'CHILD.json').exists() and is_same_live_process(read(d/'CHILD.json')['native']):
+                counts['live']+=1
+            elif not (block/'BLOCK_DONE.json').exists() and is_same_live_process(read(block/'PLAN.json')['owner']):
+                counts['reserved']+=1
+            else:
+                counts['inspect']+=1
+        total.update(counts)
+        families.setdefault(k,Counter()).update(counts)
+        row=' | '.join(str(counts[s]) for s in ('done','live','reserved','new','inspect'))
+        rows.append(f'| W17-{k} | [{name}](../design/stage-15/week17/{doc}.md) | {row} |')
+    if rows:
+        lines.extend(['','## Companion work in progress','',
+            'These local partitions share the worker pool. They add no studies to the denominator. A reservation becomes running only after native identity verification. Finished partitions still require their parent analysis and publication.','',
+            '| Parent | Component | Completed | Running | Reserved | To start | Inspect |',
+            '|---|---|---:|---:|---:|---:|---:|',*rows])
+        lines.insert(3,f'At the last check, companion work had {total["live"]} live workers, {total["reserved"]} reserved jobs, {total["done"]} completed jobs and {total["inspect"]} needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.')
+    return families
 
 
 def refresh(coverage=False):
@@ -262,8 +349,8 @@ def refresh(coverage=False):
     lines=['# Week 17 · Stage 15 · KL through KQ','',
       'The roster remains open. No dry time has been recorded. Updated '+at+'.','',
       f'{n}/{len(active)} registered records have local terminals ({n/len(active):.1%}). '
-      f'{counts["running"]} running, {counts["waiting"]} admitted and {len(queued)-closure_count} queued for paired analysis and {closure_count} queued for control-only review. '
-      'GitHub verification is a separate requirement. No protected Week 17 result is claimed.','',
+      f'Whole records in execution or admission total {counts["running"]+counts["waiting"]}. An additional {len(queued)-closure_count} await paired analysis and {closure_count} await control review. '
+      'The [six-position correction](r48/W17-CHECK17-holm.md) is separate from permission to publish the individual estimates.','',
       '[Registration](../design/stage-15/week17/DESIGN.md) · [Preflight review](../design/stage-15/week17/GPT_PREFLIGHT_REVIEW.md) · [Operations](../../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md)','',
       '## Protected comparisons','',
       'Each comparison keeps its original place in the six-test Holm correction. A dash means no checked estimate is available.','',
@@ -316,6 +403,8 @@ def refresh(coverage=False):
             if k in w.CALS:
                 gate=read(w.completed(k)/'RESULT.json')['decision']
                 word='Calibration passed locally' if gate['passed'] else 'Calibration failed locally'
+            if k in w.COMPANIONS and read(w.completed(k)/'RESULT.json').get('status')=='held':
+                word='Closed locally on failed calibration'
             if k in w.PAIRS and read(w.completed(k)/'RESULT.json')['primary']['status']=='held':
                 word='Closed locally on failed calibration'
             e='Local report · publication pending' if (DEST.parent/'r48'/('W17-'+k+'.md')).is_file() else 'Verified · report pending'
@@ -366,6 +455,19 @@ def refresh(coverage=False):
     published=sum(item['state']=='closed' for item in new)
     shape_status(lines,new,review)
     reader_status(lines,new,review)
+    components=component_status(lines)
+    for key,tally in components.items():
+        if states[key][0]!='build':
+            continue
+        detail=(f'{tally["live"]} live, {tally["reserved"]} reserved, {tally["done"]} completed '
+                f'and {tally["inspect"]} held across the built components. Additional preparation remains.')
+        state='Running components' if tally['live'] else 'Reserved components' if tally['reserved'] else 'Build remaining sources'
+        for i,line in enumerate(lines):
+            if line.startswith('| W17-'+key+' |') and 'Awaiting implementation or inputs' in line:
+                lines[i]=line.replace('| Build |','| '+state+' |').replace('Awaiting implementation or inputs',detail)
+        for entry in new:
+            if entry['card']=='W17-'+key and entry['state']=='build':
+                entry['evidence']=detail
     lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published} reports. The following summary covers KL through KQ.')
     DEST.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     if coverage:

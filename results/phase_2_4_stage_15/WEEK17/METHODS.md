@@ -303,3 +303,83 @@ Does the second check confirm the hold on feedback? Allow at most ten false call
 The target is the next decision following feedback. Reconstruct the refusal in the independent module and compare its identifiers and decision with the primary record. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
 
 [Report and table](../../../docs/exchange/r48/W17-CHECK17-WASH-1.md) · [Receipt](CHECK17-WASH-1.json)
+
+### S15-W17-SOCIAL-1
+
+Can the available recordings test both benefits and costs of hesitation? Hesitations should help uptake in collaborative settings but cost standing during evaluation. The comparison requires four eligible sources.
+
+Match the recorded session graph to utterance times and acoustic availability. Check whether each edition could supply the registered outcome and timing controls together. An upper bound does not establish that every remaining source is eligible.
+
+[Report and table](../../../docs/exchange/r48/W17-SOCIAL-1.md) · [Receipt](SOCIAL-1.json)
+
+### S15-W17-CHECK17-SOCIAL-1
+
+Does independent source reconstruction permit the hesitation test? Hesitations should help uptake in collaborative settings but cost standing during evaluation. The comparison requires four eligible sources.
+
+Rebuild the session graph and time fields independently. Check whether each edition could supply the registered outcome and timing controls together. An upper bound does not establish that every remaining source is eligible.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-SOCIAL-1.md) · [Receipt](CHECK17-SOCIAL-1.json)
+
+### S15-W17-CHECK17-holm
+
+Which protected comparisons met every decision rule? Require the registered direction, size, interval, companion conditions and a Holm value below 0.05.
+
+Match the two readers, verify the paired resamples where available and assign a tail of one to held or unsupported tests. Compare Holm step-down with all 63 nonempty subsets. Held or unsupported tests provide no evidence against their prediction. The adjustment cannot establish equivalence.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-holm.md) · [Receipt](CHECK17-holm.json)
+
+### S15-W17-PERSON-2
+
+Could the stranger-rating test distinguish an error from a partner effect? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+Recount the binary decisions from every saved panel and compare each count separately with its registered limit. This measures false alarms. It cannot establish or rule out reciprocal ratings of status and liking.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-2.md) · [Receipt](PERSON-2.json)
+
+### S15-W17-PERSON-5
+
+Could the switch test rule out habit and missing observations? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+Recount the binary decisions from every saved panel and compare each count separately with its registered limit. This measures false alarms. It cannot establish or rule out changes in attention after a rule or setting change.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-5.md) · [Receipt](PERSON-5.json)
+
+### S15-W17-PERSON-6
+
+Could random priorities mimic a personality effect on bargaining? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+Recount the binary decisions from every saved panel and compare each count separately with its registered limit. This measures false alarms. It cannot establish or rule out personality and changing priorities during negotiation.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-6.md) · [Receipt](PERSON-6.json)
+
+### S15-W17-NONFUNG-2
+
+Could the spillover test rule out differences present before the event? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+Recount the binary decisions from every saved panel and compare each count separately with its registered limit. This measures false alarms. It cannot establish or rule out behavior after a setback in a game or public discussion.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-2.md) · [Receipt](NONFUNG-2.json)
+
+### S15-W17-WASH-2
+
+Did every task pass its false-alarm check? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+Recount the binary decisions from every saved panel and compare each count separately with its registered limit. This measures false alarms. It cannot establish or rule out the effects of drugs or hormones on decisions.
+
+[Report and table](../../../docs/exchange/r48/W17-WASH-2.md) · [Receipt](WASH-2.json)
+
+### S15-W17-SOCIAL-4
+
+Does partner sadness coincide with warmth and less reported sexual activity? Support should follow vulnerability, and the combination of vulnerability and care should predict less reported activity.
+
+Match partner reports by couple and day. Estimate within-person warmth slopes and conditional log odds for sexual activity on discordant days. Include conflict, energy and diary phase. Resample whole couples 2,000 times for 95% intervals. Warmth is a proxy for care. The activity report covers the preceding day. Fatigue, weekday, desire and causal direction remain unresolved.
+
+[Report and table](../../../docs/exchange/r48/W17-SOCIAL-4.md) · [Receipt](SOCIAL-4.json)
+
+### S15-W17-PERSON-3
+
+Do traits predict language better under less uniform community norms? Differences in trait prediction and the three trait interactions should be positive in more ambiguous settings.
+
+Remove the focal writer before measuring community norms. Compare five-fold predictive R squared across contexts. Estimate within-writer slopes for openness, extraversion plus agreeableness, and conscientiousness minus neuroticism. Site rows compare within-tag marker variance across the more and less ambiguous halves. Intervals use 2,000 whole-writer draws conditional on fitted predictions and norms. Writers choose communities. The site comparisons cannot establish a trait interaction or a change in personality.
+
+[Report and table](../../../docs/exchange/r48/W17-PERSON-3.md) · [Receipt](PERSON-3.json)

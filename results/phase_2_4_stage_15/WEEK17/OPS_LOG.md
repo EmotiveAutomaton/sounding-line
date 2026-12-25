@@ -168,3 +168,291 @@ At 14:11 UTC the workstation inspection verified four plan hashes, all seven att
 The voice block ended at 13:56:15 UTC. Both implementations saved all 2,000 finite component draws, with the same membership, folds, bounds and draw sequence. Neither interval had width. The [diagnostic](../../../docs/design/stage-15/week17/VOICE_FIT_AUDIT.md) checks for omission of the added block and records the training variances. Do not infer the cause from the interval alone. Both original receipts remain intact. The family stays at six positions. The diary fallback retains all 24 row decisions for joint disclosure review. These block and recovery records carry no human estimates and do not complete the six scientific filings.
 
 At 14:18 UTC the voice diagnostic entered Gear 2 in block 1798121881555470400. The 22 minutes between the previous block and admission represent up to 1.82 nominal slot-hours. No other pair had cleared admission. The first invented signal exposed a projection mismatch at 16 dense text columns. The new fixture refuses that boundary and checks both solvers on the projected design, a known omission, a planted signal, unequal component sizes and a deliberately corrupted draw. The diagnostic uses one CPU worker. It adds no study or protected position.
+
+## December 24 UTC · Voice fit diagnostic and meeting checks
+
+Block 1798121881555470400 completed at 14:28:48 UTC. Its one-thread diagnostic used 363.09375 CPU seconds. Both original records, component membership, training scales, point estimates, bounds, tails and all resamples passed the replay checks. The registered penalty grid can omit an added block. The audit verified that this path accounts for the interval failure. No alternate penalty or replacement draws were used. The original interval guard still applies. Preserve the six positions and withhold all protected estimates. The diagnostic has no separate scientific position.
+
+All 31 constructed tests of the [meeting adapter](../../../docs/design/stage-15/week17/MEETING_CLOCK.md), XML readers, pauses and pitch passed. SOCIAL-1 still needs the source-level acoustic and speaker coverage, independently defined context labels and disclosure checks. No transcript gap qualifies as silence without acoustic support. The remaining protected reports require the final review. No running study or reserve tier was displaced.
+
+## December 24 UTC · Diary disclosure and receipt reconciliation
+
+The repeated delivery covered the same four blocks and seven attempts. At 14:40 UTC all eleven files matched their original digests. The watcher had missed part of the delivery record. The observed owner message established delivery for all eleven. Reconciliation preserved the five earlier acknowledgments and kept the six completed scientific records pending. No original study restarted. Spark had no matching worker. The local locks passed, R47 still listed eight sources and neither Ghost input was available.
+
+The [diary disclosure check](../../../docs/design/stage-15/week17/DIARY_DISCLOSURE.md) passed ten constructed tests including the SPSS retry cases. Block 1798124232404506500 finished at 14:58:02 UTC and used 42.921875 CPU seconds under a single-thread Gear 2 lease. Both readers agreed on the eligible links. The local receipt records decisions for all 24 rows. A second count checked the joint partitions against the selected LD and LE group masks. No participant labels or scores appear in the receipt. The record does not authorize release. Keep the prior-table review, six-position correction and public report checks open.
+
+The gap from the voice audit to this admission was about 28 minutes or 2.37 nominal slot-hours. No other commissioned comparison had met its dependencies. At 14:58 UTC the supervisor and child had exited, with no Week 17 lease left. The workstation had 60.9 GiB available memory, 55.5 GiB of commit headroom and 582.4 GiB free on disk. The next build is the acoustic support check for SOCIAL-1. Engineering checks add no unit to the 68 or the protected six.
+
+## December 24 UTC · Meeting channel controls
+
+Two [activity readers](../../../docs/design/stage-15/week17/MEETING_SUPPORT.md) now check the complete microphone roster against competing speech and missing coverage. The interval union and boundary sweep agreed on 4,096 invented three-channel traces. The first test run passed 29 checks of microphone activity, meeting clocks, pauses and pitch. The second passed 36 checks of headers, activity and source readers, including repeated coverage cases. These checks neither label contexts nor qualify an effect.
+
+The [ICSI mapping check](../../../docs/design/stage-15/week17/ICSI_CHANNELS.md) follows the manifest's NIST SPHERE format. Of 624 files, the assignment list identifies 468 participant channels. Only those files enter the byte and clock check. Use the original meeting header to verify microphone identity. The separate AMI audio holdings are outside the present SOCIAL bind. The AMI word archive alone supplies no observed silence or pitch.
+
+Block 1798125617490374800 began at 15:20:17 UTC under one workstation CPU lease in Gear 2. The gap from the diary review was 22 minutes and 15 seconds, about 1.85 nominal slot-hours. At 15:22:15 UTC the native supervisor and child matched the admission. Its fresh heartbeat showed 13.46875 CPU seconds. R47 listed the same eight sources. No other protected comparison or dependent companion was ready to start. No estimate or scientific disposition is attached to this engineering check.
+
+The ICSI channel audit finished at 15:23:24 UTC. The verified charge is 19.265625 CPU seconds. All assigned file digests, header checks and the 75 meeting dispositions were accounted for. The review makes no assertion about unassigned channels, decoded waveforms or final support. Check context definitions, synchronization and native decoder checksums before using any acoustic opportunity. Keep six scientific receipts pending.
+
+## December 24 UTC · ICSI native clock qualification
+
+The first [native clock fixture](../../../docs/design/stage-15/week17/ICSI_CLOCKS.md) stopped before admission. It expected scaled floats. The original reader returns little-endian signed PCM integers. An independent readback verified exact agreement for all 8,000 invented samples. The corrected check requires both the original integer type and equality for every sample. The source reader, decoder binary, recording hashes, calibration and six protected positions were preserved. All 12 targeted tests passed and the exact native fixture ran again during admission.
+
+Block 1798126445272762000 started at 15:34:05 UTC. One Gear 2 worker verifies the source checksum for each assigned recording in the matched roster and tests word endpoints against the number of samples. The earlier channel review excluded meetings without complete identity and sampling evidence. Missing channels are never filled from ambient microphones. No waveform, transcript, identifier or human estimate is released by this step.
+
+The native ICSI clock check finished at 15:48:43 UTC. The verified charge is 1012.90625 CPU seconds. The verified roster, original PCM checksums and paired sample-range checks agreed. Time containment alone does not establish synchronization. Verify activity and pre-outcome context next. Keep six scientific receipts pending.
+
+The prior review and the clock replay both verified. The local source archive retains the exact four files used by the two microphone checks. After the workers exited, the four design headers were revised to specify the direction of a false inclusion and a false exclusion. The executable bodies remained byte-identical. The design checks and 29 targeted tests passed. Use the signed version for historical replays.
+
+Together the three engineering checks used 1,075.09375 CPU seconds. Their six operational receipts are acknowledged separately from the six pending scientific records. The next SOCIAL-1 work is to verify clock synchronization, independent activity and context labels, supporting people and historical release groups. The six-position review must retain the interval and calibration holds. No study was added and no protected result was released.
+
+## December 24 UTC · Restarting local speech work
+
+From 15:48:43 until 18:14:32 UTC no Week 17 worker was active. That gap accounts for 12.15 nominal slot-hours before shared load controls. The local SOCIAL-1 implementation was unfinished. Existing R47 deliveries and the earlier CANDOR timing handoff were available. The archive team accepted a separate request for recording clocks, roles and task keys under DC-20261224-W17-SPEECH. No additional permission or delivery was needed for the bound ICSI material.
+
+The [activity block](../../../docs/design/stage-15/week17/ICSI_ACTIVITY.md) passed seven constructed tests and design checks. Block 1798136072765923300 entered Gear 2 at 18:14:32 UTC. At 18:16:39 UTC all five distinct one-thread leases and native children were live. Every child had progressed and 99 of the 333 recordings had been checked. The five groups partition the same meetings, so this block adds no study or protected position. The next checks are full coverage, paired activity agreement and source-defined context labels. Preserve the six open scientific receipts and all original holds.
+
+The five activity groups finished at 18:19:33 UTC. The combined verified cost is 1497.90625 CPU seconds. The five disjoint groups covered all 54 admitted meetings and 333 assigned recordings. Both implementations agreed on the frame energies, clipping, timestamp masks and displaced controls. All sample and clock flags stay in the local review. Agreement alone cannot establish context, release a human result or justify changing an offset.
+
+The [dialogue readers](../../../docs/design/stage-15/week17/DIALOGUE_CONTEXT.md) passed eight constructed tests and design checks. After the 18:19:33 UTC activity completion the local adapters were still being built. The next block 1798137454647020900 started at 18:37:34 UTC with five single-thread Gear 2 leases. The five dialogue readers finished at 18:38:30 UTC. The combined verified cost is 105.609375 CPU seconds. The two meeting readers compared the inclusive word links and retained overlap and timing warnings. The three text readers checked held-out vocabulary costs with participants and their partners held together. Source labels still require a context decision. All counts remain local. No scientific disposition changed.
+
+The next [joint coverage block](../../../docs/design/stage-15/week17/ICSI_JOINT_SUPPORT.md) passed five focused tests and design checks. Block 1798137855742961300 started at 18:44:15 UTC after local preparation following the 18:38:30 UTC dialogue block. At 18:44:29 UTC five distinct Gear 2 children had advancing CPU records and matching single-thread leases. The existing owner watcher covers the terminal. Verify all original groups, timing warnings, simultaneous coverage, costs and replay before acknowledging the block. The archive source review is concurrent. No channel was added or shifted. Protected filings still require the independent comparison, joint disclosure checks and the six-position review.
+
+The archive metadata passed local readback at 18:47:50 UTC. The DC-20261224-W17-SPEECH manifest and all three referenced files matched their lengths and hashes. This handoff covers ICSI, AMI and Seamless. It authorizes no roster change or study admission. Keep the original editions separate, retain the timing and role exceptions and require source-supported contexts before any protected comparison.
+
+The five joint coverage groups finished at 18:49:12 UTC. The combined verified cost is 1489.921875 CPU seconds. The five disjoint groups covered all 54 admitted meetings and 333 assigned recordings. Both implementations agreed on the native grid edges and joint low-energy support. Hold every timing, speaker and roster warning through the contextual review. This screen establishes no matched control or scientific outcome.
+
+## December 24 UTC · Speech reader and queue inspection
+
+The [pitch adapter](../../../docs/design/stage-15/week17/ICSI_PITCH.md) passed six constructed tests and the design checks. After the joint coverage block finished at 18:49:12 UTC the adapter still needed implementation and qualification. Block 1798139039032511200 started at 19:03:59 UTC with all five original groups. At 19:06:27 UTC, 5 of five single-thread Gear 2 workers were active and 125 recordings had been processed. The registered comparison remains unadmitted. Verify source membership, tone masks, prior clock warnings, costs and paired frame accounting at the terminal. Keep the context and disclosure reviews open.
+
+The workstation inspection confirmed the child identities, live leases, resource floors and completion paths. Both historical failures have completed replacement attempts. Spark had no project job and received none. The owner watcher delivered the block and the health request. The six scientific receipts remain open. The active roster keeps the speech pair in development, the diary pair under disclosure review and the later waves dependent on the protected stage. The R47 receipt still lists eight sources. No new source or effect was admitted.
+
+The five pitch support groups finished at 19:08:59 UTC. The combined verified cost is 1529.78125 CPU seconds. The five disjoint groups covered all 54 admitted meetings and 333 assigned recordings. The independent pitch extraction and frame ownership checks agreed. The three sessions carrying provider warnings still require individual clock review. Context and partner decisions, disclosure and protected inference remain separate.
+
+## December 24 UTC · Immediate speaker order
+
+The provider notes flag unequal channel lengths in one meeting, a recording fault and possible clock change after 440 seconds in a second, and close microphones unavailable in the first and last 30 seconds of a third. The [turn reader](../../../docs/design/stage-15/week17/ICSI_TURN_ORDER.md) retains these warnings. Treating only pitch-bearing spans as the timeline could jump over an intervening speaker. The reader therefore preserves the full act sequence and checks consecutive speakers by two methods. Six constructed tests passed, including 5,832 small combinations of interval order and missingness. No channel was shifted or added.
+
+After pitch support completed at 19:08:59 UTC the local turn reader required building and qualification. Block 1798140036339645100 started at 19:20:36 UTC. At 19:20:48 UTC, 5 of five original partitions were active in Gear 2, with 0 recordings processed. The owner watcher covers its terminal. Verify both implementations, the source partitions and the original clock warnings before any use. Context, the four-source minimum, historical disclosure and the six-position review remain open. No human comparison was admitted.
+
+The five turn-order groups finished at 19:25:24 UTC. The combined verified cost is 1492.546875 CPU seconds. The five disjoint groups covered all 54 admitted meetings and 333 assigned recordings. Both order checks agreed on immediate speaker eligibility. Preserve the three provider clock flags. Unplaced turns cannot supply a predecessor. No context, disclosure, effect or protected decision follows from eligibility alone.
+
+## December 24 UTC · Speech context and independent speakers
+
+The speaker-order block finished at 19:25:24 UTC. Source review and construction of the [context checks](../../../docs/design/stage-15/week17/SOCIAL_CONTEXT_SUPPORT.md) followed. Block 1798141972311584800 ran from 19:52:52 to 19:53:28 UTC in five Gear 2 CPU slots and used 50.734375 CPU seconds. The two task readers, partner graph, meeting links, speaker recurrence and charged checkpoints were checked against the bound sources. This check used no protected holdings, votes as outcomes or new recordings.
+
+The unambiguous shared scenarios in the pinned Seamless tasks cannot support a separate train and test split by connected group. Do not split a group to increase the fold count. Instructed delivery remains a possible confound. The meeting labels provide candidates for directive review only. Keep the first IQ2 round provisional until checked against the codebook. Switchboard word order cannot supply a timed silent comparison. Retain the four-source requirement, historical disclosure and independent protected verification. No scientific ruling or change to the six-place correction.
+
+## December 24 UTC · Within-speaker timing controls
+
+The IQ2 source manual confirms segment 0 is the introduction. It does not supply per-word timing or establish the precise boundaries of formal statements. AMI’s ontology identifies suggestions and elicitations. It has no separate authority directive code. The two graph traversals for Seamless agreed. Preserve unresolved prompts and never treat scripted vocal delivery as an independent response to context. The five source checks finished at 19:53:28 UTC. Source dictionary review, construction of the within-speaker timing check and its qualification followed.
+
+The [timing check](../../../docs/design/stage-15/week17/ICSI_TIMING_CONTROLS.md) passed six constructed tests. Block 1798142719315262400 started at 20:05:19 UTC in Gear 2. At 20:06:58 UTC, 5 of five workers were active. The workers had processed 59 recordings in the original groups. The owner watcher covers the block and both terminal paths per group. Verify source, timing support, replay and costs before using the combined count. Preserve timing warnings, the full source and context requirements and the historical disclosure hold. No protected result has been released.
+
+The five timing-control groups finished at 20:10:45 UTC. The recorded charge was 1593.171875 CPU seconds. All 54 meetings and 333 assigned recordings were covered once across the five groups. The independent timing checks agreed on the candidate gaps, duration comparisons and use of a control at most once. All three provider clock warnings remain in the record. This check does not assign social context or establish the final matched sample. Retain the held-out word reference, contributor and disclosure checks before either protected comparison.
+
+## December 24 UTC · Long-turn wake checks
+
+Two earlier block dispatches overlapped active owner turns. The [watcher](../../../docs/CODEX_OPERATIONS.md#owner-activity-and-wake-delivery-december-24) now checks the latest turn, queued input and pending receipts before sending. The local service resumed with verified source hashes, the same owner and six-hour plan, and no pending native messages. Six delivered scientific receipts still await their required checks and filing. The timing block and its five engineering receipts remain acknowledged. The live test stopped before the queue writer. Confirm idle delivery at the next real event.
+
+## 2026-12-25 UTC · Cross-meeting speaker coverage
+
+The prior timing block finished 3.98 hours before this start. The workstation had no active study or qualified successor at inspection. The new [support check](../../../docs/design/stage-15/week17/ICSI_CROSS_MEETING.md) passed the constructed fixtures and design checks. Block 1798157369367153400 started at 2026-12-25T00:09:29.390357+00:00 in Gear 2. One CPU worker combines speakers across the five prior partitions in memory. At 2026-12-25T00:12:07.716576+00:00 the native supervisor, worker, lease, review, progress and watched completion paths matched. The linked meetings share one reference trained on AMI. The worker had read 687 reference tracks and processed 18 of 333 recordings at inspection. No protected comparison started or changed status.
+
+Verify the five original counts, coverage bounds, clock cautions, replay and charge before using this screen. The four-source requirement, context definitions and independent check still apply. The six previously held scientific records remain subject to disclosure review and the six-position correction. The existing watcher covers this block. No second wake was scheduled.
+
+## 2026-12-25 UTC · Cross-meeting coverage verified
+
+Block 1798157369367153400 finished at 2026-12-25T00:28:44.872839+00:00. The single Gear 2 worker used 1234.921875 CPU seconds. All five original groups, 54 meetings and 333 recording assignments reconciled. The two vocabulary readers used the 687-track AMI inventory and held ICSI out throughout. The two maximum matching algorithms agreed and the replay retained the earlier clock cautions. The native supervisor, launcher and interpreter exited and released the lease. Source pins, checkpoint, cost and terminal hashes verified.
+
+At 00:32 UTC both hosts were idle with no open workstation leases. The historical failures have completed replacements. This is an engineering check only. The separate marker capacities can draw on the same silent pause and cannot be added. No context, outcome or scientific result is inferred here. Evaluate the remaining source and within-speaker constraints before scoring either branch of SOCIAL-1. The six scientific receipts remain held for review. The roster count is unchanged.
+
+## 2026-12-25 UTC · Seamless timing and speaker support
+
+The [turn adapter](../../../docs/design/stage-15/week17/SEAMLESS_TIMING.md) passed six synthetic tests and design lint. Block 1798159765160407400 started at 2026-12-25T00:49:25.162881+00:00 after 0.34 hours for inspection and source qualification. Neither host had a qualified study waiting at inspection. At 2026-12-25T00:52:54.276476+00:00, 5 Gear 2 workers were active. The five groups had processed 151 of 212 assigned sides. A recording may supply partner context more than once. Each focal speaker belongs to just one worker. Keep the entire connected graph intact for estimation. All five native identities and leases were verified at launch. A path formatting error in the first status check was corrected and every watched path was verified on readback.
+
+The AMI annotations remain in scope. The official headset inventory flags curator review and the legacy mirror has separate terms. Neither headset source was read for estimates or used to fill missing controls. No survey or Class S data entered this block. Reconcile the assignment hashes, activity and pitch checks, costs and receipts before using the aggregate eligibility counts. The protected lead and independent verifier remain in preparation.
+
+## 2026-12-25 UTC · Seamless timing reconciled
+
+Block 1798159765160407400 finished at 2026-12-25T00:54:19.517900+00:00. The five measured jobs used 489.203125 CPU seconds. The focal assignments covered all 212 selected sides of 106 conversations exactly once. Each speaker stayed in one partition and each recording kept its original connected-component assignment. Repeated reads of a partner supplied context only. Both pitch readers agreed on frame ownership and neighboring turns. The costs, source manifests, native exit and checkpoints verified.
+
+The selection still comes from a scripted role task. Keep connected speakers together in inference and distinguish shared situations from assigned speaking styles. The support check confers no independent release, verdict or new roster credit.
+
+## 2026-12-25 UTC · AMI role and timing qualification
+
+The [AMI reader](../../../docs/design/stage-15/week17/AMI_ROLES.md) passed six constructed tests and design lint. Block 1798160893584080900 began at 2026-12-25T01:08:13.585898+00:00 following 0.23 hours of reconciliation and local implementation. No eligible study waited on a free slot. At 2026-12-25T01:08:29.580853+00:00, 5 of five Gear 2 workers were running. Each uses a separate held fold of the 171 meetings. Training uses the other folds only. The 682 assignments enter the held set once each across the five workers. No headset recording, private source or listener outcome enters this block. Reconcile actual held coverage, eleven timing warnings, training separation, native exits and costs before advancing. This engineering check adds no study credit.
+
+## 2026-12-25 UTC · AMI held folds reconciled
+
+Block 1798160893584080900 finished at 2026-12-25T01:08:53.692651+00:00. The five measured jobs used 127.53125 CPU seconds. Across the five folds the two role readers accounted for 171 meetings and all 682 mapped channels with the eleven documented timing warnings. Each person entered just one held fold, including their other meetings. Training-only word costs, checkpoint integrity, the native exits and the charges all passed review.
+
+The initial receipt lookup reused a path variable for the layer index. It stopped before writing or acknowledging. The corrected lookup verified the original outputs without rerunning a worker. The explicit obligation and named-part questions are limited proxies. The annotation alone cannot supply observed silence, pitch or a response. Preserve the previous protected holds and the registered four-source requirement. No hypothesis, participant cell or new roster unit was released.
+
+## 2026-12-25 UTC · Connected call assignment
+
+The [call assignment](../../../docs/design/stage-15/week17/SIDE_GRAPH.md) passed six constructed tests and design lint. Block 1798161742885752200 used one single-thread workstation Gear 2 slot from 2026-12-25T01:22:22.909753+00:00 through 2026-12-25T01:22:31.935730+00:00 and used 5.171875 CPU seconds. The previous 0.22 hours covered reconciliation, dependency checks and implementation. No other study had cleared its prerequisites. Two traversals agreed on whole speaker networks before any outcome selection. Both reads, checksums, measured costs, native exits and lease release verified. No ratings, words, audio, graph, contributor count or response statistic was released.
+
+Keep the four-source requirement and the independent confirmation. An impression given once per conversation cannot be copied onto words. Compare the eligibility evidence for all required arms before opening outcomes. Six scientific receipts remain subject to the family correction, disclosure review and public filing. No new lead or study credit.
+
+## 2026-12-25 UTC · Week 17 source checks and outstanding reports
+
+Through 2026-12-25T01:30:59.351909+00:00 the three checks used 621.90625 measured CPU seconds across eleven single-thread jobs. The three block and eleven worker acknowledgments match the original terminal digests. The intervals without a worker since the first block finished total 0.597 hours, or 2.987 nominal workstation slot-hours before shared load limits. These intervals covered reconciliation, implementation, source checks and review of dependencies. No eligible research job waited for an available slot. The analytic roster is open at 43 of 68 local records and 37 verified reports. Six protected receipts remain with the original checks and disclosure review.
+
+For SOCIAL-1, verify actual contributions across at least four sources. Keep unknown silence, pace and roles unresolved. The bound AMI annotations cannot supply the acoustic controls. IQ2 and Switchboard have no numeric turn clocks in their bound transcript editions. A repeated voice in Seamless must retain its full connected group. Keep the call-level impression at the call level. The local CANDOR check used only side keys without opening opinions or audio. The speech pair still precedes the six-position correction, companions, conditional entries and reserves.
+
+## 2026-12-25 UTC · Ghost Scale handoff correction
+
+At 2026-12-25T01:33:44.674793+00:00 the producer had a V38 dec22a opening packet. Its index and the 693 records addressed to Sounding Line matched the manifest. This corrects the earlier missing-file entry. P1 has a descriptive table. P2 has a runtime projection only. The Week 16 power comparison still requires the full pair. Neither the dec22a nor the dec23a closing packet for Week 17 was present on either side. No comparison was opened.
+
+## 2026-12-25 UTC · Protected pair and six-position correction
+
+The workstation had no research worker between 01:22:32 and 04:36:24 UTC, about 3.23 hours. Implementation work remained when the prior turn ended. The launch check caught a missing stage design pin before reservation. The new [admission path](../../../tools/week17_wave.py) includes the signed successful repairs and the design under review. Original failures and their charges remain in place. The schema check initially called the reader-only validator for a voice audit. The dedicated validator then confirmed both original solvers and the five held folds.
+
+The [eligibility review](../../../docs/design/stage-15/week17/JOINT_ELIGIBILITY.md) and its independent graph implementation agreed. Even giving every unresolved acoustic source full credit leaves at most three eligible corpora. No human outcome was scored in this pair. A separate headset handoff documents source layouts only. The six protected positions remain fixed. The two original voice records and degenerate interval remain untouched. Both implementations and the diagnostic reproduced omission of the added block. The multiplicity review assigned the unsupported position a tail of one. No protected estimate is released here.
+
+The three blocks 1798173384215375200, 1798173413308310900 and 1798173422221892100 completed eight authenticated units with 31.015625 measured CPU seconds. All native exits, replays, charges, review and thread records checked. Five companion controls had a failed world. Their separate calibration checks were recounted without opening corresponding human test folds. The remaining companion work is open. Keep the science receipts pending through R48 verification.
+
+## 2026-12-25 UTC · Held actors and independent forum sources
+
+The [acoustic anchor](../../../docs/design/stage-15/week17/BURST.md) retained 1,440 speech clips and 1,012 song clips with disjoint training and test actors. Four partitions were combined by actor for 2,000 paired draws. One actor has no song and no missing contribution was imputed. The [discussion checks](../../../docs/design/stage-15/week17/FORUMS.md) covered five editions separately. Verified distinct sources and cleared temporary stores. Neither component completes the other scopes of DERIVE-2 or SOCIAL-3.
+
+The 9 local partitions in 1798173712992900000, 1798173964238098000 used 348.109375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record efd926b36fbdf7786163a3d92cb89f25d9ed5d39ffa150e20cd71f87dd436a40 covers only these 11 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Whole-culture acoustic transfer and within-site author checks
+
+The [Hilton–Moser transfer reader](../../../docs/design/stage-15/week17/VOCAL.md) validated all 808 paired speech files against the original edition without changing the archive. Whole cultures stayed out of training. Each of the five [community companions](../../../docs/design/stage-15/week17/LANGUAGE.md) used a separate site and removed every focal writer from the tag norm. No linked identity, sealed inference, individual score or final parent is released.
+
+The 6 local partitions in 1798174371595930800, 1798174456856093800 used 260.484375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record aa9bae0be9961a353da6db8d3c7b4f4615cb5a74427f6360bb86db13320bcf1e covers only these 8 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Support dialogues and aligned couple diaries
+
+The [dialogue reader](../../../docs/design/stage-15/week17/CONVERSATION.md) checked two support coding schemes and collapsed repeated annotations once per turn. The [partner reader](../../../docs/design/stage-15/week17/SUPPORT_PAIRS.md) separated same-day and exact next-day outcomes. It left unlabeled second-study mood items out. Relative diary phase and an energy proxy cannot provide calendar weekday or direct fatigue controls. These are local measurement components only.
+
+The 5 local partitions in 1798174741824813500, 1798174918007756000 used 55.796875 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record bb76b6684a2199fbddeddc1413ba961e318dc6d75bc755e4bc0abbd0081cf8ad covers only these 7 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Meeting-level checks and social companion register
+
+Five [room partitions](../../../docs/design/stage-15/week17/DISCUSSION.md) authenticated the assigned 333 microphones across 54 matched meetings. The coverage check retained all 75 original rooms in the source inventory. Response associations use the eligible four-speaker rooms only. Energy entry does not establish a private mental state. The separate [SOCIAL-4 assembly](../../../docs/design/stage-15/week17/SOCIAL_4_JOIN.md) retained all five local sources and the complete comparison inventory, including withheld terms. Its scientific receipts remain open. The SOCIAL-4 assembly used 1.46875 additional CPU seconds. The eligible room count could not support a whole-meeting interval. No contrast was opened.
+
+The 5 local partitions in 1798175156318113800 used 1049.3125 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record b57a7ed9f0c2fc8bf8e4832782d30af99680b3f4bce482e405e3068cf149e540 covers only these 6 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Rater trajectories and disjoint viewer clock checks
+
+All six [film data partitions](../../../docs/design/stage-15/week17/FILM.md) replayed. Of 3,119 files on the canonical rater grid, 3,114 provided complete numeric series and five were excluded. For 418 candidate viewer streams, 331 passed the initial strict native phase test. The other 87 require rechecking physical timestamps against event onset without snapping to the integer sample lattice. Rest and ambiguous aliases remain excluded. Rater outcomes and viewer signals remain disjoint. These clocks do not establish transfer.
+
+The 6 local partitions in 1798175430495019100 used 594.5625 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 0cb1470a9b74873d040288f4f8528c8d0f59217b48efc22661e8c62e6973aba1 covers only these 7 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Stimulus timing and recording coverage
+
+All ten viewer partitions used the original film starts and native event times. Only complete one-second bins enter the forecast. This supersedes the preliminary integer-millisecond screen for eligibility. The earlier diagnostic is preserved. No gaps were filled and no viewer-to-rater identity link was made. 410 of 418 viewer and film pairs aligned to stimulus time.
+
+The 10 local partitions in 1798176082464758800 used 585.515625 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 02aa6678f692b32f65705a96d5c38caf4aea9690d59bf07962aa8737a07c0e3b covers only these 11 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Crossed film and rater controls
+
+All nine outer film by rater partitions completed. When the launcher could not read a concurrent slot file, it held fold seven before any start. The original reservation stood alone without a child, lease or execution charge. Revalidated its review, parents and fixtures after the supervisor exited, then resumed the same reservation under the shared slot lock. Kept the original block and hold unchanged. No completed partition was repeated. Recovery record dde4822bce55df29c20558779122089613a349e6a00fefb031dc4d5f9a735bfe.
+
+The separate PERSON-3 run used 899.203125 CPU seconds. The workstation replay checked the single protected form and the five open site references. Temporary extraction directories were absent. Its two scientific receipts await the seven-part report and verification.
+
+The 9 local partitions in 1798175975698921200 used 215.125 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 9a1e2ab1b8ea1ebb252b2aaaa0b0f92ae64b4a46ece2802512cc304af1654206 covers only these 10 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Held viewers and films across five prediction phases
+
+The signed [transfer design](../../../docs/design/stage-15/week17/TRANSFER.md) retained all five complementary time offsets. Each combination of a film and a viewer belongs to one held intersection in each offset with observations. Reassembled the five offsets before resampling. All inferences remain on the workstation and these forecasts add no study to the package. Verified 272,938 prediction windows on 410 movie and viewer combinations and 2,000 crossed whole-film and whole-viewer draws.
+
+The 45 local partitions in 1798176516374466700 used 2498.59375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 5838dc9c4cdc375b0073792c756da205929a2bd3228574e426b68dae5b990a6f covers only these 46 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Contiguous partner response forecasts
+
+All eight [AnnoMI partitions](../../../docs/design/stage-15/week17/DIALOGUE_FORECAST.md) used the same 133-session inventory as the support comparison. A switch is observed by design. The forecast cannot quantify whether a reply will be initiated. M1 remained excluded under its original control. Each session was held out as a whole and both directions kept their own denominators. Checked 118 eligible sessions with 2,000 common session draws before recording the components.
+
+The 8 local partitions in 1798177147321123600 used 30.578125 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 181eac6daaca2fda0e768a70cb6df80ed5c64bc3d3d17c516df2433cd344e5a3 covers only these 9 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Conversation tree clocks and phone timing
+
+The Change My View edition contains 3,051 unique roots. The registered telephone edition contains 1,155 calls with no timestamps. No latency was inferred from file order. No transcript or root keys are released.
+
+The 2 local partitions in 1798178513538962900 used 61.109375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 2de3f0df02253a51fe594ab77d75e6d2de10c707ae4ddbcbbffa9fc333392bd1 covers only these 3 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Short diary histories before forecasts
+
+Replayed twenty [short-history banks](../../../docs/design/stage-15/week17/EPISODE_SHORT.md) with two shorter lengths, 200 panels in each bank. The original sixteen-step exclusions remain binding. More than ten calls under either null removes that method at the shorter length. These controls govern the diary descriptions only.
+
+The 20 local partitions in 1798177385971426700 used 5749.09375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 4cae194a15ef85b4d596ce871cb238d8981c1ed7a71413459493c3f3f9e62c0e covers only these 21 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Diary series and independent missing-clock review
+
+Replayed the [native diary checks](../../../docs/design/stage-15/week17/DIARY_SERIES.md) after the new short controls. Missing prompt and day fields make openESM 0011 ineligible for these forecasts. The archive team confirmed this in DC-20261224-W17-DERIVE-2 after checking both files and the provider documentation. No frequency assumption substitutes for the clock. Tested the corrected validity mask before opening any data. The earlier test had failed on an immutable array.
+
+The 5 local partitions in 1798178789980912900 used 50.5625 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record af8a694bea274cd9ccffa28b69c99d5afbe2db6e7ca23f7c2c38baf4fd2f17fa covers only these 6 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Out-of-rater control grid
+
+The [static comparison](../../../docs/design/stage-15/week17/RATER_DISTRIBUTIONS.md) tests a one-category explanation with response error. Four null and six two-category worlds used the observed rating assignment. The intake digest and census both support 58,011 distinct comment keys instead of the 58,009 in the sheet. No text or author field was requested. All 2,000 panels are invented.
+
+The 10 local partitions in 1798179179913569200 used 1107.234375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record bf22fc95875422ce88f10b46ef29d3add74eb914122d7267c6c2a2b37175f8fd covers only these 11 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Transitions between companion studies and local slot coverage
+
+I let local implementation lag behind the available workers. The whole queue was empty for 104 seconds after the film block and 225 seconds after the first dialogue forecast while I finished the next adapter. Controls and forecasts now use pinned one-shot successors when the remaining dependency is a result. The diary supervisor admitted its first child 13 seconds after the last control receipt. The rater adapter needed 370 seconds of preparation after the last diary job. The held-rater successor started after 8 seconds. The next automatic transition requires the complete null grid and fresh lease checks. Unfinished implementation is a scheduling gap. It confers no grounds to stop the campaign.
+
+The [room calibration](../../../docs/design/stage-15/week17/ROOM_CONTROLS.md) uses 53 initially mapped meetings with at least four participants and 330 assigned microphones. Its twenty jobs belong to DERIVE-2. The original gates remain binding. The control block is 1798179600582788400. Native ownership, receipts, supervision and resources are recorded privately under digest 1bd36481ef5bc4ced7444c978b2b2eb801065926f56fef5433d35175a5f14df7. The time between checks only governs delivery. A component never increases the count of filed studies.
+
+The next independent work is the remaining speech alignment for DERIVE-2, the home-only CANDOR comparisons for DERIVE and SOCIAL-3, and the MIDUS longitudinal family and prior-release checks for PERSON-4. Reconstruct historical cohorts before release review. Retain the numeric allowlist on CANDOR. No missing attention key is required. CREMA-D and EmoGator follow companion dispositions and intake checks. Check R47 at every boundary. R1 through R4 and their extensions remain downstream. The separate request about AMI audio grants no use of the legacy archive.
+
+## 2026-12-25 UTC · Shared-room simulation controls
+
+Replayed both horizons for all ten [matched meeting worlds](../../../docs/design/stage-15/week17/ROOM_CONTROLS.md). Control panels preserved the 53 mapped rooms with at least four participants, 330 assigned microphones and the same speaker assignment for both horizons. Each peer average excludes its target speaker. The original method exclusions remain in force. No room outcome is inferred from these checks.
+
+The 20 local partitions in 1798179600582788400 used 1544.109375 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 154fa6a4cdfd7ecdf135654b29fcceb907becea9e531e3145e3d160ab8ee492d covers only these 21 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Blank ballots and assignment calibration
+
+Each original vote reader stopped before prediction when an unmarked ballot violated its eligibility assumptions. The first result wrapper rejected a zero sample, preserving five charged failures for review. The [structural correction](../../../docs/design/stage-15/week17/MARKED.md) kept relative fold membership, derived a new mask from the presence of any category and reapplied the original ten 200-panel checks. Both null grids remain binding.
+
+The 10 local partitions in 1798179842937516600 used 1052.28125 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record a00fee4cedca327e429cd29c096b2c87fa1094a0988e90ba8a719835ad1e789d covers only these 11 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Empty ballot recovery and registered forecast seeds
+
+The five original workers stopped on unmarked ballots before any predictions. Their empty-sample holds raised a controller error. All five original failure records remain intact. The repair checks the identical ballot mask using a separate implementation, enforces the two control grids and records the screened denominator separately from votes scored. The original five seeds, paired scores and the two cluster checks remain fixed. See [retained ballots](../../../docs/design/stage-15/week17/RETAINED_FORECAST.md).
+
+The 10 original and repair attempts in 1798179420170327200, 1798180151505329700 used 65.296875 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 451f794c8614b3008eabe3e5f84fbc470e6d87d76ced02cb8f6502245f1f8dea covers only these 12 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Clocked acoustic room coverage
+
+Authenticated the five [room feature groups](../../../docs/design/stage-15/week17/ROOM_CLOCKS.md). Roster and assignment checks cover 54 room maps and 333 assigned channels. Only the 53 maps with four or more speakers enter synchronized summaries. Nominal and provider warning masks remain separate. The source stays local. This step supplies measurement inputs only.
+
+The 5 local partitions in 1798180181583054700 used 1573.421875 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record 3465e384dde7a71ebd8645fd2572c7c44d1e58aa355c1a9466a4f9e86c2c7c62 covers only these 6 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Metered recovery and assignment reconciliation
+
+The original intake and the sheet refer to two different denominators. There are 58,011 raw comment keys. Removing 3,411 blank ballots leaves 207,814 ballots on 58,009 keys. After singletons, 207,682 judgments remain on 57,877 keys for forecasting. All 82 judges were represented in the retained layout. The original controls and the corrected ten-bank assignment both have complete replay records, as do all five forecast repairs. No new label, inferred neutral response or dropped source was used.
+
+The earlier watcher was absent at the native identity check. There had been SQLite contention. The exit cause is unconfirmed. The owner still matched and the existing kernel lock was free. Reopened the installed singleton with its existing schedule and receipt database. Verified fresh scans, owner-active suppression and no second schedule. Use the watcher's existing index for local receipt work to avoid competing full scans. Pending scientific events still require full release review. The stored inspection digest is ea3dd8d92d4d4b39393750b76ba36040e9792367256ed3287267765f8c3f09c1.
+
+The next reviewed dependency connects the five [acoustic measurement groups](../../../docs/design/stage-15/week17/ROOM_CLOCKS.md) to sixteen [whole-meeting forecasts](../../../docs/design/stage-15/week17/ROOM_FORECASTS.md). The supervisor revalidates its pinned plan and source summaries before dispatch. No prior burst implementation or live worker was changed. Check the first completed block, an earlier fault or the existing six-hour fallback. Do not renew an unchanged wait after actionable work drains.
+
+## 2026-12-25 UTC · Meeting holdouts under two clocks
+
+The [meeting forecasts](../../../docs/design/stage-15/week17/ROOM_FORECASTS.md) use nonoverlapping histories, full room holdouts, one-second and five-second outcomes and a separate provider-warning sensitivity. Verified fold coverage and paired room-level resampling on supported cells only. These activity summaries cannot identify social intent or a named emotion.
+
+The 16 local partitions in 1798180700954397200 used 570.875 measured CPU seconds in Gear 2, one numerical thread per worker. Rechecked plans, reviews, native exits, thread records, input-linked checkpoint replay, and job charges. Private verification record c89553a44afbc965d4b040c4bf583b67a20eca77f7c9741a3fde962d9f807b02 covers only these 17 engineering receipts. No complete parent, public figure or additional vote. Scientific receipts remain pending through filing and remote verification.
+
+## 2026-12-25 UTC · Five-turn schedule and tested successor
+
+After the meeting forecasts, local implementation and verification took 190 seconds to the next start. The twenty [session controls](../../../docs/design/stage-15/week17/FIVE_TURNS.md) total 4,000 panels. The eight [conditional forecasts](../../../docs/design/stage-15/week17/LAG_FORECASTS.md) require all control replays, unchanged source and schedule hashes and new slot checks. Native worker, supervisor, resource and watcher evidence is recorded privately under digest 4a5c9cca85367a4ab3ecdf481c5c20bd423cb6ff5a4bc8699c2ea33afcd35a05. No additional protected claim. Collect the completed control block, a fault or the existing six-hour wake.
+
+## 2026-12-25 UTC · Five-turn replay checks
+
+Prepared the [local review](../../../docs/design/stage-15/week17/REVIEW_FIVE_TURNS.md) for both blocks. Tests recovered the expected paired mean on invented unequal-length sessions, withheld flat intervals and refused swapped or missing folds and changed counts. On completion run the controls review, then the forecasts review after the second block ends. Reconcile the distinct watcher receipts against the private proofs. No scores released.
+
+## 2026-12-25 UTC · PERSON-4 family estimation fixture
+
+The [family change checks](../../../docs/design/stage-15/week17/FAMILY_CHANGE.md) passed on invented rows with siblings and repeated wave pairs. The 2,000 family draws reproduced on rerun. Exact duplicated-row and chronology checks passed. No MIDUS outcome or membership was accessed. The event codebook, dated eligibility, and full disclosure history remain prerequisites for the study. The dialogue block and its single-use successor retain their original pins.
+
+## 2026-12-25 UTC · Five completed blocks and ten report sets
+
+Matched the plans for 1798173422221892100, 1798173384215375200, 1798173413308310900, 1798175233977196900 and 1798175635180340400 to the ten reviewed attempts. The jobs used 931.6875 CPU seconds in Gear 2 with one numerical thread each. This charge is already in the per-job ledger. The review checked the input pins, checkpoints, native exits, cost receipts and completed outputs.
+
+Run `python -m tools.week17_batch_reports` on the workstation to check the reports from saved evidence. The paired source review and five synthetic controls did not open a human comparison. The family check preserved all six positions and reproduced the adjustment across 63 nonempty subsets. The two descriptions retain the approved writer form, separate site summaries and the eligible complete couple panel. Omitted rows need distinct contributors and sufficient overlap and complement counts. None of these receipts clears the separate individual estimates for the three outstanding pairs.

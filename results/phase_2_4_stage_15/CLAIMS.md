@@ -4019,4 +4019,14 @@ One line per released estimate, check or inventory.
 | [S15-W17-CHECK17-PERSON-1](../../docs/exchange/r48/W17-CHECK17-PERSON-1.md) | Independent hold verified |
 | [S15-W17-WASH-1](../../docs/exchange/r48/W17-WASH-1.md) | Held by calibration |
 | [S15-W17-CHECK17-WASH-1](../../docs/exchange/r48/W17-CHECK17-WASH-1.md) | Independent hold verified |
+| [S15-W17-SOCIAL-1](../../docs/exchange/r48/W17-SOCIAL-1.md) | Unsupported |
+| [S15-W17-CHECK17-SOCIAL-1](../../docs/exchange/r48/W17-CHECK17-SOCIAL-1.md) | Unsupported |
+| [S15-W17-CHECK17-holm](../../docs/exchange/r48/W17-CHECK17-holm.md) | No protected threshold met |
+| [S15-W17-PERSON-2](../../docs/exchange/r48/W17-PERSON-2.md) | Held by calibration |
+| [S15-W17-PERSON-5](../../docs/exchange/r48/W17-PERSON-5.md) | Held by calibration |
+| [S15-W17-PERSON-6](../../docs/exchange/r48/W17-PERSON-6.md) | Held by calibration |
+| [S15-W17-NONFUNG-2](../../docs/exchange/r48/W17-NONFUNG-2.md) | Held by calibration |
+| [S15-W17-WASH-2](../../docs/exchange/r48/W17-WASH-2.md) | Held by calibration |
+| [S15-W17-SOCIAL-4](../../docs/exchange/r48/W17-SOCIAL-4.md) | Descriptive only |
+| [S15-W17-PERSON-3](../../docs/exchange/r48/W17-PERSON-3.md) | Descriptive only |
 <!-- End Week 17 evidence -->

@@ -1,0 +1,9 @@
+# SOCIAL-1 microphone and native clock checks
+
+This is an engineering prerequisite to both SOCIAL-1 readers. Use one CPU thread on the workstation, with two GiB forecast RAM and 600 CPU seconds estimated for scheduling. The actual usage is charged. There is no deadline, ceiling, additional lead, statistical test or permission to retrieve anything. No Class S input is needed.
+
+The bound ICSI inventory describes NIST SPHERE recordings. It lists 624 objects, including 468 assigned participant channels and 156 other channels. Verify the manifest and the original ICSI-core archive against SOCIAL-bind. Require the previous ICSI word reader and the protected calibration gate. Resolve the original participant-to-microphone metadata under the local data root through the existing channel-repair evidence. Use only the meeting and participant assignment fields of the original header. Never use the transcript content as a second text source.
+
+Read the 468 assigned objects in a counted lease. Check byte size and SHA-256 before using the native header. Check each sampling clock twice. Exclude other microphones. Keep a meeting eligible for further review only if its unambiguous word tracks and the listed participants agree exactly, at least two people have unique dedicated microphones, and the roster enumerates the assigned channels on a common sampling rate. Never substitute one speaker or microphone for another. Later adapters must check frame containment against each recording's own sample count.
+
+Only total file and meeting dispositions are retained locally. No identifiers, transcripts, recordings or acoustic outputs enter this receipt. This check does not decode audio, establish synchronization or prove acoustic silence. A successful review still needs the [activity tests](MEETING_SUPPORT.md), original signal checksums at decode, context evidence, source support review and the paired statistical checks.

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## December 25 UTC · Week 17 reporting review
+
+The [return](exchange/WEEK17_RETURN.md) separates completed records from verified releases. The [family check](exchange/r48/W17-CHECK17-holm.md) keeps all six positions, including unavailable tests. The [source check](exchange/r48/W17-SOCIAL-1.md) and [independent check](exchange/r48/W17-CHECK17-SOCIAL-1.md) agree on the coverage limit. Five companion calibrations closed without human comparisons. The [couples](exchange/r48/W17-SOCIAL-4.md) and [writers](exchange/r48/W17-PERSON-3.md) reports give only the permitted descriptions. The remaining paired reports need contributor or interval review before release.
+
 ## December 24 Pacific · Week 17 recovery and calibration controls
 
 The [return](exchange/WEEK17_RETURN.md) counts 37 verified filings among 68 commissioned units. All 16 base calibrations have completed. [DERIVE-2](exchange/r48/W17-DERIVE-2-cal.md) retained 10,090 panels after the interruption and reproduced the full 12,000-panel reduction. Its original CPU charge is a lower bound. The independent [PERSON](exchange/r48/W17-CHECK17-PERSON-1.md) and [WASH](exchange/r48/W17-CHECK17-WASH-1.md) checks agree with the held dispositions. Six Holm positions remain. See the [operations log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) for the diary repair and speech preparation.

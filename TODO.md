@@ -1,5 +1,9 @@
 # TODO: the study queue
 
+## December 25 UTC · Week 17 follow-through
+
+Follow the [return](docs/exchange/WEEK17_RETURN.md) for the unfinished units. Verify the five-turn controls before admitting forecasts. Finish the contributor and interval reviews for DERIVE-1, SOCIAL-2 and NONFUNG-1 and their independent checks before filing those pairs. Keep the six original positions and the separate addendum. Check R47 at the next handoff.
+
 ## December 24 Pacific · Week 17 paired checks
 
 Complete the [speech comparison](docs/design/stage-15/week17/SOCIAL_1.md) and its independent verification. Carry the [pitch checks](docs/design/stage-15/week17/SOCIAL_PITCH.md) into the source adapters. Verify every source clock, context definition, contribution floor and release form before using a human comparison. Preserve the matched diary rows locally pending their separate disclosure checks. Require the entire six-position correction before reporting protected effects. Recheck R47 at the wave boundary.

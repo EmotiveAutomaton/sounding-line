@@ -1,0 +1,11 @@
+# PERSON-4 · checking changes within families
+
+The [registered comparison](SHEET_2026-12-23.md) asks whether pre-event traits change the association of life events with later self-reports. This is an implementation check using invented panels. It neither admits a human comparison nor grants access to prior membership sets.
+
+Use the actual pre-event assessment month and later outcome month as strict boundaries. Do not infer stable status from a missing event date. A control requires independent evidence of stable status. Ambiguous timing, overlapping events and missing memberships remain outside the timed contrast. Require at most one row per person and interval and a consistent family across all included intervals. Never substitute a person key for M2FAMNUM.
+
+The [estimator](../../../runners/drive/cards/week17_family_change.py) implements the normal equations of the existing PERSON-4 calibration for supplied design columns. Write the response as later level minus starting level. Independent measurement error in the starting level raises the starting diagonal in the cross-product matrix and lowers the corresponding cross-product with change by the same amount. Subtract its variance from the first quantity and add it back to the second. In the calibration's latent standardized units this variance is 0.35 divided by 0.65. In native units the caller must supply a variance on the corresponding scale. Other predictors must not be products with the noisy starting level.
+
+Keep both intervals and all siblings together. For 2,000 draws sample entire families with replacement, summing their corrected equations with common multiplicities across all columns and solving each system. A singular or indefinite equation stops the fit, with no redraw or silent substitution. Test against literal duplicated rows and planted coefficients before use. The reader will still need to bind dates, shock codes, the age spline, the two scoring conventions and pre-shock traits, qualify all release forms and reproduce every historical roster. Keep every input, identity and draw on the workstation. Require the registered disclosure decision for any public cell.
+
+The tests in `tests/test_week17_family_change.py` use no archive or survey inputs. Passing them establishes the estimator and schedule checks only.

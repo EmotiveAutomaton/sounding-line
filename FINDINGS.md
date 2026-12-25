@@ -111863,4 +111863,179 @@ Selected quantities from the full report. Brackets give the interval where avail
 Independent hold verified. At least one false-call count exceeded its registered limit. Withhold the human comparison. The pair agrees. Retain this position in the six-test Holm correction with no estimated effect. A failed control describes the measurement procedure. It cannot settle the question about human behavior.
 
 CHECK17 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-WASH-1.md).
+
+### S15-W17-SOCIAL-1
+
+Can the available recordings test both benefits and costs of hesitation? Hesitations should help uptake in collaborative settings but cost standing during evaluation. The comparison requires four eligible sources.
+
+**Method.** Match the recorded session graph to utterance times and acoustic availability. Check whether each edition could supply the registered outcome and timing controls together.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Possible source families at most | 3 | 7 sources |
+| Source families required | 4 | 7 sources |
+
+Unsupported. Even counting every possible source leaves fewer than four. Both readers agree. An upper bound does not establish that every remaining source is eligible.
+
+SOCIAL · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-1.md).
+
+### S15-W17-CHECK17-SOCIAL-1
+
+Does independent source reconstruction permit the hesitation test? Hesitations should help uptake in collaborative settings but cost standing during evaluation. The comparison requires four eligible sources.
+
+**Method.** Rebuild the session graph and time fields independently. Check whether each edition could supply the registered outcome and timing controls together.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Possible source families at most | 3 | 7 sources |
+| Source families required | 4 | 7 sources |
+
+Unsupported. Even counting every possible source leaves fewer than four. Both readers agree. An upper bound does not establish that every remaining source is eligible.
+
+CHECK17 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-SOCIAL-1.md).
+
+### S15-W17-CHECK17-holm
+
+Which protected comparisons met every decision rule? Require the registered direction, size, interval, companion conditions and a Holm value below 0.05.
+
+**Method.** Match the two readers, verify the paired resamples where available and assign a tail of one to held or unsupported tests. Compare Holm step-down with all 63 nonempty subsets.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Protected comparisons meeting all criteria | 0 | 6 tests |
+| DERIVE-1 · Holm value (unsupported) | 1 | 6 tests |
+| SOCIAL-1 · Holm value (unsupported) | 1 | 6 tests |
+| SOCIAL-2 · Holm value (estimated) | 1 | 6 tests |
+
+No protected threshold met. The play comparison missed the decision rule. Voice, hesitation and substitution lacked an eligible contrast. The trait and feedback controls prevented a human test. Held or unsupported tests provide no evidence against their prediction. The adjustment cannot establish equivalence.
+
+CHECK17 · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-holm.md).
+
+### S15-W17-PERSON-2
+
+Could the stranger-rating test distinguish an error from a partner effect? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+**Method.** Recount the binary decisions from every saved panel and compare each count separately with its registered limit.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Reciprocal rating · false calls | 14 | 200 simulated panels |
+
+Held by calibration. The control limit was exceeded in Reciprocal rating. This measures false alarms. It cannot establish or rule out reciprocal ratings of status and liking.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-2.md).
+
+### S15-W17-PERSON-5
+
+Could the switch test rule out habit and missing observations? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+**Method.** Recount the binary decisions from every saved panel and compare each count separately with its registered limit.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Habit · false calls | 11 | 200 simulated panels |
+| Missing observations · false calls | 12 | 200 simulated panels |
+
+Held by calibration. The control limit was exceeded in Habit, Missing observations. This measures false alarms. It cannot establish or rule out changes in attention after a rule or setting change.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-5.md).
+
+### S15-W17-PERSON-6
+
+Could random priorities mimic a personality effect on bargaining? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+**Method.** Recount the binary decisions from every saved panel and compare each count separately with its registered limit.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Random priorities · false calls | 11 | 200 simulated panels |
+
+Held by calibration. The control limit was exceeded in Random priorities. This measures false alarms. It cannot establish or rule out personality and changing priorities during negotiation.
+
+PERSON · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-6.md).
+
+### S15-W17-NONFUNG-2
+
+Could the spillover test rule out differences present before the event? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+**Method.** Recount the binary decisions from every saved panel and compare each count separately with its registered limit.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Earlier behavior · false calls | 14 | 200 simulated panels |
+
+Held by calibration. The control limit was exceeded in Earlier behavior. This measures false alarms. It cannot establish or rule out behavior after a setback in a game or public discussion.
+
+NONFUNG · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-2.md).
+
+### S15-W17-WASH-2
+
+Did every task pass its false-alarm check? Under each simulated null the procedure should make at most ten calls in 200 panels.
+
+**Method.** Recount the binary decisions from every saved panel and compare each count separately with its registered limit.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Simon conflict · false calls | 24 | 200 simulated panels |
+| Probabilistic selection · false calls | 19 | 200 simulated panels |
+| Amphetamine learning · false calls | 22 | 200 simulated panels |
+| Chakroun crossover · false calls | 8 | 200 simulated panels |
+
+Held by calibration. The control limit was exceeded in Simon conflict, Probabilistic selection, Amphetamine learning, Disgust ratings. This measures false alarms. It cannot establish or rule out the effects of drugs or hormones on decisions.
+
+WASH · Infrastructure. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-WASH-2.md).
+
+### S15-W17-SOCIAL-4
+
+Does partner sadness coincide with warmth and less reported sexual activity? Support should follow vulnerability, and the combination of vulnerability and care should predict less reported activity.
+
+**Method.** Match partner reports by couple and day. Estimate within-person warmth slopes and conditional log odds for sexual activity on discordant days. Include conflict, energy and diary phase. Resample whole couples 2,000 times for 95% intervals.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Partner sadness outside conflict and positive relationship feelings | 0.188123 [0.067429, 0.323536] | 44 couples |
+| Partner anger and positive relationship feelings | -0.0586502 [-0.139917, 0.0141326] | 44 couples |
+| Partner cheerfulness and positive relationship feelings | 0.0589959 [0.0160961, 0.097605] | 44 couples |
+| Partner sadness outside conflict and same-day activity log odds | -0.238885 [-0.79237, 0.3551] | 44 couples |
+
+Descriptive only. The sadness by warmth interval includes zero for reported activity. The sources measure different responses and are kept separate. Warmth is a proxy for care. The activity report covers the preceding day. Fatigue, weekday, desire and causal direction remain unresolved.
+
+SOCIAL · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-SOCIAL-4.md).
+
+### S15-W17-PERSON-3
+
+Do traits predict language better under less uniform community norms? Differences in trait prediction and the three trait interactions should be positive in more ambiguous settings.
+
+**Method.** Remove the focal writer before measuring community norms. Compare five-fold predictive R squared across contexts. Estimate within-writer slopes for openness, extraversion plus agreeableness, and conscientiousness minus neuroticism. Site rows compare within-tag marker variance across the more and less ambiguous halves. Intervals use 2,000 whole-writer draws conditional on fitted predictions and norms.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| PANDORA · predictive R squared difference | 0.00283544 [-0.0111012, 0.0159074] | 868 people |
+| PANDORA · openness and exploration | 0.00519096 [-0.00307416, 0.0138586] | 868 people |
+| PANDORA · extraversion plus agreeableness and relative assertion | 0.00217797 [-0.00368262, 0.00758976] | 868 people |
+| PANDORA · conscientiousness minus neuroticism and relative hedging | 0.000461485 [-0.00391029, 0.00514517] | 868 people |
+
+Descriptive only. All four PANDORA intervals include zero. The separate site comparisons describe language variability without personality scores. Writers choose communities. The site comparisons cannot establish a trait interaction or a change in personality.
+
+PERSON · Descriptive evidence. No new theoretical claim. Apply the source and calibration gates before interpretation. Keep the six positions in Holm. No curator decision is needed. [Report](docs/exchange/r48/W17-PERSON-3.md).
 <!-- End Week 17 evidence -->

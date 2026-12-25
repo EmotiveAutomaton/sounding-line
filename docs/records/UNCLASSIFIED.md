@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3881 legacy records retained; 12 reviewed annotations; 3869 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3891 legacy records retained; 12 reviewed annotations; 3879 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2848,12 +2848,15 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W17-CHECK17-NONFUNG-3](../../results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-3.json) | unknown / unreviewed | unknown | verification passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L211) |
 | [S15-W17-CHECK17-NONFUNG-4](../../results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-4.json) | unknown / unreviewed | unknown | verification passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L227) |
 | [S15-W17-CHECK17-PERSON-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-PERSON-1.json) | unknown / unreviewed | unknown | Independent hold verified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L283) |
+| [S15-W17-CHECK17-SOCIAL-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-SOCIAL-1.json) | unknown / unreviewed | unknown | Unsupported / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L315) |
 | [S15-W17-CHECK17-WASH-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-WASH-1.json) | unknown / unreviewed | unknown | Independent hold verified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L299) |
 | [S15-W17-CHECK17-addendum-holm](../../results/phase_2_4_stage_15/WEEK17/CHECK17-addendum-holm.json) | unknown / unreviewed | unknown | verification passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L235) |
+| [S15-W17-CHECK17-holm](../../results/phase_2_4_stage_15/WEEK17/CHECK17-holm.json) | unknown / unreviewed | unknown | No protected threshold met / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L323) |
 | [S15-W17-DERIVE-1-cal](../../results/phase_2_4_stage_15/WEEK17/DERIVE-1-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L51) |
 | [S15-W17-DERIVE-2-cal](../../results/phase_2_4_stage_15/WEEK17/DERIVE-2-cal.json) | unknown / unreviewed | unknown | calibration control / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L267) |
 | [S15-W17-DERIVE-bind](../../results/phase_2_4_stage_15/WEEK17/DERIVE-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L11) |
 | [S15-W17-NONFUNG-1-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-1-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L131) |
+| [S15-W17-NONFUNG-2](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-2.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L355) |
 | [S15-W17-NONFUNG-2-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-2-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L139) |
 | [S15-W17-NONFUNG-2b](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-2b.json) | unknown / unreviewed | unknown | source hold / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L243) |
 | [S15-W17-NONFUNG-2b-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-2b-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L187) |
@@ -2867,19 +2870,26 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W17-PERSON-1](../../results/phase_2_4_stage_15/WEEK17/PERSON-1.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L275) |
 | [S15-W17-PERSON-1-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-1-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L251) |
 | [S15-W17-PERSON-1-shape](../../results/phase_2_4_stage_15/WEEK17/PERSON-1-shape.json) | unknown / unreviewed | unknown | Sensitivity decisions unchanged / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L259) |
+| [S15-W17-PERSON-2](../../results/phase_2_4_stage_15/WEEK17/PERSON-2.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L331) |
 | [S15-W17-PERSON-2-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-2-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L91) |
+| [S15-W17-PERSON-3](../../results/phase_2_4_stage_15/WEEK17/PERSON-3.json) | unknown / unreviewed | unknown | Descriptive only / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L379) |
 | [S15-W17-PERSON-3-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-3-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L99) |
 | [S15-W17-PERSON-4-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-4-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L107) |
+| [S15-W17-PERSON-5](../../results/phase_2_4_stage_15/WEEK17/PERSON-5.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L339) |
 | [S15-W17-PERSON-5-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-5-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L115) |
+| [S15-W17-PERSON-6](../../results/phase_2_4_stage_15/WEEK17/PERSON-6.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L347) |
 | [S15-W17-PERSON-6-cal](../../results/phase_2_4_stage_15/WEEK17/PERSON-6-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L123) |
 | [S15-W17-PERSON-bind](../../results/phase_2_4_stage_15/WEEK17/PERSON-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L43) |
+| [S15-W17-SOCIAL-1](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-1.json) | unknown / unreviewed | unknown | Unsupported / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L307) |
 | [S15-W17-SOCIAL-1-cal](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-1-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L59) |
 | [S15-W17-SOCIAL-2-cal](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-2-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L67) |
 | [S15-W17-SOCIAL-3-cal](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-3-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L75) |
+| [S15-W17-SOCIAL-4](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-4.json) | unknown / unreviewed | unknown | Descriptive only / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L371) |
 | [S15-W17-SOCIAL-4-cal](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-4-cal.json) | unknown / unreviewed | unknown | calibration passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L83) |
 | [S15-W17-SOCIAL-bind](../../results/phase_2_4_stage_15/WEEK17/SOCIAL-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L19) |
 | [S15-W17-WASH-1](../../results/phase_2_4_stage_15/WEEK17/WASH-1.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L291) |
 | [S15-W17-WASH-1-cal](../../results/phase_2_4_stage_15/WEEK17/WASH-1-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L147) |
+| [S15-W17-WASH-2](../../results/phase_2_4_stage_15/WEEK17/WASH-2.json) | unknown / unreviewed | unknown | Held by calibration / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L363) |
 | [S15-W17-WASH-2-cal](../../results/phase_2_4_stage_15/WEEK17/WASH-2-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L155) |
 | [S15-W17-WASH-bind](../../results/phase_2_4_stage_15/WEEK17/WASH-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L35) |
 | [S15-W4-D33-SPEC-20261102](../../results/phase_2_4_stage_15/DRIVE/WEEK4_D33_SPEC_FULL_20261102.md) | unknown / unreviewed | people | positive, descriptive / none recorded | [original](../../FINDINGS.md#L35909) |

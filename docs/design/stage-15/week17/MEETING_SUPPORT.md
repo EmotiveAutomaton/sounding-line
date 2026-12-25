@@ -1,0 +1,9 @@
+# SOCIAL-1 meeting channel coverage
+
+The [channel reader](../../../../runners/drive/cards/week17_acoustic_support.py) accepts only pre-bound AMI or ICSI activity on the same recording edition and native clock as the [meeting turn](MEETING_CLOCK.md). Its caller must establish the complete list of people and microphones independently of the available streams. A duplicate channel, overlapping annotations, changed edition or ambiguous identity stops the check.
+
+Silence requires an explicit quiet interval on the focal microphone. A missing speech label, missing pitch, an unknown annotation or a word gap alone cannot establish it. Require complete competing-channel observations for the turn. If any competitor is missing or has even a one-tick hole, exclude the turn. Otherwise combine all competing speech intervals and exclude any candidate that overlaps them. A frame starting exactly at the end is outside the opportunity. Preserve excluded turns separately from turns with no supported candidates. An empty list cannot establish a zero rate.
+
+The primary implementation coalesces intervals by channel. The [verification pass](../../../../runners/drive/cards/week17_acoustic_replay.py) counts coverage and talkers at each change of state. The two readers must agree on support and candidate identities before any downstream use. The [tests](../../../../tests/test_week17_acoustic_support.py) use invented XML, a boundary case with a one-tick interruption and all 4,096 assignments of quiet, speech, unknown or missing over two ticks on three channels.
+
+This interface qualifies no recording on its own. The original speaker keys, activity annotations or waveform quality, clock alignment, contexts, contribution floors and protected pair still require separate verification. No private projection, study outcome or new lead enters these checks.

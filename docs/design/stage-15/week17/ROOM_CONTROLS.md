@@ -1,0 +1,15 @@
+# DERIVE-2 · shared microphone histories
+
+The original room control used 624 independent trajectories grouped into 75 nominal meetings. The microphone audit identified 468 participant tracks and 54 complete room maps covering 333 assigned participants' channels. Synthetic peers in the original bank were generated independently for every row. That does not model a meeting in which two people's averages include the same listeners. Check false calls again on the actual complete room sizes with at least four participants, omitting every nonparticipant microphone. This control uses only the earlier inventory's room sizes. It does not read speech or release a speaker record.
+
+## Registration before room outcomes
+
+Use the original gates, whole-meeting outer and inner partitions, inner-fold prediction residuals for the shared scale, separate penalties for the two blocks, unwhitened histories and Student t likelihood. Give each room equal weight in the comparison. Use the same 16 one-second histories for the one-second and five-second targets. Every speaker's context is the synchronized average of all other microphones, with their own samples excluded before computing any mean, role or velocity. Use current activity relative to the other microphones as a dynamic role. This cannot identify a named emotion or authority.
+
+Simulate two nulls and eight planted worlds at both horizons. Preserve t4 marginal innovations, negative .10 correlation between adjacent noise channels and an 80 percent observation floor. In the alternatives a brief individual pulse and a shared, unevenly expressed room plateau precede the forecast. Pair low and high strengths with shared draws for 4, 8, 10 and 14 latent directions. Use 200 panels per setting. Verify both disjoint holdouts and absence of self-contribution on invented data before admission. The original solver computes its full feature list. Keep only M1 through M8, M10 and M12 through M14. Exclude appraisal, rater and cross-modal terms because they lack a measurement on this grid.
+
+Retain every previous disqualification. More than ten calls at .005 nats per subject averaged equally across rooms under either new null excludes that method at the corresponding horizon. Report the direction of the paired strength and horizon checks separately. No tuning or protected claim is authorized. Keep the original roster separate from later exclusions for redactions, clocks and insufficient activity. No pilot fit to real outcomes.
+
+## Execution and recovery
+
+Twenty jobs in the sequence controller with module `group_series`, up to five single-threaded CPU slots in Gear 2 with the usual shared resource checks. Each forecasts 3 GiB and 1,500 CPU seconds for scheduling only. Use the signed review and native measurements. Replay all forty five-panel checkpoints per job, panel indices, charges and block records. Keep each failed attempt and investigate before any new attempt. Reconstruct the exclusion mask and compare paired inputs before opening a real acoustic forecast. This is a component of DERIVE-2 with no independent reading.
