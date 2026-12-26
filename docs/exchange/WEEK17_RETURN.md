@@ -1,7 +1,7 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-26T12:45:05.234718+00:00.
-Including the addenda, 61/70 records have a local terminal (87.1%). GitHub verification covers 59/70 reports (84.3%). The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-26T13:02:51.307266+00:00.
+Including the addenda, 61/70 records have a local terminal (87.1%). GitHub verification covers 61/70 reports (87.1%). The following summary covers KL through KQ.
 Active study records at this check numbered 1, including W17-R1-DEEP-1000-BANKS.
 The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. Reviewed 407 sensitivity jobs for admission. Only native executions count as running.
 Preparation jobs alone had 0 live workers, 0 reserved jobs, 380 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
@@ -149,8 +149,8 @@ Both additional leads retain their positions without a protected estimate. Recov
 
 The [registration](../design/stage-15/week17/NONFUNG_3B_ESM.md) keeps the original negative pairs. The 0056 positive contrast uses ordinary respect as its reference. The literal mirror is unavailable there. Both protected families remain unchanged.
 
-- W17-NONFUNG-3b-esm · Direct contrasts, descriptive. Confirmatory calibration failed · [Report](r48/W17-NONFUNG-3b-esm.md)
-- W17-CHECK17-NONFUNG-3b-esm · Independent replay agreed · [Report](r48/W17-CHECK17-NONFUNG-3b-esm.md)
+- W17-NONFUNG-3b-esm · Direct contrasts, descriptive. Confirmatory calibration failed · [Report](r48/W17-NONFUNG-3b-esm.md) · GitHub verified
+- W17-CHECK17-NONFUNG-3b-esm · Independent replay agreed · [Report](r48/W17-CHECK17-NONFUNG-3b-esm.md) · GitHub verified
 
 ## Additional Stage 2 calibration
 
