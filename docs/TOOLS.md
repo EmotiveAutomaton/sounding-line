@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## W17-CHECK17-NONFUNG-3b-esm · Paired diary check
+
+The [independent rebuild](exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) matched all four pair lists, ten estimates, twenty bounds and all calibration counts. It rebuilds strata and uses direct cluster indexing. Both implementations share synthetic panels and release checks. The largest discrepancy was below 4 × 10⁻¹⁶. The negative procedure and the 0056 positive proxy missed the planted recovery criterion. Only the 0057 positive procedure cleared its calibration gates.
+
 ## Week 17 · Joint voice disclosure check
 
 The [voice reporting adapter](../tools/week17_intake_reports.py) verifies both terminal blocks, source terms, channels and the synthetic decisions. It checks joint membership and complements separately for actors, reference judges and scoring judges. Given a difference and one component, subtraction recovers the other. The [constructed checks](../tests/test_week17_intake_reports.py) therefore withhold both components if either fails. The CANDOR path accepts only a status table without numbers. A live fixture caught an incorrect lookup of the channel dictionary. The reader now checks the nested mapping against the provider documentation.

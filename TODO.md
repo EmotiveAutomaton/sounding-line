@@ -1,5 +1,10 @@
 # TODO: the study queue
 
+## W17-NONFUNG-3b-esm · Paired interactions
+
+- [x] Recover the two original negative matches and test positive encounters separately. [Report](docs/exchange/r48/W17-NONFUNG-3b-esm.md) and [independent replay](docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md).
+- [ ] Confirmation would require a new sample, adequate recovery and direct measures of belonging and giving. The second diary lacks the literal mirror. No further run is registered here.
+
 ## W17-DERIVE · Workstation and public sources
 
 - [x] Verify the CANDOR retry and both R47 intake dispositions. Preserve the original failed attempt and its charge.

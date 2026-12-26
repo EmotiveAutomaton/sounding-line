@@ -194,6 +194,40 @@ def addendum(lines,new,review):
     return n,len(status)
 
 
+def diary_followup(lines, new, review):
+    """Keep the local follow-up and verifier separate from both protected families."""
+    units = ('NONFUNG-3b-esm', 'CHECK17-NONFUNG-3b-esm')
+    if not any((w.RAW / ('W17-' + k) / 'RESERVATION.json').exists() for k in units):
+        return 0, 0
+    lines.extend(['', '## Paired interactions in two diaries', '',
+                  'The [registration](../design/stage-15/week17/NONFUNG_3B_ESM.md) keeps the original '
+                  'negative pairs. The 0056 positive contrast uses ordinary respect as its reference. '
+                  'The literal mirror is unavailable there. Both protected families remain unchanged.', ''])
+    count = 0
+    for k in units:
+        unit = 'W17-' + k
+        d = w.RAW / unit
+        label = 'Awaiting verification'
+        state = 'file' if (d / 'COMPLETE.json').exists() else 'build'
+        record = w.PUB / (k + '.json')
+        if state == 'file' and record.exists():
+            evidence = read(record)
+            require(filehash(d / 'COMPLETE.json') == evidence['terminal_sha256'] and
+                    evidence['paired_replay'], 'Paired diary evidence drift')
+            count += 1
+            if publication(k, d):
+                state = 'closed'
+            label = 'Independent replay agreed' if k.startswith('CHECK') else 'Direct contrasts, descriptive'
+            if not k.startswith('CHECK') and not evidence['calibration_passed']:
+                label += '. Confirmatory calibration failed'
+            label += ' · [Report](r48/' + unit + '.md)'
+            if state == 'closed':
+                label += ' · GitHub verified'
+        lines.append('- ' + unit + ' · ' + label)
+        new.append(dict(host='local', card=unit, state=state, evidence=label, review_by=review))
+    return count, len(units)
+
+
 def pair_note(lead, states):
     """Separate a successful program exit from an eligible inference."""
     keys=(lead,'CHECK17-'+lead)
@@ -557,6 +591,9 @@ def refresh(coverage=False):
         new.append(dict(host='local',card='W17-'+k,state='admit' if k in handoff['candidates'] else 'waiting',
                         evidence=owner+' · '+decision,review_by=review))
     done,total=addendum(lines,new,review)
+    paired,extra=diary_followup(lines,new,review)
+    done+=paired
+    total+=extra
     published=sum(item['state']=='closed' for item in new)
     shape_status(lines,new,review)
     reader_status(lines,new,review)
@@ -607,7 +644,7 @@ def refresh(coverage=False):
             note='The [coordinator](../design/stage-15/week17/ADVANCE.md) has reached intake. Deep banks require both intake terminals and an unchanged handoff.'
         lines.insert(4,note)
         break
-    lines.insert(3,f'Including the addendum, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published}/{len(active)+total} reports ({published/(len(active)+total):.1%}). The following summary covers KL through KQ.')
+    lines.insert(3,f'Including the addenda, {done+n}/{len(active)+total} records have a local terminal ({(done+n)/(len(active)+total):.1%}). GitHub verification covers {published}/{len(active)+total} reports ({published/(len(active)+total):.1%}). The following summary covers KL through KQ.')
     DEST.write_text('\n'.join(lines)+'\n',encoding='utf8',newline='\n')
     if coverage:
         old=read(COVER)

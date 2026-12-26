@@ -53,7 +53,11 @@ def build():
         status='No new theoretical claim'
         change='Infrastructure' if rec['scope'] in ('fixture','synthetic','support','replay') else 'Descriptive evidence'
         action='Apply the source and calibration gates before interpretation. Keep the six positions in Holm.'
-        if k=='W17-PERSON-4':
+        if k in ('W17-NONFUNG-3b-esm', 'W17-CHECK17-NONFUNG-3b-esm'):
+            change='Infrastructure' if k.startswith('W17-CHECK') else 'Narrows'
+            action=('Require new qualifying controls and a separate sample for confirmation. '
+                    'Use a direct care measure to test the missing mirror in 0056.')
+        elif k=='W17-PERSON-4':
             action='Require matched questionnaire dates for a usable adjacent interval, then verify the event and comparison group.'
         elif k in ('W17-SOCIAL-2','W17-CHECK17-SOCIAL-2'):
             action='Keep the concurrent description separate. No carry or composite release without safe historical partitions.'
@@ -99,10 +103,24 @@ def build():
         selected=t[:3] if k=='W17-PERSON-1-cal' else t[:4]
         if k=='W17-PERSON-1-shape':
             selected=[r for r in t if '0.22 SD plant' in r['quantity']]
+        if k=='W17-NONFUNG-3b-esm':
+            selected=[r for r in t if r['reading']=='descriptive' or '+0.15 SD' in r['quantity']]
+        if k=='W17-CHECK17-NONFUNG-3b-esm':
+            selected=[r for r in t if 'discrepancy' in r['quantity']]
         for r in selected:
             details.append(f"| {r['quantity']} | {rr.effect(r)} | {r['size']} {r['unit']} |")
         details.extend(['',s['verdict'].capitalize()+'. '+s['basis']+' '+s['limit'],'',
                         f"{card} · {change}. {status}. {action} No curator decision is needed. [Report](docs/exchange/r48/{k}.md)."])
+        if k=='W17-NONFUNG-3b-esm':
+            details[-1]=('**Curator roll-up.** Social needs · Do equally pleasant interactions elicit different actions? '
+                         'Narrows. Respect tracked agency while the giving contrast included zero. '
+                         'The proposed positive split remains open. '+action+' '+status+
+                         '. No curator decision is needed. [Report](docs/exchange/r48/'+k+'.md).')
+        if k=='W17-CHECK17-NONFUNG-3b-esm':
+            details[-1]=('**Curator roll-up.** Social needs · Can a separate implementation recover the pairs? '
+                         'Infrastructure. The two implementations agreed. This checks computation. '
+                         'Keep the calibration limits in force. '+status+
+                         '. No curator decision is needed. [Report](docs/exchange/r48/'+k+'.md).')
         findings.append('\n'.join(details))
         claim.append(f"| [{cid}](../../docs/exchange/r48/{k}.md) | {s['verdict']} |")
     section('FINDINGS.md','\n\n'.join(findings))

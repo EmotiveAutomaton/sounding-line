@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 3903 legacy records retained; 12 reviewed annotations; 3891 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 3905 legacy records retained; 12 reviewed annotations; 3893 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2848,6 +2848,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W17-CHECK17-DERIVE-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-DERIVE-1.json) | unknown / unreviewed | unknown | Unsupported / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L395) |
 | [S15-W17-CHECK17-NONFUNG-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-1.json) | unknown / unreviewed | unknown | Unsupported / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L435) |
 | [S15-W17-CHECK17-NONFUNG-3](../../results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-3.json) | unknown / unreviewed | unknown | verification passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L211) |
+| [S15-W17-CHECK17-NONFUNG-3b-esm](../../results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-3b-esm.json) | unknown / unreviewed | unknown | reproduced / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L491) |
 | [S15-W17-CHECK17-NONFUNG-4](../../results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-4.json) | unknown / unreviewed | unknown | verification passed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L227) |
 | [S15-W17-CHECK17-PERSON-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-PERSON-1.json) | unknown / unreviewed | unknown | Independent hold verified / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L283) |
 | [S15-W17-CHECK17-SOCIAL-1](../../results/phase_2_4_stage_15/WEEK17/CHECK17-SOCIAL-1.json) | unknown / unreviewed | unknown | Unsupported / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L315) |
@@ -2872,6 +2873,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W17-NONFUNG-3](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-3.json) | unknown / unreviewed | unknown | descriptive fallback / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L203) |
 | [S15-W17-NONFUNG-3-bind](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-3-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L163) |
 | [S15-W17-NONFUNG-3-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-3-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L195) |
+| [S15-W17-NONFUNG-3b-esm](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-3b-esm.json) | unknown / unreviewed | unknown | descriptive / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L483) |
 | [S15-W17-NONFUNG-4](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-4.json) | unknown / unreviewed | unknown | descriptive fallback / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L219) |
 | [S15-W17-NONFUNG-4-bind](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-4-bind.json) | unknown / unreviewed | unknown | description / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L171) |
 | [S15-W17-NONFUNG-4-cal](../../results/phase_2_4_stage_15/WEEK17/NONFUNG-4-cal.json) | unknown / unreviewed | unknown | calibration failed / none recorded | [original](../../results/phase_2_4_stage_15/WEEK17/METHODS.md#L179) |

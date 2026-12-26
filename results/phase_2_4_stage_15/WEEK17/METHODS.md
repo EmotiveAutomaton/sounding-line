@@ -479,3 +479,19 @@ Do clearer acoustic cues predict more agreement from voices than from faces? Aco
 Measure resemblance by the squared distance advantage of the intended emotion over other emotions, using duration, root mean square amplitude, peak amplitude and sign changes. Learn category means on other actors. For each clip, a scoring judge earns the fraction of independent reference judges who chose the same label. Center resemblance within actor, multiply by agreement and average equally across actors. The first contrast uses voice agreement minus face agreement. Each 95% interval uses 2,000 draws on the named axis. Each control used 200 simulated panels. Admission required at most ten positive calls under the null and at least 160 with the planted signal. The reference panel stays fixed. Neither interval captures both actor and judge variation together. Agreement can reflect a shared mistake.
 
 [Report and table](../../../docs/exchange/r48/W17-DERIVE-cremad.md) · [Receipt](DERIVE-cremad.json)
+
+### S15-W17-NONFUNG-3b-esm
+
+How do paired actions differ across social encounters at similar pleasure and activation? Contest should show more push and agency and less withdrawal than Exclusion. Respect should show more agency and less giving than social comfort. The separate 0056 proxy compares elevated with ordinary respect.
+
+Compare reports of being criticized or upstaged with those of being ignored or sidelined. In 0057 compare the larger positive person-centered lift, respect or social comfort. In 0056 contrast above-median with exactly median respect within person. Use means of standardized items. Resample whole people 2,000 times for pair-weighted differences with marginal 95% percentile intervals. Require all predicted signs with oriented lower limits above zero. The matched-layout errors-in-variables simulation uses .65 reliability. Allow at most 10 calls per null, 18 pooled and require nondecreasing recovery reaching 170/200 at .15 SD. Require at least 20 people and absolute state differences below .05 SD for qualification. The joint row requires both negative contrasts on the same panel. The two-diary registration defines the simulators and gates. Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving.
+
+[Report and table](../../../docs/exchange/r48/W17-NONFUNG-3b-esm.md) · [Receipt](NONFUNG-3b-esm.json)
+
+### S15-W17-CHECK17-NONFUNG-3b-esm
+
+Did a separate implementation reproduce the diary differences and controls? Every pair and control count should match. Require absolute errors at most 1e-8.
+
+Rebuild strata by ordered lists, recompute item scores, resample whole people by indexing and interpolate sorted percentile bounds. The implementations share source validation, disclosure checks, seed schedule, synthetic stimuli and decision rules. Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving. Numerical replication does not supply a second human sample.
+
+[Report and table](../../../docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) · [Receipt](CHECK17-NONFUNG-3b-esm.json)

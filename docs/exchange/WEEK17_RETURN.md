@@ -1,10 +1,9 @@
 # Week 17 · Stage 15 · KL through KQ
 
-The roster remains open. No dry time has been recorded. Updated 2026-12-25T17:43:27.025745+00:00.
-Including the addendum, 59/68 records have a local terminal (86.8%). GitHub verification covers 59/68 reports (86.8%). The following summary covers KL through KQ.
+The roster remains open. No dry time has been recorded. Updated 2026-12-26T12:45:05.234718+00:00.
+Including the addenda, 61/70 records have a local terminal (87.1%). GitHub verification covers 59/70 reports (84.3%). The following summary covers KL through KQ.
 Active study records at this check numbered 1, including W17-R1-DEEP-1000-BANKS.
-The [coordinator](../design/stage-15/week17/ADVANCE.md) verified both intake terminals. R1 control continuation · 7/97 finished, 5 native workers, 85 reserved. The full tier also requires the addendum grid.
-The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. 407 sensitivity jobs depend on the verified control worlds. No participant contrast is added.
+The [R1 follow-up](../design/stage-15/week17/R1_SENSITIVITY.md) has a live coordinator. Reviewed 407 sensitivity jobs for admission. Only native executions count as running.
 Preparation jobs alone had 0 live workers, 0 reserved jobs, 380 completed jobs and 0 needing inspection. The [component table](#companion-work-in-progress) shows the breakdown. These jobs count only through their parent record.
 
 48/57 registered records have local terminals (84.2%). Whole records in execution or admission total 1. An additional 0 await paired analysis and 0 await control review. The [six-position correction](r48/W17-CHECK17-holm.md) is separate from permission to publish the individual estimates.
@@ -78,7 +77,7 @@ Each row is one required record, including checks, controls and descriptive exte
 | W17-DERIVE-candor | DERIVE | Home-only comparison, figures withheld · GitHub verified | — | [Report](r48/W17-DERIVE-candor.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/b9ef8a002274e9a09083dcdd2ed4f6f84d52a830) |
 | W17-DERIVE-emogator | DERIVE | Calibration hold, no human scoring · GitHub verified | — | [Report](r48/W17-DERIVE-emogator.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/b9ef8a002274e9a09083dcdd2ed4f6f84d52a830) |
 | W17-DERIVE-cremad | DERIVE | Verified · GitHub verified | — | [Report](r48/W17-DERIVE-cremad.md) · [Verified revision](https://github.com/EmotiveAutomaton/sounding-line/commit/b9ef8a002274e9a09083dcdd2ed4f6f84d52a830) |
-| W17-R1-DEEP-1000-BANKS | R1 | Running | — | R1 control continuation · 7/97 finished, 5 native workers, 85 reserved. The full tier also requires the addendum grid. |
+| W17-R1-DEEP-1000-BANKS | R1 | Running | — | R1 reliability and resampling · 148/407 finished, 3 native workers, 256 reserved. The full tier also requires the addendum grid. |
 | W17-R2-FULL-CHESS-AND-SPEECH-SWEEP | R2 | Waiting | — | Needs W17-R1-DEEP-1000-BANKS |
 | W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY | R3 | Waiting | — | Needs W17-R2-FULL-CHESS-AND-SPEECH-SWEEP |
 | W17-EXT-VOICE | EXT | Waiting | — | Needs W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY |
@@ -145,6 +144,13 @@ The R47 intake lists 8 promoted sources. A source name triggers a review of its 
 Both additional leads retain their positions without a protected estimate. Recovery failed on constructed data. The independent checks cover the permitted descriptions. The unconditional replay passed the prior controls but lacks game-end times or verified attack and page links.
 
 [Addendum](../design/stage-15/week17/ADDENDUM_2026-12-23.md) · [Source and control audit](../design/stage-15/week17/LD_LE_PREFLIGHT.md)
+
+## Paired interactions in two diaries
+
+The [registration](../design/stage-15/week17/NONFUNG_3B_ESM.md) keeps the original negative pairs. The 0056 positive contrast uses ordinary respect as its reference. The literal mirror is unavailable there. Both protected families remain unchanged.
+
+- W17-NONFUNG-3b-esm · Direct contrasts, descriptive. Confirmatory calibration failed · [Report](r48/W17-NONFUNG-3b-esm.md)
+- W17-CHECK17-NONFUNG-3b-esm · Independent replay agreed · [Report](r48/W17-CHECK17-NONFUNG-3b-esm.md)
 
 ## Additional Stage 2 calibration
 

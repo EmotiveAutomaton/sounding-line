@@ -112241,4 +112241,53 @@ Selected quantities from the full report. Brackets give the interval where avail
 Descriptive. Both controls passed. The two resampling schemes estimate the same contrast while varying different groups. The reference panel stays fixed. Neither interval captures both actor and judge variation together. Agreement can reflect a shared mistake.
 
 DERIVE · Descriptive evidence. No new theoretical claim. Keep the two resampling axes distinct. Withhold individual modalities together to prevent subtraction. No curator decision is needed. [Report](docs/exchange/r48/W17-DERIVE-cremad.md).
+
+### S15-W17-NONFUNG-3b-esm
+
+How do paired actions differ across social encounters at similar pleasure and activation? Contest should show more push and agency and less withdrawal than Exclusion. Respect should show more agency and less giving than social comfort. The separate 0056 proxy compares elevated with ordinary respect.
+
+**Method.** Compare reports of being criticized or upstaged with those of being ignored or sidelined. In 0057 compare the larger positive person-centered lift, respect or social comfort. In 0056 contrast above-median with exactly median respect within person. Use means of standardized items. Resample whole people 2,000 times for pair-weighted differences with marginal 95% percentile intervals. Require all predicted signs with oriented lower limits above zero. The matched-layout errors-in-variables simulation uses .65 reliability. Allow at most 10 calls per null, 18 pooled and require nondecreasing recovery reaching 170/200 at .15 SD. Require at least 20 people and absolute state differences below .05 SD for qualification. The joint row requires both negative contrasts on the same panel. The two-diary registration defines the simulators and gates.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 Contest minus Exclusion · push | 0.319175 [0.211853, 0.429028] | 300 people |
+| 0057 Contest minus Exclusion · withdrawal | -0.466258 [-0.636527, -0.30548] | 300 people |
+| 0057 Contest minus Exclusion · agency | 0.192553 [0.125095, 0.261605] | 300 people |
+| 0057 Contest minus Exclusion · +0.15 SD detections | 152 | 200 panels |
+| 0056 Contest minus Exclusion · push | 0.241277 [0.0868832, 0.394319] | 161 people |
+| 0056 Contest minus Exclusion · withdrawal | -0.584005 [-0.733529, -0.434896] | 161 people |
+| 0056 Contest minus Exclusion · agency | 0.173879 [0.112057, 0.235001] | 161 people |
+| 0056 Contest minus Exclusion · +0.15 SD detections | 143 | 200 panels |
+| 0057 respect minus social comfort · agency | 0.167341 [0.115499, 0.222017] | 392 people |
+| 0057 respect minus social comfort · giving help | 0.0294646 [-0.0714952, 0.130265] | 392 people |
+| 0057 respect minus social comfort · +0.15 SD detections | 178 | 200 panels |
+| 0056 elevated minus ordinary respect (proxy) · agency | 0.170546 [0.0902404, 0.253994] | 91 people |
+| 0056 elevated minus ordinary respect (proxy) · reverse unfriendliness | 0.0364467 [-0.0324051, 0.121929] | 91 people |
+| 0056 elevated minus ordinary respect (proxy) · +0.15 SD detections | 95 | 200 panels |
+| Both negative contrasts · +0.15 SD detections | 110 | 200 panels |
+
+Descriptive. Joint recovery reached 110/200 at .15 SD against 170 required. Only the 0057 positive procedure cleared calibration. Contest coincided with more push, less withdrawal and more agency in both diaries. Agency was also higher with respect. Both care intervals included zero. The separate implementation reproduced all estimates, intervals and counts. Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving.
+
+**Curator roll-up.** Social needs · Do equally pleasant interactions elicit different actions? Narrows. Respect tracked agency while the giving contrast included zero. The proposed positive split remains open. Require new qualifying controls and a separate sample for confirmation. Use a direct care measure to test the missing mirror in 0056. No new theoretical claim. No curator decision is needed. [Report](docs/exchange/r48/W17-NONFUNG-3b-esm.md).
+
+### S15-W17-CHECK17-NONFUNG-3b-esm
+
+Did a separate implementation reproduce the diary differences and controls? Every pair and control count should match. Require absolute errors at most 1e-8.
+
+**Method.** Rebuild strata by ordered lists, recompute item scores, resample whole people by indexing and interpolate sorted percentile bounds. The implementations share source validation, disclosure checks, seed schedule, synthetic stimuli and decision rules.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| 0057 Contest minus Exclusion · largest absolute estimate or interval discrepancy | 2.22045e-16 | 300 people |
+| 0056 Contest minus Exclusion · largest absolute estimate or interval discrepancy | 3.88578e-16 | 161 people |
+| 0057 respect minus social comfort · largest absolute estimate or interval discrepancy | 1.38778e-16 | 392 people |
+| 0056 elevated minus ordinary respect (proxy) · largest absolute estimate or interval discrepancy | 4.16334e-17 | 91 people |
+
+Reproduced. All ten estimates and twenty interval bounds agreed. The bank decisions matched. Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving. Numerical replication does not supply a second human sample.
+
+**Curator roll-up.** Social needs · Can a separate implementation recover the pairs? Infrastructure. The two implementations agreed. This checks computation. Keep the calibration limits in force. No new theoretical claim. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md).
 <!-- End Week 17 evidence -->

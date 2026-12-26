@@ -30101,5 +30101,39 @@
     "short": "Do clearer acoustic cues predict more agreement from voices than from faces?",
     "record": "results/phase_2_4_stage_15/WEEK17/DERIVE-cremad.json",
     "class": "P"
+  },
+  "W17-NONFUNG-3b-esm": {
+    "week": 17,
+    "question": "How do paired actions differ across social encounters at similar pleasure and activation?",
+    "short": "How do paired actions differ across social encounters at similar pleasure and activation?",
+    "record": "results/phase_2_4_stage_15/WEEK17/NONFUNG-3b-esm.json",
+    "prediction": "Contest should show more push and agency and less withdrawal than Exclusion. Respect should show more agency and less giving than social comfort. The separate 0056 proxy compares elevated with ordinary respect.",
+    "source": "OpenESM [0057](https://zenodo.org/records/17361658) and [0056](https://zenodo.org/records/17386601), CC BY 4.0. The size counts people and observations count one-use pairs. Synthetic rows count panels.",
+    "sample": "Match within people and communication mode on separate satisfaction and activation deciles. Use the original full-range encounter pairs for the negative contrast. For the positive contrasts require both ratings at or above their diary medians. 0057 omits positive matches in historical groups that would create a cell below eleven people.",
+    "method": "Compare reports of being criticized or upstaged with those of being ignored or sidelined. In 0057 compare the larger positive person-centered lift, respect or social comfort. In 0056 contrast above-median with exactly median respect within person. Use means of standardized items. Resample whole people 2,000 times for pair-weighted differences with marginal 95% percentile intervals. Require all predicted signs with oriented lower limits above zero. The matched-layout errors-in-variables simulation uses .65 reliability. Allow at most 10 calls per null, 18 pooled and require nondecreasing recovery reaching 170/200 at .15 SD. Require at least 20 people and absolute state differences below .05 SD for qualification. The joint row requires both negative contrasts on the same panel. The two-diary registration defines the simulators and gates.",
+    "verdict": "descriptive",
+    "basis": "Joint recovery reached 110/200 at .15 SD against 170 required. Only the 0057 positive procedure cleared calibration. Contest coincided with more push, less withdrawal and more agency in both diaries. Agency was also higher with respect. Both care intervals included zero. The separate implementation reproduced all estimates, intervals and counts.",
+    "limit": "Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving.",
+    "headline": "0057 Contest minus Exclusion · push",
+    "status": "Descriptive",
+    "withheld": "Only aggregate cells with at least eleven contributors and safe historical differences. No rows, pair keys or individual values are released.",
+    "class": "P"
+  },
+  "W17-CHECK17-NONFUNG-3b-esm": {
+    "week": 17,
+    "question": "Did a separate implementation reproduce the diary differences and controls?",
+    "short": "Did a separate implementation reproduce the diary differences and controls?",
+    "record": "results/phase_2_4_stage_15/WEEK17/CHECK17-NONFUNG-3b-esm.json",
+    "prediction": "Every pair and control count should match. Require absolute errors at most 1e-8.",
+    "source": "OpenESM [0057](https://zenodo.org/records/17361658) and [0056](https://zenodo.org/records/17386601), CC BY 4.0. The size counts people and observations count one-use pairs. Synthetic rows count panels.",
+    "sample": "Match within people and communication mode on separate satisfaction and activation deciles. Use the original full-range encounter pairs for the negative contrast. For the positive contrasts require both ratings at or above their diary medians. 0057 omits positive matches in historical groups that would create a cell below eleven people.",
+    "method": "Rebuild strata by ordered lists, recompute item scores, resample whole people by indexing and interpolate sorted percentile bounds. The implementations share source validation, disclosure checks, seed schedule, synthetic stimuli and decision rules.",
+    "verdict": "reproduced",
+    "basis": "All ten estimates and twenty interval bounds agreed. The bank decisions matched.",
+    "limit": "Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving. Numerical replication does not supply a second human sample.",
+    "headline": "0057 Contest minus Exclusion · largest absolute estimate or interval discrepancy",
+    "status": "Reproduced",
+    "withheld": "Only aggregate cells with at least eleven contributors and safe historical differences. No rows, pair keys or individual values are released.",
+    "class": "P"
   }
 }
