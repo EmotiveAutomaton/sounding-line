@@ -495,3 +495,11 @@ Did a separate implementation reproduce the diary differences and controls? Ever
 Rebuild strata by ordered lists, recompute item scores, resample whole people by indexing and interpolate sorted percentile bounds. The implementations share source validation, disclosure checks, seed schedule, synthetic stimuli and decision rules. Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving. Numerical replication does not supply a second human sample.
 
 [Report and table](../../../docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) · [Receipt](CHECK17-NONFUNG-3b-esm.json)
+
+### S15-W17-R1-DEEP-1000-BANKS
+
+How often do the controls detect a planted difference when the measurements get noisier? A useful check should rarely call an effect under the null and recover it more often as the planted dose rises. The original addendum requires 85% recovery at the middle dose.
+
+We tested four measurement reliabilities (60 to 90 percent) and repeated 19 lead settings at the original reliability. Lead sensitivities used 5,000 group draws. The addendum used 2,000. The suffix r gives reliability in percent and w gives the matching width in hundredths of a standard deviation. Control rows give the call fraction, pointwise exact 95% binomial interval and number of calls in Observations. Support rows count panels. Imbalance and missing support can overlap. An empty estimable subset has no rate. [Separate results for all 15 methods](../../../docs/exchange/r48/W17-R1-DEEP-1000-BANKS-methods.csv) use the same columns. A low call rate can reflect too few usable matches. Conditioning on estimability changes the question. The selected 200 panels cannot provide an independent check. No human inference follows.
+
+[Report and table](../../../docs/exchange/r48/W17-R1-DEEP-1000-BANKS.md) · [Receipt](R1-DEEP-1000-BANKS.json)

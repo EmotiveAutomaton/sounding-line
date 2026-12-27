@@ -30135,5 +30135,22 @@
     "status": "Reproduced",
     "withheld": "Only aggregate cells with at least eleven contributors and safe historical differences. No rows, pair keys or individual values are released.",
     "class": "P"
+  },
+  "W17-R1-DEEP-1000-BANKS": {
+    "week": 17,
+    "question": "How often do the controls detect a planted difference when the measurements get noisier?",
+    "short": "How often do the controls detect a planted difference when the measurements get noisier?",
+    "record": "results/phase_2_4_stage_15/WEEK17/R1-DEEP-1000-BANKS.json",
+    "prediction": "A useful check should rarely call an effect under the null and recover it more often as the planted dose rises. The original addendum requires 85% recovery at the middle dose.",
+    "source": "Constructed panels only. Nine banks qualified for continuation. The two held leads retain their places.",
+    "sample": "For each original setting we kept the first 200 draws separate from 800 fresh panels. Each sensitivity and addendum row used 1,000 panels. Shared histories make comparisons dependent.",
+    "method": "We tested four measurement reliabilities (60 to 90 percent) and repeated 19 lead settings at the original reliability. Lead sensitivities used 5,000 group draws. The addendum used 2,000. The suffix r gives reliability in percent and w gives the matching width in hundredths of a standard deviation. Control rows give the call fraction, pointwise exact 95% binomial interval and number of calls in Observations. Support rows count panels. Imbalance and missing support can overlap. An empty estimable subset has no rate. [Separate results for all 15 methods](W17-R1-DEEP-1000-BANKS-methods.csv) use the same columns.",
+    "verdict": "descriptive calibration",
+    "basis": "At the original matching settings the two middle doses produced 44 and 71 calls in 1,000 attempts. Both fell below 850. The two checks of the previous game agreed at 54 calls in 1,000, above the reference of 50. Neither protected family changes.",
+    "limit": "A low call rate can reflect too few usable matches. Conditioning on estimability changes the question. The selected 200 panels cannot provide an independent check. No human inference follows.",
+    "headline": "Unchanged worlds with 800 fresh panels each",
+    "status": "Synthetic replay complete",
+    "withheld": "Individual simulations and the independent precision review remain local under the registration. No human records entered this run.",
+    "class": "P"
   }
 }

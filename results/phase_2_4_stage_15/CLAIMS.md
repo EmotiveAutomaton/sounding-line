@@ -4043,4 +4043,5 @@ One line per released estimate, check or inventory.
 | [S15-W17-DERIVE-cremad](../../docs/exchange/r48/W17-DERIVE-cremad.md) | Descriptive |
 | [S15-W17-NONFUNG-3b-esm](../../docs/exchange/r48/W17-NONFUNG-3b-esm.md) | descriptive |
 | [S15-W17-CHECK17-NONFUNG-3b-esm](../../docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) | reproduced |
+| [S15-W17-R1-DEEP-1000-BANKS](../../docs/exchange/r48/W17-R1-DEEP-1000-BANKS.md) | descriptive calibration |
 <!-- End Week 17 evidence -->

@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## W17-R1 · Synthetic calibration audit
+
+[The filing tool](../tools/week17_r1_report.py) checks the authenticated terminal, the 200 plus 800 split and 368 recovery curves. It reconstructs support and imbalance separately from all 19,200 addendum chunks. Run it on the original workstation after review. It generates the [report](exchange/r48/W17-R1-DEEP-1000-BANKS.md), separate method table and ledger entries. It cannot qualify a held instrument or change a protected test.
+
 ## W17-CHECK17-NONFUNG-3b-esm · Paired diary check
 
 The [independent rebuild](exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) matched all four pair lists, ten estimates, twenty bounds and all calibration counts. It rebuilds strata and uses direct cluster indexing. Both implementations share synthetic panels and release checks. The largest discrepancy was below 4 × 10⁻¹⁶. The negative procedure and the 0056 positive proxy missed the planted recovery criterion. Only the 0057 positive procedure cleared its calibration gates.

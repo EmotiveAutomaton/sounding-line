@@ -23,7 +23,10 @@ def build():
     specs={k:s for k,s in read(rr.SPECS).items() if k.startswith('W17-')}
     lines=['# Week 17 methods and released evidence','']
     for k,s in specs.items():
-        lines.extend(['### S15-'+k,'',s['question']+' '+s['prediction'],'',s['method']+' '+s['limit'],'',
+        method = s['method']
+        if k == 'W17-R1-DEEP-1000-BANKS':
+            method = method.replace(']('+k+'-methods.csv)', '](../../../docs/exchange/r48/'+k+'-methods.csv)')
+        lines.extend(['### S15-'+k,'',s['question']+' '+s['prediction'],'',method+' '+s['limit'],'',
                       f"[Report and table](../../../docs/exchange/r48/{k}.md) · [Receipt]({k[4:]}.json)",''])
     (ROOT/METHOD).write_text('\n'.join(lines),encoding='utf8',newline='\n')
     sha=filehash(ROOT/METHOD)
@@ -57,6 +60,8 @@ def build():
             change='Infrastructure' if k.startswith('W17-CHECK') else 'Narrows'
             action=('Require new qualifying controls and a separate sample for confirmation. '
                     'Use a direct care measure to test the missing mirror in 0056.')
+        elif k=='W17-R1-DEEP-1000-BANKS':
+            action='Keep both protected families unchanged. Check support and balance before applying the procedure elsewhere.'
         elif k=='W17-PERSON-4':
             action='Require matched questionnaire dates for a usable adjacent interval, then verify the event and comparison group.'
         elif k in ('W17-SOCIAL-2','W17-CHECK17-SOCIAL-2'):
@@ -107,6 +112,10 @@ def build():
             selected=[r for r in t if r['reading']=='descriptive' or '+0.15 SD' in r['quantity']]
         if k=='W17-CHECK17-NONFUNG-3b-esm':
             selected=[r for r in t if 'discrepancy' in r['quantity']]
+        if k=='W17-R1-DEEP-1000-BANKS':
+            details[4] = details[4].replace(']('+k+'-methods.csv)', '](docs/exchange/r48/'+k+'-methods.csv)')
+            selected = [r for r in t if r['quantity'].endswith(
+                ('-middle-original all','-middle-original estimable only','-preceding-original all','-fatigue-original all'))]
         for r in selected:
             details.append(f"| {r['quantity']} | {rr.effect(r)} | {r['size']} {r['unit']} |")
         details.extend(['',s['verdict'].capitalize()+'. '+s['basis']+' '+s['limit'],'',

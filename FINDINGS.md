@@ -112290,4 +112290,26 @@ Selected quantities from the full report. Brackets give the interval where avail
 Reproduced. All ten estimates and twenty interval bounds agreed. The bank decisions matched. Same-interaction self-reports cannot establish causality. Social comfort approximates belonging. 0056 lacks the literal mirror. Low hostility cannot establish affection or giving. Numerical replication does not supply a second human sample.
 
 **Curator roll-up.** Social needs · Can a separate implementation recover the pairs? Infrastructure. The two implementations agreed. This checks computation. Keep the calibration limits in force. No new theoretical claim. No curator decision is needed. [Report](docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md).
+
+### S15-W17-R1-DEEP-1000-BANKS
+
+How often do the controls detect a planted difference when the measurements get noisier? A useful check should rarely call an effect under the null and recover it more often as the planted dose rises. The original addendum requires 85% recovery at the middle dose.
+
+**Method.** We tested four measurement reliabilities (60 to 90 percent) and repeated 19 lead settings at the original reliability. Lead sensitivities used 5,000 group draws. The addendum used 2,000. The suffix r gives reliability in percent and w gives the matching width in hundredths of a standard deviation. Control rows give the call fraction, pointwise exact 95% binomial interval and number of calls in Observations. Support rows count panels. Imbalance and missing support can overlap. An empty estimable subset has no rate. [Separate results for all 15 methods](docs/exchange/r48/W17-R1-DEEP-1000-BANKS-methods.csv) use the same columns.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| NONFUNG-3-middle-original all | 0.044 [0.0321495, 0.0586204] | 1000 panels |
+| NONFUNG-3-middle-original estimable only | 0.114286 [0.0842792, 0.150375] | 385 panels |
+| NONFUNG-4-preceding-original all | 0.005 [0.00162542, 0.0116295] | 1000 panels |
+| NONFUNG-4-middle-original all | 0.071 [0.0558646, 0.0887164] | 1000 panels |
+| NONFUNG-4-middle-original estimable only | 0.486301 [0.402822, 0.570348] | 146 panels |
+| NONFUNG-2b-preceding-original all | 0.054 [0.0408234, 0.069874] | 1000 panels |
+| NONFUNG-2b-fatigue-original all | 0.054 [0.0408234, 0.069874] | 1000 panels |
+
+Descriptive calibration. At the original matching settings the two middle doses produced 44 and 71 calls in 1,000 attempts. Both fell below 850. The two checks of the previous game agreed at 54 calls in 1,000, above the reference of 50. Neither protected family changes. A low call rate can reflect too few usable matches. Conditioning on estimability changes the question. The selected 200 panels cannot provide an independent check. No human inference follows.
+
+R1 · Infrastructure. No new theoretical claim. Keep both protected families unchanged. Check support and balance before applying the procedure elsewhere. No curator decision is needed. [Report](docs/exchange/r48/W17-R1-DEEP-1000-BANKS.md).
 <!-- End Week 17 evidence -->

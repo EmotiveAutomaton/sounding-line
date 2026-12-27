@@ -1,5 +1,9 @@
 # Week 17 operations
 
+## 27 December · R1 terminal review
+
+One repaired attempt finished at 21:41:07 UTC. The terminal, controller exit and block agreed on one unit. The worker released its lease. The operator checked the identities, single-thread record, review, cost, 504 predecessor receipts and 19,201 file digests. Each of the 13,920 reused chunks matched its original. The remaining 5,280 were new. The inventory audit used 12.71875 CPU seconds. The [return supplement](../../../docs/exchange/WEEK17_R1_RETURN.md) records the separate charges and limits. All three receipts require one remote verification before acknowledgment. No change to the protected roster or source pins.
+
 T0 was 23 December 2026 at 23:48:08.171638 UTC. Gear 2 admitted a maximum of five workstation CPU jobs with one numerical thread each. All five slots were free on inspection. The preceding 71 attempts across 58 blocks reconciled to the Week 16 files and costs. There was no orphan to resume. No Week 16 receipt was rewritten.
 
 The first R47 receipt (23:51:26 UTC) listed zero entries. The three archive event cards require task trigger maps. Data Collection received the request DC-20261223-W17-TRIGGERS. Continue all independent work. Startup time before qualification is preflight and build time. No qualified unit has waited for a slot at entry.

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## Week 17 · First reserve
+
+The [synthetic reserve](exchange/WEEK17_R1_RETURN.md) completed replay on 27 December. Keep the original six tests and the separate pair unchanged. R2 needs the full speech inventory and a check of game end times. The earlier roster remains a dated snapshot.
+
 ## Week 17 · Paired interaction follow-up
 
 Both implementations completed. They reproduce the negative pairs and the positive contrasts. Joint middle-dose recovery fell short. [Direct differences](exchange/r48/W17-NONFUNG-3b-esm.md) remain descriptive. The [independent replay](exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) checks computation. R1 continues in the original queue with both protected families unchanged.

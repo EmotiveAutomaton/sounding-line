@@ -9,7 +9,8 @@
 
 - [x] Verify the CANDOR retry and both R47 intake dispositions. Preserve the original failed attempt and its charge.
 - [x] Recheck the reference and scoring panels jointly before releasing the [matched channel report](docs/exchange/r48/W17-DERIVE-cremad.md).
-- [ ] Finish all 97 continuations, review the 407 measurement and resampling settings, and include the [addendum controls](docs/design/stage-15/week17/R1_ADDENDUM.md) before closing R1. Keep R2, R3 and the five extensions in dependency order.
+- [x] Replay 97 continuations, 407 sensitivity settings and 192 addendum conditions. Preserve all unsupported panels and failed charges. [R1 return](docs/exchange/WEEK17_R1_RETURN.md).
+- [ ] Verify the two monthly chess archives and the speech collections for R2. Retain the earlier calibration and event-clock exclusions. R3 and the five extensions follow in order.
 
 ## Week 17 · Earlier diary pairs
 
