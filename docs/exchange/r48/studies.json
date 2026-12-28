@@ -30152,5 +30152,22 @@
     "status": "Synthetic replay complete",
     "withheld": "Individual simulations and the independent precision review remain local under the registration. No human records entered this run.",
     "class": "P"
+  },
+  "W17-R2-FULL-CHESS-AND-SPEECH-SWEEP": {
+    "week": 17,
+    "question": "How much of the chess and speech archives supports the registered measurements?",
+    "short": "How much of the chess and speech archives supports the registered measurements?",
+    "record": "results/phase_2_4_stage_15/WEEK17/R2-FULL-CHESS-AND-SPEECH-SWEEP.json",
+    "prediction": "Two independent game header readers should agree exactly. Every microphone and recording pair should be accounted for once, including unusable signals.",
+    "source": "Lichess rated standard games for May and June 2017 (CC0), ICSI Meeting Corpus close-talk audio (CC BY 4.0) and Meta Seamless Interaction naturalistic audio and activity labels (CC BY-NC 4.0, noncommercial research).",
+    "sample": "The two chess archives contain 23,206,519 games. The speech inventory comprises 624 channels in 75 meetings and 46,810 two-sided recordings. Accounts, channels and recordings can recur. The inventories do not identify a count of distinct people.",
+    "method": "We counted accounts with two appearances or more across the two months. Time bands use initial seconds plus 40 increments, with boundaries at 180, 480 and 1,500 seconds. Accounts can appear in multiple bands. Only linked ICSI tracks support turn attribution. We excluded redactions and used separate recording diagnostics for the other channels. We removed competing speech from linked turns. We measured 40 ms frames every 10 ms at 8 kHz. F1 to F3 are means over frames with three accepted order-10 linear prediction poles. The slope uses 200 to 3,500 Hz. Each Haar energy sums squared detail coefficients of log power over uninterrupted runs. These are finite archive totals and frame summaries. No sampling interval, null band or directional outcome test was registered for them.",
+    "verdict": "coverage verified",
+    "basis": "Both readers found 264,804 repeat accounts. Of those, 153,496 appeared in both months. Only 333 channels in 54 meetings supported linked turns. Of 46,810 pairs, 44,751 supported signal processing.",
+    "limit": "Missing game end times prevent identifying a ten-minute stop. Repeated recordings and overlapping frames preclude treating these counts as independent observations. The second speech pass verified the inventory and sums without refitting the waveforms.",
+    "headline": "Accounts playing at least twice",
+    "status": "Aggregate inventory in full",
+    "withheld": "No registered aggregate is withheld. Source rows, keys, speech and individual profiles stay local under R48. A stopping analysis requires verified end times and a qualified control. No game outcomes were read.",
+    "class": "P"
   }
 }

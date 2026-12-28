@@ -112312,4 +112312,23 @@ Selected quantities from the full report. Brackets give the interval where avail
 Descriptive calibration. At the original matching settings the two middle doses produced 44 and 71 calls in 1,000 attempts. Both fell below 850. The two checks of the previous game agreed at 54 calls in 1,000, above the reference of 50. Neither protected family changes. A low call rate can reflect too few usable matches. Conditioning on estimability changes the question. The selected 200 panels cannot provide an independent check. No human inference follows.
 
 R1 · Infrastructure. No new theoretical claim. Keep both protected families unchanged. Check support and balance before applying the procedure elsewhere. No curator decision is needed. [Report](docs/exchange/r48/W17-R1-DEEP-1000-BANKS.md).
+
+### S15-W17-R2-FULL-CHESS-AND-SPEECH-SWEEP
+
+How much of the chess and speech archives supports the registered measurements? Two independent game header readers should agree exactly. Every microphone and recording pair should be accounted for once, including unusable signals.
+
+**Method.** We counted accounts with two appearances or more across the two months. Time bands use initial seconds plus 40 increments, with boundaries at 180, 480 and 1,500 seconds. Accounts can appear in multiple bands. Only linked ICSI tracks support turn attribution. We excluded redactions and used separate recording diagnostics for the other channels. We removed competing speech from linked turns. We measured 40 ms frames every 10 ms at 8 kHz. F1 to F3 are means over frames with three accepted order-10 linear prediction poles. The slope uses 200 to 3,500 Hz. Each Haar energy sums squared detail coefficients of log power over uninterrupted runs. These are finite archive totals and frame summaries. No sampling interval, null band or directional outcome test was registered for them.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Accounts playing at least twice | 264804 | 296647 accounts |
+| Repeat accounts active in both months | 153496 | 264804 repeat accounts |
+| Games read across May and June | 2.32065e+07 | 2 months |
+| Distinct accounts | 296647 | 46413038 player slots |
+
+Coverage verified. Both readers found 264,804 repeat accounts. Of those, 153,496 appeared in both months. Only 333 channels in 54 meetings supported linked turns. Of 46,810 pairs, 44,751 supported signal processing. Missing game end times prevent identifying a ten-minute stop. Repeated recordings and overlapping frames preclude treating these counts as independent observations. The second speech pass verified the inventory and sums without refitting the waveforms.
+
+**Curator roll-up.** Source coverage · Which recordings support turn attribution? Infrastructure. Only 333 meeting channels have the required links. The archive supports signal checks without a new behavioral claim. Require verified game end times and a qualified control before testing stopping. Keep unlinked channels out of speaker comparisons. No curator decision is needed. [Report](docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md).
 <!-- End Week 17 evidence -->

@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## W17-R2 · Game and signal coverage
+
+The [source audit](../tools/week17_r2_audit.py) reconciles ten jobs against their reviews, exit charges and checkpoint totals. The [report builder](../tools/week17_r2_report.py) checks the joint receipt and sums whole-source aggregates before computing frame means. Disagreement in a clock band, channel partition, paired-side denominator or input digest stops filing. The speech replay verifies the inventory and totals. It does not estimate the waveform parameters again.
+
 ## W17-R1 · Synthetic calibration audit
 
 [The filing tool](../tools/week17_r1_report.py) checks the authenticated terminal, the 200 plus 800 split and 368 recovery curves. It reconstructs support and imbalance separately from all 19,200 addendum chunks. Run it on the original workstation after review. It generates the [report](exchange/r48/W17-R1-DEEP-1000-BANKS.md), separate method table and ledger entries. It cannot qualify a held instrument or change a protected test.

@@ -1,5 +1,9 @@
 # STATE: the agent's operational file
 
+## Week 17 · Second reserve
+
+The [source inventory](exchange/WEEK17_R2_RETURN.md) reconciled all ten jobs on 28 December. Both chess readers agreed. The absence of game end times still prevents a stopping test. Only linked meeting tracks support turn attribution. The third reserve started after joint verification. Keep both protected families and the dated Week 17 return unchanged.
+
 ## Week 17 · First reserve
 
 The [synthetic reserve](exchange/WEEK17_R1_RETURN.md) completed replay on 27 December. Keep the original six tests and the separate pair unchanged. R2 needs the full speech inventory and a check of game end times. The earlier roster remains a dated snapshot.

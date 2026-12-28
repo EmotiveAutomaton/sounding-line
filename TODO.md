@@ -1,5 +1,10 @@
 # TODO: the study queue
 
+## W17-R2 · Chess and speech coverage
+
+- [x] Reconcile both monthly archives, every meeting channel and the paired recording inventory. [Coverage report](docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md).
+- [ ] Revisit stopping only with independently authenticated game end times and a qualified control. Unlinked channels remain ineligible for speaker comparisons. No replacement outcome is registered.
+
 ## W17-NONFUNG-3b-esm · Paired interactions
 
 - [x] Recover the two original negative matches and test positive encounters separately. [Report](docs/exchange/r48/W17-NONFUNG-3b-esm.md) and [independent replay](docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md).

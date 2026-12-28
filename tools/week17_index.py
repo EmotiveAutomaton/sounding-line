@@ -62,6 +62,9 @@ def build():
                     'Use a direct care measure to test the missing mirror in 0056.')
         elif k=='W17-R1-DEEP-1000-BANKS':
             action='Keep both protected families unchanged. Check support and balance before applying the procedure elsewhere.'
+        elif k=='W17-R2-FULL-CHESS-AND-SPEECH-SWEEP':
+            action=('Require verified game end times and a qualified control before testing stopping. '
+                    'Keep unlinked channels out of speaker comparisons.')
         elif k=='W17-PERSON-4':
             action='Require matched questionnaire dates for a usable adjacent interval, then verify the event and comparison group.'
         elif k in ('W17-SOCIAL-2','W17-CHECK17-SOCIAL-2'):
@@ -130,6 +133,11 @@ def build():
                          'Infrastructure. The two implementations agreed. This checks computation. '
                          'Keep the calibration limits in force. '+status+
                          '. No curator decision is needed. [Report](docs/exchange/r48/'+k+'.md).')
+        if k=='W17-R2-FULL-CHESS-AND-SPEECH-SWEEP':
+            details[-1]=('**Curator roll-up.** Source coverage · Which recordings support turn attribution? '
+                         'Infrastructure. Only 333 meeting channels have the required links. '
+                         'The archive supports signal checks without a new behavioral claim. '+action+
+                         ' No curator decision is needed. [Report](docs/exchange/r48/'+k+'.md).')
         findings.append('\n'.join(details))
         claim.append(f"| [{cid}](../../docs/exchange/r48/{k}.md) | {s['verdict']} |")
     section('FINDINGS.md','\n\n'.join(findings))
