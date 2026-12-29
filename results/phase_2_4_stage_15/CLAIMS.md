@@ -4046,3 +4046,37 @@ One line per released estimate, check or inventory.
 | [S15-W17-R1-DEEP-1000-BANKS](../../docs/exchange/r48/W17-R1-DEEP-1000-BANKS.md) | descriptive calibration |
 | [S15-W17-R2-FULL-CHESS-AND-SPEECH-SWEEP](../../docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md) | coverage verified |
 <!-- End Week 17 evidence -->
+
+<!-- Week 19 evidence -->
+## Week 19 · Local dispositions
+
+The numerical queues were empty at 2026-12-29 07:10:54.926942 UTC (2026-12-28 23:10:54.926942 PST). [Week 19 return](../../docs/exchange/WEEK19_RETURN.md) · [Source and report hashes](WEEK19/QUEUE_CLOSE.json). Our five protected positions yielded no complete prediction. No result from print was counted. Descriptions and measurement controls carry no confirmatory weight.
+
+| Report | Disposition |
+|---|---|
+| [S15-W19-CHECK19-holm](../../docs/exchange/r48/W19-CHECK19-holm.md) | Fixed family of five. One eligible measurement, no complete prediction supported. |
+| [S15-W19-DERIVE-1-everyday](../../docs/exchange/r48/W19-DERIVE-1-everyday.md) | Everyday Life control hold. |
+| [S15-W19-DERIVE-1-hold](../../docs/exchange/r48/W19-DERIVE-1-hold.md) | Four separate source controls withheld human evaluation. |
+| [S15-W19-LAUGH-1-hold](../../docs/exchange/r48/W19-LAUGH-1-hold.md) | Role, grouping and timing limits. No recipient-level interpretation. |
+| [S15-W19-MEANING-1-hold](../../docs/exchange/r48/W19-MEANING-1-hold.md) | Measurement and sensitivity holds. |
+| [S15-W19-MODEL-1-hold](../../docs/exchange/r48/W19-MODEL-1-hold.md) | Precision controls and disclosure history. No human estimate. |
+| [S15-W19-NONFUNG-AUDIT-1](../../docs/exchange/r48/W19-NONFUNG-AUDIT-1.md) | Historical diary partitions withheld. The backup lacks a verified response key and missed its control. |
+| [S15-W19-SPILL-1-minimum](../../docs/exchange/r48/W19-SPILL-1-minimum.md) | Minimum coverage control failed. |
+| [S15-W19-SPILL-1-pace](../../docs/exchange/r48/W19-SPILL-1-pace.md) | Opening pace only. Whole-roster estimate and independent reconstruction. |
+| [S15-W19-SPILL-1-secondary](../../docs/exchange/r48/W19-SPILL-1-secondary.md) | Intervening wins and newcomer timing did not qualify. |
+| [S15-W19-SPILL-1-hold](../../docs/exchange/r48/W19-SPILL-1-hold.md) | Forum and trade comparisons withheld. |
+| [S15-W19-WASH-1](../../docs/exchange/r48/W19-WASH-1.md) | Descriptive C1 and Urai interactions. |
+| [S15-W19-WASH-1-direct](../../docs/exchange/r48/W19-WASH-1-direct.md) | Descriptive C1 and Urai direct estimates. |
+| [S15-W19-WASH-1-hold](../../docs/exchange/r48/W19-WASH-1-hold.md) | C1b control hold. |
+| [S15-W19-R1-DEEP-1000-CONTROLS](../../docs/exchange/r48/W19-R1-DEEP-1000-CONTROLS.md) | Nine extended banks, all 1,000 panels accounted for. |
+| [S15-W19-R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS](../../docs/exchange/r48/W19-R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS.md) | No clock grid cleared both null limits. Site and transfer prerequisites failed. |
+| [S15-W19-R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY](../../docs/exchange/r48/W19-R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY.md) | Too few independent matched groups. Separate response and archive limits retained. |
+| [S15-W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS](../../docs/exchange/r48/W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS.md) | Local verification of the preceding 24 reports and supporting tables. |
+| [S15-W19-EXT-CLOCK-EDGE](../../docs/exchange/r48/W19-EXT-CLOCK-EDGE.md) | Strict clock comparison withheld at its parent gate. |
+| [S15-W19-EXT-NEED-LEAK](../../docs/exchange/r48/W19-EXT-NEED-LEAK.md) | Diary control and codebook hold. |
+| [S15-W19-EXT-RAY-SCALE](../../docs/exchange/r48/W19-EXT-RAY-SCALE.md) | Parent controls failed. Constructed scaling check only. |
+| [S15-W19-OPT-daunay-8context-laughs](../../docs/exchange/r48/W19-OPT-daunay-8context-laughs.md) | Production simulation failed. No release of audio or listener records. |
+| [S15-W19-OPT-dices990-multipico](../../docs/exchange/r48/W19-OPT-dices990-multipico.md) | Both repeated-judgment controls failed. No rater scores. |
+| [S15-W19-OPT-virgin-openesm-nonfung](../../docs/exchange/r48/W19-OPT-virgin-openesm-nonfung.md) | All six editions duplicated existing inputs. |
+| [S15-W19-OPT-ghost-v42-bridge](../../docs/exchange/r48/W19-OPT-ghost-v42-bridge.md) | No public V42 summary at the verified revision. |
+<!-- End Week 19 evidence -->

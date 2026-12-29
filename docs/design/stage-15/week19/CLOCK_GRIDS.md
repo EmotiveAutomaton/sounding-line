@@ -1,0 +1,9 @@
+# W19-R2 · Exposure timing sensitivity
+
+Enter only after the first reserve has a verified terminal inventory and a passing 1,000-panel pace bank. The five-site and VIVAE designs did not clear their original calibration. No re-fit can promote them. SUBESCO cannot supply a missing trained source.
+
+Use the fixed July match indices. The controls and estimates use the exact clock-specific matching rules and person universe of the original comparison. A pair is eligible in both records for a grid. The three restrictions are a base of at most 60 seconds, a base of 180 through 300 seconds, and both next starts later than the start plus the maximum playable duration of the loss. Preserve the original increment, gap, switch and lead rules. Require at least eleven independent accounts per lag internally. No new clock-specific membership or denominator is released. Keep the overall account denominator with zeros.
+
+Run a separate 200-panel stationary drift, lead and planted decay bank on each eligible layout. Require at most 10 calls in either null, 18 together and monotone recovery with at least 185 at 0.25. Keep the first through fifth personal clock readings within the opening ten plies. Standardize pace by the preceding pace distribution within the eligible grid. Run the lead decision over all paired lags, then calculate the early contrast and early-minus-late contrast. Use 2,000 whole-roster draws with paired account weights shared across grids. The independent implementation must rebuild the restrictions separately and reproduce the estimates and interval endpoints. This is a sensitivity description, outside Holm. Keep only summary contrasts through both release gates.
+
+The later CLOCK-EDGE description needs a passing strict sensitivity. Use the same prior scale for both rules, and a paired contrast on the common roster. Never treat their estimates as independent. Do not condition on whether a human contrast was significant.

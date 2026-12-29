@@ -1748,3 +1748,35 @@ Each interval and size comes from the linked aggregate table. A withheld entry r
 | SMF1-original-M3 | 6 | Did the original wave three diary release the registered feeling contrasts? | could not say | Withheld; analytical size unavailable | The original code combines insufficient support with complementary disclosure. | withheld — native code 12 | [Report](r48/SMF1-original-M3.md) |
 
 Every inventoried earlier entry has a report. [Earlier inventory](HELD_RESULTS_INVENTORY.md).
+
+## Week 19 · Reports and control decisions
+
+The [return](WEEK19_RETURN.md) covers 40 entries. The [closing receipt](../../results/phase_2_4_stage_15/WEEK19/QUEUE_CLOSE.json) binds 25 reports, 17 supporting records and their verification index. Intervals are 95%. A dash means no human estimate is reported in that row.
+
+| Report | Week | Question | Release | Headline [interval] and size | Decision and limit |
+|---|---:|---|---|---|---|
+| [W19-CHECK19-holm](r48/W19-CHECK19-holm.md) | 19 | Which predictions passed the five planned tests? | Family check | — | Only opening pace supplied a testable measure. No complete prediction passed. |
+| [W19-DERIVE-1-everyday](r48/W19-DERIVE-1-everyday.md) | 19 | Do emotion directions predict unseen ratings better than continuous factors? | Withheld | — | The everyday ratings failed calibration. |
+| [W19-DERIVE-1-hold](r48/W19-DERIVE-1-hold.md) | 19 | Do stable emotion directions outperform a continuous model? | Withheld | — | Four designs failed the recovery check. |
+| [W19-EXT-CLOCK-EDGE](r48/W19-EXT-CLOCK-EDGE.md) | 19 | Does stricter timing change the opening pace comparison? | Withheld | — | The required timing controls failed. |
+| [W19-EXT-NEED-LEAK](r48/W19-EXT-NEED-LEAK.md) | 19 | Does matching on the response bias the diary comparison? | Withheld | — | The diary control failed and the response key is missing. |
+| [W19-EXT-RAY-SCALE](r48/W19-EXT-RAY-SCALE.md) | 19 | Does rescaling a vector change its direction score? | Withheld | — | Only a constructed example qualified. |
+| [W19-LAUGH-1-hold](r48/W19-LAUGH-1-hold.md) | 19 | Can five laugh functions predict a listener’s response? | Withheld | — | Recipient identity, grouping or timing was unresolved. |
+| [W19-MEANING-1-hold](r48/W19-MEANING-1-hold.md) | 19 | Do activity and company predict meaning at equal happiness? | Withheld | — | Sensitivity and repeated outcome requirements failed. |
+| [W19-MODEL-1-hold](r48/W19-MODEL-1-hold.md) | 19 | Do paired aspects improve prediction beyond broad traits? | Withheld | — | Earlier disclosure groups or measurement controls prevented release. |
+| [W19-NONFUNG-AUDIT-1](r48/W19-NONFUNG-AUDIT-1.md) | 19 | Does the diary contrast survive equal person weighting and removing criticism? | Withheld | — | Earlier groups fail the disclosure floor. The backup lacked a key and failed calibration. |
+| [W19-OPT-daunay-8context-laughs](r48/W19-OPT-daunay-8context-laughs.md) | 19 | Does laugh duration vary by social context? | Withheld | — | The production simulation failed. |
+| [W19-OPT-dices990-multipico](r48/W19-OPT-dices990-multipico.md) | 19 | Does individual disagreement persist on new material? | Withheld | — | Neither repeated-judgment control passed. |
+| [W19-OPT-ghost-v42-bridge](r48/W19-OPT-ghost-v42-bridge.md) | 19 | Was a public V42 summary available? | Withheld | — | The checked revision had no qualifying summary. |
+| [W19-OPT-virgin-openesm-nonfung](r48/W19-OPT-virgin-openesm-nonfung.md) | 19 | Did the intake add an independent diary? | Withheld | — | All six editions duplicated existing inputs. |
+| [W19-R1-DEEP-1000-CONTROLS](r48/W19-R1-DEEP-1000-CONTROLS.md) | 19 | Did calibration hold with 800 additional panels? | Control inventory | — | Nine extended banks reached 1,000 panels. Some checks failed. |
+| [W19-R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS](r48/W19-R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS.md) | 19 | Does opening pace vary by clock rule or site? | Withheld | — | No clock grid met both limits. Site prerequisites failed. |
+| [W19-R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY](r48/W19-R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY.md) | 19 | Do engaged rejections persuade more often than dismissals? | Withheld | — | Too few independent groups survived matching. |
+| [W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS](r48/W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS.md) | 19 | Which additional studies met their requirements? | Verification inventory | — | Verifies the preceding reports without adding a hypothesis. |
+| [W19-SPILL-1-hold](r48/W19-SPILL-1-hold.md) | 19 | Do adverse events carry into unrelated forum or trade encounters? | Withheld | — | Controls could not reliably recover the planted effects. |
+| [W19-SPILL-1-minimum](r48/W19-SPILL-1-minimum.md) | 19 | Does opening variability increase after acute losses? | Withheld | — | The coverage calibration failed. |
+| [W19-SPILL-1-pace](r48/W19-SPILL-1-pace.md) | 19 | Do players move faster against another opponent after an acute loss? | Full summary | Early pace (SD) +0.00027718714 [+5.5663953e-05, +0.00049440194], 1,930,851 accounts | The adjusted test missed its threshold. The earlier pace difference limits interpretation. |
+| [W19-SPILL-1-secondary](r48/W19-SPILL-1-secondary.md) | 19 | Does an intervening win or early feedback change the effect? | Withheld | — | Win controls failed and feedback timing was unverified. |
+| [W19-WASH-1-direct](r48/W19-WASH-1-direct.md) | 19 | Does baseline pupil size differ between drug and placebo? | Descriptive summary | C1 baseline pupil 651.0541 [223.8873, 1057.612], 19 people | The feedback endpoint failed its control. The linked report separates all measurements. |
+| [W19-WASH-1-hold](r48/W19-WASH-1-hold.md) | 19 | Does baseline pupil size predict how long surprise influences choices? | Withheld | — | The drift and combined controls failed. |
+| [W19-WASH-1](r48/W19-WASH-1.md) | 19 | Does pupil state change how a previous choice affects the next? | Descriptive summary | C1 -0.009460 [-0.039818, +0.021334], 19 people · Urai +0.001817 [-0.000781, +0.004824], 27 people | Both interaction intervals include zero. |

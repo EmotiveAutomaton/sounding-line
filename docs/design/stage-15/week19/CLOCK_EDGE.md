@@ -1,0 +1,9 @@
+# W19-EXT-CLOCK-EDGE · Paired clock sensitivity
+
+This description inherits the July roster, early lag and elapsed-time model. Require original and expanded pace controls, the strict clock grid control, both check readers and the Tier 3 return. It never contributes to Holm. The question is how the whole-roster early contrast changes when pairs whose loss could overlap the return game under the legal upper time bound are excluded.
+
+Calculate strict minus reconstructed using the same full preceding-game standard deviation and single original lead adjustment on both sides. Average paired account differences over all accounts, giving absent pairs zero. A count change alone can therefore affect the answer. For the paired contrast require at least eleven independent accounts on each side of the strict rule internally. Resample all account weights together 2,000 times. Use the original audited openings and match coordinates. The separate reader recomputes clock time from individual moves and chooses the common adjustment independently.
+
+Use 200 new chronological panels on the same matched players. Test stationary noise and an early cohort difference exactly repeated in the preceding game under the lead adjustment. Plant a reduction of .15, .25 and .40 residual standard deviations among the pairs that fail the strict bound, at the early lag, with a common underlying series. Require at most ten calls per null and eighteen together, monotone recovery with at least 185 calls at .25. A synthetic identical-mask example must produce zero for any signal. An excluded-only reduction must increase the paired contrast. If these checks fail the comparison stays withheld.
+
+Preserve both whole-universe disclosures already on record. No released match counts for timing subsets. Keep this sensitivity separate from the primary claim. Changing an overlap bound cannot establish that elapsed seconds caused a response.

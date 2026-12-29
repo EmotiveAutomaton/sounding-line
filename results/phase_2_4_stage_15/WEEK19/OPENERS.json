@@ -1,0 +1,66 @@
+{
+  "arms": {
+    "W19-EXT-CLOCK-EDGE": [
+      "edge"
+    ],
+    "W19-OPT-daunay-8context-laughs": [
+      "daunay"
+    ],
+    "W19-OPT-dices990-multipico": [
+      "dices",
+      "multi"
+    ]
+  },
+  "controls": {
+    "daunay": {
+      "counts": [
+        14,
+        14,
+        44,
+        144,
+        199
+      ],
+      "minimum": 170,
+      "passed": false,
+      "terminal": "347204e50e752d7327d8be066f541fdfafb67ec7570a5a88c3b90f6b7d1776f4"
+    },
+    "dices": {
+      "counts": [
+        18,
+        6,
+        200,
+        200,
+        200
+      ],
+      "minimum": 170,
+      "passed": false,
+      "terminal": "345317e57191c553e3a641d9b4961c79eeb0788298f5db787592211a07134991"
+    },
+    "multi": {
+      "counts": [
+        14,
+        10,
+        200,
+        200,
+        200
+      ],
+      "minimum": 170,
+      "passed": false,
+      "terminal": "b0134bfb61fc7e65d9ff7f9ca573d9af70ba55dafb5573c19855c209fa84a095"
+    }
+  },
+  "examples": {
+    "check_type": "known answers only",
+    "identical_mask_zero": true,
+    "matched_set_change": true,
+    "reversal_detected": true,
+    "scalar_invariance": true
+  },
+  "family": "11e5e4ab17931a1de11842ef9d7e08abef13bd059fe7546fd483f95f6000235f",
+  "gate": "f8807efb550413ab8928205ad6194e0912608c90b4b4cfffa0e89de6fc8e06ed",
+  "ghost": "6668ae50f311fa8123d3a893d2f251b30ee52254",
+  "history": "ea5e2f10f79293a5f596041a6deaccdf5f0977680628bce8a51bedc70ce35158",
+  "intake": "058b48b09cc5028453ff424953a188e56f884faae7f0e4ff2c9a80b6179dc571",
+  "prior": "c948a8e1f89d22bb4536982ffc8b71cc5df2818521a369910386c2d42c2575f7",
+  "verified": {}
+}

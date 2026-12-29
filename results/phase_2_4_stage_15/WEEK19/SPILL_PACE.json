@@ -1,0 +1,65 @@
+{
+  "controls": {
+    "arm": "SPILL-1-a1",
+    "counts": [
+      8,
+      6,
+      199,
+      200,
+      200
+    ],
+    "doses": [
+      0.15,
+      0.25,
+      0.4
+    ],
+    "minimum": 185,
+    "pass_gate": true,
+    "primary": 0.25,
+    "review": "71884ce803e81ca5c42056a193f8a0f70f5cdf81a3aad8cdaf26da32142c35d3",
+    "terminal": "503d2b3ea50939bd64afa114fbbeba6f565473cbf100adc5b02f10cfa3fc6caf"
+  },
+  "draws": 2000,
+  "form": "summary",
+  "games": 89288421,
+  "receipts": {
+    "check-pace-clock": "d891695c204abb9873a0bcf3b610b91ee957eac5954d5913681d9bfae2d0925c",
+    "check-pace-source": "ee53cc99e01584ffcf20467309bd2da594a444f92a7c2f064a1db6076c448e24",
+    "chess-clocks": "ba58934290ccdf89bb90eff59a8806efb86776294d259717b619c19a90aca2b8",
+    "chess-layout": "9c81354cbcd97676068e7a842ecc07aa51078f0c6ecca2544568d1d2124b576f",
+    "chess-match": "1c68ceaaf964f3262b3f3cbe9a8ef69e6514c3eda1178b44a67f0e4f44f8f706",
+    "chess-pace": "af3efad801029af2d29725b326828546f585457a7dbc6793c63ae14ebbc7ea3c",
+    "chess-whole-history": "f64451566d7a8bd4a24ea6f294ee86e0015c4bc087ebffdd4a93d93e9b8db4b5"
+  },
+  "source": "July 2026",
+  "target": "universe",
+  "verified": {
+    "early": {
+      "decreasing": true,
+      "estimate": 0.00027718714239431674,
+      "lower": 5.566395344034708e-05,
+      "n": 1930851,
+      "pretrend_adjusted": true,
+      "upper": 0.0004944019388003735,
+      "z": 2.470393485041605
+    },
+    "gradient": {
+      "estimate": 0.00025708637548874883,
+      "lower": 9.503102165440205e-06,
+      "n": 1930851,
+      "upper": 0.0004893951322321314
+    },
+    "lead": {
+      "estimate": -0.00032244044714891654,
+      "lower": -0.0005014807741245739,
+      "n": 1930851,
+      "upper": -0.00014128313236934462
+    },
+    "strict": {
+      "estimate": 0.0001446446785094423,
+      "lower": 2.014595549082083e-05,
+      "n": 1930851,
+      "upper": 0.00027190168092327047
+    }
+  }
+}

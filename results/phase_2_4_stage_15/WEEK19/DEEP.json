@@ -1,0 +1,291 @@
+{
+  "added": 800,
+  "pace": true,
+  "prior": "11e5e4ab17931a1de11842ef9d7e08abef13bd059fe7546fd483f95f6000235f",
+  "spark": {
+    "c1": {
+      "cleared": false,
+      "cpu": 134.725326,
+      "initial": [
+        9,
+        9,
+        200,
+        200,
+        200
+      ],
+      "terminal": "d14176a083a0668a20c36b9a4a3e6ee86005f8b3c94ceab3ce5cad8ca366fbbe",
+      "total": [
+        76,
+        60,
+        1000,
+        1000,
+        1000
+      ]
+    },
+    "urai": {
+      "cleared": false,
+      "cpu": 123.562559,
+      "initial": [
+        8,
+        10,
+        200,
+        200,
+        200
+      ],
+      "terminal": "d47e6861a153fa666c5b63d927bc020f63c5de9b4d370139ad4f76a15ba73f4c",
+      "total": [
+        55,
+        43,
+        1000,
+        1000,
+        1000
+      ]
+    }
+  },
+  "total_panels": 1000,
+  "verified": true,
+  "workstation": {
+    "a1": {
+      "cleared": [
+        true
+      ],
+      "cpu": 31.53125,
+      "endpoints": [
+        "a1"
+      ],
+      "initial": [
+        [
+          8,
+          6,
+          199,
+          200,
+          200
+        ]
+      ],
+      "parent": "503d2b3ea50939bd64afa114fbbeba6f565473cbf100adc5b02f10cfa3fc6caf",
+      "source": "a1",
+      "terminal": "0a23057f0fec615df59729e69b45fd921e66a891a7bc1fd52fcf9c703f150856",
+      "total": [
+        [
+          50,
+          38,
+          997,
+          1000,
+          1000
+        ]
+      ]
+    },
+    "ami": {
+      "cleared": [
+        true
+      ],
+      "cpu": 28.765625,
+      "endpoints": [
+        "ami"
+      ],
+      "initial": [
+        [
+          0,
+          0,
+          200,
+          200,
+          200
+        ]
+      ],
+      "parent": "0d89a0e8ace036c08b71b47d3268d4f37ad9431243604ee4d5e78b527b441280",
+      "source": "ami",
+      "terminal": "b5d6a80bb9c84a08f1e43b6b026dcc12912d83751333eb9c7fcf4bac80c89747",
+      "total": [
+        [
+          0,
+          1,
+          1000,
+          1000,
+          1000
+        ]
+      ]
+    },
+    "c1": {
+      "cleared": [
+        true
+      ],
+      "cpu": 333.21875,
+      "endpoints": [
+        "interaction"
+      ],
+      "initial": [
+        [
+          5,
+          9,
+          200,
+          200,
+          200
+        ]
+      ],
+      "parent": "51ba8902ffb45319668c7010e0bdca6221f00f59ca8afdab529c3cb694697f55",
+      "source": "c1",
+      "terminal": "74f19e364cc61f9c8d3c5b327a535a06a9e9569e404ab95e73e3e1978220128d",
+      "total": [
+        [
+          40,
+          49,
+          1000,
+          1000,
+          1000
+        ]
+      ]
+    },
+    "direct-c1": {
+      "cleared": [
+        true,
+        false
+      ],
+      "cpu": 198.015625,
+      "endpoints": [
+        "tonic",
+        "serial"
+      ],
+      "initial": [
+        [
+          10,
+          8,
+          200,
+          200,
+          200
+        ],
+        [
+          6,
+          9,
+          200,
+          200,
+          200
+        ]
+      ],
+      "parent": "b9a21f33c07ea80eff0b43cd61293bf731b82c971f75be493d10ae1723401d38",
+      "source": "direct-c1",
+      "terminal": "a843d42c78e08cdd53f4d35297d0848188f5bce65f16332fbcc2c3f9f2dbd34b",
+      "total": [
+        [
+          44,
+          46,
+          1000,
+          1000,
+          1000
+        ],
+        [
+          40,
+          56,
+          1000,
+          1000,
+          1000
+        ]
+      ]
+    },
+    "direct-urai": {
+      "cleared": [
+        false,
+        false
+      ],
+      "cpu": 526.859375,
+      "endpoints": [
+        "decision",
+        "carry"
+      ],
+      "initial": [
+        [
+          9,
+          8,
+          200,
+          200,
+          200
+        ],
+        [
+          9,
+          5,
+          200,
+          200,
+          200
+        ]
+      ],
+      "parent": "98f4996ebcb4fa91c609e0653c9c6f89d58dc061ea472c68232260c9b28289e5",
+      "source": "direct-urai",
+      "terminal": "4b8f8489cd37a2530e5037fc02e1912ae04279931327cdd4ff3a765760697376",
+      "total": [
+        [
+          49,
+          52,
+          1000,
+          1000,
+          1000
+        ],
+        [
+          47,
+          45,
+          1000,
+          1000,
+          1000
+        ]
+      ]
+    },
+    "sd": {
+      "cleared": [
+        true
+      ],
+      "cpu": 2612.1875,
+      "endpoints": [
+        "sd"
+      ],
+      "initial": [
+        [
+          0,
+          5,
+          200,
+          200,
+          200
+        ]
+      ],
+      "parent": "6bc216319d5d388ab55d0bcef4f31bdff10739ec3ac06b34562b5d20b89499ee",
+      "source": "sd",
+      "terminal": "9611b69bdf1f6a4d099e28d3982314dd0a501a44bc4cafd38b371b45db3a1aab",
+      "total": [
+        [
+          0,
+          24,
+          1000,
+          1000,
+          1000
+        ]
+      ]
+    },
+    "urai": {
+      "cleared": [
+        false
+      ],
+      "cpu": 240.1875,
+      "endpoints": [
+        "interaction"
+      ],
+      "initial": [
+        [
+          8,
+          10,
+          200,
+          200,
+          200
+        ]
+      ],
+      "parent": "d396a574e717a033bdf91ed64849688bbedc10396fe7a61c74588589f4ae38b4",
+      "source": "urai",
+      "terminal": "5d3e52747212bbfb380149c9f195158b2da05c5ebb48fba95c4cc5786a13d7b9",
+      "total": [
+        [
+          55,
+          47,
+          1000,
+          1000,
+          1000
+        ]
+      ]
+    }
+  }
+}

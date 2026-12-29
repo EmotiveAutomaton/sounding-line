@@ -1,0 +1,901 @@
+{
+  "minimum_nonempty_joint_atom": 11,
+  "floor": 11,
+  "gender_export": false,
+  "history": "include previous partitions and complements before scoring and at release",
+  "checks": [
+    "strict",
+    "r48_forms.choose",
+    "independent_release.decide"
+  ],
+  "sources": {
+    "sd": {
+      "source": "open/sapa-sd7sve",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "sun": {
+      "source": "open/sun-kaufman-smillie-bfas",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c2": {
+      "source": "open/smillie-bfas-bfi2-infoseek-5fxay",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c2b": {
+      "source": "open/deyoung-nguyen-4wave-bfas-fyaeg",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c2c": {
+      "source": "open/kuper-back-trait-behavior-57z4k",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "bw": {
+      "source": "open/emotion-need-diary-bwr2a",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c3": {
+      "source": "open/vivae-intensity-vocal-bursts-wav",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "a2": {
+      "source": "open/emogator-wav-projection",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "el": {
+      "source": "open/emotions-everyday-life",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "crema": {
+      "source": "open/crema-d-wav-multimodal",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "atus": {
+      "source": "open/atus-wellbeing",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "who": {
+      "source": "open/atus-activity-who",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0063": {
+      "source": "open/openesm-0063",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0075": {
+      "source": "open/openesm-0075",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "ew": {
+      "source": "open/neubauer-need-diary-ewhvs",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "a1": {
+      "source": "open/lichess-2026-07",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "stack": {
+      "source": "private/stackexchange-five-site-dumps",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c4": {
+      "source": "open/stac-catan-multiparty",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "ami": {
+      "source": "open/repository-ami-icsi",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "icsi": {
+      "source": "open/icsi-close-talk",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "candor": {
+      "source": "private/candor",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "ac": {
+      "source": "private/candor-w16-acoustics",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c1": {
+      "source": "open/degee-catecholamine-pupil-16779024",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c1b": {
+      "source": "open/lehmann-pupil-oneshot-rl-4979354",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "urai": {
+      "source": "open/urai-pupil-uncertainty",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0057": {
+      "source": "open/openesm-0057",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0056": {
+      "source": "open/openesm-0056",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "c3b": {
+      "source": "open/subesco-emotional-speech-wav",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "cmv": {
+      "source": "open/change-my-view",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "esconv": {
+      "source": "open/esconv",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0003": {
+      "source": "open/openesm-0003",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0010": {
+      "source": "open/openesm-0010",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0023": {
+      "source": "open/openesm-0023",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0049": {
+      "source": "open/openesm-0049",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0055": {
+      "source": "open/openesm-0055",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "0073": {
+      "source": "open/openesm-0073",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "daunay": {
+      "source": "open/daunay-bryant-volitional-laughter-15120255",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "dices": {
+      "source": "open/dices-990",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    },
+    "multi": {
+      "source": "open/multipico-perspectivist",
+      "target": "universe",
+      "n": "len(universe)",
+      "form": "summary",
+      "fine": [],
+      "coarse": [],
+      "no_pair": 0,
+      "whole_cluster": true,
+      "release": "aggregate only"
+    }
+  },
+  "forms": {
+    "W19-MODEL-1-bind": {
+      "sources": [
+        "sd",
+        "sun",
+        "c2",
+        "c2b",
+        "c2c",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-MODEL-1-cal": {
+      "sources": [
+        "sd",
+        "sun",
+        "c2",
+        "c2b",
+        "c2c",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-MODEL-1": {
+      "sources": [
+        "sd",
+        "sun",
+        "c2",
+        "c2b",
+        "c2c",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-MODEL-1": {
+      "sources": [
+        "sd",
+        "sun",
+        "c2",
+        "c2b",
+        "c2c",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-DERIVE-1-bind": {
+      "sources": [
+        "c3",
+        "a2",
+        "bw",
+        "el",
+        "crema"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-DERIVE-1-cal": {
+      "sources": [
+        "c3",
+        "a2",
+        "bw",
+        "el",
+        "crema"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-DERIVE-1": {
+      "sources": [
+        "c3",
+        "a2",
+        "bw",
+        "el",
+        "crema"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-DERIVE-1": {
+      "sources": [
+        "c3",
+        "a2",
+        "bw",
+        "el",
+        "crema"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-MEANING-1-bind": {
+      "sources": [
+        "atus",
+        "0063",
+        "0075",
+        "ew",
+        "bw",
+        "who"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-MEANING-1-cal": {
+      "sources": [
+        "atus",
+        "0063",
+        "0075",
+        "ew",
+        "bw",
+        "who"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-MEANING-1": {
+      "sources": [
+        "atus",
+        "0063",
+        "0075",
+        "ew",
+        "bw",
+        "who"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-MEANING-1": {
+      "sources": [
+        "atus",
+        "0063",
+        "0075",
+        "ew",
+        "bw",
+        "who"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-SPILL-1-bind": {
+      "sources": [
+        "a1",
+        "stack",
+        "c4"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-SPILL-1-cal": {
+      "sources": [
+        "a1",
+        "stack",
+        "c4"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-SPILL-1": {
+      "sources": [
+        "a1",
+        "stack",
+        "c4"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-SPILL-1": {
+      "sources": [
+        "a1",
+        "stack",
+        "c4"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-LAUGH-1-bind": {
+      "sources": [
+        "ami",
+        "icsi",
+        "candor",
+        "ac"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-LAUGH-1-cal": {
+      "sources": [
+        "ami",
+        "icsi",
+        "candor",
+        "ac"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-LAUGH-1": {
+      "sources": [
+        "ami",
+        "icsi",
+        "candor",
+        "ac"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-LAUGH-1": {
+      "sources": [
+        "ami",
+        "icsi",
+        "candor",
+        "ac"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-WASH-1-bind": {
+      "sources": [
+        "c1",
+        "c1b",
+        "urai"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-WASH-1-cal": {
+      "sources": [
+        "c1",
+        "c1b",
+        "urai"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-WASH-1": {
+      "sources": [
+        "c1",
+        "c1b",
+        "urai"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-WASH-1": {
+      "sources": [
+        "c1",
+        "c1b",
+        "urai"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-NONFUNG-AUDIT-1-bind": {
+      "sources": [
+        "0057",
+        "0056",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-NONFUNG-AUDIT-1-cal": {
+      "sources": [
+        "0057",
+        "0056",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-NONFUNG-AUDIT-1": {
+      "sources": [
+        "0057",
+        "0056",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-NONFUNG-AUDIT-1": {
+      "sources": [
+        "0057",
+        "0056",
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-CHECK19-holm": {
+      "sources": [],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-R1-DEEP-1000-CONTROLS": {
+      "sources": [
+        "c3",
+        "a2",
+        "bw",
+        "el",
+        "crema",
+        "a1",
+        "stack",
+        "c4",
+        "atus",
+        "0063",
+        "0075",
+        "ew",
+        "who",
+        "sd",
+        "sun",
+        "c2",
+        "c2b",
+        "c2c",
+        "ami",
+        "icsi",
+        "candor",
+        "ac",
+        "c1",
+        "c1b",
+        "urai"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS": {
+      "sources": [
+        "stack",
+        "a1",
+        "c3",
+        "c3b"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY": {
+      "sources": [
+        "stack",
+        "cmv",
+        "esconv",
+        "candor"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS": {
+      "sources": [
+        "a1",
+        "a2",
+        "c3",
+        "bw",
+        "0003",
+        "0010",
+        "0023",
+        "0049",
+        "0055",
+        "0073",
+        "daunay",
+        "dices",
+        "multi"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-EXT-CLOCK-EDGE": {
+      "sources": [
+        "a1"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-EXT-RAY-SCALE": {
+      "sources": [
+        "a2",
+        "c3"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-EXT-NEED-LEAK": {
+      "sources": [
+        "bw"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-OPT-virgin-openesm-nonfung": {
+      "sources": [
+        "0003",
+        "0010",
+        "0023",
+        "0049",
+        "0055",
+        "0073"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-OPT-daunay-8context-laughs": {
+      "sources": [
+        "daunay"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-OPT-dices990-multipico": {
+      "sources": [
+        "dices",
+        "multi"
+      ],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    },
+    "W19-OPT-ghost-v42-bridge": {
+      "sources": [],
+      "target": "universe",
+      "form": "summary",
+      "publish_subgroups": false
+    }
+  }
+}

@@ -314,6 +314,16 @@ def render(root):
         evidence = "; ".join(f"[{e['evidence_id']}]({link(by_id[e['evidence_id']]['detail_path'] or by_id[e['evidence_id']]['source']['file'], start='.')}) ({e['bearing']})" for e in edges)
         score.append(f"| {cell(c['id'])}: {cell(c['statement'])} / {cell(c['family'])} | {cell(c['standing'])}; {cell(c['scope'])} | {health} | {c['last_standing_change'] or 'unknown'} / {c['reviewed_at']} | {evidence} |")
     score += ["", "Exact source wording and relationship reasons are retained in [the claim register](docs/records/CLAIM_REGISTER.json). [Science](docs/records/SCIENCE.md) · [Operations](docs/records/OPERATIONS.md) · [Unclassified](docs/records/UNCLASSIFIED.md).", ""]
+    close_path = f"{STAGE}/WEEK19/QUEUE_CLOSE.json"
+    if src.path(close_path).is_file():
+        close = src.json(close_path)
+        require(close["local_dispositions"] == close["roster"] == 40 and
+                close["parity"] == digest(src.read(f"{STAGE}/WEEK19/PARITY.json")),
+                "Week 19 queue closure requires a complete verified local roster")
+        score.extend(["## Week 19 processing", "",
+                      f"The [Week 19 queue](docs/exchange/WEEK19_RETURN.md) was empty at {close['empty_utc']} "
+                      f"({close['empty_pacific']}). All 40 entries have a local disposition, including holds. "
+                      "This operational record leaves reviewed claim standings unchanged.", ""])
     put("SCOREBOARD.md", "\n".join(score))
     examples = ["# Five checked navigation queries", "", coverage, "", "Queries return reviewed mappings only. An empty answer is not absence of evidence. Full source outcomes, numerical results and corrections remain accessible.", ""]
     for q in config["queries"]:

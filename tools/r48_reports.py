@@ -103,6 +103,67 @@ def inventory_ids():
             if re.match(r'^\| [^|]+ \| [0-9]+ \| [PS] \|', line)]
 
 
+def week19_digest():
+    """Index separately generated Week 19 reports without changing the earlier register."""
+    folder = ROOT / 'results/phase_2_4_stage_15/WEEK19'
+    receipt = folder / 'QUEUE_CLOSE.json'
+    if not receipt.is_file():
+        return []
+    close = json.loads(receipt.read_bytes())
+    reports, tables = close['reports'], close['tables']
+    # The last report covers the preceding reports. The closing receipt also pins
+    # the verification inventory itself, in addition to its 17 source tables.
+    final = 'W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS.md'
+    if not (close['local_dispositions'] == close['roster'] == 40 and
+            len(reports) == 25 and final in reports and len(tables) == 18 and
+            tables.get('PARITY.json') == close['parity']):
+        raise ValueError('Incomplete Week 19 closure')
+    for root, files, pattern in [(OUT, reports, r'W19-[a-zA-Z0-9-]+\.md'),
+                                 (folder, tables, r'[A-Z0-9_-]+\.json')]:
+        for name, checksum in files.items():
+            if not re.fullmatch(pattern, name) or hashlib.sha256((root / name).read_bytes()).hexdigest() != checksum:
+                raise ValueError(f'Week 19 receipt mismatch for {name}')
+    parity = json.loads((folder / 'PARITY.json').read_bytes())
+    if (len(set(parity['units'])) != 40 or
+            parity['reports'] != {k: v for k, v in reports.items() if k != final} or
+            parity['tables'] != {k: v for k, v in tables.items() if k != 'PARITY.json'}):
+        raise ValueError('Week 19 inventories disagree')
+    index = json.loads((ROOT / 'docs/design/stage-15/week19/REPORT_INDEX.json').read_bytes())
+    if set(index) != set(reports):
+        raise ValueError('Week 19 index differs from the verified reports')
+
+    def headline(label, row, unit, fmt):
+        if row['n'] < 11 or not row['lower'] <= row['upper']:
+            raise ValueError('Invalid Week 19 headline')
+        return (f"{label} {row['estimate']:{fmt}} [{row['lower']:{fmt}}, "
+                f"{row['upper']:{fmt}}], {row['n']:,} {unit}")
+
+    pace = json.loads((folder / 'SPILL_PACE.json').read_bytes())
+    wash = json.loads((folder / 'WASH_INTERACTIONS.json').read_bytes())
+    direct = json.loads((folder / 'WASH_DIRECT.json').read_bytes())
+    estimates = {
+        'W19-SPILL-1-pace.md': headline('Early pace (SD)', pace['verified']['early'], 'accounts', '+.8g'),
+        'W19-WASH-1.md': ' · '.join(headline(k, wash[k.lower()]['summary'], 'people', '+.6f')
+                                    for k in ('C1', 'Urai')),
+        'W19-WASH-1-direct.md': headline('C1 baseline pupil', direct['c1']['verified']['tonic'], 'people', '.7g'),
+    }
+    lines = ['', '## Week 19 · Reports and control decisions', '',
+             'The [return](WEEK19_RETURN.md) covers 40 entries. The '
+             '[closing receipt](../../results/phase_2_4_stage_15/WEEK19/QUEUE_CLOSE.json) '
+             'binds 25 reports, 17 supporting records and their verification index. '
+             'Intervals are 95%. A dash means no human estimate is reported in that row.', '',
+             '| Report | Week | Question | Release | Headline [interval] and size | Decision and limit |',
+             '|---|---:|---|---|---|---|']
+    for name, item in sorted(index.items()):
+        if len(item['question'].split()) > 15 or any('|' in s or '\n' in s for s in item.values()):
+            raise ValueError(f'Invalid digest row for {name}')
+        if (name in estimates) != item['release'].endswith('summary'):
+            raise ValueError(f'Inconsistent Week 19 release for {name}')
+        lines.append(f"| [{name[:-3]}](r48/{name}) | 19 | {item['question']} | {item['release']} "
+                     f"| {estimates.get(name, '—')} | {item['limit']} |")
+    return lines
+
+
 def build(check=False):
     specs = json.loads(SPECS.read_text(encoding='utf8'))
     extra=json.loads((OUT/'earlier.json').read_text(encoding='utf8'))
@@ -132,6 +193,7 @@ def build(check=False):
     status = (f'{len(missing)} earlier entries await reconciliation of the aggregate sheets or withholding receipts.'
               if missing else 'Every inventoried earlier entry has a report.')
     digest += ['', status + ' [Earlier inventory](HELD_RESULTS_INVENTORY.md).']
+    digest.extend(week19_digest())
     expected[DIGEST] = '\n'.join(digest) + '\n'
     for path, content in expected.items():
         data = content.encode('utf8')

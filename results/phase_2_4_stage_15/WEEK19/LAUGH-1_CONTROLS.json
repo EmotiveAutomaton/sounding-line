@@ -1,0 +1,58 @@
+{
+  "holm_slot": 5,
+  "human_fold": false,
+  "inputs": {
+    "room-layout-ami": "7464fa8e3b270d038e6e8c0117be433d79caf5a323aa6288d8e9d9428eadc66d",
+    "room-layout-candor-repair1": "f4611b69ede7811f154b92fe2c2c4a1a9af41d7108d55db0c842608cdd938d0e",
+    "room-layout-icsi": "35e2acb315909d90dc80a571731e9edf3b0aa7f2fda32cd6786655787569e4dd",
+    "support-ami": "6599af29818eabf2be63832faa095d0bd21a38d9178f850fefff57086be56051",
+    "support-icsi": "77aea9bf9ca4f4df53c94d0809085db0c1223f526b82ed89a97ea1c86386f84f"
+  },
+  "qualified": [],
+  "receipts": {
+    "W19-AMI-ADDRESSING": "d1b57919c5aa898a2dd34c65650759d821fdc4af0160c5ac1557da0821778572",
+    "W19-LAUGH-SUPPORT": "8571d5d6a66cc87d6a8e97bb4e9cab56a5a5d71f515bf6b469ef5e6c92eeb9e8"
+  },
+  "synthetic": {
+    "ami": {
+      "arm": "LAUGH-1-ami",
+      "counts": [
+        0,
+        0,
+        200,
+        200,
+        200
+      ],
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "minimum": 180,
+      "pass_gate": true,
+      "primary": 0.25,
+      "review": "f104f4a56b7031dbe12f6d56080eb589c33bce96fdd6d839e0430219d2480fb4",
+      "terminal": "0d89a0e8ace036c08b71b47d3268d4f37ad9431243604ee4d5e78b527b441280"
+    },
+    "candor": {
+      "arm": "LAUGH-1-candor",
+      "counts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "minimum": 180,
+      "pass_gate": false,
+      "primary": 0.25,
+      "review": "1b04e296a5e448c63a3a30d4f131137490c44275f261027a6bf977b10a5f98f2",
+      "terminal": "24b95e6c471de1854069d39d2ec69248b2a4c69431f44d514a63a5383f9628ae"
+    }
+  }
+}

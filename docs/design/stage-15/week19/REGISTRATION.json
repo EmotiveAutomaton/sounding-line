@@ -1,0 +1,715 @@
+{
+  "sheet": "SOUNDING_LINE_STAGE15_WEEK19_SHEET_2026-12-28.md",
+  "sha256": "bd25402c9c981c143f89ba7e583eeb3c5cfb76f38d54e1dca0112cec956c08cb",
+  "amendments": [
+    "MB",
+    "MC",
+    "MD",
+    "ME",
+    "MF",
+    "MG"
+  ],
+  "gpu": false,
+  "threads": 1,
+  "clock": null,
+  "stop_ladder": null,
+  "cpu_cap": null,
+  "panels": 200,
+  "draws": 2000,
+  "per_null_max": 10,
+  "pooled_max": 18,
+  "order": [
+    "MODEL-1",
+    "DERIVE-1",
+    "MEANING-1",
+    "SPILL-1",
+    "LAUGH-1",
+    "WASH-1",
+    "NONFUNG-AUDIT-1"
+  ],
+  "m": 5,
+  "holm": [
+    "DERIVE-1",
+    "SPILL-1",
+    "MEANING-1",
+    "MODEL-1",
+    "LAUGH-1"
+  ],
+  "alpha": 0.05,
+  "sources": {
+    "sd": "open/sapa-sd7sve",
+    "sun": "open/sun-kaufman-smillie-bfas",
+    "c2": "open/smillie-bfas-bfi2-infoseek-5fxay",
+    "c2b": "open/deyoung-nguyen-4wave-bfas-fyaeg",
+    "c2c": "open/kuper-back-trait-behavior-57z4k",
+    "bw": "open/emotion-need-diary-bwr2a",
+    "c3": "open/vivae-intensity-vocal-bursts-wav",
+    "a2": "open/emogator-wav-projection",
+    "el": "open/emotions-everyday-life",
+    "crema": "open/crema-d-wav-multimodal",
+    "atus": "open/atus-wellbeing",
+    "who": "open/atus-activity-who",
+    "0063": "open/openesm-0063",
+    "0075": "open/openesm-0075",
+    "ew": "open/neubauer-need-diary-ewhvs",
+    "a1": "open/lichess-2026-07",
+    "stack": "private/stackexchange-five-site-dumps",
+    "c4": "open/stac-catan-multiparty",
+    "ami": "open/repository-ami-icsi",
+    "icsi": "open/icsi-close-talk",
+    "candor": "private/candor",
+    "ac": "private/candor-w16-acoustics",
+    "c1": "open/degee-catecholamine-pupil-16779024",
+    "c1b": "open/lehmann-pupil-oneshot-rl-4979354",
+    "urai": "open/urai-pupil-uncertainty",
+    "0057": "open/openesm-0057",
+    "0056": "open/openesm-0056",
+    "c3b": "open/subesco-emotional-speech-wav",
+    "cmv": "open/change-my-view",
+    "esconv": "open/esconv",
+    "0003": "open/openesm-0003",
+    "0010": "open/openesm-0010",
+    "0023": "open/openesm-0023",
+    "0049": "open/openesm-0049",
+    "0055": "open/openesm-0055",
+    "0073": "open/openesm-0073",
+    "daunay": "open/daunay-bryant-volitional-laughter-15120255",
+    "dices": "open/dices-990",
+    "multi": "open/multipico-perspectivist"
+  },
+  "spark_candidates": [
+    "sd",
+    "a1",
+    "a2",
+    "el",
+    "atus",
+    "who",
+    "c1",
+    "c1b",
+    "urai",
+    "bw",
+    "0075",
+    "ew"
+  ],
+  "arms": {
+    "MODEL-1-sd": {
+      "family": "MODEL-1",
+      "source": "sd",
+      "doses": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "gate_dose": 0.15,
+      "recovery": 185
+    },
+    "MODEL-1-sun": {
+      "family": "MODEL-1",
+      "source": "sun",
+      "doses": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "MODEL-1-c2": {
+      "family": "MODEL-1",
+      "source": "c2",
+      "doses": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "MODEL-1-c2b": {
+      "family": "MODEL-1",
+      "source": "c2b",
+      "doses": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "MODEL-1-c2c": {
+      "family": "MODEL-1",
+      "source": "c2c",
+      "doses": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "gate_dose": 0.25,
+      "recovery": 170
+    },
+    "MODEL-1-bw": {
+      "family": "MODEL-1",
+      "source": "bw",
+      "doses": [
+        0.15,
+        0.25,
+        0.35
+      ],
+      "gate_dose": 0.25,
+      "recovery": 170
+    },
+    "DERIVE-1-c3": {
+      "family": "DERIVE-1",
+      "source": "c3",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "DERIVE-1-a2": {
+      "family": "DERIVE-1",
+      "source": "a2",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "DERIVE-1-bw": {
+      "family": "DERIVE-1",
+      "source": "bw",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "DERIVE-1-el": {
+      "family": "DERIVE-1",
+      "source": "el",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "DERIVE-1-crema": {
+      "family": "DERIVE-1",
+      "source": "crema",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "MEANING-1-atus": {
+      "family": "MEANING-1",
+      "source": "atus",
+      "doses": [
+        0.2,
+        0.25,
+        0.35,
+        0.5
+      ],
+      "gate_dose": 0.2,
+      "recovery": 190
+    },
+    "MEANING-1-0063": {
+      "family": "MEANING-1",
+      "source": "0063",
+      "doses": [
+        0.2,
+        0.25,
+        0.35,
+        0.5
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "MEANING-1-0075": {
+      "family": "MEANING-1",
+      "source": "0075",
+      "doses": [
+        0.2,
+        0.25,
+        0.35,
+        0.5
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "MEANING-1-ew": {
+      "family": "MEANING-1",
+      "source": "ew",
+      "doses": [
+        0.2,
+        0.25,
+        0.35,
+        0.5
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "MEANING-1-bw": {
+      "family": "MEANING-1",
+      "source": "bw",
+      "doses": [
+        0.2,
+        0.25,
+        0.35,
+        0.5
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "SPILL-1-a1": {
+      "family": "SPILL-1",
+      "source": "a1",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "SPILL-1-stack": {
+      "family": "SPILL-1",
+      "source": "stack",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "SPILL-1-c4": {
+      "family": "SPILL-1",
+      "source": "c4",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "LAUGH-1-ami": {
+      "family": "LAUGH-1",
+      "source": "ami",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "LAUGH-1-icsi": {
+      "family": "LAUGH-1",
+      "source": "icsi",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "LAUGH-1-candor": {
+      "family": "LAUGH-1",
+      "source": "candor",
+      "doses": [
+        0.15,
+        0.25,
+        0.4
+      ],
+      "gate_dose": 0.25,
+      "recovery": 180
+    },
+    "WASH-1-c1": {
+      "family": "WASH-1",
+      "source": "c1",
+      "doses": [
+        0.25,
+        0.3,
+        0.4
+      ],
+      "gate_dose": 0.3,
+      "recovery": 180
+    },
+    "WASH-1-c1b": {
+      "family": "WASH-1",
+      "source": "c1b",
+      "doses": [
+        0.25,
+        0.3,
+        0.4
+      ],
+      "gate_dose": 0.3,
+      "recovery": 180
+    },
+    "WASH-1-urai": {
+      "family": "WASH-1",
+      "source": "urai",
+      "doses": [
+        0.25,
+        0.3,
+        0.4
+      ],
+      "gate_dose": 0.3,
+      "recovery": 180
+    },
+    "NONFUNG-AUDIT-1-0057": {
+      "family": "NONFUNG-AUDIT-1",
+      "source": "0057",
+      "doses": [
+        0.15,
+        0.25
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "NONFUNG-AUDIT-1-0056": {
+      "family": "NONFUNG-AUDIT-1",
+      "source": "0056",
+      "doses": [
+        0.15,
+        0.25
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    },
+    "NONFUNG-AUDIT-1-bw": {
+      "family": "NONFUNG-AUDIT-1",
+      "source": "bw",
+      "doses": [
+        0.15,
+        0.25
+      ],
+      "gate_dose": 0.25,
+      "recovery": 185
+    }
+  },
+  "reserve": {
+    "R1-DEEP-1000-CONTROLS": [
+      "qualified parent arms only"
+    ],
+    "R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS": [
+      "stack",
+      "a1",
+      "c3",
+      "c3b"
+    ],
+    "R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY": [
+      "stack",
+      "cmv",
+      "esconv",
+      "candor"
+    ],
+    "R4-GPT-EXTENSIONS-AND-R49-OPENERS": [
+      "release parity"
+    ]
+  },
+  "extensions": {
+    "EXT-CLOCK-EDGE": [
+      "a1"
+    ],
+    "EXT-RAY-SCALE": [
+      "a2",
+      "c3"
+    ],
+    "EXT-NEED-LEAK": [
+      "bw"
+    ]
+  },
+  "optional": {
+    "OPT-virgin-openesm-nonfung": [
+      "0003",
+      "0010",
+      "0023",
+      "0049",
+      "0055",
+      "0073"
+    ],
+    "OPT-daunay-8context-laughs": [
+      "daunay"
+    ],
+    "OPT-dices990-multipico": [
+      "dices",
+      "multi"
+    ],
+    "OPT-ghost-v42-bridge": []
+  },
+  "roster": {
+    "W19-MODEL-1-bind": [
+      "sd",
+      "sun",
+      "c2",
+      "c2b",
+      "c2c",
+      "bw"
+    ],
+    "W19-MODEL-1-cal": [
+      "sd",
+      "sun",
+      "c2",
+      "c2b",
+      "c2c",
+      "bw"
+    ],
+    "W19-MODEL-1": [
+      "sd",
+      "sun",
+      "c2",
+      "c2b",
+      "c2c",
+      "bw"
+    ],
+    "W19-CHECK19-MODEL-1": [
+      "sd",
+      "sun",
+      "c2",
+      "c2b",
+      "c2c",
+      "bw"
+    ],
+    "W19-DERIVE-1-bind": [
+      "c3",
+      "a2",
+      "bw",
+      "el",
+      "crema"
+    ],
+    "W19-DERIVE-1-cal": [
+      "c3",
+      "a2",
+      "bw",
+      "el",
+      "crema"
+    ],
+    "W19-DERIVE-1": [
+      "c3",
+      "a2",
+      "bw",
+      "el",
+      "crema"
+    ],
+    "W19-CHECK19-DERIVE-1": [
+      "c3",
+      "a2",
+      "bw",
+      "el",
+      "crema"
+    ],
+    "W19-MEANING-1-bind": [
+      "atus",
+      "0063",
+      "0075",
+      "ew",
+      "bw",
+      "who"
+    ],
+    "W19-MEANING-1-cal": [
+      "atus",
+      "0063",
+      "0075",
+      "ew",
+      "bw",
+      "who"
+    ],
+    "W19-MEANING-1": [
+      "atus",
+      "0063",
+      "0075",
+      "ew",
+      "bw",
+      "who"
+    ],
+    "W19-CHECK19-MEANING-1": [
+      "atus",
+      "0063",
+      "0075",
+      "ew",
+      "bw",
+      "who"
+    ],
+    "W19-SPILL-1-bind": [
+      "a1",
+      "stack",
+      "c4"
+    ],
+    "W19-SPILL-1-cal": [
+      "a1",
+      "stack",
+      "c4"
+    ],
+    "W19-SPILL-1": [
+      "a1",
+      "stack",
+      "c4"
+    ],
+    "W19-CHECK19-SPILL-1": [
+      "a1",
+      "stack",
+      "c4"
+    ],
+    "W19-LAUGH-1-bind": [
+      "ami",
+      "icsi",
+      "candor",
+      "ac"
+    ],
+    "W19-LAUGH-1-cal": [
+      "ami",
+      "icsi",
+      "candor",
+      "ac"
+    ],
+    "W19-LAUGH-1": [
+      "ami",
+      "icsi",
+      "candor",
+      "ac"
+    ],
+    "W19-CHECK19-LAUGH-1": [
+      "ami",
+      "icsi",
+      "candor",
+      "ac"
+    ],
+    "W19-WASH-1-bind": [
+      "c1",
+      "c1b",
+      "urai"
+    ],
+    "W19-WASH-1-cal": [
+      "c1",
+      "c1b",
+      "urai"
+    ],
+    "W19-WASH-1": [
+      "c1",
+      "c1b",
+      "urai"
+    ],
+    "W19-CHECK19-WASH-1": [
+      "c1",
+      "c1b",
+      "urai"
+    ],
+    "W19-NONFUNG-AUDIT-1-bind": [
+      "0057",
+      "0056",
+      "bw"
+    ],
+    "W19-NONFUNG-AUDIT-1-cal": [
+      "0057",
+      "0056",
+      "bw"
+    ],
+    "W19-NONFUNG-AUDIT-1": [
+      "0057",
+      "0056",
+      "bw"
+    ],
+    "W19-CHECK19-NONFUNG-AUDIT-1": [
+      "0057",
+      "0056",
+      "bw"
+    ],
+    "W19-CHECK19-holm": [],
+    "W19-R1-DEEP-1000-CONTROLS": [
+      "c3",
+      "a2",
+      "bw",
+      "el",
+      "crema",
+      "a1",
+      "stack",
+      "c4",
+      "atus",
+      "0063",
+      "0075",
+      "ew",
+      "who",
+      "sd",
+      "sun",
+      "c2",
+      "c2b",
+      "c2c",
+      "ami",
+      "icsi",
+      "candor",
+      "ac",
+      "c1",
+      "c1b",
+      "urai"
+    ],
+    "W19-R2-LEAVE-ONE-SITE-AND-CLOCK-GRIDS": [
+      "stack",
+      "a1",
+      "c3",
+      "c3b"
+    ],
+    "W19-R3-SELECTIVE-DISGUST-SEEKING-AND-VULNERABILITY": [
+      "stack",
+      "cmv",
+      "esconv",
+      "candor"
+    ],
+    "W19-R4-GPT-EXTENSIONS-AND-R49-OPENERS": [
+      "a1",
+      "a2",
+      "c3",
+      "bw",
+      "0003",
+      "0010",
+      "0023",
+      "0049",
+      "0055",
+      "0073",
+      "daunay",
+      "dices",
+      "multi"
+    ],
+    "W19-EXT-CLOCK-EDGE": [
+      "a1"
+    ],
+    "W19-EXT-RAY-SCALE": [
+      "a2",
+      "c3"
+    ],
+    "W19-EXT-NEED-LEAK": [
+      "bw"
+    ],
+    "W19-OPT-virgin-openesm-nonfung": [
+      "0003",
+      "0010",
+      "0023",
+      "0049",
+      "0055",
+      "0073"
+    ],
+    "W19-OPT-daunay-8context-laughs": [
+      "daunay"
+    ],
+    "W19-OPT-dices990-multipico": [
+      "dices",
+      "multi"
+    ],
+    "W19-OPT-ghost-v42-bridge": []
+  }
+}

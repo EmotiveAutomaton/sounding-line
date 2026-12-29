@@ -1,0 +1,97 @@
+{
+  "c1": {
+    "control": {
+      "checked": "b9a21f33c07ea80eff0b43cd61293bf731b82c971f75be493d10ae1723401d38",
+      "endpoints": [
+        "tonic",
+        "serial"
+      ],
+      "totals": [
+        [
+          10,
+          8,
+          200,
+          200,
+          200
+        ],
+        [
+          6,
+          9,
+          200,
+          200,
+          200
+        ]
+      ]
+    },
+    "observations": 72670,
+    "receipts": [
+      "8f56d9c11a244bbe81058bc864bd4b59f9d5139cf3e7e5be14b4813812771e78",
+      "67af1436c92dc46c7fbcf043e7f0168136e282bb3800e4d4e7308433ddfe0f0d"
+    ],
+    "verified": {
+      "serial": {
+        "estimate": 0.03182418777710222,
+        "lower": 0.009089961808636967,
+        "n": 19,
+        "upper": 0.05830648086520204
+      },
+      "tonic": {
+        "estimate": 651.0541152151357,
+        "lower": 223.88726708366744,
+        "n": 19,
+        "upper": 1057.611753640343
+      }
+    }
+  },
+  "urai": {
+    "control": {
+      "checked": "98f4996ebcb4fa91c609e0653c9c6f89d58dc061ea472c68232260c9b28289e5",
+      "endpoints": [
+        "decision",
+        "carry"
+      ],
+      "totals": [
+        [
+          9,
+          8,
+          200,
+          200,
+          200
+        ],
+        [
+          24,
+          8,
+          200,
+          200,
+          200
+        ],
+        [
+          9,
+          5,
+          200,
+          200,
+          200
+        ]
+      ]
+    },
+    "observations": 62838,
+    "receipts": [
+      "9cb4b6eedbd8024c9852d4e301327eb6b3f9acb737be4654dac1f9279498dd76",
+      "bd4dae9f36ff7c8ed684c290e882fd3d6fda82813f5cf2701218a2b1d43c72ae"
+    ],
+    "verified": {
+      "carry": {
+        "estimate": 0.000678293433289145,
+        "lower": -0.0017474706793545992,
+        "n": 27,
+        "upper": 0.002880318524208091
+      },
+      "decision": {
+        "estimate": 0.03112412888026678,
+        "lower": 0.02061266986242287,
+        "n": 27,
+        "upper": 0.044477323838718934
+      }
+    }
+  }
+}

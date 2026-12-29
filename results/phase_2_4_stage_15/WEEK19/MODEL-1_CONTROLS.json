@@ -1,0 +1,102 @@
+{
+  "SAPA": {
+    "arm": "MODEL-1-sd",
+    "doses": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "primary": 0.15,
+    "minimum": 185,
+    "counts": [
+      0,
+      5,
+      200,
+      200,
+      200
+    ],
+    "pass_gate": true,
+    "terminal": "6bc216319d5d388ab55d0bcef4f31bdff10739ec3ac06b34562b5d20b89499ee",
+    "review": "e01b7a7727209e8f0e0844d9d527cc46e874e5d5c48f692b5199e2ac19e13f93"
+  },
+  "Sun": {
+    "arm": "MODEL-1-sun",
+    "doses": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "primary": 0.25,
+    "minimum": 185,
+    "counts": [
+      167,
+      6,
+      111,
+      200,
+      200
+    ],
+    "pass_gate": false,
+    "terminal": "6174032910c52cc55e858f77b74a06edcf71c0166fbcc3c6e366457319639504",
+    "review": "89d53c7d5f1cbd318c1b65e64a602180f0f270f3fc6cfd0d3f79982d5b6e53f4"
+  },
+  "C2": {
+    "arm": "MODEL-1-c2",
+    "doses": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "primary": 0.25,
+    "minimum": 185,
+    "counts": [
+      198,
+      0,
+      200,
+      200,
+      200
+    ],
+    "pass_gate": false,
+    "terminal": "55b663e72d3876d2f7bd9ef8ea7fa5e49f85e648cdf10494cf10b2b99bdeb5d2",
+    "review": "1e587acad96e3c8e491f07381e7c6b6c995693a7ed50052678a78f9918908df8"
+  },
+  "C2b": {
+    "arm": "MODEL-1-c2b",
+    "doses": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "primary": 0.25,
+    "minimum": 185,
+    "counts": [
+      135,
+      0,
+      3,
+      179,
+      200
+    ],
+    "pass_gate": false,
+    "terminal": "0efa847b0d00aea65c54fb00c318274c65b4edd824ca379d1d3475c9f29f37ff",
+    "review": "fd85ee7ebfc4411284375bb3dfbf5725c914e1a1c7ee6f4ddb1f6c3ab5b6db76"
+  },
+  "C2c method check": {
+    "arm": "MODEL-1-c2c",
+    "doses": [
+      0.15,
+      0.25,
+      0.35
+    ],
+    "primary": 0.25,
+    "minimum": 170,
+    "counts": [
+      0,
+      0,
+      0,
+      4,
+      19
+    ],
+    "pass_gate": false,
+    "terminal": "310904e31c66c81e17785704eb79f64c7dfc450e104897b1070371c5aae77e7f",
+    "review": "29eb4b2a7dc2ccab86d93a0fe01b7b4650de4eadfc0a09d886e4d74546c5b3f6"
+  }
+}
