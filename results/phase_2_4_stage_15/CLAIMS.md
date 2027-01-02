@@ -4187,6 +4187,12 @@ The detector was tested on artificial speech layouts. The speaker evaluation rem
 |---|---|---|
 | [S15-W20-DERIVE-1-ravdess-cal](../../docs/exchange/r48/W20-DERIVE-1-ravdess-cal.md) | constructed check passed | In 200 panels per condition, the smooth and shuffled controls produced 0 and 0 detections. Across increasing doses, sparse mixtures produced 20, 200, 200 and single directions produced 200, 200, 200. This qualifies the RAVDESS instrument only. Speaker estimates require independent replay and release review. |
 
+## Week 20 · CREMA-D synthetic calibration
+
+| Study | Disposition | Scope |
+|---|---|---|
+| [S15-W20-DERIVE-1-crema-cal](../../docs/exchange/r48/W20-DERIVE-1-crema-cal.md) | constructed check passed | In 200 simulations per condition, smooth and shuffled inputs yielded 0 and 0 detections. At strengths 0.15, 0.25, 0.40, sparse mixtures yielded 0, 200, 200 and single directions yielded 200, 200, 200. The weakest sparse mixtures went undetected. These simulations qualify the instrument only. Speaker estimates await independent replay and disclosure review. |
+
 ## Week 22 · Signed estimates and independent verification
 
 The first step addresses differences within broad traits. Descriptions have no place in the five-test adjustment. [Evidence](WEEK22/RELEASED.json).

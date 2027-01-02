@@ -341,5 +341,12 @@
     "disposition": "constructed check",
     "summary": "In 200 panels per condition, the smooth and shuffled controls produced 0 and 0 detections. Across increasing doses, sparse mixtures produced 20, 200, 200 and single directions produced 200, 200, 200.",
     "limit": "This qualifies the RAVDESS instrument only. Speaker estimates require independent replay and release review."
+  },
+  "W20-DERIVE-1-crema-cal": {
+    "source": "f43684f17d98157b6e6109265050a13bf0b10cf5b746262f0c432bbdd674c439",
+    "question": "Can the detector find planted directions in the CREMA-D layout without mistaking noise for structure?",
+    "disposition": "constructed check passed",
+    "summary": "In 200 simulations per condition, smooth and shuffled inputs yielded 0 and 0 detections. At strengths 0.15, 0.25, 0.40, sparse mixtures yielded 0, 200, 200 and single directions yielded 200, 200, 200.",
+    "limit": "The weakest sparse mixtures went undetected. These simulations qualify the instrument only. Speaker estimates await independent replay and disclosure review."
   }
 }

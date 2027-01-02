@@ -2,7 +2,7 @@
 
 Generated; run `python tools/record_views.py check` before use.
 
-Coverage: 4082 legacy records retained; 12 reviewed annotations; 4070 unreviewed. This pilot is not an exhaustive theory synthesis.
+Coverage: 4083 legacy records retained; 12 reviewed annotations; 4071 unreviewed. This pilot is not an exhaustive theory synthesis.
 
 Every unreviewed record stays reachable, including legacy science, operations, invalid results and corrections. No unknown field implies false or uninformative.
 
@@ -2936,6 +2936,7 @@ Each row is an existing evidence ID, its navigation classification and original 
 | [S15-W20-DERIVE-1-a2](../../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_A2_RECOUNT.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../exchange/r48/W20-DERIVE-1-a2.md#L1) |
 | [S15-W20-DERIVE-1-a2-cal](../../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_A2_RECOUNT.json) | unknown / unreviewed | unknown | constructed check held / none recorded | [original](../exchange/r48/W20-DERIVE-1-a2-cal.md#L1) |
 | [S15-W20-DERIVE-1-c3-cal](../../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_C3_RECOUNT.json) | unknown / unreviewed | unknown | constructed check passed / none recorded | [original](../exchange/r48/W20-DERIVE-1-c3-cal.md#L1) |
+| [S15-W20-DERIVE-1-crema-cal](../../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_CREMA_RECOUNT.json) | unknown / unreviewed | unknown | constructed check passed / none recorded | [original](../exchange/r48/W20-DERIVE-1-crema-cal.md#L1) |
 | [S15-W20-DERIVE-1-ravdess-cal](../../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_RAVDESS_RECOUNT.json) | unknown / unreviewed | unknown | constructed check passed / none recorded | [original](../exchange/r48/W20-DERIVE-1-ravdess-cal.md#L1) |
 | [S15-W20-EXT-CLOCK-REVERSAL](../../results/phase_2_4_stage_15/WEEK20/PREFLIGHT_REPORTS.json) | unknown / unreviewed | unknown | dependent hold / none recorded | [original](../exchange/r48/W20-EXT-CLOCK-REVERSAL.md#L1) |
 | [S15-W20-EXT-DAUNAY-MULTICUE](../../results/phase_2_4_stage_15/WEEK20/PREFLIGHT_REPORTS.json) | unknown / unreviewed | unknown | withheld / none recorded | [original](../exchange/r48/W20-EXT-DAUNAY-MULTICUE.md#L1) |

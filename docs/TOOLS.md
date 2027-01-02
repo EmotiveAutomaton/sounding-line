@@ -9443,3 +9443,7 @@ The [continuation](../runners/drive/cards/week22_resume.py) protects the first c
 ### 2027-01-02 · Signed behavior groups and joint support
 
 The two original readers agreed despite discarding the direction in the blind behavior key. Agreement alone could not detect that shared error. Verify all response categories and missing values against a hand-coded table in each direction. The [corrected calculation](../runners/drive/cards/week22_keyed.py) and [separate CSV reader](../runners/drive/cards/week22_keyed_check.py) preserve the 95 included items and all exclusions. Raw availability and common permutation support differ by design. Check them independently. The [receipt audit](../tools/week22_closeout.py) rechecks cumulative historical intersections and each pooled form separately. [Verified figures](../results/phase_2_4_stage_15/WEEK22/RELEASED.json).
+
+### 2027-01-02 · CREMA-D speech calibration
+
+The [report generator](../tools/week20_crema_report.py) reads the [verified synthetic table](../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_CREMA_RECOUNT.json) and checks the seven-part [report](../docs/exchange/r48/W20-DERIVE-1-crema-cal.md) byte for byte. It rejected a changed digest, incomplete coverage, excess combined null calls, nuisance leakage at the boundary, decreasing recovery, inadequate middle-dose detection and a human-fold flag. The calibration qualified despite missing every weakest-dose sparse mixture. Keep speaker evaluation and independent replay separate.

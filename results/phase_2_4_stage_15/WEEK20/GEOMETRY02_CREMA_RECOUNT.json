@@ -1,0 +1,65 @@
+{
+  "source": "crema",
+  "counts": [
+    0,
+    0,
+    0,
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "panels": 200,
+  "leakage": 0.0,
+  "eligible": true,
+  "ticket": "683256310ba96fda535b746a375c1303cd44d06228f2b97984ec40105f4130da",
+  "result": "90d9be614e081f082212a413fab5705b89593b0e97f4b282d04635260ff83334",
+  "exit": "abf8a5c9e38272b5e83ccb111d921e76bd8c633f58769988092c81e937e79ad2",
+  "cpu_seconds": 292174.88008699997,
+  "release": false,
+  "human_fold": false,
+  "grid": [
+    0.15,
+    0.25,
+    0.4
+  ],
+  "checkpoints": 1600,
+  "kind": "constructed",
+  "people_scored": 0,
+  "scope": "Constructed panels with the CREMA-D layout. Speaker estimates require separate verification.",
+  "checks": {
+    "remote_manifest": "a580c77dc1da8ac84c40cd8c38379aa2f636b30e4852c8b55056a178f3211ed8",
+    "mirrored_files": 1604,
+    "kernel": "dc4c75cdd375a7e37495d865a8fc2aa43a0d8b111e97788c917261d98bc56a01",
+    "reader": "a81194ac19f7a3b6029e7961512d98b91ab36bf8e1ba79eb64dd76b30cedf28d",
+    "source_start": "05f65dfcb8f7318879a74ebbf0cfac113cfa73301fa1e915086f413567da4a8f",
+    "batch_start": "7ef4b28196d5e386312854ce67292e2cc60b9e91cfb0a7324eb8aca6d11d1cc2",
+    "native_exit": 1798886697.7717118,
+    "readback_start": "2027-01-02T10:46:31.857554+00:00",
+    "readback_stop": "2027-01-02T10:46:34.192907+00:00",
+    "review": "46679ada859625f12f507ddcfdc7a697b40afaa3948c61b0ae7fc91d233a7211",
+    "native": "867882a4885fb12dbe655074849ac05b17974c7e009dd0968d0c939ef4546ad5",
+    "usage": "06e80356631176d60a7ea9cac2208acb207af5bd5cee156f985b673be1fef559",
+    "result": "093e8e8607b6313f99b0952b9afedd87c3ed5c3896b91d4ca44f38f0542002f7",
+    "terminal": "27cd470f96df9853bc38c5f71887f5602b2c72784ac10565f01514a4c16e9be1",
+    "readback_cpu_seconds": 0.984375
+  },
+  "source_terms": "6bf0401ee5e16a8ca0f09ff932557c33f991e5f44610822f39c6c7b09be1e96b",
+  "layout": {
+    "actors": 91,
+    "scripts": 12,
+    "clips": 7322,
+    "windows": 54309
+  },
+  "thresholds": {
+    "per_null": 10,
+    "combined_null": 18,
+    "middle": 185,
+    "leakage_below": 0.1,
+    "nondecreasing": true
+  },
+  "source_page": "https://github.com/CheyneyComputerScience/CREMA-D",
+  "source_revision": "1658cd342dff90010aa843eaeebd53610a08b1dc",
+  "source_licence": "ODbL 1.0 and DbCL 1.0"
+}

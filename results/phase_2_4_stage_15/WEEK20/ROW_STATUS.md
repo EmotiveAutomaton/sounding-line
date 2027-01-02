@@ -1,6 +1,6 @@
-# Week 20 • 49 of 71 locally resolved (69.0%)
+# Week 20 • 50 of 71 locally resolved (70.4%)
 
-This roster counts the source audit once, and tracks calibration and evaluation separately. Source closures remove neither family slots nor the original attempt. Remote verification remains 0 of 71.
+This roster counts the source audit once, and tracks calibration and evaluation separately. Source closures remove neither family slots nor the original attempt. The [January 2 publication record](../PUBLICATION_20270102.json) covers 49 of 71 positions (69.0%).
 
 | Position | State | Evidence or next requirement |
 |---|---|---|
@@ -13,7 +13,7 @@ This roster counts the source audit once, and tracks calibration and evaluation 
 | W20-DERIVE-1-c3b-cal | running | Spark B geometry02 CPU 1235708 (start 68877472), owner 1235698. Verify c3b/EXIT.json and the full 200-panel recount on W. |
 | W20-DERIVE-1-ravdess-cal | local | GEOMETRY02_RAVDESS_RECOUNT.json and W20-DERIVE-1-ravdess-cal.md. Independent synthetic recount passed. |
 | W20-DERIVE-1-a2-cal | local | GEOMETRY02_A2_RECOUNT.json and W20-DERIVE-1-a2-cal.md. Independent recount verified the sparse recovery hold. |
-| W20-DERIVE-1-crema-cal | running | Spark B geometry02 CPU 1235710 (start 68877473), owner 1235698. Verify crema/EXIT.json and the full 200-panel recount on W. |
+| W20-DERIVE-1-crema-cal | local | GEOMETRY02_CREMA_RECOUNT.json and W20-DERIVE-1-crema-cal.md. Independent synthetic recount passed. |
 | W20-BLEND-1-case-cal | local | mix-case CONTROL_RECOUNT.json |
 | W20-BLEND-1-0011-cal | closed | No within-day clock |
 | W20-BLEND-1-0019-cal | local | lag-0019 CONTROL_RECOUNT.json |
@@ -36,7 +36,7 @@ This roster counts the source audit once, and tracks calibration and evaluation 
 | W20-DERIVE-1-c3b | dependent | The W monitor handoff01 routes this source through verified readback, its own control, contributor and form checks, and normal slot admission. W frame and rehearsal verified. |
 | W20-DERIVE-1-ravdess | dependent | W primary retained. Await the full batch, qualifying depth, ordered tiers and independent CHECK20. No release. |
 | W20-DERIVE-1-a2 | closed | W20-DERIVE-1-a2.md. Human evaluation withheld after the failed calibration. No A2 depth or dependent transfers. |
-| W20-DERIVE-1-crema | dependent | The W monitor handoff01 routes this source through verified readback, its own control, contributor and form checks, and normal slot admission. W frame and rehearsal verified. |
+| W20-DERIVE-1-crema | dependent | Workstation evaluation complete. Keep estimates private through eligible depth, ordered reserves, independent CHECK20 and release review. |
 | W20-BLEND-1-case | closed | mix-case control hold |
 | W20-BLEND-1-0011 | closed | No within-day clock |
 | W20-BLEND-1-0019 | closed | lag-0019 control hold |

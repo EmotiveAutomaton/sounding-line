@@ -113746,3 +113746,24 @@ The following rows give the measured result, its scope and the link to the seven
 **Meaning.** Combining the two parts of a trait loses some information about reported acts and well-being. These comparisons cannot identify whether the difference reflects need weights, expected cues, or responses above and below a reference level.
 
 **Curator roll-up.** Trait structure and expression · Do distinct aspect patterns survive held folds and key reversal? · Human observations with constructed controls · The two split comparisons passed, and the architecture remains open · Keep the common support and signed keys · Await verified cross-week aggregates · No engine change · No further decision needed · [Return](docs/exchange/WEEK22_RETURN.md).
+
+### S15-W20-DERIVE-1-crema-cal · Detecting planted structure in the CREMA-D speech layout
+
+**Hypothesis.** Can the detector find planted directions in the CREMA-D layout without mistaking noise for structure? Recovery should hold steady or increase as the planted signal strengthens.
+
+**Method.** Spark B simulated the dimensions and split design of [CREMA-D](https://github.com/CheyneyComputerScience/CREMA-D). The workstation verified all 1,604 files by digest and independently recounted 1,600 checkpoints under the [registered rules](docs/design/stage-15/week20/GEOMETRY.md). No recordings or ratings entered the simulations.
+
+Each cell counts detections in 200 simulated panels. Dashes mark combinations outside the design.
+
+| Input | No signal | Strength 0.15 | Strength 0.25 | Strength 0.40 |
+|---|---:|---:|---:|---:|
+| Smooth control | 0 | — | — | — |
+| Shuffled control | 0 | — | — | — |
+| Sparse mixture | — | 0 | 200 | 200 |
+| Single direction | — | 200 | 200 | 200 |
+
+**Verdict.** Calibration passed. The null counts stayed below 10 each and 18 together. Both series reached the required 185 detections at the middle strength and neither declined. The largest residual nuisance cosine was 0, below 0.10. [Recount](results/phase_2_4_stage_15/WEEK20/GEOMETRY02_CREMA_RECOUNT.json) · [Report](docs/exchange/r48/W20-DERIVE-1-crema-cal.md).
+
+**Meaning.** The weakest sparse mixtures went undetected. These simulations qualify the instrument only. Speaker estimates await independent replay and disclosure review. A missed weak mixture cannot establish the absence of structure in speech.
+
+**Curator roll-up.** Instruments · Can the detector find planted directions in the CREMA-D layout without mistaking noise for structure? · Infrastructure · Both planted series met the recovery rule · The CREMA-D instrument qualified · Verify the ordered reserves and replay · Public claim unchanged · No decision needed · [Evidence](docs/exchange/r48/W20-DERIVE-1-crema-cal.md).
