@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-29T17:56:33.844827+00:00",
+  "gear": 2,
+  "gpu": false,
+  "threads": 1,
+  "batches": {
+    "dices01": {
+      "local_ticket": "957a7bb3571107d4ed08d7db8d50ee104ec813bd6cf3ada116a854d4463e0515",
+      "pins": {
+        "week20_spark.py": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d",
+        "week20_dices.py": "937a39c081bb10cfb6c830a773cac45ce266b44b8249d450a39237d00939ac2e"
+      },
+      "jobs": [
+        "dices"
+      ],
+      "native_verified_on_B": false
+    },
+    "dices02": {
+      "local_ticket": "7979a7f3a989b312bdb0feb7bc5164185b4e7dead1c4925251dedafdd5df5a3c",
+      "pins": {
+        "week20_dices.py": "1c0ae8ed031f74b8e91a7b1cabf802a8898e6182ffa36ef1776e8185d42da55e",
+        "week20_spark.py": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d"
+      },
+      "jobs": [
+        "dices"
+      ],
+      "native_verified_on_B": false
+    },
+    "geometry02": {
+      "local_ticket": "683256310ba96fda535b746a375c1303cd44d06228f2b97984ec40105f4130da",
+      "pins": {
+        "week20_spark.py": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d",
+        "week20_geometry.py": "dc4c75cdd375a7e37495d865a8fc2aa43a0d8b111e97788c917261d98bc56a01"
+      },
+      "jobs": [
+        "c3",
+        "c3b",
+        "ravdess",
+        "crema",
+        "a2"
+      ],
+      "native_verified_on_B": false
+    }
+  }
+}

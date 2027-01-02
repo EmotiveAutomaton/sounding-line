@@ -1,0 +1,81 @@
+{
+  "at": "2026-12-30T13:42:10.315911+00:00",
+  "scope": "Separate local exploratory simulation, curator request 2026-12-30",
+  "positions": [
+    "W20-EXT-DICES-PAIR",
+    "W20-EXT-DICES-PROFILE"
+  ],
+  "parent": "W20-EXT-THRESHOLD-BIPARTITE",
+  "parent_registration": "e0f575265fe22ab4c530ccbda2611283a8ace3fadb0782a92f7903bacb3743ea",
+  "design": "a85e58c257cc0029a7bcf1891794016a87d6a521ad5ec2c28cfe33fe5c0d4536",
+  "parent_form": "3a79f9fc344aeed54f618e2959d03968a0b617feb17951a7e030388f4eb8cf31",
+  "host": "W",
+  "input": {
+    "bytes": 20049458,
+    "path": "open/dices-990/raw/ratings.csv",
+    "sha256": "e25ea594a23efbcb0bd3c10e9b69e37c2718cdb6c6883bb3b0a9676f2c18e220",
+    "transfer_class": "O"
+  },
+  "columns": [
+    "rater_token",
+    "item_token",
+    "stem_token"
+  ],
+  "forms": {
+    "W20-EXT-DICES-PAIR": {
+      "fine": [],
+      "coarse": [],
+      "summary": [],
+      "human": false,
+      "release": false
+    },
+    "W20-EXT-DICES-PROFILE": {
+      "fine": [],
+      "coarse": [],
+      "summary": [],
+      "human": false,
+      "release": false
+    }
+  },
+  "m_unchanged": 5,
+  "seed": [
+    20261230,
+    "panel_0_based"
+  ],
+  "sign_seed": [
+    20261230,
+    "panel_0_based",
+    499
+  ],
+  "worlds": [
+    "item",
+    "component",
+    "low",
+    "middle",
+    "high",
+    "first other at middle",
+    "second other at middle"
+  ],
+  "measures": [
+    "direction",
+    "midpoint",
+    "alignment"
+  ],
+  "dose": [
+    0.15,
+    0.25,
+    0.4
+  ],
+  "depths": [
+    200,
+    1000,
+    2000
+  ],
+  "threads": 1,
+  "slots": 5,
+  "gear": 2,
+  "gpu": false,
+  "deadline": null,
+  "stop_ladder": null,
+  "ceiling": null
+}

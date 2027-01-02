@@ -1,0 +1,163 @@
+{
+  "tier": "R1",
+  "scope": "Workstation control receipts only. No human result or transfer permission.",
+  "review": "8e4cc6684e27b07be276a352d2603930aabeb2a2108ad7bd4f47211433e00829",
+  "terminal": "c309f8c07aec86526e36ae627009bcbecc0f1e0fc3db330617be4d4f17bb049b",
+  "complete": false,
+  "human_fold": false,
+  "release": false,
+  "sources": {
+    "0011": {
+      "depths": [],
+      "eligible": false,
+      "reason": "No within-day clock",
+      "verified": true
+    },
+    "0019": {
+      "calibration": "608cd230a0da50f41c00227d9de7f3faf448e9221d1eec2c0d2ea0146b31f6db",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "0021": {
+      "depths": [],
+      "eligible": false,
+      "reason": "Five personality states only",
+      "verified": true
+    },
+    "0023": {
+      "depths": [],
+      "eligible": false,
+      "reason": "Earlier study W10-LAT1-0023 and no multi-emotion frame",
+      "verified": true
+    },
+    "0027": {
+      "depths": [],
+      "eligible": false,
+      "reason": "No within-day clock",
+      "verified": true
+    },
+    "0052": {
+      "calibration": "de7068235e746278374585c1f5b6181962e35f6453afb017964cd1f4ccf65886",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "0058": {
+      "depths": [],
+      "eligible": false,
+      "reason": "Unverified time unit",
+      "verified": true
+    },
+    "c1": {
+      "calibration": "bb1c6816a2fff2c41475309aac5fabf11c8a297c26242dfde64aa3131abfe48b",
+      "depths": [
+        200,
+        1000,
+        2000
+      ],
+      "eligible": true,
+      "extension_check": "057d4aac36ce8d6e2fe51bb46af13e5a2696b689d6f89123a3231b9320b82e4a",
+      "extension_parent": "13df51bf61051c48a53b006fdf220dbcfd692806b214cd8ed4cf5b577cd303ba",
+      "parent": "07eebd0b4546f91668a2106482f4ca5b26a5438963098177e602bff4bf71dbc0",
+      "recount": "241c3f38e6b6f6b6dd850bcc8499341d0969ec7678a9a87d04fb1bc2ebc3510d",
+      "verified": true
+    },
+    "c2": {
+      "calibration": "0dfa81e1002ffc50b47797518e7a472eeb9c52d2c680545bb601451489b5c515",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "c2b": {
+      "calibration": "0a423320074c07cdee0aa15c2c3305bd82d226f588b441a531a0b16501827266",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "case": {
+      "calibration": "cf98b8f09b725b831efdc716eab94ce572decaa0c8cfb1790b502cffbfa9c30c",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "chess": {
+      "calibration": "685717c82dce73d6742ff79bfe0d0363781f3d340253cb504dd83df31f3e81e0",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "ds002011": {
+      "depths": [],
+      "eligible": false,
+      "reason": "Unlinked choices and feedback",
+      "verified": true
+    },
+    "ds003987": {
+      "depths": [],
+      "eligible": false,
+      "reason": "Unsafe joint contribution frame and missing omission rule",
+      "verified": true
+    },
+    "rt": {
+      "calibration": "6773e130b112411af4cf78880eaffadacb09272e17ac16453ca3c58a6e0c5bf1",
+      "depths": [
+        200,
+        1000,
+        2000
+      ],
+      "eligible": true,
+      "parent": "b535ef80681c19e6ee0ed5de324d67d37d093ddd786c6a06b321230323f1a5fa",
+      "recount": "890b3411fe1f141257915e01f87ef068e1a40063bacfb563bb4815d14212bcfa",
+      "verified": true
+    },
+    "sun": {
+      "calibration": "b60a1e04427e3ae8e0e1b81624aa137b55f445a0a8beeae7dd31d6ffac0d0d9c",
+      "depths": [
+        200
+      ],
+      "eligible": false,
+      "verified": true
+    },
+    "urai": {
+      "calibration": "582d13bb464a8182816bb21e9c8e023e5bd5c8834b0f37cd69623a0c0dea9e2b",
+      "depths": [
+        200,
+        1000,
+        2000
+      ],
+      "eligible": true,
+      "extension_check": "72a04daae125e4c52babb42ee85ef43626c5c0bc4df165fb15ba6179480d6ef9",
+      "extension_parent": "32383d78008fe1fdb31f63da4a0e8b6a07c42e7e0e1460925c30b9a2b76ae419",
+      "parent": "1ee719b6eb8a6188b0dfc048206e72bd79d25f804360c359681e6fcfe907f68c",
+      "recount": "dd014395bedf4d9e6d629b1e5efea8f6c7dc9faf83e99102f25dcd1ab7e60ef0",
+      "verified": true
+    },
+    "vzs63": {
+      "depths": [],
+      "eligible": false,
+      "reason": "Only figure percentages",
+      "verified": true
+    }
+  },
+  "verified": true,
+  "waiting": [
+    "c3",
+    "c3b",
+    "ravdess",
+    "crema",
+    "a2"
+  ]
+}

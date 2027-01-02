@@ -1,0 +1,53 @@
+{
+  "at": "2026-12-31T06:14:43.257264+00:00",
+  "stage": "OPS-W21-SELECTION",
+  "scope": "Constructed model selection on W. Shared candidate solvers. No calibration or human fold.",
+  "review_manifest": "d46e383a99c0aff2a2f62fe9cedb33915324d422f05c635fd3da7314dd218729",
+  "files": {
+    "week21_selection.py": "9de9d7adc054dc09bc93f6cfbde07c22e99e48c44d1aa4c374cff3c35b8db06b",
+    "week21_selection_audit.py": "3e89c1e9918bb23647528f7fccf2a424d0a783f073d92dc1bb2b3b23731ba896",
+    "SELECTION_REPLAY.md": "df32e9db79e065887b9d66607ccd148ad8136e59d1ecf3c484e49c391d66a57b",
+    "test_week21_selection.py": "1e5e47ad3c8e808b30554719a885895f62e2ac5a17227bdcd37c06c4cb74360e"
+  },
+  "worker_launches": {
+    "selection-replay-0": {
+      "review": "21c56bbd1b0b8cd82acd160c5c26245bca404092941885770bd283a6ac4099b5",
+      "owner": "8ee1bdbdbc07e10de9b8a761ce989ea9c4c9c74b6c08f131985d06966068a7ed",
+      "start": "c03576ea2ec2c7e7f647bb7b38fc1da24523570e5347d6bf6094202210bdf0d9",
+      "native": "3edf076203eb600a0acee0fa64bea6cb8a81cfea88f0952c43d8e49cf263f7f0",
+      "started": "2026-12-31T06:09:11.493976+00:00",
+      "folds": 20,
+      "threads": 1
+    },
+    "selection-replay-1": {
+      "review": "4fc4ac5bc550f29c6fe5c5e602d25660bfb05053919ece10c095756740ac00eb",
+      "owner": "8775a3259ac2ed7de100eb1fc8106086bb9c8760aa92d12efc244e16770e9ad4",
+      "start": "2ed1534bbd34d0b16625c596142bd8aaaaf57dcb6cffc00135025dc637f6f0d5",
+      "native": "2fc2093b5402495ad4a225f54343dadba0ae39bc2608ecbc2bda4db4e7efafc0",
+      "started": "2026-12-31T06:09:11.593058+00:00",
+      "folds": 20,
+      "threads": 1
+    },
+    "selection-replay-2": {
+      "review": "927b6ab64dd19c225073ae83a437e59e5a69a6ed37ed857a2c53af56ee7a1253",
+      "owner": "a26cb87e2cefad04b0d07fc2c49963199cf43bcf51d210745401cb98795fac18",
+      "start": "2a5d416a42297b8e99b5343c96df1816916c84e2153fece3554bdf34d5f68d7c",
+      "native": "d7d4aceaad4787e126bb07c0189ea2e1e7d067ea87a9406168b90acd8222b53a",
+      "started": "2026-12-31T06:09:11.772894+00:00",
+      "folds": 19,
+      "threads": 1
+    }
+  },
+  "known_answer_checks": 5,
+  "regression_tests_passed": 5,
+  "planned_folds": 59,
+  "compared_candidates_per_fold": 192,
+  "starts": 16,
+  "release": false,
+  "human_fold": false,
+  "additional_paid_cost": 0,
+  "prelaunch_unused_nominal_slot_hours": 2.56079,
+  "protected_callback_slots": 2,
+  "reserved_slot_hours_through_inspection": 1.89144,
+  "numerical_gear": 2
+}

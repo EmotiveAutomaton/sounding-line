@@ -1,0 +1,13 @@
+# W20-R2 · Cross-corpus preparation
+
+## Pre-score implementation choices
+
+Keep the full five-by-five matrix. For each pair require completed eligible source and target parents, 200, 1,000 and 2,000 panel decisions and the verified R1 roll-up. Report an unavailable pair with its parent reason. No rescue of a failed primary. No extension to held diaries. This reserve is descriptive only.
+
+The projection and the local burst operator both have sixteen columns. Their durations, pitch measurements and scales differ. A matrix product between the two would be meaningless. Use the registered burst features across waveform sources. For pairs involving the clip-only projection, express both sides in the approved v2 utterance space. Use the original header order and the R48 adapter specification, SHA-256 `1d2fca7f6407b9f70d84b85e02e21f51d27e8655a4ab8dbe3e80bed74cd5be42`. Aggregate channels first after normalizing sample precision. Keep native recording rates, 40 ms frames and 10 ms hops, delta pitch in hertz per second and spectral levels in source units. Use complete observations and recheck all speaker memberships. Keep incompatible or incomplete inputs unavailable. No conversion from a clip into a sequence. Do not read the original restricted EmoGator audio.
+
+## Controls and scope
+
+Use the same disjoint source splits and fixed even-to-odd projection. For a cross-corpus comparison use the eligible training side in the source and the eligible evaluation side in the target. A within-corpus cell reuses all registered folds. Different burst archives use a shared set of measured formants with separate carrier indicators for each corpus. Unseen carrier effects are zero. Standardization, nuisance removal, model selection and the six least occupied measurable edges use only training data. Transfer the most frequent winning source method, breaking ties by original order. For a within-source diagonal keep the method selected in the corresponding training split. Retain all ranks 6 through 20 and 16 starts at each rank. Report the paired predictive advantage against the smooth rival and midpoint depletion against 500 matched spherical recurrences. Count each test speaker once. A geometric edge has no semantic label by default. No unverified interoperability or missing category may be counted as a void.
+
+All computations and local frame records stay on W. No clip, feature, vector or identity crosses hosts. Known answers use an artificial pure tone, a constant, a synthetic gap and a held speaker structure. Only the labels of the requested corpora and the eligible aggregate decisions belong in a returned matrix.

@@ -1,0 +1,3 @@
+# W20-BIND mask audit .h1
+
+The first probe failed on an abbreviated filename. Its repair refused multiple estimates in a summary form. Both attempts stay in the accounting record. This new binding checks all contributor intersections simultaneously with strict, then checks each single pooled summary against every other group using both release implementations. A ten-member intersection must fail even when the margins are safe. An eleven-member intersection can pass with safe complements. No change to the hypotheses, criterion masks, controls or participant definitions. No outcome values are decoded.

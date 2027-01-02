@@ -1,5 +1,9 @@
 # TOOLS — what is installed, what it does, and what it does not solve
 
+## W17-R3 and W17-R4 · Reserve report checks
+
+The [report builder](../tools/week17_reserve_reports.py) checks each unit, review token and proof checksum before generating the third reserve report, five extension reports and joint inventory. The [ballot recovery](design/stage-15/week17/R3_VOTE_RECOVERY.md) preserves the failed attempts and checks the original prediction inputs. The local audit matched the seven terminals to three block plans, measured charges, report receipts and tables. Verify the published bytes separately before closing the receipts. A completed extension record can document a hold without an estimate.
+
 ## W17-R2 · Game and signal coverage
 
 The [source audit](../tools/week17_r2_audit.py) reconciles ten jobs against their reviews, exit charges and checkpoint totals. The [report builder](../tools/week17_r2_report.py) checks the joint receipt and sums whole-source aggregates before computing frame means. Disagreement in a clock band, channel partition, paired-side denominator or input digest stops filing. The speech replay verifies the inventory and totals. It does not estimate the waveform parameters again.
@@ -11,6 +15,10 @@ The [source audit](../tools/week17_r2_audit.py) reconciles ten jobs against thei
 ## W17-CHECK17-NONFUNG-3b-esm · Paired diary check
 
 The [independent rebuild](exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) matched all four pair lists, ten estimates, twenty bounds and all calibration counts. It rebuilds strata and uses direct cluster indexing. Both implementations share synthetic panels and release checks. The largest discrepancy was below 4 × 10⁻¹⁶. The negative procedure and the 0056 positive proxy missed the planted recovery criterion. Only the 0057 positive procedure cleared its calibration gates.
+
+## Week 17 · Recognizing a completed reserve controller
+
+The [watcher](../tools/codex_watch.py) now checks the controller identity, its waiting record and the hashes of the plan and final block when a Week 17 controller exits. The first reserve controller saved its receipt without a status field. The watcher missed that receipt and raised a false process alarm. It now reads the terminal again after observing an exit. Missing, malformed and mismatched receipts still raise an alarm. The [controller cases](../tests/test_week17_supervisor_watch.py), transition and acknowledgment tests passed together (140 tests). The original receipt passed the new check. Scientific review and acknowledgment remain separate.
 
 ## Week 17 · Joint voice disclosure check
 
@@ -32,9 +40,42 @@ The [paired projection](../tools/week17_companion_reports.py) verifies both riva
 
 The [source audit](design/stage-15/week17/FAMILY_TIMING.md) found no dated pair. The [report check](../tools/week17_timing_report.py) authenticates the source hold and rejects altered timing coverage, charges, released values and participant counts. The ledger accepts an empty report only for this checked source disposition. Both constructed tests passed.
 
+## Week 17 · R1 sensitivity dispatch
+
+See [the registered settings and continuation](design/stage-15/week17/R1_SENSITIVITY.md). Inspect the existing coordinator and local r1 plan markers before launching. Recheck the full grid, approvals, group laws, input and hold records. A waiting plan has no worker lease. Only an admitted native worker with a current charge counts as running.
+
+## Week 17 · Reserve precision check
+
+Use the [R1 check](design/stage-15/week17/R1_PRECISION.md) after the [coordinator](design/stage-15/week17/ADVANCE.md) has a complete receipt for every world. The read-only reviewer checks each attempt against its actual plan, costs, checkpoint hashes and dose. Preserve independent, selected and pooled counts separately. Keep a failed attempt and require a reviewed replacement for its slot.
+
+## Week 17 · Intake and reserve admission
+
+Use the [comparison dispatcher](../tools/week17_comparison_slots.py) and [final dispatcher](../tools/week17_final_slots.py) for their individually registered modules. The [handoff](design/stage-15/week17/ADVANCE.md) joins the known CANDOR process to two intake decisions followed by the 97 existing synthetic worlds. Require a matching source digest, a fresh coordinator pulse and the registered watcher hold path. Recheck the actual worker profiles and receipts after each transition. An attached coordinator has no CPU research slot. After a hold, inspect its recorded reason, preserve charges and review any replacement before launch.
+
+## Week 17 · Availability controls and queue handoff
+
+Use the [observation dispatcher](../tools/week17_observed_slots.py) with the [registered mask design](design/stage-15/week17/CALL_OBSERVED.md). Each child owns a measured CPU job and a lease. The [one-use continuation](../tools/week17_observed_successor.py) waits for the parent process to exit, checks the bank, and opens the [conditional comparison](design/stage-15/week17/CALL_OBSERVED_FIT.md) only with retained methods. Read the current roster using the coverage hook. It puts failed jobs, admissions and builds first and keeps filings visible in the full inventory.
+
+## December 25, 2026 · Checking support on the fixed call clock
+
+Use [the support reader](../runners/drive/cards/week17_call_support.py) with [its metered supervisor](../tools/week17_call_support.py) for the original [call comparison](design/stage-15/week17/CALL_SIGNAL.md). Read the authenticated private checkpoint for verification after the worker exits. The supervisor can remain live after it writes a block terminal. Verify its exit in a separate process before acknowledgment. A completed support check does not establish that fitting took place.
+
 ## December 25, 2026 · Checking the original speech approval
 
 The [speech report check](../tools/week17_voice_reports.py) matches the original paired approval to the post-restart controller, both worker receipts, the independent fit diagnostic and the six-test correction. It rejects a changed pair or a digest of the later job list substituted for the original approval. The [tests](../tests/test_week17_voice_reports.py) also check that only prior public inventory and decision rows enter the tables. A reproduced interval collapse leaves the lead unsupported.
+
+## December 24, 2026 · Wake delivery during long turns
+
+The [watcher](../tools/codex_watch.py) reads the latest owner turn through
+the [local queue API](../tools/codex_queue_api.py). Two block messages had
+been queued during turns that were already handling them. In a live check
+the last hook was over 26 minutes old and the turn was still in progress.
+The pre-send check held the message without adding anything to the queue.
+
+[Disposable queue tests](../tests/test_codex_owner_turn.py) cover missing
+hooks, simultaneous input and acknowledgments, a later failure, and recovery
+after a crash. A live busy check by itself cannot establish later idle
+delivery. Check the next real transport receipt separately from filing.
 
 ## December 23, 2026 · Trait calibration and speech readers
 
@@ -57,6 +98,57 @@ The [canonical comparison](design/stage-15/week16/SPEECH_2_RANK.md) in `runners/
 ## December 22, 2026 - Week 16 acted speech
 
 The [acted speech reader](design/stage-15/week16/SPEECH_2_RANK.md) in `runners/drive/cards/week16_ravdess.py` verifies the complete recording and validation keys before decoding. Run `python -m pytest tests/test_week16.py -k ravdess` for invented recordings, missing keys, fixed actor folds and separation of the two scripts. The source audit uses only metadata. Ratings and recordings stay behind the Wave 3 admission check.
+
+## December 21, 2026 - Engine inputs and archive preflight
+
+Use `_handoffs/repo-requests/DC-20261221-R45/` under the external data root. **TRACKER.md** gives the ordered source list and blockers. **SPARK_ENGINE_INPUTS.json** and **ENGINE_READBACK.json** pin the files readable by the engine. Those copies pass an access check. Scientific admission belongs to the readers. No human records belong in this file or in model prompts.
+
+| Capability | Available input | Limit |
+|---|---|---|
+| Live talk at intervals of seconds to minutes | AMI and ICSI timed segments and word references, CC BY 4.0. The engine can read `ami-live-talk` and `icsi-live-talk`. Use AMI observation and local role to obtain global_name, or ICSI participant. See **LIVE_TALK.md**. | A segment does not by itself mark a new turn. Respect overlapping speech, unmapped pointers and invalid intervals. No audio required. |
+| Later judgement of the same answer | `prism-repeat-ratings` holds four opaque keys and two ordered scores per pair. **PRISM_BINDING.md** documents exact same-rater, prompt, model and answer matches across separate openings. | Incidental same-day repeats only. No text, timestamps or identifying fields. Cannot substitute for the full preference input to TP214 or Q94. Noncommercial local use. |
+| Client talk following a reply | **ANNOMI_TERMS.md** identifies the AnnoMI full edition, interlocutor, utterance_id and client_talk_type. | Demonstrations. Terms and schema only. No client transcripts acquired. |
+| Model reply and participant outcomes | Cheng, OSF smvw7, MIT project. All 11 objects verified. Study 2 supplies responseText and outcome fields. Study 3 supplies LUCIDStructuredLog, Condition and outcomes. Both include reflection_opentext and additional_thoughts. | NAS preflight only. Verify which text follows exposure before using it. No Cheng copy on the engine host. |
+| Behaviour and habit | Mayiwar jhdsf has 100 ordered deck slots per record. Edgren sngu4 has 194 time series and 85 scheduled slots per person. See the registered HABIRUPT card below. HabitWalk 58pbr has repeated person-days. | The Mayiwar scripts set subject by row order. The two exports have 177 and 144 fully populated deck records. Exclusions and the elapsed clock remain unbound. HABIRUPT has 11,767 nonmissing entries versus 11,805 reported in the paper. Reconcile this before replication. No implicit aggregation of HabitWalk. |
+| Code assistance and clarification | RealHumanEval includes programmer_id, timestamp, accepted, copy_events and task-level summaries in separate CSVs. Rifts has instruction, split, label and logits in three Parquet files. | The four RealHumanEval CSVs match across GitHub and Hugging Face. Check the scope of the code licence for the human data. Rifts supplies no verified later-breakdown key. |
+| BIDS timing | **BIDS/READBACK.json** verifies 574 distinct table and dictionary objects. Keles ds004798 v1.0.5 has 15 people and 23,942 frame events apiece. Le Petit Prince ds007523 v1.0.1 and ds007524 v1.1.0 have 58 listeners and 50 readers respectively. | This count covers tables and dictionaries only. Keles lacks duration throughout. Event counts are not independent trial counts. The separate 141 recovered event headers add schema evidence only. |
+| Keles movie fMRI | R45 `KELES_004798/` checks [ds004798 v1.0.5](https://openneuro.org/datasets/ds004798/versions/1.0.5). Two runs per person, 11,971 frames per run. All 359,130 onsets fit the scans. The 30 run descriptions match the image headers. The 30 pointers pin size and SHA-256. `KELES_BOLD_RETURN/` verifies all 30 original movie scans on the NAS (7,414,926,016 bytes). The two protocols have 500 and 710 volumes. Use each run's clock for alignment. | Public P, CC0. Only onsets are available. No duration, remote records or study admission. Compressed-file integrity and header timing verified. Voxel quality remains unchecked. DANDI and its NEMAR duplicate are separate. |
+| NODEAP outcome devaluation | R45 `NODEAP_006693/` verifies [behavioral core v1.0.0](https://doi.org/10.5281/zenodo.17236831). Choices (12,870 rows), conditioning (17,160) and pleasantness (572) cover the same 48 SubID keys as original_id in the BIDS roster. Trial order holds within each probe phase and conditioning run. | Public P, CC BY 4.0. Credit Liu and colleagues. Both trial files contain 14 positive 999 values in rt. No provider recode found. Preserve them. No elapsed trial clock, inferred session join, demographic projection, remote records or study admission. |
+| NODEAP resting fMRI | R45 `NODEAP_006693/METADATA/` checks [ds006693 v1.2.0](https://openneuro.org/datasets/ds006693/versions/1.2.0). The 332 session labels have three echoes each, with 329 distinct triplets. The metadata and three workbooks total 1,979 unique objects (5,350,096 bytes). `NODEAP_BOLD_RETURN/` verifies all 987 original functional images (184,164,797,292 bytes) across 996 paths by independent SHA-256 and header checks. | Public P, CC0. Use the echo map for nine duplicate paths and two mixed run labels. At 1.5 s per volume, 328 distinct triplets have 310 volumes per echo. One has 206, 206 and 205, all matching the source. Preserve unequal lengths. No task events, anatomy, remote records or scientific admission. |
+| Le Petit Prince listening MEG | R45 `LPP_007523/` verifies word order and spacing in [ds007523 v1.0.1](https://openneuro.org/datasets/ds007523/versions/1.0.1). 58 listeners, 522 event tables, 884,286 markers. Added 749 metadata files (514,962 bytes). `LPP_LISTENING/` tracks 520 distinct recordings and two equipment files in transfer (476,235,564,624 bytes planned). | Public P, CC0 descriptor and PDDL file. One table has no recording and two paths share a recording. Only 36 of 521 matched paths fit the declared duration at zero offset. One span exceeds it even with a shift. Timing alignment on hold. No book or audio clearance, remote records or scientific admission. |
+| Le Petit Prince reading MEG | R45 `LPP_007524/` verifies [ds007524 v1.1.0](https://openneuro.org/datasets/ds007524/versions/1.1.0) word order and run coverage. 50 readers, 450 matched event tables, 696,850 markers. Added 643 metadata files (362,481 bytes) after three shared objects. Signal files queued after listening. | Public P, CC0 descriptor and PDDL file. On 445 of 450 paths the word span exceeds the declared recording duration even allowing for an offset. Channel counts disagree on 36. Timing alignment on hold. No separate text clearance, remote records or scientific admission. |
+| Pupil response and choice | Urai, Braun and Donner [v8](https://doi.org/10.6084/m9.figshare.4300043.v8) trial CSV verified. The DOI records CC BY 4.0. 27 people, 67,175 trials, median 2,495 per person. The key is subjnr, sessionnr, blocknr and trialnr. | No duplicate keys or within-block reversals detected. trialnr is ordinal. See **URAI_V8_STRUCTURE.json**. All 31 ZIPs are now verified in NAS storage. |
+| Clock and scope checks | **CLOCK_CHECKS.json** has the order diagnostics for Cheng and RealHumanEval. **INTAKE.json** maps each of the 50 intake references to its evidence. | Cheng has 6,383 adjacent timestamps tied across 20,515 log events. RealHumanEval autocomplete has two reversals. The six held CC BY Costin Study 2 and 3 SPSS files have four distinct hashes. See `URAI_COMPLETE/PRIOR_CHECKS.json` for the dictionary checks. Study 1 participant data remain excluded. |
+| Devaluation and response order | Vazquez-Millan OSF 6gnr5 has 123 matching behavioural and contingency keys. See **HABIT_COMPONENTS.json**, **SUPPLEMENT.md** and **CHENG_BINDING.md** for the separate Cheng post-response fields. | Four behavioural trial reversals and 80 duplicate ID/session/run/trial keys in each format. One export per format, no pooling. No new study admission. |
+| OpenNeuro event schemas and archive layout | R45 `HEADERS_01_RECOVERY/` documents seven column layouts for 1,137 selected UCLA ds000030 v1.0.0 event headers. Its file map separates Hardwick experiment ZIPs from project code and flags two Urai v8 files with the same name and different hashes. | Schema checks only. No new imaging or trial data. Use provider file IDs to preserve both Urai files. |
+| OpenNeuro header coverage | R45 `HEADERS_02_RECOVERY/` indexes 20 checked editions and 34 accepted event-table layouts. In the first 4,588 scheduled objects, 4,406 headers passed, including the 1,137 above. | 181 headers held for schema review and one metadata sidecar excluded. This is cumulative metadata only. Use the version table in `CARD.md` and count the prefix once. |
+| OpenNeuro event headers, completed plan | R45 `HEADERS_COMPLETE/` covers 28 pinned releases. All 6,000 objects passed integrity checks. 5,750 headers across 25 releases passed schema checks, with 46 distinct layouts. | Includes both earlier snapshots above. Keep 249 headers for review and exclude one metadata sidecar. Only field names and file evidence retained. Trial and clock audits remain separate. |
+| Time pressure, independent companion | R45 `HARDWICK_COMPANION/` covers both OSF yf394 experiments. Each has 30 distinct raw test keys. Devaluation has 360 indexed trials per key and remapping has 336. The order checks pass after excluding identical file copies. | Public CC BY 4.0, class P. Hold for reconciliation of the remapping protocol, exclusions and incomplete clocks. Keep practice separate. No remote processing. |
+| Urai pupil and choice files | R45 `URAI_COMPLETE/MANIFEST.json` covers all 32 v8 files, 70,758,410,338 bytes. The 31 verified ZIPs have 3,477 members. Use provider IDs to distinguish the two archives with one name. Count the earlier trial CSV once. | Public class P under the versioned CC BY 4.0 DOI record. Figshare licence fields are blank. Storage verified by readback and ZIP directory checks. Trial order within blocks only. No elapsed clock, raw-signal alignment, remote use or study admission. |
+| Hardwick 2019 forced response | R45 `HARDWICK_2019_RETURN/` verifies the 629 nonempty OSF 3fjez DAT files. The 628 numbered tables have 511,371 rows. File, Trial and ResponseNum distinguish every row. Stamp never reverses within a file. | Public P, MIT. Keep 56 empty entries and a four-byte exception outside trial counts. Resolve 1,033 Stamp ties, repeated Trial labels, key mismatches and possible missing codes before use. No remote processing. |
+| Curiosity study registration and EEG source checks | R45 `R45_16_21_REVIEW/` retains the public eight-field OSF cj297 preregistration linked from h8r6f. | Documentation only. Donders is gated. Items 17 to 19 still lack verified data grants and ezwjs returned HTTP 401. No remote processing or instrument clearance. |
+| DENS film timing | R45 `DENS_RETURN/` verifies OpenNeuro ds003751 v1.0.6. All 75 tables and 40 recording descriptions are held. There are 5,479 events, 367 feedback rows and 639 click times. Of 34 keys with both file types, 33 have one roster row each. Check order locally. | Public P. Retain ODbL and DbCL notices. Reading onset as seconds exceeds the recording in all 40 files. Verify clock units, stimulus mapping, the repeated roster key and 116 missing click vectors before alignment. No signals, stimuli or remote use. |
+| Keles movie physiology | R45 `DANDI_000623/` compares DANDI 0.240130.2108 with NEMAR nm000357 v1.0.0. All 29 source NWBs match by asset ID, filename and size. The provider generator documents trial, response and gaze fields. | Public P metadata, CC BY 4.0. No NWB payload held in this pass. [Download terms](https://docs.dandiarchive.org/terms-policies/terms/) include agreement by download and indemnity. Curator review pending. Skip duplicate source copies. No remote use. |
+| Convers live speech | R45 `CONVERS_RETURN/` verifies all 1,188 [ORTOLANG v2](https://hdl.handle.net/11403/convers/v2) TextGrids, 594 file pairs and 30,379 intervals. Original tier clocks have no reversal, gap or overlap. All paired origins agree. End times differ in 586 pairs by at most 0.04644 source units. | Public P, CC BY-NC 4.0, noncommercial local checks only. Intervals need a turn definition and filenames do not establish a stable speaker key. No participant content in reports or remote models. Separate imaging rights unresolved. |
+| NNDb-Teens diary | R45 `NNDB_TEENS/DIARY.md` verifies [ds008714 v1.0.8](https://doi.org/10.18112/openneuro.ds008714.v1.0.8) `sourcedata/esm.csv`. FID, pre_post, day and beep identify 2,100 scheduled prompts across 30 keys, two seven-day phases and five slots per day. Of these, 1,103 prompts from 29 keys have time, seven feeling fields including stressed, and both event fields. No within-day reversals or ties. | Public P. Apply the README CC BY 4.0 notice despite the CC0 descriptor. Keep 997 missing slots distinct. All 30 keys occur in the questionnaires. Check routing and scale codes before use. Local records only. |
+| NNDb-Teens task and film records | R45 `NNDB_TEENS/` verifies the bandit and SELT tasks, questionnaires, post-scan survey, roster, shared event header and eye-tracker note. The roster covers 41 keys. All 134 event paths share an empty table. `NNDB_METADATA_RETURN/` verifies 747 metadata objects from `NNDB_RUN_METADATA/` including seven pilots. The 41 scan lists cover 429 ordered acquisitions. All 134 BOLD descriptions parse. Six clocks disagree. The other 572 files are pointers. | Public P, CC BY 4.0 handling. One repeated bandit trial key, SELT clock reversals and possible block sentinels need review. No verified FID to BIDS crosswalk. The listed scripts link to a different accession. Resolve clock conflicts before alignment. No signals, films, demographic projections or remote use. |
+| Two-step task planning and learning | R45 `TWOSTEP_007474/` verifies [OpenNeuro 1.0.5](https://openneuro.org/datasets/ds007474/versions/1.0.5). All 378 event paths for 189 keys share one empty header. [OSF ctfzd](https://osf.io/ctfzd/) lists 189 behavioral CSVs and 189 timing MAT files at version 1. `TWOSTEP_CSV_RETURN/` verifies all 189 CSVs and 34 fields. Each file has 259 distinct runID and trialID pairs across three runs. All 48,951 rows passed within-run order checks. `TWOSTEP_COMPLETE/` verifies all 378 OSF files (13,443,659 bytes) by length, MD5 and SHA-256 after recovery. All 189 timing files contain opaque `trials` and `trialEvents` objects. | Both public P. CC0 covers the BIDS release. OSF is CC BY-NC-SA 4.0, local noncommercial use only. File keys overlap but the CSV suffixes do not bind task order. Four headers differ from the pilot. One changes field order and three add fields, including one with a different `ans` type. Timing units, event columns and missing codes remain unbound. No imaging or remote records. |
+| Earlier sources | **HELD_BINDINGS.md** distinguishes the two five-site Stack Exchange collections, both containing Comments, Posts and Votes. Vote dates resolve days. Deal or No Deal records both utility vectors and agreement allocations. | No verified cross-dialogue CaSiNo worker key. Diary 0076 lacks a matched activity and companion classification. Diary 0040 has one irregular daily prompt. |
+
+## December 19, 2026 - Corpus inventory and candidate preflight
+
+Use the archive handoff `_handoffs/repo-requests/DC-20261219-INVENTORY-PREFLIGHT/` under `SOUNDING_LINE_DATA_ROOT`. **SCOUT.md** is the paste-ready source table. **INVENTORY.json** joins the 261 central records to dated additions, source cards, intake and quarantine directories, local corpus manifests and retained source receipts. Its 379 entries include alternate editions, working sets, views and unsuccessful requests. They overlap. **OPENNEURO_INDEX.json** separates 1,971 accession references from actual release holdings. A file-tree listing alone supplies no imaging or participant data.
+
+The later inventory takes precedence over older acquisition notes below for these specific scopes. OpenESM 0075 is staged in `incoming/openesm-0075/` under the modified CC0 terms prohibiting reidentification. The earlier stopped entry remains historical. The held Stage 9 subsets of ArXivEdits, IteraTeR, CommitBench and Shelley-Godwin also postdate their Stage 8 manifest dispositions. Enron stays quarantined, Add Health editions with the AI Use clause stay excluded and NSHAP stays packed.
+
+The archive tool `_tools/high_hygiene/preflight.py` accepts OpenNeuro, OSF, Zenodo, Dryad and Hugging Face candidate records. The operator guide and synthetic test are beside it. Only the fetch command can contact a provider. The four checks run in sequence.
+
+1. Match the exact release and independent terms review to public, unauthenticated access. Hold missing or conflicting permissions, requests, fees, agreements and IRB conditions. Verify the NAS boundary and Git ignore rules. Raw material stays outside the repository and EA Live.
+2. Check pinned terms, documentation and schema before accepting a roster and complete event tables. Support CSV, TSV and flat JSONL, including gzip. Bind participant, trial and required fields to the codebook.
+3. Audit original row order, within-person counts, elapsed time, ties, reversals, missing codes, ranges and measurement resolution before any optional payload. Unexplained sentinels and failed thresholds block registration.
+4. Register only after offline revalidation. Append the public metadata summary here and the exact audit to `_registry/EA_DATASET_CAPABILITIES.json`. The source folder's `READY.json` completes the archive receipt. Suggested test families guide source review. Scientific admission remains separate.
+
+The December 19 inventory seed marks older entries `legacy-unassessed`. An archive availability label alone does not establish that a source passed these checks. The first verification used invented records, simulated transport and a disposable catalogue, including an interrupted write and rollback. No prospective release is counted as a new pass.
 
 ## December 22, 2026 - Week 16 receipt checks
 
@@ -3510,6 +3602,24 @@ Expected: `2.4.6 True`. `en_core_web_sm` 3.8.0 is required by all three feature 
 ---
 
 ## The instrument ledger — built-here tools and their validation state
+
+**Week 20 acoustic readout.** The [second reader](../runners/drive/cards/week20_acoustic_reader.py) recomputes nuisance adjustment, mixture scoring, angular reference densities, one-to-one matching, corner area and speaker intervals for fixed rays. All [59 artificial folds](../results/phase_2_4_stage_15/WEEK20/ACOUSTIC_READOUT_TEST.json) agreed within 1e−8. Both readers use the same draw schedule and training covariance orientation for the reference draws. A real replay still has to reconstruct the source frames, eligible folds and fitted directions independently.
+
+**Week 20 acoustic transfer and display.** The [transfer rehearsal](design/stage-15/week20/TRANSFER_REHEARSAL.md) exercised every ordered pair at 15 model sizes and checked the two endpoint scores with a second calculation. The [atlas guard](../runners/drive/cards/week20_atlas.py) separates the winning ray count from the smooth rival’s dimension and checks geometric projection, observed assignments and joint contributor support. Its constructed examples reject two individually safe groups with a one-person overlap. The registered summary allows one pooled entry. Passing the private support diagnostic does not authorize a set of public cells. [Receipt](../results/phase_2_4_stage_15/WEEK20/TRANSFER_REHEARSAL.json).
+
+**W20-EXT-DICES-CONTINUOUS.** The continuous fit with simultaneous error control passed three of five mixes with a simulated external reference and one of five with peers. Preference alone produced false sensitivity calls above the limit in the higher and right-skewed mixes with that external reference. Retain the marginal screen as a diagnostic. [Study report](exchange/r48/W20-EXT-DICES-CONTINUOUS.md).
+
+**W20-EXT-DICES-ANCHOR.** The five-band estimate detected simultaneous effects but exceeded the false preference limit even with a hypothetical independent reference. The proportional control reveals apparent preference when sensitivity alone can explain the pattern. [Study report](exchange/r48/W20-EXT-DICES-ANCHOR.md).
+
+**W20-EXT-DICES-SHIFT · Limits of the directional test.** When the item distribution moved one standard deviation, sensitivity alone exceeded the limit under both reference points. The [paired stress check](exchange/r48/W20-EXT-DICES-SHIFT.md) reproduced every decision. Restrict the preceding directional result to centered simulations. A recurring direction cannot establish the mechanism.
+
+**W20-EXT-DICES-PAIR and W20-EXT-DICES-PROFILE · Repeated decisions on sparse assignments.** The [paired tests](design/stage-15/week20/DICES_PAIRS.md) compare distinct item groups within each rater code. The [independent replay](../results/phase_2_4_stage_15/WEEK20/DICES_PAIRS_AUDIT.json) matched all 29,400 synthetic decisions. Direction met both detection and specificity requirements through 2,000 panels. Midpoint use failed monotone recovery at 200. Excess agreement missed monotonicity at 1,000. Each profile measure exceeded the rival-response limit. Preserve both original coverage failures. Neither test admits human scoring.
+
+**W20-DERIVE-1 · Input validation.** The [second waveform reader](design/stage-15/week20/WAVE_AUDIT.md) checked sample decoding, window membership, all 20 fields and exact signal reuse on the four waveform archives. The earlier readers shared one extraction routine. The [irregular clip rehearsal](design/stage-15/week20/MASK_REHEARSAL.md) checked crossed folds, disjoint speakers and scripts where applicable, clip pooling, pruned segmentation against direct minimization, and training invariance under changes to held values. [All four passed](../results/phase_2_4_stage_15/WEEK20/MASK_REHEARSAL.json) on artificial measurements. These checks do not certify the calibration, human parity or absence of near-duplicates. The [R1 reader](design/stage-15/week20/RESERVE_HANDOFF.md) verified the local receipts and refused full mode without acoustic evidence.
+
+**S15-W20-OPT-tess-cones.** The [external WAV reader](design/stage-15/week20/TESS.md) verified the byte and sample digests including the alternate rate. The entire speaker frame failed all three controls. The [five-position check](design/stage-15/week20/REPLAY.md) matched closed testing in 16,807 constructed cases. The [local acoustic reader](design/stage-15/week20/VOICE_READOUT.md) verified all 59 constructed splits and distinguished a filled midpoint from an empty one while refusing a missing label. Human parity remains separate.
+
+**S15-W20-BIND · Source and instrument checks.** [Binding audit](design/stage-15/week20/BIND_AUDIT.md) and [control counts](../results/phase_2_4_stage_15/WEEK20/CONTROL_RECOUNT.json). Raw-item polarity reconstruction and parallel-indicator tests precede calibration. The joint coarse chess mask passed both disclosure implementations. The observed item layouts, chess and continuous-affect simulations failed recovery. One diary also exceeded both false-call limits. The response timer and two decision-history banks passed the first screen. The [acoustic frame](design/stage-15/week20/ACOUSTIC_FRAME.md) and [geometry](design/stage-15/week20/GEOMETRY.md) have structural and invented-data checks only. [Independent readers](design/stage-15/week20/REPLAY.md) have passed known answers, with human parity still pending.
 
 **S15-W12-X23.** The [layout check](exchange/r48/W12-X23-anchor.md) reproduced all 21 counts on the original diary. Sampling whole days within donors kept each change within six of twenty. The grid uses independent four-index streams and resumes at a saved generator state. Its [14-day table](exchange/r48/W12-X23-grid-14.md) records raw detections. The shortest-length rule was checked with invented counts, including a reversal, a flat sequence, both boundaries and a missing length. It applies only to simulations.
 
@@ -7799,6 +7909,7 @@ The rows map each operating tool to its purpose and demonstrated validation stat
 |---|---|---|
 | `tools/codex_hooks.py` | Codex patch/shell lint routing, command decisions, context recovery and event mapping | Known-answer tests cover invalid and repaired edits, malformed payloads, Git failure, escalation, notifications and ownership. Nine trusted definitions per entry point; native startup, prompt, pre-tool and post-tool execution verified after the targeted window reload. Automatic approval reviews do not trigger human-input notifications. |
 | `tools/codex_notify.py` | Existing ntfy bus with Codex snippets and acknowledgment priority | Fake transport verifies headers, snippet, priority, deduplication and visible failures. Live acceptance is recorded in the operational receipt. |
+| `tools/codex_watch.py` and `tools/codex_queue_api.py` · January 1 | Reopen the existing desktop thread once for a stalled accepted wake after a disconnect or a normal idle Stop | 218 focused checks passed. Windows verified the sole Codex handler. Watcher reload preserved the schedule and outbox. Live link delivery awaits a naturally stalled wake. [Recovery procedure](CODEX_OPERATIONS.md#reconnecting-a-disconnected-desktop-thread-january-1) |
 | `tools/codex_watch.py` | Durable final-produce monitoring and queueing to one existing Codex conversation | Tests cover restart persistence, duplicate suppression, timeout ambiguity, bounded retry, cancellation and migration-time landings. Live restart preserved the pending batch; both the transport probe and landing batch subsequently resumed the owner conversation. All seven delivered files retain their queued hashes; scientific write-through is outstanding. Native hook execution is separately verified after the targeted window reload. |
 | Stage 8 admission, confirmation identity and final integrity (`runners/stage8/admission.py`, `claims.py`, `validate.py`) | One per-reader admission predicate; frozen claim and evidence identities; complete integrity refusal in reporting and scheduler exit; explicit copied-source receipts | Installed 2026-09-06 from isolated branch `codex/maintenance-errata-20260906`, revision `31c0e2ded4c81d75d895994c54a4826449e49687`, after production closure. Twenty-seven adversarial maintenance cases pass; combined pytest suite: 161 passed. Detached revalidation preserves the original evidence and reports its own source hashes. This is administrative validation, not scientific write-through or curator processing. Receipt: FINDINGS OPS-ERRATA-1 and local `.agent-state/errata-derived/`. |
 
@@ -9160,3 +9271,175 @@ Round 43 adds four calibrated operators. The carried model comparison also passe
 
 The rank test recovered a planted third pattern of size 0.4 in 11 of 12 simulated diaries shaped like 0057 and 10 of 12 shaped like 0056. At size 0.2 it recovered 6 and 4 of 12 respectively. [0057 calibration](exchange/r48/W11-T91-cal-0057.md) · [0056 calibration](exchange/r48/W11-T91-cal-0056.md).
 <!-- End Round 42 released units -->
+
+
+<!-- SL-intake-v1 habirupt-study1-edgren 15bf1da6e7b274f2ecc798327f844c55f4815780dd0d0a265484e050b3e4b685 -->
+### habirupt-study1-edgren / SRBAI_TS_141223-v1
+
+Public access, R48 P. CC-BY. [Provider](https://osf.io/sngu4/) Credit, conditions and exact evidence are in the source card. Reporting bar reviewed as none. Item reuse unknown. Remote models stay off.
+
+tables-only. 194 participants and 16490 observations. Trials per person range from 85 to 85 with median 85.0. Elapsed seconds per person range from 7257600 to 7257600 with median 7257600.0. The StudyDay_new clock uses days. 0 reversals and 0 ties in 16296 intervals. Minimum positive interval in seconds 86400. Fields checked include SRBAI. SRBAI has 17 levels, 4723 missing and minimum spacing 0.25.
+
+Suggested family is Sounding Line - within-person diary events. Preflight passed for the listed scope only. Scientific admission is separate. The archive capabilities index links the full audit.
+
+**W20-EXT-THRESHOLD-BIPARTITE.** held_bipartite_support under NR. Permanent closure with zero human scoring. Five supplements retained separately. [Support check](exchange/r48/W20-EXT-THRESHOLD-BIPARTITE.md).
+
+**Week 21 source review.** The original model audit attempted multiple pooled estimates in one entry. The repaired selector checks one at a time against all the others. Preserve the pooled-only constraint. The first forced-horizon lookup missed zero-padded session codes. Use literal 025 and 026 and verify the structural total. [Review](design/stage-15/week21/GPT_PREFLIGHT_REVIEW.md).
+
+**[W21-WASH-TREE-urai-cal](exchange/r48/W21-WASH-TREE-urai-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 0, 72. Withhold this human comparison. No population inference.
+
+**[W21-MODEL-FINAL-sun-cal](exchange/r48/W21-MODEL-FINAL-sun-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 59, 15, 32, 192, 199. Withhold this human comparison. No population inference.
+
+**[W21-WASH-TREE-c1-cal](exchange/r48/W21-WASH-TREE-c1-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 14, 177. Withhold this human comparison. No population inference.
+
+**[W21-MODEL-FINAL-life-cal](exchange/r48/W21-MODEL-FINAL-life-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 141, 147, 200, 200, 200. Withhold this human comparison. No population inference.
+
+**[W21-OSCILLATE-0059-cal](exchange/r48/W21-OSCILLATE-0059-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 0, 0, 0, 0, 0. Withhold this human comparison. No population inference.
+
+**[W21-EXT-ATOMOXETINE-PLACEBO](exchange/r48/W21-EXT-ATOMOXETINE-PLACEBO.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 28, 200. Withhold this human comparison. No population inference.
+
+**[W21-OSCILLATE-0036-cal](exchange/r48/W21-OSCILLATE-0036-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 0, 0, 0, 1, 1. Withhold this human comparison. No population inference.
+
+**[W21-OSCILLATE-0041-cal](exchange/r48/W21-OSCILLATE-0041-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 1, 0, 0, 1, 2, 2, 1, 0. Withhold this human comparison. No population inference.
+
+**[W21-MODEL-FINAL-bri-cal](exchange/r48/W21-MODEL-FINAL-bri-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 189, 9, 171, 200, 200. Withhold this human comparison. No population inference.
+
+**[W21-MODEL-FINAL-c2b-cal](exchange/r48/W21-MODEL-FINAL-c2b-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 23, 32, 1, 8, 45. Withhold this human comparison. No population inference.
+
+**[W21-CARE-STAKE-winczewski-cal](exchange/r48/W21-CARE-STAKE-winczewski-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 2, 43. Withhold this human comparison. No population inference.
+
+**[W21-MODEL-FINAL-tzjgat-cal](exchange/r48/W21-MODEL-FINAL-tzjgat-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 63, 29, 200, 200, 200. Withhold this human comparison. No population inference.
+
+**[W21-CARE-STAKE-0046-cal](exchange/r48/W21-CARE-STAKE-0046-cal.md).** Calibration cleared. Calls per 200 panels across nulls and ordered plants were 0, 0, 200, 200, 200. Independent disclosure and admission checks still apply.
+
+**[W21-OSCILLATE-emofilm-cal](exchange/r48/W21-OSCILLATE-emofilm-cal.md).** Even the union fails the contributor minimum. Film consensus has no rater key. Require proven simultaneous channels and sufficient people. Retain the consensus series separately.
+
+**[W21-CONE-BRIDGE-mosei-cal](exchange/r48/W21-CONE-BRIDGE-mosei-cal.md).** The source is stopped, with no eligible recordings or subsequent partner response. Require qualified paired media before evaluating a bridge. Do not fetch under this hold.
+
+**[W21-OPT-tzjgat-criteria](exchange/r48/W21-OPT-tzjgat-criteria.md).** The promotion passed. Its cohort calibration did not qualify. Keep the human criterion closed. Retain all failed controls.
+
+**[W21-OPT-escs-bri94](exchange/r48/W21-OPT-escs-bri94.md).** The promotion passed. Its cohort calibration did not qualify. Keep the human criterion closed. Retain all failed controls.
+
+**[W21-EXT-CATECHOLAMINE-ARM](exchange/r48/W21-EXT-CATECHOLAMINE-ARM.md).** The second flag changes response mapping. There is no verified donepezil arm. Keep the two-drug comparison held. The separate placebo control cannot substitute for it.
+
+**[W21-CONE-BRIDGE-crema-cal](exchange/r48/W21-CONE-BRIDGE-crema-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 11, 13, 23, 117, 186. Worst fractions for the four maps in order were 0.401318, 0.177455, 0.007811, 0.007807. Withhold this human comparison. No population inference.
+
+**[W21-EXT-STRESS-LOCKIN](exchange/r48/W21-EXT-STRESS-LOCKIN.md).** No linked diary passed its switching and chord calibration. Do not infer persistence from missing beeps or score the stress interaction.
+
+**[W21-EXT-POLARITY-TRANSFER](exchange/r48/W21-EXT-POLARITY-TRANSFER.md).** None of the registered transfer parents passed calibration. Withhold the item-direction comparison. An instrument failure gives no human signal.
+
+**[W21-CONE-BRIDGE-mess-cal](exchange/r48/W21-CONE-BRIDGE-mess-cal.md).** The speaker roster is below the standalone floor. Use only as an external target if a parent qualifies. Preserve the separate optional transfer.
+
+### W21 • staged integrity checks
+
+The [receipt checker](../runners/drive/cards/week21_receipts.py) independently totals control flags from their hashed chunks, checks strict leakage and recovery cutoffs and checks the counterexamples for both nulls. It also verifies the three-part headset inventories and rejects a stereo product. It does not certify an estimator. The [one-shot handoff](../runners/drive/cards/week21_relations.py) checks current parents, reviews, gear, caps and native identity before allowing its W-only successors. Failed prerequisites hold their own routes.
+
+The [official AMI roster](../runners/drive/cards/week21_official.py) matched all 288 channels. The [external target check](../runners/drive/cards/week21_tess.py) independently verified 2,800 native PCM files with the exceptional rate preserved. Both checks leave evaluation closed. The [two-step repair](design/stage-15/week21/TWOSTEP_LAYOUT.md) keeps file and run gaps after a pre-score support failure.
+
+**[W21-MODEL-FINAL-c2-cal](exchange/r48/W21-MODEL-FINAL-c2-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 33, 21, 100, 184, 199. Withhold this human comparison. No population inference. The missing raw item sham remains a separate hold.
+
+**[W21-CONE-BRIDGE-ami-cal](exchange/r48/W21-CONE-BRIDGE-ami-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 6, 9, 20, 94, 176. Worst fractions for the four maps in order were 0.402189, 0.177872, 0.007832, 0.007254. Withhold this human comparison. No population inference.
+
+**[W21-CONE-BRIDGE-c3b-cal](exchange/r48/W21-CONE-BRIDGE-c3b-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 13, 10, 18, 90, 174. Worst fractions for the four maps in order were 0.438402, 0.200300, 0.008588, 0.008024. Withhold this human comparison. No population inference.
+
+**[W21-CARE-STAKE-casino-cal](exchange/r48/W21-CARE-STAKE-casino-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 1, 1, 15, 61, 140. Withhold this human comparison. No population inference.
+
+**[W21-CONE-BRIDGE-candor-cal](exchange/r48/W21-CONE-BRIDGE-candor-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 13, 12, 19, 156, 193. Worst fractions for the four maps in order were 0.396338, 0.176107, 0.005152, 0.004292. Withhold this human comparison. No population inference.
+
+**[W21-CONE-BRIDGE-ravdess-cal](exchange/r48/W21-CONE-BRIDGE-ravdess-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 9, 11, 17, 89, 178. Worst fractions for the four maps in order were 0.393531, 0.177846, 0.007883, 0.007305. Withhold this human comparison. No population inference.
+
+**[W21-CONE-BRIDGE-tess-cal](exchange/r48/W21-CONE-BRIDGE-tess-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 10, 10, 23, 149, 196. Worst fractions for the four maps in order were 0.414285, 0.186159, 0.004322, 0.003431. Withhold this human comparison. No population inference.
+
+**[W21-WASH-TREE-twostep-cal](exchange/r48/W21-WASH-TREE-twostep-cal.md).** Calibration cleared. Calls per 200 panels across nulls and ordered plants were 0, 0, 185, 200, 200. Independent disclosure and admission checks still apply.
+
+**[W21-OSCILLATE-crema-cal](exchange/r48/W21-OSCILLATE-crema-cal.md).** Calibration hold. Calls per 200 panels across nulls and ordered plants were 7, 0, 0, 0, 8, 6, 3, 6. Withhold this human comparison. No population inference.
+
+**[W21-MODEL-FINAL](exchange/r48/W21-MODEL-FINAL.md).** No cohort qualified. Withhold this lead in the fixed family of five. No human estimate or bound. This does not falsify the ten-aspect account.
+
+**[W21-EXT-DOMAIN-SURGERY](exchange/r48/W21-EXT-DOMAIN-SURGERY.md).** There was no eligible full-model gain. A failed calibration cannot trigger the branch. No domain test or step-down decision.
+
+**[W21-EXT-CIRCUMPLEX-ANGLE](exchange/r48/W21-EXT-CIRCUMPLEX-ANGLE.md).** None of the six model sources qualified. The diary does not supply the missing trait key. No rotation estimate. Do not substitute a diary-only angle.
+
+**[W21-CONE-BRIDGE-icsi-cal](exchange/r48/W21-CONE-BRIDGE-icsi-cal.md).** Connected groups fall below the required floor. Header agreement is also incomplete. Keep timing separate from extraction. No assignment of a returning speaker to two folds.
+
+**[W21-EXT-CARE-LAG](exchange/r48/W21-EXT-CARE-LAG.md).** There is no authenticated prior-report order or day boundary. Hold this extension unless a documented clock becomes available. Preserve the separate synthetic control.
+
+**[W21-EXT-CATAN-FLOOR](exchange/r48/W21-EXT-CATAN-FLOOR.md).** The retained C4 documentation does not resolve ambiguous recipients or certify a successor or resource assignment for those offers. Do not assign the next observed speaker as the counterparty. A verified proposal key and allocation rule are needed.
+
+**[W21-CONE-BRIDGE-seamless-cal](exchange/r48/W21-CONE-BRIDGE-seamless-cal.md).** The task pairs reproduce. The participant table still lacks exact speaker keys, so joint membership cannot be certified. No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition.
+
+**[W21-OSCILLATE-seamless-cal](exchange/r48/W21-OSCILLATE-seamless-cal.md).** The task pairs reproduce. The participant table still lacks exact speaker keys, so joint membership cannot be certified. No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition.
+
+**[W21-CONE-BRIDGE](exchange/r48/W21-CONE-BRIDGE.md).** No Week 21 acoustic source qualified for the bridge. The separate Week 20 banks remain active. No inference about human speech categories. Preserve the separate Week 20 results and all five Week 21 positions.
+
+**[W21-OSCILLATE](exchange/r48/W21-OSCILLATE.md).** None of the available cohorts met all control and measurement requirements. Withhold this position. The evidence cannot distinguish switching from sustained overlap in people.
+
+**[W21-CONE-SCRUB-LADDER](exchange/r48/W21-CONE-SCRUB-LADDER.md).** No trained Week 21 source cleared the required controls. No human transfer. Keep speech recordings on W.
+
+**[W21-EXT-CONE-GRAMMAR](exchange/r48/W21-EXT-CONE-GRAMMAR.md).** No trained Week 21 source cleared the required controls. No human transfer. Keep speech recordings on W.
+
+**[W21-OPT-mess-bridge](exchange/r48/W21-OPT-mess-bridge.md).** No trained Week 21 source cleared the required controls. No human transfer. Keep speech recordings on W.
+
+**W21 source checks and continuations.** [Reconciled original selections, timing and prior contributors](../results/phase_2_4_stage_15/WEEK21/SOURCE_RECONCILIATION.md). Zero-based first responses recover the historical mask. Task pairing alone does not resolve speaker coverage. The first verified reserve packs preserved absolute indices and withdrew priority for a newly ready primary. Recheck the entire range before pooling.
+
+**[W21-CARE-STAKE](exchange/r48/W21-CARE-STAKE.md).** The 0046 control passed, but the first rival needs verified prior own affect. No eligible previous report is documented. Other cohorts failed calibration or access. Withhold the lead within the fixed five. A documented chronology and full contributor history are required for the diary.
+
+**W21 behavioral timing.** [Order audit](design/stage-15/week21/TWOSTEP_BASIS.md) found exact collinearity. Preserve the first fit and exclude its candidate. The canonical fixture restored invariance. [Clock scope](design/stage-15/week21/HORIZON_WINDOW.md) uses the confirmed preparation window.
+
+**[W21-EXT-RAGE-NARROWING](exchange/r48/W21-EXT-RAGE-NARROWING.md).** CaSiNo did not qualify. The coupled diaries measure closeness or affect and perception without the required linked shortfall and later satisfaction criterion. Do not substitute closeness or negative affect for satisfaction. A qualifying matched endpoint would be needed.
+
+**[W21-BIND](exchange/r48/W21-BIND.md).** Source review complete for 34 scopes. The six checked inventories cover the 288 official AMI and 468 assigned ICSI files. No supplement audio entered the study. No timing or speech inference. Human scoring still requires its own history, calibration and replay.
+
+**[W21-EXT-FORCED-HORIZON](exchange/r48/W21-EXT-FORCED-HORIZON.md).** The fitted current-key preference overtook the prior key at 298.16 ms (95% interval 225.61–371.35). This is a descriptive crossing in one task. The physiological mechanism remains open.
+
+**W21-WASH-TREE · corrected calibration.** Both corrected two-step controls cleared the original thresholds after removing the exactly redundant interaction. Retain the earlier streams as diagnostics and require independent estimator replay. See BASIS-RUN_CHECK.json and BASIS-BEHAVIOR_CHECK.json in the Week 21 result folder.
+
+**[W21-EXT-SURPRISE-PLACEBO](exchange/r48/W21-EXT-SURPRISE-PLACEBO.md).** The two timing controls made 2 and 3 false calls in 200 panels each. Ordered recovery was 23, 72 and 165 out of 200. The middle dose required 185. Do not score the human timing companion. The primary comparison uses its own control and replay.
+
+**[W21-WASH-TREE](exchange/r48/W21-WASH-TREE.md).** The reset model beat slow drift but missed against global gain and slowing. The 95% upper bound against that rival was 0.000231617696563 nats per decision. The study cannot identify selective erasure of older choices, preserved planning or a drug effect.
+
+**Week 21 numerical checks.** The [initial reserve recount](../results/phase_2_4_stage_15/WEEK21/R1_INITIAL_RECOUNT.json) verifies both original streams without mixing corrected draws. The second behavioral estimator uses integer frequency weights and a separate likelihood solve. Both timing and membership checks are independent of its score. The [five-family checks](../runners/drive/cards/week21_reserve_final.py) separately test the estimators on constructed examples, recompute the gate counts and compare Holm with all 31 nonempty intersections. These checks cannot confer human eligibility on a held source.
+
+**[W21-R1](exchange/r48/W21-R1.md).** All four instruments cleared both depths. Neither null triggered a call. Every middle and high dose was detected across all four banks. The original choice simulation is diagnostic. Diary 0046 still lacks a verified prior report. No revised stream replaces the behavioral comparison. Week 20 acoustic continuations are tracked separately.
+
+**[W21-R2](exchange/r48/W21-R2.md).** None of the 6 speech controls qualified. The speaker frame remains incomplete. No expansion ran. No population effect can be inferred from an admission failure.
+
+**[W21-R3](exchange/r48/W21-R3.md).** No source qualified for a sweep. Ten routes failed calibration, one lacked a trait key and one lacked a verified earlier report. The number of candidate values gives no evidence for or against a parameter effect.
+
+**[W21-R4](exchange/r48/W21-R4.md).** All six comparisons agreed across the twelve inputs. The largest absolute discrepancy was 1.616e-13. These checks exercise numerical components. Only two eligible behavioral analyses received independent replay on human data.
+
+**[W21-CHECK21](exchange/r48/W21-CHECK21.md).** Both behavioral replays matched. The largest absolute difference was 1.094e-12. All five adjusted probabilities were one. The behavioral lead missed and four leads remain withheld. Agreement verifies computation. The original pooled estimates and intervals remain in the two linked reports. Unavailable tests provide no evidence of absence.
+
+### NR acoustic continuation
+
+[Scheduler](../runners/drive/cards/week21_acoustic_queue.py) · [W preparation and audit](../runners/drive/cards/week21_acoustic_prepare.py) · [Scope and admission](../results/phase_2_4_stage_15/WEEK21/RESUME.md#nr-continuation-procedure). Keep the Week 20 source and depth packages unchanged. The additional scheduler assigns 90 disjoint ranges per eligible source and charges the reduction plus each worker once. All control and result checks still apply.
+
+### 2026-12-31 · A2 calibration and selection replay
+
+The [A2 report generator](../tools/week20_a2_report.py) reads the [verified aggregate](../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_A2_RECOUNT.json). Run it without arguments to verify both linked reports. The independent workstation recount reproduced the failure of the sparse monotonicity check. The original threshold stands. Human evaluation and deep continuation remain closed for A2.
+
+The [selection rehearsal](../results/phase_2_4_stage_15/WEEK21/SELECTION_VERIFIED.json) covered all 59 artificial splits on five layouts. Both paths examined 11,328 candidates and 181,248 starts apiece. The largest absolute discrepancy was below 10⁻⁸. The paths share the solver, so the check verifies selection logic only. It supplies no independent optimizer validation or human evidence.
+
+### 2026-12-31 · VIVAE calibration
+
+The [C3 report generator](../tools/week20_c3_report.py) validates the pinned [synthetic recount](../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_C3_RECOUNT.json) and verifies the seven-part report byte for byte. Run it without arguments to check the filed report. The two null limits, recovery floors, ordering and nuisance check passed. The generator reads no human estimates. Keep the speaker comparison private through independent replay and release review.
+
+## Week 20 · NR-W1 acoustic reserve scheduling
+
+The [workstation dispatcher](../runners/drive/cards/week21_acoustic_local.py) gives the next 20-panel C3 range to the first free worker and protects both callback slots. The [reconciliation reader](../runners/drive/cards/week20_nr_split.py) counts each inclusive worker cost once and checks the original prefix and ordered checkpoints at three depths. The separate [Spark scheduler](../runners/drive/cards/week21_acoustic_split_queue.py) requires the original C3 prefix and refuses C3 work. The [local checks](../results/phase_2_4_stage_15/WEEK20/NR_C3_START.json) included a 2,000-panel synthetic reconstruction, reversed completion order and deliberate corruption. The W jobs are active. Native qualification of the Spark successor and actual final reconciliation remain pending.
+
+### 2026-12-31 · RAVDESS speech calibration
+
+The [RAVDESS report generator](../tools/week20_ravdess_report.py) checks the pinned [200-panel recount](../results/phase_2_4_stage_15/WEEK20/GEOMETRY02_RAVDESS_RECOUNT.json) and reproduces its seven sections byte for byte. Run it without arguments to check the filed report. The independent count passed both null limits, the recovery floors, the dose ordering and the nuisance check. The generator reads only the synthetic table. Independent replay of the human comparison remains due.
+
+### 2027-01-01 · Week 22 outcome-blinded qualification
+
+The [instrument reports](../results/phase_2_4_stage_15/WEEK22/ROW_STATUS.md) distinguish 33 complete constructed controls from absent clock support and the original quiet-baseline failure. The [report builder](../tools/week22_qualification.py) checks the registered source digest and the detection rules. The [known-answer tests](../tests/test_week22.py) compare independent balanced contrasts and both sham masks, trial scoring under redundant columns, acoustic classifications, Holm closure and range ownership. Shuffled items retain their polarity. The social plane stays fixed. Human estimates require a separate replay and contributor audit.
+
+### 2027-01-01 · Week 22 synthetic voice gaps and checkpoint recovery
+
+The [continuation](../runners/drive/cards/week22_resume.py) protects the first clip only when a simulated deletion would empty a speaker-category cell. This keeps the complete actor layout and limits the missingness stress test to losses within that support. An absent category in the source still fails. The [regression checks](../tests/test_week22_recovery.py) cover interior and final cells, rejection of missing original support, exact range ownership and malformed checkpoints. All five passed. The [receipt audit](../tools/week22_recovery_receipts.py) verifies retained and new ranges separately and charges the failed worker once. Full depth and independent replay remain pending.
+
+### 2027-01-02 · Signed behavior groups and joint support
+
+The two original readers agreed despite discarding the direction in the blind behavior key. Agreement alone could not detect that shared error. Verify all response categories and missing values against a hand-coded table in each direction. The [corrected calculation](../runners/drive/cards/week22_keyed.py) and [separate CSV reader](../runners/drive/cards/week22_keyed_check.py) preserve the 95 included items and all exclusions. Raw availability and common permutation support differ by design. Check them independently. The [receipt audit](../tools/week22_closeout.py) rechecks cumulative historical intersections and each pooled form separately. [Verified figures](../results/phase_2_4_stage_15/WEEK22/RELEASED.json).

@@ -1,0 +1,134 @@
+{
+  "id": "OPS-W20-TRANSFER-REHEARSAL",
+  "at": "2026-12-30T14:53:04.632709+00:00",
+  "design": "e634d0d46bb8d1be7d7b79f0f9fc658221e5c86b67380310d4b4cc2de9c8da04",
+  "modules": {
+    "week20_transfer_rehearsal.py": "19976680fd055ca2995c7492a5bd968faddd40038881ae3ec57bedd38c834d1c",
+    "week20_atlas.py": "839ca7ddea9a21a86523720c83e18f1d5e44770234169e7d617bf296d6bc5468"
+  },
+  "attempts": {
+    "transfer-drill-c3": {
+      "reviewed": "2026-12-30T14:49:37.465448+00:00",
+      "start": "2026-12-30T14:49:39.472043+00:00",
+      "stop": "2026-12-30T14:50:51.655334+00:00",
+      "cpu_seconds": 70.0625,
+      "review": "df3977f41859a37d30b00f6fc3c8077ce108f69d8ba9364904114dfd0d02c19a",
+      "usage": "4e3fb33783a2ea84665134281bc830a24aa9faf96e6687baf254feb368d283d3",
+      "result": "8581d55e0b46ee3876fc77f8b8a984a5e1d57ebb8a6f717f84372351c265413a",
+      "terminal": "362463d5ee316749076aa9976a6b2bfdbc8c9aecaef8766fdfcb4ab48b810f61"
+    },
+    "transfer-drill-c3b": {
+      "reviewed": "2026-12-30T14:49:37.565489+00:00",
+      "start": "2026-12-30T14:49:39.602487+00:00",
+      "stop": "2026-12-30T14:51:07.815421+00:00",
+      "cpu_seconds": 84.65625,
+      "review": "bd653feb1488c9a1abe5a70ffb2ca2d2ccf1b59657df6333eab21b8c1a66dae9",
+      "usage": "1bd845b162b042f8184a4378e2fe0b628c0b197bf14a5f092955f1956709e71d",
+      "result": "906143565fb95dfe9da1130c34d28a43f7a6f8f4e1ad309966b60dc2e37abe08",
+      "terminal": "f9c349b158bc02b44c4b9c5feb90b3f2c10822c179cc0ee0a427728e98f44708"
+    },
+    "transfer-drill-ravdess": {
+      "reviewed": "2026-12-30T14:49:37.667902+00:00",
+      "start": "2026-12-30T14:49:39.733058+00:00",
+      "stop": "2026-12-30T14:50:53.952863+00:00",
+      "cpu_seconds": 70.859375,
+      "review": "57a4694375b586e32fcf670ac285239cfa14741838c8b6555af406b7143c3b2e",
+      "usage": "0db14a90d710d67788a3643a332584ab651633045780e4e7f56422759b0910a0",
+      "result": "eddac40bdae34c722dc4aa66a8c93fd31eab7d52593e3dbee80470a5c17bc05e",
+      "terminal": "daab59c121e08e7bf1569ee8800dcbd40bd35af11a796ec9e1eb1006e9ff3058"
+    },
+    "transfer-drill-a2": {
+      "reviewed": "2026-12-30T14:49:37.773483+00:00",
+      "start": "2026-12-30T14:49:40.856927+00:00",
+      "stop": "2026-12-30T14:50:19.081409+00:00",
+      "cpu_seconds": 36.5625,
+      "review": "f9daf74b765f8ad6346f3e5ba08ad59c2257f1b6101ab194f4598ec4e468be2e",
+      "usage": "2bb0eb5d9e8df2e327bd40ec728ce40c22e362bee77e1722d5ce99bbffc5ba7d",
+      "result": "c3e61b853a7f20fc1e0793dcbfa466f469fd14f0dacc9fb15bbd93a18899ada0",
+      "terminal": "61ea92ed238b74309b0df6c2960b4977bf2cda530182dce88887f2a3d33f7516"
+    },
+    "transfer-drill-crema": {
+      "reviewed": "2026-12-30T14:49:37.872752+00:00",
+      "start": "2026-12-30T14:49:39.933013+00:00",
+      "stop": "2026-12-30T14:50:52.172657+00:00",
+      "cpu_seconds": 69.953125,
+      "review": "251837a5ee286ec876e86746b30b84706bb7e97ecad5d80516d3135a743732cb",
+      "usage": "cab490a8904200bfccc5abeab4c311fd0258a350c3a7ec4fca789266a17d5d91",
+      "result": "0336e47cb6e074cc8344a610431c61a1c441bec79547f02c437299e5ee76c91c",
+      "terminal": "04c007f7d74ca8df1ebe750785d4af21d74ffb38743870f1de083af37312cc82"
+    },
+    "atlas-drill": {
+      "reviewed": "2026-12-30T14:52:07.021824+00:00",
+      "start": "2026-12-30T14:52:07.467237+00:00",
+      "stop": "2026-12-30T14:52:09.545225+00:00",
+      "cpu_seconds": 0.421875,
+      "review": "2331ea9cb4fd8157b9fd030f74dfe10c56eb74408b7810120483252c3e6acf55",
+      "usage": "c151ecb010934fe2dbe2fb847533aca35b2d56ea3909da7cdbdab84453093099",
+      "result": "be0c27dffdefecf6387a26721d20f221a176df3ef03e62fa532f40e3a9d091bc",
+      "terminal": "ed4c5cf8bb4e5e898780e71c95f75864acc72ca860c4f2d4f5f0b49ddf0ebd38"
+    }
+  },
+  "worker_tree_cpu_seconds": 332.515625,
+  "hosts": [
+    "W"
+  ],
+  "threads_per_worker": 1,
+  "gpu": false,
+  "rows": {
+    "c3": {
+      "a2": "f1047997e00fe0ac56d33235ec714b6ede72e752991b11a89eeeff8c783c637c",
+      "c3": "9134708cd8e1b7d80e9011774fa007728358053480adc33f047c97b967c1241a",
+      "c3b": "50ce847743b2c3d48dbd5ae1af52da9d7b1d83645b1d72f64ec41f38eb6814f0",
+      "crema": "03266048afa498b249010783789f1d633a5efaf9974d975a128fdbda5da98418",
+      "ravdess": "d50a5b7b3f2b0c1665292bca9aa6ab98e833d1c7837255ad98007da469329b01"
+    },
+    "c3b": {
+      "a2": "5efe318b50a067cbffcd16825c17771aab3f529be6d18675dba024a29b73c435",
+      "c3": "f7d94b00eb5cddf481aa680e869912f37dfd74bdff8d796fc527eb4f899c578f",
+      "c3b": "e3b8c38fc887d3f6d019519e9f3bde29404ac45e381e61ec0aca5994b49b7e08",
+      "crema": "d00984bdaf6bda67c75cb8a2d0095092662aa565623d0f6c7ac22857c23a5ff6",
+      "ravdess": "3e6bacd035599f886fc96d6957d5bdc6604e9097613b99f13ede2f7d80e3d127"
+    },
+    "ravdess": {
+      "a2": "61cca8e1a07f95aea80151add61b88482459fef68e0d388ede582fd97c96da1f",
+      "c3": "8e00a73592bbd4381c278a898a73b8b5ff09fcaa5ed7d90ba98ecb21a6039e50",
+      "c3b": "5321a22dec05d181fcb67939f7dfa34c05fe573f9297286ce5a6cedcd4e737a1",
+      "crema": "03266048afa498b249010783789f1d633a5efaf9974d975a128fdbda5da98418",
+      "ravdess": "5d504bc757d2d608b0868fe4a24e6a299fdcd087b050b5fa90731318da803c7e"
+    },
+    "a2": {
+      "a2": "5efe318b50a067cbffcd16825c17771aab3f529be6d18675dba024a29b73c435",
+      "c3": "967066b0e98e347b7d9a9fe87eb7f6edae1a35cc15d07eef4c27c4a5488ea1b2",
+      "c3b": "862499b9e4b1effde0a420a723e19b878651294629e0091c3acaede4dd358108",
+      "crema": "19f0abd69f7f0deff5eebd1e627c9c39af100eb3bb3caa61fe20519d87549f57",
+      "ravdess": "f39dbe03cfad484dabc4ba0b9935bf3f677b9596626a409cc1e9d685a06af806"
+    },
+    "crema": {
+      "a2": "5efe318b50a067cbffcd16825c17771aab3f529be6d18675dba024a29b73c435",
+      "c3": "1489b14ddd6f41e1af88bb5a3744a967a1c3d4aeac5104de1eb83590fcae20cb",
+      "c3b": "fc13d0b2d5925258cbc2292c383732e0208c6d11df43261efaa7151d148d5c12",
+      "crema": "1fdafb395a2156af2355468c671875fb18e550e30e2bdaf9c17f67e047fe3689",
+      "ravdess": "76252912e0a7f8b2002abd7638f92c01445c2eb508f4109442d0c0f5d1176fb3"
+    }
+  },
+  "directions": 25,
+  "rank_cells": 375,
+  "fold_fits": 1185,
+  "matched_references": 592500,
+  "endpoint_checks": 158,
+  "max_abs_error": 4.263256414560601e-14,
+  "atlas_fixture": {
+    "artificial": true,
+    "human_fold": false,
+    "layouts": 5,
+    "ranks": 8,
+    "registered_panels": 0,
+    "release": false,
+    "roundtrips": 2705,
+    "verified": true
+  },
+  "registered_panels": 0,
+  "release": false,
+  "human_fold": false,
+  "scope": "Artificial layouts with reduced clip counts. Successive projection only. Endpoint replay shares transforms and the nominated dictionary. This does not qualify a calibration, the human replay, an atlas release or a reserve."
+}

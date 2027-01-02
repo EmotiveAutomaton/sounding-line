@@ -1,0 +1,345 @@
+{
+  "W20-BIND": {
+    "source": "09be421ca2a9809bd55fac5c5e6aa8b1351f86a977d1efac7e1b8a2a5eae6f99",
+    "question": "Which inputs are ready for the registered instruments?",
+    "disposition": "source check",
+    "summary": "Verified 23 attempts, including four preserved engineering failures.",
+    "limit": "Eligibility precedes human evaluation."
+  },
+  "W20-MODEL-1-c2b-cal": {
+    "source": "a4841a162eb4b90c583236f5985755e981ea21949b0277765473ca92cd10b705",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 1, 0, 1, 4, 34.",
+    "limit": "Hold for sensitivity."
+  },
+  "W20-MODEL-1-sun-cal": {
+    "source": "bc119a63939e8acd37631e37a154566fd57257bf2fdc3cdabd39e89e325b6dc3",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 0, 0, 0, 1, 162.",
+    "limit": "Hold for sensitivity."
+  },
+  "W20-MODEL-1-c2-cal": {
+    "source": "d810196cd01708c8a6b842a8203f6612685d48f2176009f14e298dac34787e4a",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 0, 2, 0, 0, 5.",
+    "limit": "Hold for sensitivity."
+  },
+  "W20-MODEL-1-rt-cal": {
+    "source": "f01f49d8cdc1c03c1f9e6ea94b2583f0386150518512b67685e697059beced7c",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 4, 5, 200, 200, 200.",
+    "limit": "Qualifies a source-specific check only."
+  },
+  "W20-BLEND-1-case-cal": {
+    "source": "71341a0c7ffff62324e05720364e01b091c56fa9c0cdd2041a2e81663a9457c4",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 0, 0, 0, 0, 0, 0, 0, 0.",
+    "limit": "Hold for sensitivity."
+  },
+  "W20-BLEND-1-0011-cal": {
+    "source": "41f9f21d4bff9fe5f814362624bf05317db111be4b0d06c33ab27bd6611b6dad",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "No within-day clock."
+  },
+  "W20-BLEND-1-0019-cal": {
+    "source": "a51d135a74c283fcf42ff0eef86d1086a230c98295f7a16528a45813a7b8a40b",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 10, 7, 16, 22, 32.",
+    "limit": "Hold for sensitivity."
+  },
+  "W20-BLEND-1-0021-cal": {
+    "source": "342a706ae5b16121d9754214786245273dede9271b931f9cefee8aacbf9e1b09",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Five personality states only."
+  },
+  "W20-BLEND-1-0023-cal": {
+    "source": "b635ab90fb9b8fe6d936d24886f4631e527de05a9f688417fc476506e7d364d4",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Earlier study W10-LAT1-0023 and no multi-emotion frame."
+  },
+  "W20-BLEND-1-0027-cal": {
+    "source": "d7ac7a5a0fc36f374d0abac18a59e21368fff33c0ad28e1ddf7ee03ffd4846bd",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "No within-day clock."
+  },
+  "W20-BLEND-1-0052-cal": {
+    "source": "4c3f0a0caea642bfe1310affc2e74dd30072770667f83d019463d811a739a3ac",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 13, 19, 11, 13, 14.",
+    "limit": "Hold for first null, second null, joint null, sensitivity."
+  },
+  "W20-BLEND-1-0058-cal": {
+    "source": "fb6f7885a640fc9a1ca4082863380e7c36c5dea9ab645fe1b62b3f1367ee9d19",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Unverified time unit."
+  },
+  "W20-SPILL-1-chess-cal": {
+    "source": "c35d8c11dbe0c554ef88f4c8ce62611516b1188b5b75c47e5fec1d0c366e96d9",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 1, 4, 11, 21, 52.",
+    "limit": "Hold for sensitivity."
+  },
+  "W20-WASH-1-c1-cal": {
+    "source": "9fe227a0b95aea3b6ff479ae0a7ae5611b4be5a4f341fa3e142821e3d3bff7c2",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 0, 0, 200, 200, 200.",
+    "limit": "Qualifies a source-specific check only."
+  },
+  "W20-WASH-1-urai-cal": {
+    "source": "3ca49437b1c38334a0e5357892df9b3adf7485a39969aa46fef7fdaffbeea878",
+    "question": "Did this instrument distinguish the two nulls from the planted signal?",
+    "disposition": "constructed check",
+    "summary": "Calls per 200 panels in nulls and ascending plant series — 0, 0, 200, 200, 200.",
+    "limit": "Qualifies a source-specific check only."
+  },
+  "W20-WASH-1-ds002011-cal": {
+    "source": "54c1a0441328e2055d87be69f647795a6bc6042685bbdf1a238dbb4f3eaf1c38",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Unlinked choices and feedback."
+  },
+  "W20-WASH-1-vzs63-cal": {
+    "source": "c4dd3aaab46b7ac8db04a71677ccbb6914e29f5dc37528a4e47cf057391226f3",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Only figure percentages."
+  },
+  "W20-WASH-1-ds003987-cal": {
+    "source": "11a8fbe006acce1d22c835aeee37c2d10eae1a0f96e9ef878bffb5b0c77c33de",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Unsafe joint contribution frame and missing omission rule."
+  },
+  "W20-MODEL-1-c2b": {
+    "source": "eca7fdb92089fe20eb3a535517a883a839b087e08511cec1bab27f46b71be364",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-MODEL-1-sun": {
+    "source": "ea0a177daeb9c986d1f327fd76538e81003bd7b7ef2ada24f47c8a756d15e748",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-MODEL-1-c2": {
+    "source": "4d02699138bdb6362ee928e3fccdd1707259be5bbc1d735cc0ba980e6dba0a1b",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-BLEND-1-case": {
+    "source": "344a9f71fb054fdcf23c052f42420e33433f331006fd5d8551ba384d37f1ceba",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-BLEND-1-0011": {
+    "source": "4a0dc32391d53befb3aa95fe3b2ae6f3083a7355f01d22e33a1535d90b2939b3",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "No within-day clock."
+  },
+  "W20-BLEND-1-0019": {
+    "source": "ccf63f4fa50354b89d500b62f0d271f94c29561e18315ec2129dfb33afce9b5d",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-BLEND-1-0021": {
+    "source": "d0979941ff4958425dce528d42ced6cfa0c33c665bcf131ba7a28b7723a9f32d",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Five personality states only."
+  },
+  "W20-BLEND-1-0023": {
+    "source": "9e1f3660f212535854089921d124f7bb62ab1ab7b3cc5689761596e965d7195e",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Earlier study W10-LAT1-0023 and no multi-emotion frame."
+  },
+  "W20-BLEND-1-0027": {
+    "source": "e580b8c9f26fb7d250dc24a54e3a1eaf2ff3294834d3bac3f74b1e5c838c9f80",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "No within-day clock."
+  },
+  "W20-BLEND-1-0052": {
+    "source": "b9d70a87302a42b4a0ae96ce36600392af6d4bbcb82ef44c6172155267431ab0",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-BLEND-1-0058": {
+    "source": "00db2acb62608f50d3fb655a6656345b3c408d97d9bb7c77bfa96aaf6ae1a1da",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Unverified time unit."
+  },
+  "W20-SPILL-1-chess": {
+    "source": "fb48fc0988e043155af36186c26ce77d959c3ce1827853f4c1e4e70cc0c64344",
+    "question": "Could this source support the registered comparison?",
+    "disposition": "withheld",
+    "summary": "Human estimate withheld after calibration.",
+    "limit": "The instrument lacks the required control performance."
+  },
+  "W20-WASH-1-ds002011": {
+    "source": "68c3d98a5bbc51012959baab3432cba6aafedc5f5998b13b7cf8e6ab9a7536f2",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Unlinked choices and feedback."
+  },
+  "W20-WASH-1-vzs63": {
+    "source": "da099d25b2b9f4ac546106859faffae1a97d450b26529236138238cbf124cbfe",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Only figure percentages."
+  },
+  "W20-WASH-1-ds003987": {
+    "source": "d1b72f7408a445d23b6927a7ad1a86e6ddb0811bff0c3b7332be5707b45331b8",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "Unsafe joint contribution frame and missing omission rule."
+  },
+  "W20-MODEL-1": {
+    "source": "ce6f8f0bcbf2481c545641d989acd3a5861acbce5c9a381a54229aed34fb8dbd",
+    "question": "Did a primary cohort qualify for a protected comparison?",
+    "disposition": "withheld",
+    "summary": "No cohort cleared the required controls for this primary.",
+    "limit": "The corresponding Holm position stays in the family."
+  },
+  "W20-BLEND-1": {
+    "source": "4b8b230b46386899d2d8bac2028c3f987519585a072dc5a0d156b5bc05dc8813",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "No cohort cleared all controls. Holm slot retained.."
+  },
+  "W20-SPILL-1": {
+    "source": "61eebcc0bbe48552cc75e8bf7b28028d1727b0f20b9bfbfbc6b0f78b8598f2d3",
+    "question": "Can the specified source support this instrument?",
+    "disposition": "source hold",
+    "summary": "No eligible estimate.",
+    "limit": "No cohort cleared all controls. Holm slot retained.."
+  },
+  "W20-EXT-DAUNAY-MULTICUE": {
+    "source": "8461311a848b7ea38c6a105ec562f88db414930b824b41e75b9cb3d830208dbd",
+    "question": "Can multiple acoustic cues recover context in unseen speakers?",
+    "disposition": "withheld",
+    "summary": "The constructed test did not qualify.",
+    "limit": "No human context estimate."
+  },
+  "W20-EXT-CLOCK-REVERSAL": {
+    "source": "e9d9715d01714dd38f040a83aca5c485949eba7878863322ea9352d2e30f3bd3",
+    "question": "Can the registered companion proceed on its parent cohort?",
+    "disposition": "dependent hold",
+    "summary": "The required parent instrument did not qualify.",
+    "limit": "W20-BLEND-1-case control hold."
+  },
+  "W20-EXT-PRE-COLLAPSE": {
+    "source": "144bb07b28a5e922b588d6a56ec3bc38c726865e7bc6cf6086c0bec848989917",
+    "question": "Can the registered companion proceed on its parent cohort?",
+    "disposition": "dependent hold",
+    "summary": "The required parent instrument did not qualify.",
+    "limit": "W20-SPILL-1-chess control hold."
+  },
+  "W20-OPT-sapa2017": {
+    "source": "815b8d7d46c0a32db3e0c067155689e7f68b5f9bbf7fb06012de35207b3f744a",
+    "question": "Is the complete replication edition available?",
+    "disposition": "held_unpromoted",
+    "summary": "Required inputs did not clear promotion.",
+    "limit": "Both editions required."
+  },
+  "W20-OPT-escs": {
+    "source": "725f1b3ba6845f303f3f12827c9bd214c711d6b8d148e0cc0c201024bdaedac4",
+    "question": "Is the complete replication edition available?",
+    "disposition": "held_unpromoted",
+    "summary": "Required inputs did not clear promotion.",
+    "limit": "Only 94 signed items verified."
+  },
+  "W20-OPT-popane": {
+    "source": "014a28dcc1db128aea43f1ef849523c262c9116393fd0bbf858251d343f63f05",
+    "question": "Is the complete replication edition available?",
+    "disposition": "held_unpromoted",
+    "summary": "Required inputs did not clear promotion.",
+    "limit": "The cross-study population remains unresolved."
+  },
+  "W20-OPT-tess-cones": {
+    "source": "25cc84a9318976f7635062b10a7e383d854e89e4e32fce917170923a71b3bbfd",
+    "question": "Can a cross-corpus model be evaluated on this external vocabulary?",
+    "disposition": "source hold",
+    "summary": "The full speaker universe fails the Week 20 floor.",
+    "limit": "Verified recordings cannot substitute for independent speakers."
+  },
+  "W20-EXT-THRESHOLD-BIPARTITE": {
+    "source": "fb2b24b8d0984d3947656c1fe996e21ebf929ddca1aa0e13096a68ebf23218ab",
+    "question": "Can disjoint halves support all raters?",
+    "disposition": "held_bipartite_support",
+    "summary": "The full graph failed the support test before calibration.",
+    "limit": "Permanently closed under NR. Zero human scores."
+  },
+  "W20-DERIVE-1-a2-cal": {
+    "source": "4cb526125cdb0cd35a5262519bdec875c237dca4e92c7f0fc420063d93882a15",
+    "question": "Does the acoustic detector recover both planted signals more often or equally often as the dose increases?",
+    "disposition": "constructed check",
+    "summary": "Per 200 simulations, the two nulls gave 0 and 0 calls. Sparse mixtures gave 0, 200, 199 and single directions gave 174, 200, 200 at ascending doses.",
+    "limit": "The last sparse count declined. Hold calibration under the registered rule."
+  },
+  "W20-DERIVE-1-a2": {
+    "source": "26ae13d3b2c7327b86af71bd4f4ebbbfa5edfc7b7e8fe66881476cf1d85e3faf",
+    "question": "Do stable directions and depleted midpoints generalize to unseen speakers?",
+    "disposition": "withheld",
+    "summary": "Human evaluation withheld. No human fold opened.",
+    "limit": "The sparse recovery check failed. No estimate of generalization is available."
+  },
+  "W20-DERIVE-1-c3-cal": {
+    "source": "cff83185832fef65f1d69d109be289db11adc7333561e29e57a6f817b7e840ed",
+    "question": "Can the C3 detector recover both planted signals and reject smooth and shuffled inputs?",
+    "disposition": "constructed check",
+    "summary": "Per 200 artificial panels, the two nulls gave 0 and 0 detections. Sparse mixtures gave 16, 200, 200 and single directions gave 200, 200, 200 at ascending doses.",
+    "limit": "Qualifies the C3 instrument only. Human results require independent replay and release review."
+  },
+  "W20-DERIVE-1-ravdess-cal": {
+    "source": "0dc267c6d1cbf9da800721f851ac6b26f97cd8eae1a9b97a3fc9be799ee1ede6",
+    "question": "Can the detector recover planted directions in the RAVDESS speech layout while rejecting smooth and shuffled inputs?",
+    "disposition": "constructed check",
+    "summary": "In 200 panels per condition, the smooth and shuffled controls produced 0 and 0 detections. Across increasing doses, sparse mixtures produced 20, 200, 200 and single directions produced 200, 200, 200.",
+    "limit": "This qualifies the RAVDESS instrument only. Speaker estimates require independent replay and release review."
+  }
+}

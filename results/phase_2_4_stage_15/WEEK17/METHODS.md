@@ -511,3 +511,59 @@ How much of the chess and speech archives supports the registered measurements? 
 We counted accounts with two appearances or more across the two months. Time bands use initial seconds plus 40 increments, with boundaries at 180, 480 and 1,500 seconds. Accounts can appear in multiple bands. Only linked ICSI tracks support turn attribution. We excluded redactions and used separate recording diagnostics for the other channels. We removed competing speech from linked turns. We measured 40 ms frames every 10 ms at 8 kHz. F1 to F3 are means over frames with three accepted order-10 linear prediction poles. The slope uses 200 to 3,500 Hz. Each Haar energy sums squared detail coefficients of log power over uninterrupted runs. These are finite archive totals and frame summaries. No sampling interval, null band or directional outcome test was registered for them. Missing game end times prevent identifying a ten-minute stop. Repeated recordings and overlapping frames preclude treating these counts as independent observations. The second speech pass verified the inventory and sums without refitting the waveforms.
 
 [Report and table](../../../docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md) · [Receipt](R2-FULL-CHESS-AND-SPEECH-SWEEP.json)
+
+### S15-W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY
+
+Do language contrasts transfer across sites, and can the companion analyses be reproduced? A useful site forecast should reduce squared error relative to zero. The replays should reproduce the original decisions, including refusals. The film comparison was a sensitivity check.
+
+Estimate each marker contrast after removing the writer from the local norms. Predict it by the unweighted mean of the other four sites. Positive error reduction favors the forecast. Intervals use the central 95% of 2,000 draws of whole writers resampled separately in each community. The unit for the forecast itself is a site. The replay checked all held branches. The film calculation withheld each film and viewer group from training for every five-rater deletion. Five related sites do not establish generalization to new populations. Intervals overlap in their training information. The replays test computation on the original evidence. Neither protected family changes.
+
+[Report and table](../../../docs/exchange/r48/W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY.md) · [Receipt](R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY.json)
+
+### S15-W17-EXT-VOICE
+
+Does a speaker’s own voice add more to the words than the partner’s voice? If the contribution is speaker-specific, the gain should fall after swapping voices.
+
+Keep the target and text fixed. Compare intact and swapped acoustic additions within the same held conversations using the training decisions and shared variance. The unit of resampling is the connected speaker group. The planned procedure uses 2,000 draws. The table contains only parent controls. Partner signals must cover the same conversations. A constant difference cannot provide an uncertainty interval. The original primary remains unsupported.
+
+[Report and table](../../../docs/exchange/r48/W17-EXT-VOICE.md) · [Receipt](EXT-VOICE.json)
+
+### S15-W17-EXT-PLAY
+
+Is the association with play larger in the forward direction? Forward carry should exceed reverse carry at the same middle report.
+
+Match the middle report within the same day and require low play in both neighbors. Compare forward and reversed standardized associations with approach, self-esteem and productivity in paired whole-person draws. The two rotating items lacked sufficient repeated centers, ruling out the pooled estimate. The planned interval uses 2,000 paired draws. The table contains only parent controls. Selection on both neighbors restricts the population. A predictive association would not show that play caused the change.
+
+[Report and table](../../../docs/exchange/r48/W17-EXT-PLAY.md) · [Receipt](EXT-PLAY.json)
+
+### S15-W17-EXT-HALO
+
+Can the aspect comparison survive removing each outcome family from the adjustment? An advantage driven by reuse of the criterion should shrink when its family is removed.
+
+Recount the original calls in every calibration world, including the transfer and diary checks. Require agreement with the primary and independent holds. The table shows the original omnibus calls per world. Retain every original subtest gate. The failed control cannot establish an effect or its absence.
+
+[Report and table](../../../docs/exchange/r48/W17-EXT-HALO.md) · [Receipt](EXT-HALO.json)
+
+### S15-W17-EXT-GAP
+
+Are the two cross-domain associations larger over shorter intervals? Faster decay would give a positive near-minus-far difference.
+
+For each transition, split elapsed time at the median from other respondent folds. Assign ties to the near half. Compare adjusted associations for contest to work and task to interaction on the same people in each half. Resample whole respondents. The planned interval uses 2,000 paired draws. The table contains only parent controls. Different situations can arise at different lags. These transitions cannot replace the external hassle measure required for the primary.
+
+[Report and table](../../../docs/exchange/r48/W17-EXT-GAP.md) · [Receipt](EXT-GAP.json)
+
+### S15-W17-EXT-PUPIL
+
+Can immediate feedback be separated from drift in pupil responses? Feedback should outperform the equally lagged prior-trial placebo.
+
+Recount the original calibration calls and check the two independent refusal receipts before forming any within-block human windows. The table shows the original omnibus calls per world. Retain every original subtest gate. A control failure leaves the feedback comparison unanswered.
+
+[Report and table](../../../docs/exchange/r48/W17-EXT-PUPIL.md) · [Receipt](EXT-PUPIL.json)
+
+### S15-W17-R4-GPT-EXTENSIONS
+
+Which of the five extensions can support an additional public comparison? Each extension must retain its parent controls and pass its own support and disclosure checks.
+
+Rebuild all five calibration decisions. Require complete signed receipts, a native charge and agreement with the original parent before counting a disposition. The counts are a census. These dispositions do not test the absence of any proposed effect. The original two protected families are unchanged.
+
+[Report and table](../../../docs/exchange/r48/W17-R4-GPT-EXTENSIONS.md) · [Receipt](R4-GPT-EXTENSIONS.json)

@@ -1,0 +1,17 @@
+# W20-DERIVE-1 • Local acoustic implementation
+
+## Admission
+
+This operational specification fixes the remaining choices before human acoustic scoring. It inherits the [geometric competition](GEOMETRY.md) and the [frame](ACOUSTIC_FRAME.md). No label or comparison can substitute for a different category. Keep class P on W. The B reader must verify the approved ticket, native start, single numerical thread, usage, exit, identities, code and every panel. Qualify sources separately. The first geometry ticket is superseded before deployment by the second, which fixes the one-based synthetic speaker lookup in A2. DICES uses the first DICES ticket. No data row travels with either ticket.
+
+## Readers and estimands
+
+For the four waveform archives restore the frozen verified frames. For the external clip projection use only the 16 complete spectral fields, without imputing a waveform or formants. Apply the signed parity file to the entire projection before selecting complete cases. Dense labels for even speakers are even and for odd speakers are odd. Preserve all 357 speakers for history. Require complete test coverage of all 179 odd contributors to that estimate. Never read the three permanently closed archives.
+
+Use the same grid, winning criterion, smooth rival, held-out gains, inner stability and sparse-edge calculation as in the simulation. Report those edges as **geometric**. For each speaker average its held windows for likelihood and its held folds for the geometric gap. Use 2,000 seeded resamples of speakers for paired intervals conditional on the trained folds. The two directed one-sample tests use whole-speaker dispersion. Keep the larger probability for a conjunction. A geometric comparison cannot by itself establish a named opponent effect.
+
+For the clip projection alone, the category dictionary explicitly labels Amusement versus Fear or Shame, Adoration or Desire versus Disgust, and Triumph or Pride versus Shame or Sadness. Use all eight specified pairs with equal weight, identifying each prototype from the even training side only by normalizing the mean of speaker mean unit vectors. Estimate log-density ratios at the corresponding spherical midpoints on odd speakers. Use the same 1,000 matched covariance references. Require every category in training with at least eleven distinct speakers, no coincident or antipodal pair and complete joint contributor clearance. A category-specific observation is never exported. The four other inventories lack the complete named pairs. Keep any named projection description separate from the complete cross-archive prediction and the burst versus clip comparison. An unsupported named comparison carries no semantic inference.
+
+## Atlas and limits
+
+Keep fold-level coordinates, densities and assignments private. Any atlas candidate uses the full supported cohort only, drawn after held-out evaluation. Keep the highest-frequency winning method and rank, with ties broken by method order then rank. Use a common training principal three-plane with a deterministic sign on its largest loading. Report exact Lambert equal-area coordinates. For a geometric ridge require observed assignments and at least eleven actual contributing speakers plus joint history clearance for the full set of proposed cells. A low-density contour describes a deficit relative to a reference, never a zone of zero probability. Suppress any cell with insufficient support. No figure, p-value, admission or completion is implied by this plan.

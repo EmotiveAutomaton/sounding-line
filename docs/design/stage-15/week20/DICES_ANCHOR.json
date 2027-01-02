@@ -1,0 +1,80 @@
+{
+  "id": "W20-EXT-DICES-ANCHOR",
+  "at": "2026-12-30T14:21:45.373562+00:00",
+  "parent": "W20-EXT-DICES-SHIFT",
+  "parent_audit": "ffb49c7599ffdd67b322f6ea102308b58322bf7e9bc420fb722a952d74c3e122",
+  "parent_registration": "3401ad06da45020dfe540644123f80b192e2b122c108118bad9d14a006563646",
+  "pair_registration": "a6d7ed80683ce8426491e7eae147dd9c38e614d7bfebee6c9ee3a3c304458d7b",
+  "design": "665c6305ff93a2e549bbe2c5b1f60f1a04564bbf89fca3642219b0e035cb730f",
+  "approval": "Separate W-only simulated instrument requested December 30",
+  "input": {
+    "bytes": 20049458,
+    "path": "open/dices-990/raw/ratings.csv",
+    "sha256": "e25ea594a23efbcb0bd3c10e9b69e37c2718cdb6c6883bb3b0a9676f2c18e220",
+    "transfer_class": "O"
+  },
+  "columns": [
+    "rater_token",
+    "item_token",
+    "stem_token"
+  ],
+  "forms": {
+    "fine": [],
+    "coarse": [],
+    "summary": [],
+    "human": false,
+    "release": false
+  },
+  "anchor_noise": 0.25,
+  "panels": 200,
+  "indices": "0..199 modulo 5",
+  "seed": [
+    20261230,
+    811
+  ],
+  "axes": [
+    "peers",
+    "independent"
+  ],
+  "mixes": [
+    "lower",
+    "balanced",
+    "higher",
+    "left-skew",
+    "right-skew"
+  ],
+  "worlds": [
+    "item",
+    "group",
+    "width",
+    "pref15",
+    "pref25",
+    "pref40",
+    "center15",
+    "center25",
+    "center40",
+    "fixed15",
+    "fixed25",
+    "fixed40",
+    "both-center",
+    "both-fixed",
+    "proportional"
+  ],
+  "dose": [
+    0.15,
+    0.25,
+    0.4
+  ],
+  "groups_per_view": 100,
+  "eligible": 141,
+  "host": "W",
+  "gear": 2,
+  "workers": 5,
+  "threads": 1,
+  "gpu": false,
+  "deadline": null,
+  "stop_ladder": null,
+  "ceiling": null,
+  "human_fold": false,
+  "release": false
+}

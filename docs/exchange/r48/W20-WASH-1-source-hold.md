@@ -1,0 +1,16 @@
+# W20-WASH-1 • Source holds
+
+1. The [registration](../../design/stage-15/week20/DESIGN.md) requires a real elapsed clock and the observations needed for each comparison.
+2. The following table gives the pre-score reason each route lacks the specified support.
+
+| Edition | Source limitation |
+|---|---|
+| ds002011 | Unlinked choices and feedback |
+| ds003987 | Unsafe joint contribution frame and missing omission rule |
+| vzs63 | Only figure percentages |
+
+3. These instruments cannot be calibrated against the requested source design. The corresponding evaluations close with them.
+4. No effect or interval is reported. Withheld comparisons carry no vote for a rival.
+5. The [source audit](../../design/stage-15/week20/BIND_AUDIT.md) reconciles the structural counts, archive documentation and release tests.
+6. The engine receives no update from these unavailable tests.
+7. The closure applies only to the listed source paths. All eligible sibling cohorts retain independent controls.

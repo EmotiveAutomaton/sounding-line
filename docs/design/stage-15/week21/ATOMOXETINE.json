@@ -1,0 +1,13 @@
+{
+  "registered": "2026-12-30T15:55:52.149223+00:00",
+  "parent": "216c5b04d4cebec7ee2a5438ac1d2fe8701b7caf85c456b41cc8978d90fa74ef",
+  "id": "W21-EXT-ATOMOXETINE-PLACEBO",
+  "source": "c1",
+  "key": "3462623402aacbfd80b4fcf93853d3c38ca3032a22287f54df1fcd03e256e2e9",
+  "disposition": "separate descriptive contrast outside fixed five, two-drug comparison remains held",
+  "design": "All 19 participants. Contrast atomoxetine minus placebo on selective attenuation of lags 2 through 8 following prior surprise. Include treatment, mapping, evidence, lag 1, cubic drift, temperature and tonic modulation, common reset and drug-history term. Additional signed reset interaction with centered drug. Positive is more attenuation under atomoxetine.",
+  "calibration": "200 panels. Null temperature and null tonic drift with common reset. Alternate differential reset 0.20, 0.30, 0.45. Two-sided false interactions at most 10 per null and 18 combined. Nondecreasing correctly signed recovery at least 185 at 0.30. No human evaluation on failure.",
+  "form": "single pooled paired summary of all 19 with full historical partitions. No by-arm or person table.",
+  "cv": "Contiguous runs held out within person and treatment. 2000 subject bootstrap refits. Preserve every participant in both conditions. Report only with independent replay and actual contributor proof.",
+  "worker": "W, Gear 2, single numerical thread. One 200 panel bank and one paired contrast plus replay. No clock, ladder or cap."
+}

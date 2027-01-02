@@ -1,0 +1,42 @@
+{
+  "id": "W20-EXT-DICES-SHIFT",
+  "at": "2026-12-30T13:59:01.922644+00:00",
+  "design": "133a77d249126f93f99faf005fa0d81906ae802735aed8fe608096b2f1759f52",
+  "parent": "W20-EXT-DICES-PAIR",
+  "parent_seal": "a6d7ed80683ce8426491e7eae147dd9c38e614d7bfebee6c9ee3a3c304458d7b",
+  "parent_audit": "41677f9fadc11824888fdc6a71f69601c35578f93cd2ca82eb79ee3342c039be",
+  "parent_terminal": "d262ab92fb4d4a31e4ee9cab1c3a1b44481b8787ed643e701b15ecbca9ad5bfe",
+  "panels": 200,
+  "shift": [
+    -1,
+    0,
+    1
+  ],
+  "worlds": [
+    "item",
+    "group",
+    "low",
+    "middle",
+    "high",
+    "width",
+    "centered slope",
+    "fixed slope"
+  ],
+  "scope": "Exploratory paired perturbation on W",
+  "threads": 1,
+  "workers": 5,
+  "gear": 2,
+  "gpu": false,
+  "deadline": null,
+  "ceiling": null,
+  "stop_ladder": null,
+  "human": false,
+  "release": false,
+  "forms": {
+    "fine": [],
+    "coarse": [],
+    "summary": [],
+    "human": false,
+    "release": false
+  }
+}

@@ -369,6 +369,47 @@ def component_status(lines):
     return families
 
 
+def recovered_grid(root, block, original, status):
+    """Authenticate the one-use handoff without altering the original plan."""
+    link = read(root/'RESUME.json')
+    key = link['key']
+    require(len(key) == 64 and all(c in '0123456789abcdef' for c in key), 'Recovery key')
+    folder = w.STATE/'r1'/'recoveries'/key
+    plan = read(folder/'PLAN.json')
+    require(digest(plan) == key == status['recovery'] and plan['original'] == root.name
+            and plan['block'] == block.name and plan['plan'] == filehash(block/'PLAN.json')
+            and plan['approval'] == filehash(root/'APPROVED.json')
+            and plan['owner'] == read(root/'WAITING.json')['native']
+            and not is_same_live_process(plan['owner']) and not (folder/'HOLD.json').exists(),
+            'Interrupted controller')
+    require(link['waiting'] == filehash(folder/'WAITING.json') and
+            link['approved'] == filehash(folder/'APPROVED.json'), 'Recovery receipts')
+    wait = read(folder/'WAITING.json')
+    require(wait['key'] == key and wait['native'] == status['native']
+            and is_same_live_process(wait['native']), 'Missing recovery controller')
+    approval = read(folder/'APPROVED.json')
+    items = approval['items']
+    require(digest(items) == approval['key'] and approval['original'] == plan['approval']
+            and len(items) == len(original), 'Recovery roster')
+    for old, item in zip(original, items, strict=True):
+        u = old['unit']
+        if u not in plan['partial']:
+            require(old == item, 'Unexpected substitution')
+            continue
+        require(item['unit'] == u and item['attempt'] == u+'-repair1'
+                and Path(item['review']).name == item['review'], 'Retry identity')
+        receipt = read(w.RAW/u/'INTERRUPTED.json')
+        ticket = w.STATE/'reviews'/item['review']
+        reservation = read(w.RAW/item['attempt']/'RESERVATION.json')
+        require(receipt['review'] == old['hash'] and receipt['prefix'] == plan['partial'][u]['prefix']
+                and receipt['cost_sha256'] == filehash(w.RAW/u/'COST.json')
+                and filehash(ticket) == item['hash'] and read(ticket)['parent_review'] == old['hash']
+                and read(ticket)['recovery'] == reservation['recovery'] == key
+                and reservation['review'] == item and reservation['block'] == block.name,
+                'Retry lineage')
+    return items
+
+
 def reserve_progress():
     """Show an active R1 component batch without crediting a finished tier."""
     for base, marker, count in [(w.STATE/'r1'/'plans', 'APPROVED.json', 407),
@@ -392,13 +433,22 @@ def reserve_progress():
             plan = read(block/'PLAN.json')
             if (plan['items'] != items or digest(items) != plan['approval']
                     or plan['approval'] != approved.get('digest', approved.get('key'))
-                    or plan['owner']['pid'] != wait['native']['pid'] or not is_same_live_process(wait['native'])
-                    or not is_same_live_process(plan['owner'])):
+                    or plan['owner'] != wait['native']):
+                return 'recover', 'Inspect the reserve supervisor and plan'
+            resumed = count == 407 and (root/'RESUME.json').exists()
+            if not resumed and not is_same_live_process(plan['owner']):
                 return 'recover', 'Inspect the reserve supervisor and plan'
             if not (block/'STATUS.json').exists():
                 return 'waiting', 'Reserve admission in progress'
             status = read(block/'STATUS.json')
-            if status['native'] != plan['owner'] or set(status['states']) != {i['unit'] for i in items}:
+            if resumed:
+                try:
+                    items = recovered_grid(root, block, items, status)
+                except (KeyError, TypeError, OSError, ValueError, RuntimeError, AssertionError):
+                    return 'recover', 'Inspect the R1 recovery handoff'
+            elif status['native'] != plan['owner']:
+                return 'recover', 'Inspect the reserve block identity'
+            if set(status['states']) != {i['unit'] for i in items}:
                 return 'recover', 'Inspect the reserve block identity'
             tally = Counter()
             for item in items:

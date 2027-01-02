@@ -1,0 +1,5 @@
+# Inference convention for the preparation clock
+
+The registered window has 5,548 first responses. Estimate intercept and slope separately for each participant on changed keys. The two-sided 95% endpoint checks use the same t thresholds as the calibration. Draw 2,000 sets of whole participants with replacement. Since each fit is within person, resampling its two coefficients is exactly the same refit as duplicating the entire record. Use the original covariance of the two mean coefficients to standardize each displacement. The 95th percentile of the squared distances gives a joint ellipse and hence a simultaneous envelope for every fitted difference in the common interval.
+
+Invert that envelope for the zero of the equal-person curve. Withhold the crossing if the slope is nonpositive, the discriminant or denominator is nonpositive, or a bound touches or crosses the shared support. Require both endpoint tests. Preserve a distinct descriptive percentile interval for unchanged-key accuracy. Keep all material on W. This is a companion outside the five lead tests.

@@ -1,0 +1,75 @@
+{
+  "as_of_utc": "2026-12-31T13:51:16.045965+00:00",
+  "scope": "Week 20 NR-W1, operational only",
+  "human_fold": false,
+  "release": false,
+  "waiter": {
+    "armed_utc": "2026-12-31T13:42:41.752420+00:00",
+    "record_sha256": "36e4dfe8f990aa9e5ff9eefe5da464515eac8d13342467bf2c3cfdc60023ccf1",
+    "native_wait_verified": true,
+    "bridge_review": "69034cef4217b162ca21f2a758223f4e4f1e83cc9ad906ce3289fad33639b033",
+    "bridge_identity_verified": true,
+    "process_handle": "read only, single native exit, no timer",
+    "watcher_observed_paths": 4,
+    "watcher_scan_utc": "2026-12-31T13:50:48.649801+00:00",
+    "single_owner": true,
+    "second_schedule": false,
+    "actual_future_delivery_verified": false
+  },
+  "status": {
+    "workstation_running": 3,
+    "workstation_reserved": 2,
+    "spark_running": 3,
+    "spark_idle_locked": 2,
+    "spark_idle_slot_hours": 10.331,
+    "available": 0,
+    "current_spark_worker_observation": "2026-12-31T13:50:50.821152+00:00",
+    "depth_ticket": false,
+    "spark_deployment": false,
+    "native_depth_check": false,
+    "depth_launch": false
+  },
+  "handoff": {
+    "trigger": "Original bridge exits successfully after the complete block and verified callbacks",
+    "local": "Check immutable attempt, controls, all eligible W primaries, split ownership and costs. Prepare only the eligible B complement.",
+    "admission": "Existing owner thread on SPARK_ADMISSION.json. Check current authority, host, deployment permission and two native checks before launch.",
+    "empty": "NO_SPARK_WORK.json goes to W reconciliation",
+    "failure": "Inspect actual owners and preserve evidence. No automatic retry.",
+    "sealed_out": [
+      "c3",
+      "a2"
+    ],
+    "possible": [
+      "c3b",
+      "ravdess",
+      "crema"
+    ],
+    "launch_scope": "One CPU-only NR-W1 controller replacing the completed batch, up to five single-thread workers. No data or local records sent beyond the synthetic ticket and plan.",
+    "runner_files": {
+      "week20_spark.py": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d",
+      "week20_geometry.py": "dc4c75cdd375a7e37495d865a8fc2aa43a0d8b111e97788c917261d98bc56a01",
+      "week20_depth.py": "5b714330ea55375724bd6e9e9ff23b5a8dfbddaa356b0b9dd3ff2e41014989a9",
+      "week21_shards.py": "5af998ccb17222c44df443f67e841c721cc990e87d4f752cfe4fb066ce422019",
+      "week21_acoustic_queue.py": "91f126fcbe7f9b1c6b3a1d74f22d73b55f7bcafefb9d70498cd2f32b2ac23f20"
+    },
+    "generated_after_trigger": [
+      "geometry-r1/TICKET.json",
+      "geometry-r1-nr/PLAN.json"
+    ]
+  },
+  "checks": {
+    "handoff": 19,
+    "payload": 8,
+    "remote_simulation": 5,
+    "passed": 32,
+    "limits": "Native Windows wait and isolated watcher logic tested. Spark operations simulated locally. Live admission requires the terminal receipts."
+  },
+  "files": {
+    "tools/week20_nr_handoff.py": "b57ff59b82ddda1afa9375d3252f51d9787df71a855e661490cb012f69a5f63f",
+    "tools/week20_nr_payload.py": "2d5e8c9ea8c043c06f17346df1760746e20ff705eb4aec7860b15de18e93cfa8",
+    "tools/week20_nr_spark.py": "378eb8ef51f21d9e8f0f926ad0f1cc27eaeab55d5bfd0c77affc44b663dd8c38",
+    "tests/test_week20_nr_handoff.py": "2563df6aa0f8b3d2c0e056d0bdfcb094c673800749cdecbbe2fa877287a0fbb8",
+    "tests/test_week20_nr_payload.py": "72878fc5a2945b1bc251bcae361e063299e7dc3002f151af73a9d2bc684905df",
+    "tests/test_week20_nr_spark.py": "fb1babd36a60e670cf49057f68c53dc72c0f76db0f6eba5425c49c856b8686a9"
+  }
+}

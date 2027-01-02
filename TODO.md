@@ -1,5 +1,62 @@
 # TODO: the study queue
 
+## Week 22 · OS through OX
+
+- [x] Seal the blind key, verify eligibility and file the [control decisions](docs/design/stage-15/week22/STAGE0_QUALIFICATION.md) before using human outcomes.
+- [x] Record W22-BIND, 33 complete banks and five measurement holds in the [roster](results/phase_2_4_stage_15/WEEK22/ROW_STATUS.md). Keep the pilot and failed attempts visible.
+- [x] Verify the signed blind key, independent rebuilds, quantities and corrected five-place decision.
+- [x] File the [reserve reports](results/phase_2_4_stage_15/WEEK22/ROW_STATUS.md) and [current return](docs/exchange/WEEK22_RETURN.md).
+- [ ] W22-EXT-W20-SYNTH waits on verified Week 20 figures. No read of unfinished estimates.
+- [ ] Verify authorized remote reports, evidence and digest before receipt acknowledgment.
+
+## Week 21 · NR through NW
+
+- [x] Verify all 59 artificial selection splits in the [operational replay](results/phase_2_4_stage_15/WEEK21/SELECTION_VERIFIED.json). Shared solver, no additional study positions.
+
+- [x] Register the [preflight, holds and resulting questions](docs/exchange/WEEK21_RETURN.md). Confirm two local promotions and the additional speech package.
+- [x] Resolve all 62 [Week 21 positions](results/phase_2_4_stage_15/WEEK21/ROW_STATUS.md) locally, including the four reserve tiers and independent checks.
+- [ ] Verify the Week 21 reports, evidence and digest on the remote when authorized. Week 20 acoustic work continues independently.
+
+- [x] W20-EXT-THRESHOLD-BIPARTITE · held_bipartite_support under NR. Permanent closure with zero human scoring. Five supplements retained separately.
+
+## W20 · MX through NC
+
+- [x] [W20-DERIVE-1-ravdess-cal](docs/exchange/r48/W20-DERIVE-1-ravdess-cal.md) · Verify the complete synthetic bank and the separate W primary receipt. Two acoustic controls remain active on B.
+- [ ] W20-DERIVE-1-ravdess · Keep the primary private. Verify eligible RAVDESS depth under the [split handoff](results/phase_2_4_stage_15/WEEK20/RESUME.md#automatic-spark-handoff), then the ordered reserves, independent CHECK20 and release review.
+
+- [ ] W20-R1 · The three [C3 lanes](results/phase_2_4_stage_15/WEEK20/NR_C3_START.json) are running. Verify their complete ordered stream, exclude C3 from the later B dispatch and use the [split handoff](results/phase_2_4_stage_15/WEEK20/RESUME.md) to reconcile all 23 routes.
+
+- [x] [W20-DERIVE-1-c3-cal](docs/exchange/r48/W20-DERIVE-1-c3-cal.md) · Verify the synthetic calibration and record the separate W primary receipt. Keep W20-DERIVE-1-c3 dependent on the ordered reserves, independent CHECK20 and release review.
+
+- [x] [W20-DERIVE-1-a2-cal](docs/exchange/r48/W20-DERIVE-1-a2-cal.md) · Recount the finished bank on W. The sparse series declined. Keep [W20-DERIVE-1-a2](docs/exchange/r48/W20-DERIVE-1-a2.md) withheld, with no A2 deep continuation or dependent transfer. Each other source retains its own control.
+
+- [x] Validate the second acoustic readout on five full-sized artificial layouts. [Receipt](results/phase_2_4_stage_15/WEEK20/ACOUSTIC_READOUT_TEST.json). Keep the independent human replay behind all three earlier tier receipts.
+
+- [x] Check whether DICES-990 has an independent item scale. The archive search found no verified numerical reference or cross-session identity guarantee. Keep both DICES coverage stops. Reopen only after separate review of new evidence.
+- [x] Rehearse all 25 acoustic transfers and the atlas support rules on generated inputs. [Operational receipt](results/phase_2_4_stage_15/WEEK20/TRANSFER_REHEARSAL.json). Reserve order unchanged.
+
+- [x] [W20-EXT-DICES-CONTINUOUS](docs/exchange/r48/W20-EXT-DICES-CONTINUOUS.md) · The continuous instrument and independent check are finished. Preserve both failed calibrations for publication. Keep human scoring closed. Reconsider only with new independent item calibration and verified contributor identities.
+
+- [x] [W20-EXT-DICES-ANCHOR](docs/exchange/r48/W20-EXT-DICES-ANCHOR.md) · Independent replay complete. Preserve failures for both axes and the original coverage stops. Test the separately registered continuous measurement. Publication checks pending.
+
+- [x] [Stress the DICES directional measure](docs/exchange/r48/W20-EXT-DICES-SHIFT.md) under changed item mixes. Specificity fails off center. Keep causal interpretation on hold pending a separately anchored sensitivity measure. Preserve this third report for publication checks.
+
+- [x] Complete the separate [DICES pair and profile checks](results/phase_2_4_stage_15/WEEK20/DICES_PAIRS_AUDIT.json). Both implementations agree. The directional test qualifies in simulation. Keep the profile, the original two half-split attempts and observed answers on their separate holds. Verify the [direction](docs/exchange/r48/W20-EXT-DICES-PAIR.md) and [profile](docs/exchange/r48/W20-EXT-DICES-PROFILE.md) reports at publication.
+
+- [x] [Pre-score review](docs/design/stage-15/week20/GPT_PREFLIGHT_REVIEW.md), 23 primary source routes and separate forms. Preserve the locked editions. [Roster](results/phase_2_4_stage_15/WEEK20/ROW_STATUS.md).
+- [x] Recount all ten completed workstation calibration banks. Preserve control exclusions and the three dependent lead holds. Keep withheld slots in the fixed family.
+- [x] Verify deep prefixes and all three decisions for both choice cohorts and the response timer. Preserve the [W-only handoff](results/phase_2_4_stage_15/WEEK20/R1_W_VERIFIED.json), control banks and unreleased candidates.
+- [x] Rebuild the four waveform frames and rehearse the crossed, variable-length inputs with constructed values. Keep the [structural checks](results/phase_2_4_stage_15/WEEK20/MASK_REHEARSAL.json) separate from the five original controls.
+- [x] Verify Spark B known answers, native ownership and the approved DICES projection. [All seven jobs started](results/phase_2_4_stage_15/WEEK20/B_EXECUTION.json). The two DICES checks stopped on insufficient coverage across disjoint item groups. Preserve both failures and the separate person-coverage requirement.
+- [ ] Require a passing acoustic bank, source-specific eligibility and independent contributor checks before any local acoustic evaluation. The complete TESS recording inventory verified. The speaker floor rules out its transfer statistic. Keep the other three conditional bundles held on their recorded evidence.
+- [ ] Resolve R1 before acoustic transfer, R2 before refit eligibility and R3 before independent human checks. Verify every reported estimate and all five family positions. Complete the [return](docs/exchange/WEEK20_RETURN.md), release review and publication verification before acknowledging receipts.
+
+## W17-R3 and W17-R4 · Final reserve filing
+
+- [x] Reconcile the [cohort and site replay](docs/exchange/r48/W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY.md) including the five retained failed attempts and the corrected ballot reader.
+- [x] Match the five extension receipts to the [joint inventory](docs/exchange/r48/W17-R4-GPT-EXTENSIONS.md). Preserve all control and disclosure holds.
+- [ ] Verify the [supplement](docs/exchange/WEEK17_R3_R4_RETURN.md), seven reports, numerical tables, source receipts and digest on main. Acknowledge the seven completion events and three block events only after verification.
+
 ## W17-R2 · Chess and speech coverage
 
 - [x] Reconcile both monthly archives, every meeting channel and the paired recording inventory. [Coverage report](docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md).
@@ -15,7 +72,7 @@
 - [x] Verify the CANDOR retry and both R47 intake dispositions. Preserve the original failed attempt and its charge.
 - [x] Recheck the reference and scoring panels jointly before releasing the [matched channel report](docs/exchange/r48/W17-DERIVE-cremad.md).
 - [x] Replay 97 continuations, 407 sensitivity settings and 192 addendum conditions. Preserve all unsupported panels and failed charges. [R1 return](docs/exchange/WEEK17_R1_RETURN.md).
-- [ ] Verify the two monthly chess archives and the speech collections for R2. Retain the earlier calibration and event-clock exclusions. R3 and the five extensions follow in order.
+- [x] Verify the two monthly chess archives and the speech collections for [R2](docs/exchange/WEEK17_R2_RETURN.md). Retain the earlier calibration and event-clock exclusions.
 
 ## Week 17 · Earlier diary pairs
 
@@ -37,13 +94,37 @@
 - [x] Verify the two adjacent assessment intervals and record the [source hold](docs/exchange/r48/W17-PERSON-4.md).
 - [ ] Reopen only if the archive supplies authenticated questionnaire return dates for an adjacent pair. Check event dates and stable comparisons before any participant analysis.
 
+## Week 17 · Keep the sensitivity handoff intact
+
+The [conditional sensitivity batch](docs/design/stage-15/week17/R1_SENSITIVITY.md) supersedes the earlier instruction to build its grid. Check its status before dispatch. A public report still needs the original release checks. Finish the addendum and final R1 assembly after the grid, then R2 to R4 in sheet order. Verify the first paused or failed receipt and continue unaffected work.
+
+## Week 17 · Review the next real terminal
+
+Inspect the [active handoff](docs/design/stage-15/week17/ADVANCE.md) before admitting any duplicate. On a hold, inspect the exact cause and keep unaffected work moving. Check the paired CANDOR pass and both archive dispositions. A4 requires a control hold and C1 requires the recorded channel and voter checks. Verify the first R1 chunk of every admitted world and collect real CPU observations. Continue building the 5,000-draw sensitivity analysis and reliability grid, then complete the registered addendum, R2 full recordings and chess, R3 transfer and replay, and R4 extensions in order. Maintain the older reports and R48 membership checks in parallel. Check any new source clock evidence against the [MIDUS rule](docs/design/stage-15/week17/FAMILY_TIMING.md) before further admission.
+
+## Week 17 · December 25 continuation
+
+Verify the five control partitions and their conditional handoff. Preserve the complete-measurement hold. Advance the family and video sources in parallel under the shared Gear 2 leases. Inspect the full roster before yielding, including the disclosure checks on the remaining two report pairs. Keep companion terminals ahead of verified intake and reserves.
+
+## December 25 UTC · Call measurement hold
+
+The [call window check](docs/design/stage-15/week17/CALL_SUPPORT.md) stopped the forecast before fitting. The archive team has a metadata question about the producer convention. Resume only after checking that convention and qualifying controls with the same measurement support. Do not move the clock or assume silence. Continue the independent contributor histories for SOCIAL-2 and NONFUNG-1 and their checks. The [voice pair](docs/exchange/WEEK17_RETURN.md) is filed.
+
 ## December 25 UTC · Voice interval review
 
 The [lead](docs/exchange/r48/W17-DERIVE-1.md) and [independent check](docs/exchange/r48/W17-CHECK17-DERIVE-1.md) reproduce the same interval hold. Keep their single position in the six-test family. Do not use the assigned family value as an effect estimate. The separate CANDOR description and historical contributor checks for the other pairs remain open.
 
+## December 25 UTC · Call timing and control review
+
+Use [the call reviewer](docs/design/stage-15/week17/REVIEW_CALL.md) and check the [single conditional timing job](docs/design/stage-15/week17/CALL_CLOCK.md) before any further admission. The [return](docs/exchange/WEEK17_RETURN.md) tracks aggregate progress. Meeting controls, word measurements and forecasts were replayed locally. Keep the six earlier scientific receipts open for separate interval and disclosure review.
+
+## December 25 UTC · Meeting comparison
+
+Follow [the meeting review](docs/design/stage-15/week17/REVIEW_ROOM_MODAL.md) on the control, word and forecast terminals. Check the single successor and active processes before any intervention. Use the [return](docs/exchange/WEEK17_RETURN.md) for current totals. The paired speech and word blocks are internally verified. Keep the six pending scientific receipts for contributor and interval review.
+
 ## December 25 UTC · Week 17 follow-through
 
-Follow the [return](docs/exchange/WEEK17_RETURN.md) for the unfinished units. Verify the five-turn controls before admitting forecasts. Finish the contributor and interval reviews for DERIVE-1, SOCIAL-2 and NONFUNG-1 and their independent checks before filing those pairs. Keep the six original positions and the separate addendum. Check R47 at the next handoff.
+Follow the [return](docs/exchange/WEEK17_RETURN.md) for the unfinished units. The five-turn controls and forecasts have been verified. Apply the [paired check](docs/design/stage-15/week17/REVIEW_DYAD.md) as each connected speech block finishes. Verify the existing handoff before any manual dispatch. Finish the contributor and interval reviews for DERIVE-1, SOCIAL-2 and NONFUNG-1 and their independent checks before filing those pairs. Keep the six original positions and the separate addendum. Check R47 at the next handoff.
 
 ## December 24 Pacific · Week 17 paired checks
 
@@ -8554,3 +8635,118 @@ contrast is only informative when the kinds are comparable in form.**
 ### Round 41 · Block 6 follow-through
 
 TRN1 and both BRS1 comparisons are filed. Carry the trait-pairing miss and the descriptive writing results to ESST. Finish GEN1 with the training-half rate controls. The real TRN2 table follows its target rehearsal. SPM1 requires the registered diary-shape calibrations before its real-data margins can be read. [Current block and reports](docs/exchange/WEEK10_RETURN.md).
+
+- [x] [W21-WASH-TREE-urai-cal](docs/exchange/r48/W21-WASH-TREE-urai-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 0, 72. Withhold this human comparison. No population inference.
+
+- [x] [W21-MODEL-FINAL-sun-cal](docs/exchange/r48/W21-MODEL-FINAL-sun-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 59, 15, 32, 192, 199. Withhold this human comparison. No population inference.
+
+- [x] [W21-WASH-TREE-c1-cal](docs/exchange/r48/W21-WASH-TREE-c1-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 14, 177. Withhold this human comparison. No population inference.
+
+- [x] [W21-MODEL-FINAL-life-cal](docs/exchange/r48/W21-MODEL-FINAL-life-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 141, 147, 200, 200, 200. Withhold this human comparison. No population inference.
+
+- [x] [W21-OSCILLATE-0059-cal](docs/exchange/r48/W21-OSCILLATE-0059-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 0, 0, 0, 0, 0. Withhold this human comparison. No population inference.
+
+- [x] [W21-EXT-ATOMOXETINE-PLACEBO](docs/exchange/r48/W21-EXT-ATOMOXETINE-PLACEBO.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 28, 200. Withhold this human comparison. No population inference.
+
+- [x] [W21-OSCILLATE-0036-cal](docs/exchange/r48/W21-OSCILLATE-0036-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 0, 0, 0, 1, 1. Withhold this human comparison. No population inference.
+
+- [x] [W21-OSCILLATE-0041-cal](docs/exchange/r48/W21-OSCILLATE-0041-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 1, 0, 0, 1, 2, 2, 1, 0. Withhold this human comparison. No population inference.
+
+- [x] [W21-MODEL-FINAL-bri-cal](docs/exchange/r48/W21-MODEL-FINAL-bri-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 189, 9, 171, 200, 200. Withhold this human comparison. No population inference.
+
+- [x] [W21-MODEL-FINAL-c2b-cal](docs/exchange/r48/W21-MODEL-FINAL-c2b-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 23, 32, 1, 8, 45. Withhold this human comparison. No population inference.
+
+- [x] [W21-CARE-STAKE-winczewski-cal](docs/exchange/r48/W21-CARE-STAKE-winczewski-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 0, 0, 0, 2, 43. Withhold this human comparison. No population inference.
+
+- [x] [W21-MODEL-FINAL-tzjgat-cal](docs/exchange/r48/W21-MODEL-FINAL-tzjgat-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 63, 29, 200, 200, 200. Withhold this human comparison. No population inference.
+
+- [x] [W21-CARE-STAKE-0046-cal](docs/exchange/r48/W21-CARE-STAKE-0046-cal.md) · Calibration cleared. Calls per 200 panels across nulls and ordered plants were 0, 0, 200, 200, 200. Independent disclosure and admission checks still apply.
+
+- [x] [W21-OSCILLATE-emofilm-cal](docs/exchange/r48/W21-OSCILLATE-emofilm-cal.md) · Even the union fails the contributor minimum. Film consensus has no rater key. Require proven simultaneous channels and sufficient people. Retain the consensus series separately.
+
+- [x] [W21-CONE-BRIDGE-mosei-cal](docs/exchange/r48/W21-CONE-BRIDGE-mosei-cal.md) · The source is stopped, with no eligible recordings or subsequent partner response. Require qualified paired media before evaluating a bridge. Do not fetch under this hold.
+
+- [x] [W21-OPT-tzjgat-criteria](docs/exchange/r48/W21-OPT-tzjgat-criteria.md) · The promotion passed. Its cohort calibration did not qualify. Keep the human criterion closed. Retain all failed controls.
+
+- [x] [W21-OPT-escs-bri94](docs/exchange/r48/W21-OPT-escs-bri94.md) · The promotion passed. Its cohort calibration did not qualify. Keep the human criterion closed. Retain all failed controls.
+
+- [x] [W21-EXT-CATECHOLAMINE-ARM](docs/exchange/r48/W21-EXT-CATECHOLAMINE-ARM.md) · The second flag changes response mapping. There is no verified donepezil arm. Keep the two-drug comparison held. The separate placebo control cannot substitute for it.
+
+- [x] [W21-CONE-BRIDGE-crema-cal](docs/exchange/r48/W21-CONE-BRIDGE-crema-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 11, 13, 23, 117, 186. Worst fractions for the four maps in order were 0.401318, 0.177455, 0.007811, 0.007807. Withhold this human comparison. No population inference.
+
+- [x] [W21-EXT-STRESS-LOCKIN](docs/exchange/r48/W21-EXT-STRESS-LOCKIN.md) · No linked diary passed its switching and chord calibration. Do not infer persistence from missing beeps or score the stress interaction.
+
+- [x] [W21-EXT-POLARITY-TRANSFER](docs/exchange/r48/W21-EXT-POLARITY-TRANSFER.md) · None of the registered transfer parents passed calibration. Withhold the item-direction comparison. An instrument failure gives no human signal.
+
+- [x] [W21-CONE-BRIDGE-mess-cal](docs/exchange/r48/W21-CONE-BRIDGE-mess-cal.md) · The speaker roster is below the standalone floor. Use only as an external target if a parent qualifies. Preserve the separate optional transfer.
+
+- [x] [W21-MODEL-FINAL-c2-cal](docs/exchange/r48/W21-MODEL-FINAL-c2-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 33, 21, 100, 184, 199. Withhold this human comparison. No population inference. The missing raw item sham remains a separate hold.
+
+- [x] [W21-CONE-BRIDGE-ami-cal](docs/exchange/r48/W21-CONE-BRIDGE-ami-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 6, 9, 20, 94, 176. Worst fractions for the four maps in order were 0.402189, 0.177872, 0.007832, 0.007254. Withhold this human comparison. No population inference.
+
+- [x] [W21-CONE-BRIDGE-c3b-cal](docs/exchange/r48/W21-CONE-BRIDGE-c3b-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 13, 10, 18, 90, 174. Worst fractions for the four maps in order were 0.438402, 0.200300, 0.008588, 0.008024. Withhold this human comparison. No population inference.
+
+- [x] [W21-CARE-STAKE-casino-cal](docs/exchange/r48/W21-CARE-STAKE-casino-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 1, 1, 15, 61, 140. Withhold this human comparison. No population inference.
+
+- [x] [W21-CONE-BRIDGE-candor-cal](docs/exchange/r48/W21-CONE-BRIDGE-candor-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 13, 12, 19, 156, 193. Worst fractions for the four maps in order were 0.396338, 0.176107, 0.005152, 0.004292. Withhold this human comparison. No population inference.
+
+- [x] [W21-CONE-BRIDGE-ravdess-cal](docs/exchange/r48/W21-CONE-BRIDGE-ravdess-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 9, 11, 17, 89, 178. Worst fractions for the four maps in order were 0.393531, 0.177846, 0.007883, 0.007305. Withhold this human comparison. No population inference.
+
+- [x] [W21-CONE-BRIDGE-tess-cal](docs/exchange/r48/W21-CONE-BRIDGE-tess-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 10, 10, 23, 149, 196. Worst fractions for the four maps in order were 0.414285, 0.186159, 0.004322, 0.003431. Withhold this human comparison. No population inference.
+
+- [x] [W21-WASH-TREE-twostep-cal](docs/exchange/r48/W21-WASH-TREE-twostep-cal.md) · Calibration cleared. Calls per 200 panels across nulls and ordered plants were 0, 0, 185, 200, 200. Independent disclosure and admission checks still apply.
+
+- [x] [W21-OSCILLATE-crema-cal](docs/exchange/r48/W21-OSCILLATE-crema-cal.md) · Calibration hold. Calls per 200 panels across nulls and ordered plants were 7, 0, 0, 0, 8, 6, 3, 6. Withhold this human comparison. No population inference.
+
+- [x] [W21-MODEL-FINAL](docs/exchange/r48/W21-MODEL-FINAL.md) · No cohort qualified. Withhold this lead in the fixed family of five. No human estimate or bound. This does not falsify the ten-aspect account.
+
+- [x] [W21-EXT-DOMAIN-SURGERY](docs/exchange/r48/W21-EXT-DOMAIN-SURGERY.md) · There was no eligible full-model gain. A failed calibration cannot trigger the branch. No domain test or step-down decision.
+
+- [x] [W21-EXT-CIRCUMPLEX-ANGLE](docs/exchange/r48/W21-EXT-CIRCUMPLEX-ANGLE.md) · None of the six model sources qualified. The diary does not supply the missing trait key. No rotation estimate. Do not substitute a diary-only angle.
+
+- [x] [W21-CONE-BRIDGE-icsi-cal](docs/exchange/r48/W21-CONE-BRIDGE-icsi-cal.md) · Connected groups fall below the required floor. Header agreement is also incomplete. Keep timing separate from extraction. No assignment of a returning speaker to two folds.
+
+- [x] [W21-EXT-CARE-LAG](docs/exchange/r48/W21-EXT-CARE-LAG.md) · There is no authenticated prior-report order or day boundary. Hold this extension unless a documented clock becomes available. Preserve the separate synthetic control.
+
+- [x] [W21-EXT-CATAN-FLOOR](docs/exchange/r48/W21-EXT-CATAN-FLOOR.md) · The retained C4 documentation does not resolve ambiguous recipients or certify a successor or resource assignment for those offers. Do not assign the next observed speaker as the counterparty. A verified proposal key and allocation rule are needed.
+
+- [x] [W21-CONE-BRIDGE-seamless-cal](docs/exchange/r48/W21-CONE-BRIDGE-seamless-cal.md) · The task pairs reproduce. The participant table still lacks exact speaker keys, so joint membership cannot be certified. No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition.
+
+- [x] [W21-OSCILLATE-seamless-cal](docs/exchange/r48/W21-OSCILLATE-seamless-cal.md) · The task pairs reproduce. The participant table still lacks exact speaker keys, so joint membership cannot be certified. No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition.
+
+- [x] [W21-CONE-BRIDGE](docs/exchange/r48/W21-CONE-BRIDGE.md) · No Week 21 acoustic source qualified for the bridge. The separate Week 20 banks remain active. No inference about human speech categories. Preserve the separate Week 20 results and all five Week 21 positions.
+
+- [x] [W21-OSCILLATE](docs/exchange/r48/W21-OSCILLATE.md) · None of the available cohorts met all control and measurement requirements. Withhold this position. The evidence cannot distinguish switching from sustained overlap in people.
+
+- [x] [W21-CONE-SCRUB-LADDER](docs/exchange/r48/W21-CONE-SCRUB-LADDER.md) · No trained Week 21 source cleared the required controls. No human transfer. Keep speech recordings on W.
+
+- [x] [W21-EXT-CONE-GRAMMAR](docs/exchange/r48/W21-EXT-CONE-GRAMMAR.md) · No trained Week 21 source cleared the required controls. No human transfer. Keep speech recordings on W.
+
+- [x] [W21-OPT-mess-bridge](docs/exchange/r48/W21-OPT-mess-bridge.md) · No trained Week 21 source cleared the required controls. No human transfer. Keep speech recordings on W.
+
+- [x] [W21-CARE-STAKE](docs/exchange/r48/W21-CARE-STAKE.md) · The 0046 control passed, but the first rival needs verified prior own affect. No eligible previous report is documented. Other cohorts failed calibration or access. Withhold the lead within the fixed five. A documented chronology and full contributor history are required for the diary.
+
+- [x] [W21-EXT-RAGE-NARROWING](docs/exchange/r48/W21-EXT-RAGE-NARROWING.md) · CaSiNo did not qualify. The coupled diaries measure closeness or affect and perception without the required linked shortfall and later satisfaction criterion. Do not substitute closeness or negative affect for satisfaction. A qualifying matched endpoint would be needed.
+
+- [x] [W21-BIND](docs/exchange/r48/W21-BIND.md) · Source review complete for 34 scopes. The six checked inventories cover the 288 official AMI and 468 assigned ICSI files. No supplement audio entered the study. No timing or speech inference. Human scoring still requires its own history, calibration and replay.
+
+- [x] [W21-EXT-FORCED-HORIZON](docs/exchange/r48/W21-EXT-FORCED-HORIZON.md) · The fitted current-key preference overtook the prior key at 298.16 ms (95% interval 225.61–371.35). This is a descriptive crossing in one task. The physiological mechanism remains open.
+
+**W21-WASH-TREE · corrected calibration.** Both corrected two-step controls cleared the original thresholds after removing the exactly redundant interaction. Retain the earlier streams as diagnostics and require independent estimator replay. See BASIS-RUN_CHECK.json and BASIS-BEHAVIOR_CHECK.json in the Week 21 result folder.
+
+- [x] [W21-EXT-SURPRISE-PLACEBO](docs/exchange/r48/W21-EXT-SURPRISE-PLACEBO.md) · The two timing controls made 2 and 3 false calls in 200 panels each. Ordered recovery was 23, 72 and 165 out of 200. The middle dose required 185. Do not score the human timing companion. The primary comparison uses its own control and replay.
+
+- [x] [W21-WASH-TREE](docs/exchange/r48/W21-WASH-TREE.md) · The reset model beat slow drift but missed against global gain and slowing. The 95% upper bound against that rival was 0.000231617696563 nats per decision. The study cannot identify selective erasure of older choices, preserved planning or a drug effect.
+
+- [x] W21 original reserve counts · [Checked initial continuations](results/phase_2_4_stage_15/WEEK21/R1_INITIAL_RECOUNT.json). The newer bases remain separate.
+- [ ] W21 reserve completion · Verify depth03b and reserve-reconciliation against the [pinned tier record](docs/design/stage-15/week21/TIER_READBACK.json). File separate R1, R2, R3, R4 and CHECK21 decisions. Recheck R51, maintain both Week 20 reservations and verify the reports remotely before acknowledgement.
+
+- [x] [W21-R1](docs/exchange/r48/W21-R1.md) · All four instruments cleared both depths. Neither null triggered a call. Every middle and high dose was detected across all four banks. The original choice simulation is diagnostic. Diary 0046 still lacks a verified prior report. No revised stream replaces the behavioral comparison. Week 20 acoustic continuations are tracked separately.
+
+- [x] [W21-R2](docs/exchange/r48/W21-R2.md) · None of the 6 speech controls qualified. The speaker frame remains incomplete. No expansion ran. No population effect can be inferred from an admission failure.
+
+- [x] [W21-R3](docs/exchange/r48/W21-R3.md) · No source qualified for a sweep. Ten routes failed calibration, one lacked a trait key and one lacked a verified earlier report. The number of candidate values gives no evidence for or against a parameter effect.
+
+- [x] [W21-R4](docs/exchange/r48/W21-R4.md) · All six comparisons agreed across the twelve inputs. The largest absolute discrepancy was 1.616e-13. These checks exercise numerical components. Only two eligible behavioral analyses received independent replay on human data.
+
+- [x] [W21-CHECK21](docs/exchange/r48/W21-CHECK21.md) · Both behavioral replays matched. The largest absolute difference was 1.094e-12. All five adjusted probabilities were one. The behavioral lead missed and four leads remain withheld. Agreement verifies computation. The original pooled estimates and intervals remain in the two linked reports. Unavailable tests provide no evidence of absence.

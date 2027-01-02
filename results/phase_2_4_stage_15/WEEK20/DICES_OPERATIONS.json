@@ -1,0 +1,43 @@
+{
+  "at": "2026-12-30T14:05:55.789029+00:00",
+  "parent_account": "5c4d9aeba1106a43092bbfc56a8f8538b492302c477f7d8b0d518afc262edd35",
+  "spark_launch": "a3f08e6fd00c8af1831fcfae4eb9fa021feaa3244bcb520f0ee7d462a50ad210",
+  "pair": "41677f9fadc11824888fdc6a71f69601c35578f93cd2ca82eb79ee3342c039be",
+  "challenge": "ffb49c7599ffdd67b322f6ea102308b58322bf7e9bc420fb722a952d74c3e122",
+  "W": {
+    "gear": 2,
+    "worker_limit": 5,
+    "local_workers": 0,
+    "epochs": 110,
+    "added_attempts": 27,
+    "added_worker_cpu_seconds": 864.78125,
+    "terminal_worker_cpu_seconds": 18881.421875,
+    "nominal_unoccupied_slot_hours": 104.6618,
+    "added_occupied_slot_hours": 0.2648,
+    "new_failures": 0
+  },
+  "B": {
+    "gear": 2,
+    "active": 5,
+    "worlds": {
+      "c3": 595,
+      "c3b": 152,
+      "ravdess": 477,
+      "crema": 247,
+      "a2": 692
+    },
+    "worlds_total": 8000,
+    "native_identities_verified": true,
+    "healthy_lock": true,
+    "ticket_verified": true,
+    "telemetry_recent": true,
+    "no_slowdown": true,
+    "held_before_first_panel": 2,
+    "live_worker_cpu_observed": 225319.93,
+    "terminal_cpu_seconds": 1.072137,
+    "nominal_unoccupied_slot_hours": 47.6539
+  },
+  "basis": "Nominal five-slot capacity from original registration minus historical W occupied seconds and the 27 new W lease intervals. B kept its five workers since the launch snapshot. Includes development, reporting and dependency waits. No claim of continuous hardware availability.",
+  "new_spend": 0,
+  "release": false
+}

@@ -1,0 +1,147 @@
+{
+  "at_utc": "2026-12-30T01:47:36.150694+00:00",
+  "scope": "Week 20 first three admitted B attempts. Point-in-time operational evidence only.",
+  "gear": 2,
+  "per_host_limit": 5,
+  "threads_per_worker": 1,
+  "gpu": false,
+  "study_starts": 7,
+  "active_on_B": 5,
+  "active_on_W": 0,
+  "held_before_first_panel": 2,
+  "batches": {
+    "dices01": {
+      "ticket": "957a7bb3571107d4ed08d7db8d50ee104ec813bd6cf3ada116a854d4463e0515",
+      "native_preflight": "495c71b21b92249f8cf03fd64e881a28971b80140366ee1c0bbde8fbc33e5b4f",
+      "launch_receipt": "2c11b57a24d9af0e1452aac7b3fe318b5b1625daefbbe5507606a1187c833beb",
+      "start_receipt": "bfa013b3b357a52fe40f656b7ba007f59d345ca39d7a44ea7aa416feb1984e0e",
+      "started_utc": "2026-12-30T01:32:58.625136+00:00",
+      "owner": 1234379,
+      "start_ticks": 68866435,
+      "workers": {
+        "dices": {
+          "pid": 1234391,
+          "start_ticks": 68866447,
+          "start_utc": "2026-12-30T01:32:58.667265+00:00",
+          "native_start": "290df697a89c804f6fe90d2dec9bb5bba305f887773f9bd22750e5cd681ba531",
+          "state": "structural hold",
+          "panels_completed": 0,
+          "guard": "Half support",
+          "through_utc": "2026-12-30T01:33:03.692556+00:00",
+          "cpu_seconds": 0.5189269999999999,
+          "receipts": {
+            "dices/FAILED.json": "d23fede8d0f262eb787a8654402ef09667c4399bcdebc6cee201e84a6517915f",
+            "dices/PROGRESS.json": "536ff63e11e981f09a51811af01c9cc77c33b8ff09821acb9cf22276edf1c320",
+            "dices/START.json": "290df697a89c804f6fe90d2dec9bb5bba305f887773f9bd22750e5cd681ba531",
+            "FAILED.json": "fc0eb4dcef7a9dd00838f9b5273210702e31c4facc373290d132862beb54eb9a",
+            "START.json": "bfa013b3b357a52fe40f656b7ba007f59d345ca39d7a44ea7aa416feb1984e0e",
+            "STATE.json": "8741c28a5ede2c743bc389107fa0f53adab772c0d706c37b071ac6112fb17fb5"
+          }
+        }
+      }
+    },
+    "dices02": {
+      "ticket": "7979a7f3a989b312bdb0feb7bc5164185b4e7dead1c4925251dedafdd5df5a3c",
+      "native_preflight": "763ccb80c31c723fe564835296aad5099982e3eef469b917b718c2e38aa22357",
+      "launch_receipt": "fd6ec6d23e31fa7c20893cdd00293d0b38c9f96cb663b80ed0a504869c52d831",
+      "start_receipt": "beffeae3e065c68ad9ab23f3a6a17c64dd6eb38743f07ede1b5645447f95e1d1",
+      "started_utc": "2026-12-30T01:34:26.801155+00:00",
+      "owner": 1235282,
+      "start_ticks": 68875255,
+      "workers": {
+        "dices": {
+          "pid": 1235291,
+          "start_ticks": 68875263,
+          "start_utc": "2026-12-30T01:34:26.830664+00:00",
+          "native_start": "3b4ec3a0fd654888f6b524dc90ba8c406bfa43ae15124c36abff10779dcb8637",
+          "state": "structural hold",
+          "panels_completed": 0,
+          "guard": "Incomplete support",
+          "through_utc": "2026-12-30T01:34:31.872760+00:00",
+          "cpu_seconds": 0.55321,
+          "receipts": {
+            "dices/FAILED.json": "9d458ff8e4c28d1b0d33011f79231d74b84801cfd0ce3a56ef10d13b79f14cac",
+            "dices/PROGRESS.json": "e339a6129185a5fc113acdef89c17f16b4c5a3b00bba770fc256cc82b0005378",
+            "dices/START.json": "3b4ec3a0fd654888f6b524dc90ba8c406bfa43ae15124c36abff10779dcb8637",
+            "FAILED.json": "be475df5c8ac4f450853ab3ec2e2c221775aeca61deef6a8c827025b54b4d3fe",
+            "START.json": "beffeae3e065c68ad9ab23f3a6a17c64dd6eb38743f07ede1b5645447f95e1d1",
+            "STATE.json": "28671030f00d94debb0ad67cb012cde008fac2a7bde9a3e9a5b4804dce5f05aa"
+          }
+        }
+      }
+    },
+    "geometry02": {
+      "ticket": "683256310ba96fda535b746a375c1303cd44d06228f2b97984ec40105f4130da",
+      "native_preflight": "056534f5da5290020d84870e9b57bbd4036b16d0c295e397108bbc3424b1c0a9",
+      "launch_receipt": "e587a6d04e2043c576415726fa2bb818e483746a9dcc1a586e17b575be59af60",
+      "start_receipt": "7ef4b28196d5e386312854ce67292e2cc60b9e91cfb0a7324eb8aca6d11d1cc2",
+      "started_utc": "2026-12-30T01:34:48.881004+00:00",
+      "owner": 1235698,
+      "start_ticks": 68877447,
+      "workers": {
+        "c3": {
+          "pid": 1235707,
+          "start_ticks": 68877472,
+          "start_utc": "2026-12-30T01:34:48.922481+00:00",
+          "native_start": "8ce72ccc13ae5cfe6fe2b4da0cedf8c8f44c309f9937fa6b04fd253b374270d9",
+          "state": "running",
+          "observed_cpu_seconds": 767.09
+        },
+        "c3b": {
+          "pid": 1235708,
+          "start_ticks": 68877472,
+          "start_utc": "2026-12-30T01:34:48.922883+00:00",
+          "native_start": "106600b8eb0752abaccb20e5a9e43093663c846b55fb93ab8ccdc25dd2065bcd",
+          "state": "running",
+          "observed_cpu_seconds": 767.19
+        },
+        "ravdess": {
+          "pid": 1235709,
+          "start_ticks": 68877472,
+          "start_utc": "2026-12-30T01:34:48.923330+00:00",
+          "native_start": "77d3666827a8d881ff803ddb981d7480078e14b01aa4d23029ceb1abdf1418f4",
+          "state": "running",
+          "observed_cpu_seconds": 767.19
+        },
+        "crema": {
+          "pid": 1235710,
+          "start_ticks": 68877473,
+          "start_utc": "2026-12-30T01:34:48.923859+00:00",
+          "native_start": "05f65dfcb8f7318879a74ebbf0cfac113cfa73301fa1e915086f413567da4a8f",
+          "state": "running",
+          "observed_cpu_seconds": 767.2
+        },
+        "a2": {
+          "pid": 1235711,
+          "start_ticks": 68877473,
+          "start_utc": "2026-12-30T01:34:48.924322+00:00",
+          "native_start": "c193255e566e5fa286346748eac354fa689e807b11b26dce567450d049434f0f",
+          "state": "running",
+          "observed_cpu_seconds": 767.19
+        }
+      }
+    }
+  },
+  "graph_scope_digest": "69b9f0b45694635d0e1b25807a8475e6f56928f291deeb7e520610a49f805434",
+  "graph_gate": "Not all rater tokens cover two independent groups. No split can restore both halves at full coverage. No ratings analyzed.",
+  "workstation": {
+    "module": "4ca69a851a49cbff947c8bc70b1d0cee431a4c666990a00713893455574e684a",
+    "review": "69034cef4217b162ca21f2a758223f4e4f1e83cc9ad906ce3289fad33639b033",
+    "watch": "f0e685844a12772f72e66d4642efdc50d8c0d77cbad114892d896b42e63426e8",
+    "pid": 205452,
+    "samples_seconds": 90,
+    "release": false
+  },
+  "previous_W_attempts": 83,
+  "W_terminal_cpu_seconds": 18016.640625,
+  "B_terminal_cpu_seconds": 1.072137,
+  "B_live_cpu_seconds_observed": 3835.86,
+  "B_clock_ticks_per_second": 100,
+  "nominal_unoccupied_slot_hours": {
+    "registered_utc": "2026-12-29T16:02:56.081559+00:00",
+    "W": 43.3993,
+    "B": 47.6539,
+    "basis": "Five nominal slots per host from registration to this sample less W lease seconds and B worker launch to observed exit or sample. Includes build, initial admission and dependency waits. No assumption of continuous hardware availability."
+  },
+  "release": false
+}

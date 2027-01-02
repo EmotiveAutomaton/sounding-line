@@ -1,0 +1,5 @@
+# Workstation reserve • Admission and replay
+
+Apply the dependency order to each independent source. All three promotion holds are documented. The only promoted external transfer requires an independent acoustic parent. No promotion or rater comparison feeds either local decision or timer instrument. Require exact source calibration, complete primary candidate and any matched extension disposition on that source. No cross-source borrowing, no held-bank repeats. Keep the descriptive timer bank outside Holm. Each passing source inside the registered R1 list receives the unchanged 200-panel prefix and the next 1,800 indexed panels. Preserve all checkpoints and the 1,000-panel decision. R2, R3 and R4 cannot complete while the respective predecessor is incomplete.
+
+Recompute the decision at 200, 1,000 and 2,000. Each null has limits 10, 50, 100. Joint counts have limits 18, 90, 180. Require monotone dose recovery and a middle-dose count of at least 90 percent for the descriptive timer or 92.5 percent for the decision instrument. Failure at any depth constrains dependent claims. Never discard the primary record.

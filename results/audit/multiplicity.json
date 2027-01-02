@@ -6049,5 +6049,72 @@
     "tested": 960,
     "marked": 359,
     "role": "descriptive atlas"
+  },
+  "week21_holm": {
+    "source": "results/phase_2_4_stage_15/WEEK21/WASH_VERIFIED.json",
+    "method": "Holm",
+    "threshold": 0.05,
+    "family": [
+      "W21-MODEL-FINAL",
+      "W21-CONE-BRIDGE",
+      "W21-OSCILLATE",
+      "W21-WASH-TREE",
+      "W21-CARE-STAKE"
+    ],
+    "raw": [
+      1.0,
+      1.0,
+      1.0,
+      0.6836581709145427,
+      1.0
+    ],
+    "adjusted": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "unavailable_as_one": 4,
+    "co_required": [
+      0.6836581709145427,
+      0.0079960019990005
+    ],
+    "fixed_prediction_diagnostic": [
+      0.6911544227886057,
+      0.001999000499750125
+    ]
+  },
+  "week22_holm": {
+    "source": "results/phase_2_4_stage_15/WEEK22/RELEASED.json",
+    "method": "Holm",
+    "threshold": 0.05,
+    "family": [
+      "W22-MODEL-5PLUS5",
+      "W22-NE-MEANING-LEAK",
+      "W22-BOREDOM-SEEK0",
+      "W22-TEARS-FALSIFY",
+      "W22-FEELINGS-ACOUSTIC-SOCIAL"
+    ],
+    "raw": [
+      0.001999000499750125,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "adjusted": [
+      0.009995002498750623,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "unavailable_as_one": 4,
+    "scope": "Aspect divergence only. No mechanism selection.",
+    "cohort_gates": [
+      0.0004997501249375312,
+      0.0004997501249375312
+    ]
   }
 }

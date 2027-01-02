@@ -1,0 +1,160 @@
+{
+  "id": "W20-EXT-DICES-SHIFT",
+  "at": "2026-12-30T14:01:59.148565+00:00",
+  "registration": "3401ad06da45020dfe540644123f80b192e2b122c108118bad9d14a006563646",
+  "design": "133a77d249126f93f99faf005fa0d81906ae802735aed8fe608096b2f1759f52",
+  "parent": "W20-EXT-DICES-PAIR",
+  "parent_audit": "41677f9fadc11824888fdc6a71f69601c35578f93cd2ca82eb79ee3342c039be",
+  "scope": "One paired synthetic sensitivity test on W. Both sensitivity definitions agree at zero. No observed outcome.",
+  "attempts": {
+    "pairshift-stress-0": {
+      "start": "2026-12-30T14:01:27.531222+00:00",
+      "stop": "2026-12-30T14:01:51.704965+00:00",
+      "cpu_seconds": 21.9375,
+      "review": "ba2f5b6af16109a790e8f2d96cce6d58dd765e6b29403532668d9b18fe33aec2",
+      "usage": "bc42369ddeced4cc373bfc52f28d2f8c4a4311785e04cdc4edabbfb8b26379f9",
+      "result": "79f6bd414ebb47055f6da16870192c13f50db3109956b1927121b5506ae6b964",
+      "terminal": "f8e80745680bb77d2235d57665d59ced9bda7da4b940ddeedf45229c99885b71",
+      "max_gap": 2.7755575615628914e-17
+    },
+    "pairshift-stress-1": {
+      "start": "2026-12-30T14:01:27.727994+00:00",
+      "stop": "2026-12-30T14:01:51.928791+00:00",
+      "cpu_seconds": 21.984375,
+      "review": "19031e288fae9e2876374af03b73b013d74f5795352e9f8daa74134755fb81c7",
+      "usage": "8d47a137c77fe82b9e6695cdf20b6ca660f039a349b55e6d31ecdcc2911e4686",
+      "result": "aba286af4cc219ed1cac770065b01f5430ba52c1b0f5eb0da7b57332bbf81b4b",
+      "terminal": "62368bb05b98022f322608ffff5fc0f1f976c1fd3ad9d40004fb52bcbe136726",
+      "max_gap": 3.469446951953614e-17
+    },
+    "pairshift-stress-2": {
+      "start": "2026-12-30T14:01:27.913947+00:00",
+      "stop": "2026-12-30T14:01:52.131610+00:00",
+      "cpu_seconds": 21.78125,
+      "review": "bdeb865bbeeb3ab1e4c533bc9b32d8287c9db480b68436bff7512030c11fe0e1",
+      "usage": "138f584a0a012aa213fdab9f0a895103def2bc73bdd59a323f0799949deb3754",
+      "result": "9faa74993cad334a8893f06de197df31e706100b6ac47f85e359196975a631e9",
+      "terminal": "33ef86a5b50990e5bb462acfd08c36a57ca3ae76fdfbd938c9e9bd3e0cb2e930",
+      "max_gap": 2.7755575615628914e-17
+    },
+    "pairshift-stress-3": {
+      "start": "2026-12-30T14:01:28.087020+00:00",
+      "stop": "2026-12-30T14:01:52.330201+00:00",
+      "cpu_seconds": 21.96875,
+      "review": "a4dfb2db401c34d744f1edc36d235f8ee07c700a0ac6be6af1ac5aa6c89efe23",
+      "usage": "a46849c23160249d7aeaaecd1a2b9a26f406cc2b325248927c23f92e2c79f95d",
+      "result": "88a087ea091f9b83ef657b527379ab3a24c20f2b3ab5d0bc6a68d00979c5c03e",
+      "terminal": "adb671e6afa903d0ee599782d961e46487327cb391a12f22f1ad12e9b324878e",
+      "max_gap": 3.469446951953614e-17
+    },
+    "pairshift-stress-4": {
+      "start": "2026-12-30T14:01:28.284284+00:00",
+      "stop": "2026-12-30T14:01:52.555225+00:00",
+      "cpu_seconds": 21.71875,
+      "review": "838c9a501921a4e146b181974642577c17a4e8639ddc5d024af79608bbb91c6a",
+      "usage": "df3574222484fa1faa3ae997a2f50cb1c105ebc05e1948816afbb32c80cb0be0",
+      "result": "4008406119345cd17dc46efaad19afe49c50afa30cee01c8f353f830800cb2c4",
+      "terminal": "a2d4a5f78ac40f8edaf54c0639f4304ff80ea7ea977e4bb4706854d55542b717",
+      "max_gap": 3.469446951953614e-17
+    }
+  },
+  "workers": 5,
+  "threads": 1,
+  "worker_tree_cpu_seconds": 109.390625,
+  "maximum_absolute_gap": 3.469446951953614e-17,
+  "seeds": 200,
+  "worlds": [
+    "item",
+    "group",
+    "low",
+    "middle",
+    "high",
+    "width",
+    "centered slope",
+    "fixed slope"
+  ],
+  "decisions_checked": 4800,
+  "exact_call_agreement": true,
+  "conditions": {
+    "-1": {
+      "calls": [
+        3,
+        1,
+        200,
+        200,
+        200,
+        3,
+        158,
+        200
+      ],
+      "invalid": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "detection": true,
+      "centered": false,
+      "fixed": false
+    },
+    "0": {
+      "calls": [
+        3,
+        0,
+        200,
+        200,
+        200,
+        1,
+        0,
+        0
+      ],
+      "invalid": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "detection": true,
+      "centered": true,
+      "fixed": true
+    },
+    "1": {
+      "calls": [
+        2,
+        1,
+        200,
+        200,
+        200,
+        2,
+        146,
+        200
+      ],
+      "invalid": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "detection": true,
+      "centered": false,
+      "fixed": false
+    }
+  },
+  "robust": false,
+  "computed_locally": true,
+  "remote_verified": false,
+  "human_fold": false,
+  "release": false
+}

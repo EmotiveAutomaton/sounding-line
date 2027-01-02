@@ -1,0 +1,120 @@
+{
+  "geo-fixture-repair1": {
+    "terminal": "087650fd58e8b39526b488862bec1673e2b1eaed95530adf2b685d983d62398d",
+    "review": "e5bb62ed938bf134232561add202364c47081ad6504bdaa317e66992eebe13a1",
+    "cost": 13.734375,
+    "checks": {
+      "limit": 150,
+      "matched": 1000,
+      "methods": 24,
+      "panels": 0,
+      "ranks": 8,
+      "starts": 16,
+      "tested": true
+    }
+  },
+  "geo-enumeration": {
+    "terminal": "bb79c8b443a5078405c12a46d5b337213d20a95a5ca2f12e6b28d514abb5469d",
+    "review": "f3d801d8d69a119b23dad4929ca5df074a790e76cffdd46f83fa8eaeb8da7596",
+    "cost": 12.796875,
+    "checks": {
+      "limit": 150,
+      "matched": 1000,
+      "methods": 24,
+      "panels": 0,
+      "ranks": 8,
+      "starts": 16,
+      "tested": true
+    }
+  },
+  "acoustic-fixture": {
+    "terminal": "6fd09394e1ccd781c846f7231635fc182d7023362597dedc70a5995fbe24266d",
+    "review": "a3788786e7419ad6e0c7cb353e815d5a2fe4ad82fe54c7fff65a7ea39660651d",
+    "cost": 2.265625,
+    "checks": {
+      "direction": true,
+      "folds": {
+        "a2": 1,
+        "c3": 11,
+        "c3b": 25,
+        "crema": 10,
+        "ravdess": 12
+      },
+      "missing": true,
+      "registered_panels": 0,
+      "verified": true
+    }
+  },
+  "transfer-fixture": {
+    "terminal": "0792f6190ea9c6d1c6185657be035786d31f9ca47c8f4633940948306d0968bd",
+    "review": "4f89b076432b79a5855849cdcf76f95fa4ebe95b61cb6e38f5c5264de276c438",
+    "cost": 1.953125,
+    "checks": {
+      "artificial": true,
+      "matched_references": 500,
+      "off_diagonal": 20,
+      "rays": 20,
+      "source_rates": 4
+    }
+  },
+  "family-fixture": {
+    "terminal": "335e1f0066bd39168bf0d46ca9b474999473f54dde7f27985fa77e02c1b661d8",
+    "review": "0fb9b15a5e57a23023f03064bbcf2969d0221cdd51749b0df54407e170342afb",
+    "cost": 0.984375,
+    "checks": {
+      "constructed_families": 16807,
+      "intersections": 31,
+      "verified": true
+    }
+  },
+  "readback-fixture": {
+    "terminal": "006407e9a4335c710a8e0bdfc6f65a0f32b83c38c60f97a9b9f30e8eb778af25",
+    "review": "9a30991e3e95896ffd56630ca11bfcd7470a1f422f554f8486e454fd5865e8e2",
+    "cost": 0.390625,
+    "checks": {
+      "scope": "local fixtures only"
+    }
+  },
+  "replay-fixture": {
+    "terminal": "081684588137661f45ec54560065b7b8f6b71943e1f9a467cbf91a9bd3500dc1",
+    "review": "97d08b203b00ccd3e7a09ae3b9a2271023ef121c7bfc82e3370dce914da9e481",
+    "cost": 3.09375,
+    "checks": {
+      "criteria_verified": true,
+      "fixtures": 7,
+      "max_error": 2.220446049250313e-16
+    }
+  },
+  "rater-fixture": {
+    "terminal": "90ebafe8debe571011ea8c30a479933cbda38e8229ab22fee0ce67c6793303b9",
+    "review": "d5900b2ec73dd128dd33eb0ea34342481550da318ba8f32ba805c123a8304774",
+    "cost": 0.46875,
+    "checks": {
+      "verified": true
+    }
+  },
+  "depth-fixture": {
+    "terminal": "ec0132369d7ca6193897896f6c23c76e43844b6fd132614de4c1278b4ff58d27",
+    "review": "e18f6500f4d8c9e153425ba9c92a0f25b06a015b55bb92525973a52b9ccb8226",
+    "cost": 0.34375,
+    "checks": {
+      "files": {
+        "week20_depth.py": "5b714330ea55375724bd6e9e9ff23b5a8dfbddaa356b0b9dd3ff2e41014989a9",
+        "week20_geometry.py": "dc4c75cdd375a7e37495d865a8fc2aa43a0d8b111e97788c917261d98bc56a01",
+        "week20_spark.py": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d"
+      },
+      "scope": "constructed controls and checkpoint reuse only",
+      "verified": true
+    }
+  },
+  "secondary-fixture": {
+    "terminal": "3fd5572e5980d49af8175a49bd1b6b8c37e919e8a72288222238c4ac542d5d1a",
+    "review": "9014fdac4c3a294112ac398fba4eb36238ab213a7c59a223187ca8c1e15e8d79",
+    "cost": 0.375,
+    "checks": {
+      "scope": "constructed receipt only",
+      "ticket": "7979a7f3a989b312bdb0feb7bc5164185b4e7dead1c4925251dedafdd5df5a3c",
+      "verified": true
+    }
+  }
+}

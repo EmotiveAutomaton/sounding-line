@@ -1,8 +1,35 @@
 # STATE: the agent's operational file
 
+## Week 22 · OS through OX
+
+[Return](exchange/WEEK22_RETURN.md) · [Status](../results/phase_2_4_stage_15/WEEK22/ROW_STATUS.md) · [Continuation](../results/phase_2_4_stage_15/WEEK22/RESUME.md). All 53 eligible positions are filed. The final synthesis depends on verified Week 20 closure. The signed ESCS reconstruction replaces all unsigned candidates. Keep the prior handoff, three C3 workers and peer position intact. The one-shot transition to one workstation job waits for all three clean exits. Spark remains in Gear 2.
+
+## Week 21 · NR through NW alongside Week 20
+
+[Latest roster](../results/phase_2_4_stage_15/WEEK21/ROW_STATUS.md) · [Working return](exchange/WEEK21_RETURN.md) · [Preflight](design/stage-15/week21/GPT_PREFLIGHT_REVIEW.md). Keep geometry02 and handoff01 intact and two local positions reserved. Apply the separate C1 treatment correction and official-channel scope. The bipartite route is permanently closed under NR. The [behavioral lead](exchange/r48/W21-WASH-TREE.md) missed. The other four were withheld. [Preparation timing](exchange/r48/W21-EXT-FORCED-HORIZON.md) is a separate task result. All 62 Week 21 positions now have local dispositions. [Reserve verification](../results/phase_2_4_stage_15/WEEK21/RESERVE_VERIFIED.json) separates constructed checks from the two actual behavioral replays. Remote verification remains pending. The [operational replay](../results/phase_2_4_stage_15/WEEK21/SELECTION_VERIFIED.json) verified 59 artificial splits with a shared solver. Preserve the Week 20 callback queue.
+
+## Week 20 · MX through NC on main
+
+**Spark B automatic handoff, 31 December.** On any `nr-w1-takeover01` wake follow the [operator steps](../results/phase_2_4_stage_15/WEEK20/RESUME.md#automatic-spark-handoff) before routine filing. The original bridge has a one-time W exit listener. On `SPARK_ADMISSION.json` verify and start the eligible split scheduler as permitted under the existing request. On `NO_SPARK_WORK.json` verify the empty complement. Check any failure against both native hosts. Preserve the original jobs and never issue another C3 allocation.
+
+The archive team checked the DICES-990 edition, expert annotation and later evaluations. No independent numerical reference or guarantee of consistent rater identifiers across sessions was located. Keep the [instrument hold](exchange/r48/W20-EXT-DICES-CONTINUOUS.md). The [transfer and atlas checks](../results/phase_2_4_stage_15/WEEK20/TRANSFER_REHEARSAL.json) use synthetic inputs only. The [A2 recount](exchange/r48/W20-DERIVE-1-a2-cal.md) withheld the [speaker comparison](exchange/r48/W20-DERIVE-1-a2.md) after sparse recovery declined. The [C3 instrument](exchange/r48/W20-DERIVE-1-c3-cal.md) qualified. Its workstation primary finished and remains private through the ordered tiers, independent replay and release review. The [RAVDESS calibration](exchange/r48/W20-DERIVE-1-ravdess-cal.md) also qualified. W completed the separate speech evaluation and retained its private output for independent replay. CREMA-D and C3b continue on B. Week 20 has 49/71 local dispositions (69.0%) and 0/71 remotely verified.
+
+[W20-EXT-DICES-CONTINUOUS](exchange/r48/W20-EXT-DICES-CONTINUOUS.md) · The continuous test also failed across the full range of item mixes. Both new instruments are locally checked. Keep human scoring closed pending independently calibrated item measurements, verified identity and separate review. Publication verification remains outstanding.
+
+[W20-EXT-DICES-ANCHOR](exchange/r48/W20-EXT-DICES-ANCHOR.md) · The five-band adjustment failed under skew. Keep the original exclusions and human scoring hold. The continuous test has its own registration.
+
+The [December 30 DICES supplement](../results/phase_2_4_stage_15/WEEK20/DICES_PAIRS_STATUS.json) has two completed synthetic checks. Direction qualified only for the centered, pair-weighted simulation. A [shifted item mix](exchange/r48/W20-EXT-DICES-SHIFT.md) defeated specificity. The profile confused rival mechanisms. The original coverage stops, identity requirement and base counts stand.
+
+The [working return](exchange/WEEK20_RETURN.md) and [roster](../results/phase_2_4_stage_15/WEEK20/ROW_STATUS.md) separate control and input dispositions from verified reports. The [W handoff](../results/phase_2_4_stage_15/WEEK20/R1_W_VERIFIED.json) verifies all three local deep recounts. All seven jobs [started on Spark B](../results/phase_2_4_stage_15/WEEK20/B_EXECUTION.json). Five acoustic controls began on B. The A2 and C3 readbacks finished on December 31 UTC. Three [workstation workers](../results/phase_2_4_stage_15/WEEK20/NR_C3_START.json) own the C3 continuation. Use the [split procedure](../results/phase_2_4_stage_15/WEEK20/RESUME.md) before assigning the remaining Spark work. Two DICES attempts stopped at the half-coverage check before simulation. The [local monitor](../results/phase_2_4_stage_15/WEEK20/RESUME.md) verifies each source before admitting its successor. R1 remains incomplete. Preserve person and speaker grouping, the restricted data boundary, the locked editions and all five family positions. No deadline, stop ladder or CPU ceiling. See the [operations record](../results/phase_2_4_stage_15/WEEK20/OPS_LOG.md) before resuming.
+
+
 ## Week 19 · Local processing complete
 
 The last numerical job ended at 2026-12-29 07:10:54.926942 UTC (2026-12-28 23:10:54.926942 PST). Both Gear 2 queues are empty. All 40 entries have a verified local disposition, including source, disclosure and calibration holds. Remote verification is 0/40 at close. The [return](exchange/WEEK19_RETURN.md) links the five-position decision and all four reserve tiers. The [local receipt](../results/phase_2_4_stage_15/WEEK19/QUEUE_CLOSE.json) binds the 25 reports and 17 numerical and verification files. The approved release covers Week 19 reports, implementation and aggregate evidence. The local filing record requires independent verification on main before receipt acknowledgment. Do not reopen earlier weeks or repeat held comparisons.
+
+## Week 17 · Final reserve processing
+
+Workstation processing ended on 28 December at 14:41:56 UTC (06:41:56 Pacific). The [third and fourth reserve supplement](exchange/WEEK17_R3_R4_RETURN.md) accounts for the last seven units, including the five extension dispositions. All 70 units have a local disposition. At the inspection of main at `6a0f22b4b`, 63 had passed remote verification. Keep the seven reports and three block receipts open until the reports, numerical tables, source receipts and digest are verified remotely. Preserve the [dated roster](exchange/WEEK17_RETURN.md) and both protected families.
 
 ## Week 17 · Second reserve
 
@@ -36,9 +63,39 @@ The [paired comparison](exchange/r48/W17-DERIVE-2.md) is descriptive. The eligib
 
 The [PERSON-4 report](exchange/r48/W17-PERSON-4.md) records a timing hold. The source audit used only metadata. A new timing release is the resumption event. The [roster](exchange/WEEK17_RETURN.md) tracks publication separately.
 
+## Week 17 · Sensitivity work prepared
+
+One active CANDOR retry precedes two pending intake decisions, 97 deep control worlds and a [conditional grid of 407 jobs](design/stage-15/week17/R1_SENSITIVITY.md). The two supervisors each have a verified waiting receipt. These jobs contribute to the R1 record only on successful verification. Keep the original six positions unchanged. Check [the live record](exchange/WEEK17_RETURN.md) for completion and publication status.
+
+## December 25 UTC · CANDOR and the reviewed successor
+
+At 2026-12-25T14:36:06.396399+00:00, CANDOR was active in Gear 2 on the workstation. Its [paired speech measurements](design/stage-15/week17/CANDOR_PAIR.md) use the confirmed ordered source. The [live return](exchange/WEEK17_RETURN.md) separates active parent studies from the 380 preparation jobs. The [handoff](design/stage-15/week17/ADVANCE.md) is attached to this exact worker. The local plan references 218 pinned files. It verifies the last companion, enforces each intake decision separately, and requires both intake terminals before 97 continuation jobs can start. The synthetic banks do not complete the reserve by themselves.
+
+The ten dynamic comparisons and five retained ballot forecasts have a [verified local assembly](design/stage-15/week17/DERIVE_RETAINED.md). The three-wave gate records an assessment timing hold. The archive owner has a targeted request for survey administration evidence. No participant responses were used in that decision. See the [audit trail](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md).
+
+## December 25 UTC · Conditional call study and independent builds
+
+Gear 2 resumed in block 1798203590472936600. The [call controls](design/stage-15/week17/CALL_OBSERVED.md) use the measured pattern of unavailable data on invented panels. The qualified successor is attached to the parent process. It checks all five terminal receipts and the original synthetic histories before opening a fit. The original hold stands. Continue the MIDUS and video source checks independently. See the [live roster](exchange/WEEK17_RETURN.md) and [admission log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md).
+
+## December 25 UTC · Call measurements and verified voice reports
+
+The [forecast support check](design/stage-15/week17/CALL_SIGNAL.md) and [mask audit](design/stage-15/week17/CALL_SUPPORT.md) are complete on the workstation. The forecast did not fit. Keep its hold separate from the filed [DERIVE-1 pair](exchange/WEEK17_RETURN.md) and from the numeric survey study. No change to the six protected positions. The other two pairs still need historical disclosure checks. The [operating ledger](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) records the charges and admission gaps.
+
 ## December 25 UTC · Protected voice comparison
 
 The original Stage 3 pair and its recovery receipt agree with the independent [fit diagnostic](design/stage-15/week17/VOICE_FIT_AUDIT.md). The [voice report](exchange/r48/W17-DERIVE-1.md) and [independent check](exchange/r48/W17-CHECK17-DERIVE-1.md) carry the interval hold. The public rows reproduce the earlier source inventory and the existing family assignment. No participant estimate was released.
+
+## December 25 UTC · Call comparison
+
+Verified all three meeting blocks and their 44 receipts. The [paired call controls](design/stage-15/week17/CALL_CONTROLS.md) use a call-level scale with repeat speakers held together. [Clock verification](design/stage-15/week17/CALL_CLOCK.md) depends on a complete [control review](design/stage-15/week17/REVIEW_CALL.md) on the workstation. This work contributes to DERIVE-2. It makes no survey comparison. See the [component status](exchange/WEEK17_RETURN.md#companion-work-in-progress) and [operating ledger](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md).
+
+## December 25 UTC · Meeting comparison
+
+The six paired speech blocks have passed local checks. The [meeting controls](design/stage-15/week17/ROOM_MODAL.md) apply the registered M15 method to the two existing timing masks. The [conditional handoff](design/stage-15/week17/ROOM_WORDS.md) waits for the whole control block, then checks eligibility before reading the meeting prefixes. Use the [review procedure](design/stage-15/week17/REVIEW_ROOM_MODAL.md) and the [operating ledger](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) for the next terminal. The studies stay open until their parent reviews are complete.
+
+## December 25 UTC · Paired speech controls
+
+The two five-turn blocks passed local replay. Their 28 partitions belong to DERIVE-2. See the [return](exchange/WEEK17_RETURN.md) for study counts and the [work log](../results/phase_2_4_stage_15/WEEK17/OPS_LOG.md) for the admission gap. The [conditional handoff](design/stage-15/week17/DYAD_MEASURE.md) verifies the paired synthetic controls before acoustic measurement, then requires complete support before forecasts. Run the [paired review](design/stage-15/week17/REVIEW_DYAD.md) at the corresponding terminals.
 
 ## December 25 UTC · Week 17 reporting review
 

@@ -112331,4 +112331,1418 @@ Selected quantities from the full report. Brackets give the interval where avail
 Coverage verified. Both readers found 264,804 repeat accounts. Of those, 153,496 appeared in both months. Only 333 channels in 54 meetings supported linked turns. Of 46,810 pairs, 44,751 supported signal processing. Missing game end times prevent identifying a ten-minute stop. Repeated recordings and overlapping frames preclude treating these counts as independent observations. The second speech pass verified the inventory and sums without refitting the waveforms.
 
 **Curator roll-up.** Source coverage · Which recordings support turn attribution? Infrastructure. Only 333 meeting channels have the required links. The archive supports signal checks without a new behavioral claim. Require verified game end times and a qualified control before testing stopping. Keep unlinked channels out of speaker comparisons. No curator decision is needed. [Report](docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md).
+
+### S15-W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY
+
+Do language contrasts transfer across sites, and can the companion analyses be reproduced? A useful site forecast should reduce squared error relative to zero. The replays should reproduce the original decisions, including refusals. The film comparison was a sensitivity check.
+
+**Method.** Estimate each marker contrast after removing the writer from the local norms. Predict it by the unweighted mean of the other four sites. Positive error reduction favors the forecast. Intervals use the central 95% of 2,000 draws of whole writers resampled separately in each community. The unit for the forecast itself is a site. The replay checked all held branches. The film calculation withheld each film and viewer group from training for every five-rater deletion.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| English · questions · squared error reduction | -1.12887e-06 [-6.25339e-06, 1.1617e-06] | 5091 held writers |
+| English · questions · forecast from other sites | 0.000439709 | 4 training sites |
+| English · hedges · squared error reduction | -1.96181e-07 [-7.33869e-07, 1.26468e-07] | 5091 held writers |
+| English · hedges · forecast from other sites | 0.00015313 | 4 training sites |
+
+Descriptive transfer and verified replay. The forecast reduced squared error in 3 of 15 site and marker comparisons. 0 intervals lay entirely above zero. All ten companion checks reconciled, including five repaired partitions that originally invoked the wrong ballot reader. Five related sites do not establish generalization to new populations. Intervals overlap in their training information. The replays test computation on the original evidence. Neither protected family changes.
+
+R3 · Descriptive evidence. No new theoretical claim. Keep the site forecasts descriptive and withhold the film estimates pending a safe contributor partition. No curator decision is needed. [Report](docs/exchange/r48/W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY.md).
+
+### S15-W17-EXT-VOICE
+
+Does a speaker’s own voice add more to the words than the partner’s voice? If the contribution is speaker-specific, the gain should fall after swapping voices.
+
+**Method.** Keep the target and text fixed. Compare intact and swapped acoustic additions within the same held conversations using the training decisions and shared variance. The unit of resampling is the connected speaker group. The planned procedure uses 2,000 draws. The table contains only parent controls.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Parent control · text · calls | 0 | 200 synthetic panels |
+| Parent control · timbre · calls | 0 | 200 synthetic panels |
+| Parent control · small · calls | 4 | 200 synthetic panels |
+| Parent control · target · calls | 184 | 200 synthetic panels |
+
+Unsupported. The paired interval collapsed. Partner signals must cover the same conversations. A constant difference cannot provide an uncertainty interval. The original primary remains unsupported.
+
+EXT · Infrastructure. No new theoretical claim. Maintain the support, disclosure and control holds. Neither protected family changes. No curator decision is needed. [Report](docs/exchange/r48/W17-EXT-VOICE.md).
+
+### S15-W17-EXT-PLAY
+
+Is the association with play larger in the forward direction? Forward carry should exceed reverse carry at the same middle report.
+
+**Method.** Match the middle report within the same day and require low play in both neighbors. Compare forward and reversed standardized associations with approach, self-esteem and productivity in paired whole-person draws. The two rotating items lacked sufficient repeated centers, ruling out the pooled estimate. The planned interval uses 2,000 paired draws. The table contains only parent controls.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Parent control · inertia · calls | 2 | 200 synthetic panels |
+| Parent control · bounded · calls | 1 | 200 synthetic panels |
+| Parent control · small · calls | 200 | 200 synthetic panels |
+| Parent control · medium · calls | 200 | 200 synthetic panels |
+
+Withheld. The membership check found a disclosure conflict. No numerical reading is released. Selection on both neighbors restricts the population. A predictive association would not show that play caused the change.
+
+EXT · Infrastructure. No new theoretical claim. Maintain the support, disclosure and control holds. Neither protected family changes. No curator decision is needed. [Report](docs/exchange/r48/W17-EXT-PLAY.md).
+
+### S15-W17-EXT-HALO
+
+Can the aspect comparison survive removing each outcome family from the adjustment? An advantage driven by reuse of the criterion should shrink when its family is removed.
+
+**Method.** Recount the original calls in every calibration world, including the transfer and diary checks. Require agreement with the primary and independent holds. The table shows the original omnibus calls per world. Retain every original subtest gate.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Parent control · domains · calls | 0 | 200 synthetic panels |
+| Parent control · halo · calls | 0 | 200 synthetic panels |
+| Parent control · small · calls | 0 | 200 synthetic panels |
+| Parent control · medium · calls | 8 | 200 synthetic panels |
+
+Control hold. The two prior decisions and the reconstructed control agree. No human test was run. The failed control cannot establish an effect or its absence.
+
+EXT · Infrastructure. No new theoretical claim. Maintain the support, disclosure and control holds. Neither protected family changes. No curator decision is needed. [Report](docs/exchange/r48/W17-EXT-HALO.md).
+
+### S15-W17-EXT-GAP
+
+Are the two cross-domain associations larger over shorter intervals? Faster decay would give a positive near-minus-far difference.
+
+**Method.** For each transition, split elapsed time at the median from other respondent folds. Assign ties to the near half. Compare adjusted associations for contest to work and task to interaction on the same people in each half. Resample whole respondents. The planned interval uses 2,000 paired draws. The table contains only parent controls.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Parent control · two-axes · calls | 0 | 200 synthetic panels |
+| Parent control · small · calls | 200 | 200 synthetic panels |
+| Parent control · medium · calls | 200 | 200 synthetic panels |
+| Parent control · large · calls | 200 | 200 synthetic panels |
+
+Withheld. The membership check found a disclosure conflict. No numerical reading is released. Different situations can arise at different lags. These transitions cannot replace the external hassle measure required for the primary.
+
+EXT · Infrastructure. No new theoretical claim. Maintain the support, disclosure and control holds. Neither protected family changes. No curator decision is needed. [Report](docs/exchange/r48/W17-EXT-GAP.md).
+
+### S15-W17-EXT-PUPIL
+
+Can immediate feedback be separated from drift in pupil responses? Feedback should outperform the equally lagged prior-trial placebo.
+
+**Method.** Recount the original calibration calls and check the two independent refusal receipts before forming any within-block human windows. The table shows the original omnibus calls per world. Retain every original subtest gate.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| Parent control · arm · calls | 1 | 200 synthetic panels |
+| Parent control · pupil · calls | 11 | 200 synthetic panels |
+| Parent control · small · calls | 197 | 200 synthetic panels |
+| Parent control · medium · calls | 200 | 200 synthetic panels |
+
+Control hold. The two prior decisions and the reconstructed control agree. No human test was run. A control failure leaves the feedback comparison unanswered.
+
+EXT · Infrastructure. No new theoretical claim. Maintain the support, disclosure and control holds. Neither protected family changes. No curator decision is needed. [Report](docs/exchange/r48/W17-EXT-PUPIL.md).
+
+### S15-W17-R4-GPT-EXTENSIONS
+
+Which of the five extensions can support an additional public comparison? Each extension must retain its parent controls and pass its own support and disclosure checks.
+
+**Method.** Rebuild all five calibration decisions. Require complete signed receipts, a native charge and agreement with the original parent before counting a disposition. The counts are a census.
+
+Selected quantities from the full report. Brackets give the interval where available.
+
+| Quantity | Estimate | Size |
+|---|---:|---:|
+| withheld | 2 | 5 registered extensions |
+| control hold | 2 | 5 registered extensions |
+| unsupported | 1 | 5 registered extensions |
+
+No additional estimate cleared. 2 stopped at calibration, 1 lacked support and 2 could not clear the historical disclosure check. These dispositions do not test the absence of any proposed effect. The original two protected families are unchanged.
+
+R4 · Infrastructure. No new theoretical claim. Maintain the support, disclosure and control holds. Neither protected family changes. No curator decision is needed. [Report](docs/exchange/r48/W17-R4-GPT-EXTENSIONS.md).
 <!-- End Week 17 evidence -->
+
+## S15-W20-BIND · Can these measures separate planted differences from their mimics?
+
+**Can the instruments recover known differences without calling an effect when none was planted?** We checked the source files and independently recounted each completed 200-panel bank. The two choice instruments and a descriptive response timer qualified. The personality, mixed-affect and chess leads did not. Those three holds leave the human questions open.
+
+**Method.** Before human scoring we froze the source checks, disclosure histories, directions and calibration criteria. We checked signed items, clocks, waveforms, contributors and trial codes before the corresponding test. For each completed instrument we verified the saved calls against independent counts and hashes. A qualifying bank could call an effect on at most ten panels of each null and eighteen together. Recovery had to increase or remain level across doses and meet the registered floor. The decision is a census of these simulations. It carries no human confidence interval.
+
+Rows identify individual sources. The first pair counts false calls in the two null worlds. The next column counts recoveries in order of increasing dose, each out of 200. The last column gives the minimum at the middle dose, except that chess needs the floor at every dose. CASE has two planted worlds. The identifiers link to the instrument records.
+
+| Source | False calls | Recoveries | Floor | Decision |
+|---|---|---|---:|---|
+| [Matched chess returns](docs/exchange/r48/W20-SPILL-1-chess-cal.md) | 1, 4 | 11, 21, 52 | 190 | Hold for sensitivity |
+| [Diary 0019](docs/exchange/r48/W20-BLEND-1-0019-cal.md) | 10, 7 | 16, 22, 32 | 180 | Hold for sensitivity |
+| [Diary 0052](docs/exchange/r48/W20-BLEND-1-0052-cal.md) | 13, 19 | 11, 13, 14 | 180 | Hold for first null, second null, joint null, sensitivity |
+| [Response timing, descriptive](docs/exchange/r48/W20-MODEL-1-rt-cal.md) | 4, 5 | 200, 200, 200 | 180 | Qualifies |
+| [Parallel trait indicators](docs/exchange/r48/W20-MODEL-1-c2-cal.md) | 0, 2 | 0, 0, 5 | 180 | Hold for sensitivity |
+| [Four-wave trait items](docs/exchange/r48/W20-MODEL-1-c2b-cal.md) | 1, 0 | 1, 4, 34 | 170 | Hold for sensitivity |
+| [Two-sample trait items](docs/exchange/r48/W20-MODEL-1-sun-cal.md) | 0, 0 | 0, 1, 162 | 180 | Hold for sensitivity |
+| [Treatment and choices](docs/exchange/r48/W20-WASH-1-c1-cal.md) | 0, 0 | 200, 200, 200 | 185 | Qualifies |
+| [Pupil and choices](docs/exchange/r48/W20-WASH-1-urai-cal.md) | 0, 0 | 200, 200, 200 | 185 | Qualifies |
+| [Joystick and physiology](docs/exchange/r48/W20-BLEND-1-case-cal.md) | 0, 0 | 0, 0, 0 / 0, 0, 0 | 180 | Hold for sensitivity |
+
+The laughter instrument recovered 67 of 200 middle-dose panels against 170 required, with zero false calls in both controls. Two extensions inherit their parent holds. The other eight primary source exclusions concern timing, measurement, choice linkage or the allowable population. Three conditional source bundles lack complete promotion. Acoustic controls, additional rater checks and the deep reserve remain separate. See the [control recount](results/phase_2_4_stage_15/WEEK20/CONTROL_RECOUNT.json), [companion checks](results/phase_2_4_stage_15/WEEK20/COMPANION_RECOUNT.json), [source audit](docs/design/stage-15/week20/BIND_AUDIT.md) and [report index](results/phase_2_4_stage_15/WEEK20/PREFLIGHT_REPORTS.json). The 43 entries are indexed as S15 followed by their Week 20 identifiers.
+
+**Interpretation.** A failed recovery test limits the instrument. A successful one permits only the next source-specific check. The timer cannot replace the personality lead. Keep the protected family intact, including ineligible positions. No human finding or engine change follows.
+
+**Curator roll-up.** Measurement and identification · Can each instrument recover the registered signal? · Infrastructure · Three local instruments qualified for further testing · Retain independent cohort decisions · Recheck the larger banks, speaker and script separation, person history, independent replay and family correction · Public claims unchanged · Curator decision required — No · [Working return](docs/exchange/WEEK20_RETURN.md).
+
+### S15-W20-OPT-tess-cones · Can this independent vocabulary test a model learned elsewhere?
+
+**Method.** We checked every recording and its decoded waveform against the promoted manifest, verified the crossed recording grid and passed the proposed entire speaker roster to three eligibility checks before evaluating a model.
+
+All 2,800 recordings verified. The full speaker universe falls below the Week 20 floor, so the transfer estimate is withheld. The lexical groups cannot be counted as independent human contributors. Both the form selector and independent adjudicator returned the same below-floor stop. This is a structural limit on reporting, with no test of the underlying vocal geometry. [Source and limit](docs/exchange/r48/W20-OPT-tess-cones.md).
+
+**Curator roll-up.** Expression · Is the external vocabulary eligible? · Infrastructure · The full speaker roster is below the release floor · Do not infer corpus transfer · Keep the other acoustic cohorts independent · Public claim unchanged · Curator decision required — No · [Verification](results/phase_2_4_stage_15/WEEK20/TESS_SOURCE.json).
+
+### S15-W20-EXT-DICES-PAIR and S15-W20-EXT-DICES-PROFILE · Can a repeated choice be separated from two other ways of answering?
+
+**Method.** We simulated answers on the DICES assignment graph without using anyone's ratings. Some rater codes occurred in a single connected item group and could never supply observations in both halves of the original test. The new instruments keep every assignment as a reference. They average over pairs of distinct groups for the same code, so a code with many observations gets more weight. [Design and source credit](docs/design/stage-15/week20/DICES_PAIRS.md).
+
+Each row counts detections in the stated number of panels per condition. The two nulls vary items alone and then add shared group offsets. The three doses plant the target response at 0.15, 0.25 and 0.40. Each rival plants a different response at 0.25. Direction measures a tendency toward one end of the scale. Midpoint measures choosing the central category. Agreement measures alignment with other raters as a proxy for sensitivity to item differences. The longer banks include the shorter ones.
+
+| Measure | Panels | Item null | Group null | Low | Middle | High | Other mechanism and calls | Other mechanism and calls |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| Direction | 200 | 1 | 4 | 200 | 200 | 200 | Neutral width 2 | Sensitivity 2 |
+| Direction | 1000 | 13 | 15 | 1000 | 1000 | 1000 | Neutral width 13 | Sensitivity 12 |
+| Direction | 2000 | 19 | 30 | 2000 | 2000 | 2000 | Neutral width 22 | Sensitivity 23 |
+| Midpoint | 200 | 1 | 2 | 200 | 200 | 199 | Endorsement 3 | Sensitivity 179 |
+| Agreement | 200 | 2 | 1 | 200 | 200 | 200 | Endorsement 52 | Neutral width 17 |
+| Agreement | 1000 | 10 | 5 | 999 | 1000 | 999 | Endorsement 237 | Neutral width 87 |
+| Agreement | 2000 | 21 | 17 | 1993 | 1995 | 1995 | Endorsement 487 | Neutral width 153 |
+
+The decision combined a two-way uncertainty estimate with 499 shared group sign flips. The limits for nulls and separately for rivals were 5% per condition and 9% combined. Detection required at least 85% recovery at the middle dose and no decline at higher doses. All 29,400 decisions matched when a second implementation rebuilt the graph, contrasts, uncertainty and sign checks. No calculation was invalid. This verifies arithmetic on the same simulations. It does not supply a second sample.
+
+**[Direction](docs/exchange/r48/W20-EXT-DICES-PAIR.md).** The directional test passed at all three checkpoints. It detected all 2,000 middle-dose signals, with 19 and 30 false alarms in the two null conditions. This qualifies the test for the simulated pair-weighted question only.
+
+**[Profile](docs/exchange/r48/W20-EXT-DICES-PROFILE.md).** The profile confused distinct mechanisms. Sensitivity changes alone triggered 179 of 200 midpoint calls. Midpoint recovery also dropped by one at the highest dose, so it stopped at 200. Agreement passed detection at 200 and 2,000 but missed monotonicity at 1,000. At 2,000 it responded 487 times to endorsement and 153 times to a change in the neutral band. The wrong-mechanism challenge failed by much more than the one-call monotonicity miss. Keep the profile withheld.
+
+**Curator roll-up · PAIR.** Individual differences · Can we detect a recurring direction? · Infrastructure · The directional measure passed at every depth · Frequent raters have more weight · Require independent contributor evidence before considering observed answers · Public claim unchanged · Curator decision required — No · [Audit](results/phase_2_4_stage_15/WEEK20/DICES_PAIRS_AUDIT.json).
+
+**Curator roll-up · PROFILE.** Individual differences · Can we tell why agreement recurs? · Infrastructure · Neither profile measure isolated its intended cause · Keep individual slope interpretations closed · Require a test that separates neutral width from sensitivity · Public claim unchanged · Curator decision required — No · [Audit](results/phase_2_4_stage_15/WEEK20/DICES_PAIRS_AUDIT.json).
+
+### S15-W20-EXT-DICES-SHIFT · Can sensitivity mimic a preference when the questions lean one way?
+
+**Method.** We held the simulated raters and random draws fixed and moved the mean of the items one standard deviation down or up. We tested whether changing sensitivity alone could trigger the [directional measure](docs/exchange/r48/W20-EXT-DICES-PAIR.md) that passed on centered items. The [stress test](docs/design/stage-15/week20/DICES_SHIFT.md) uses 200 fresh panels, with identical item assignments and two independent implementations.
+
+Each cell counts detections in 200 panels. The null columns vary items alone or also vary group offsets. Low, middle and high plant a real shift in endorsement at 0.15, 0.25 and 0.40. Width changes the neutral category. The final two columns change sensitivity about the current mean or a fixed zero. Those two alternatives coincide in the balanced mix.
+
+| Item mix | Item null | Group null | Low | Middle | High | Width | New mean | Fixed zero |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Lower | 3 | 1 | 200 | 200 | 200 | 3 | 158 | 200 |
+| Balanced | 3 | 0 | 200 | 200 | 200 | 1 | 0 | 0 |
+| Higher | 2 | 1 | 200 | 200 | 200 | 2 | 146 | 200 |
+
+**Specificity failed off center.** When the items leaned one way, sensitivity alone triggered the test in 158 of 200 panels in one direction and 146 of 200 in the other, against a limit of 10. The failure persisted when the slope was measured around the new mean. The fixed-zero alternative also changes the effective intercept as the mix moves. All 4,800 decisions matched across implementations. These conditions share draws and cannot be pooled. The test can detect a recurring direction without identifying its cause. No human answers entered the analysis.
+
+**Curator roll-up.** Individual differences · Can the item mix imitate bias? · Infrastructure · Specificity failed for both shifted mixes · A repeated direction does not establish a personal criterion · Require a separately anchored measure of sensitivity before reconsidering that interpretation · Public claim unchanged · Curator decision required — No · [Table and evidence](docs/exchange/r48/W20-EXT-DICES-SHIFT.md).
+
+### S15-W20-EXT-DICES-ANCHOR · Can we distinguish stable preference from sensitivity when the items lean one way?
+
+**Method.** We split connected item groups into two halves. We used five bands of item strength to estimate a recurring tendency to endorse and a recurring change in sensitivity. We asked whether a preference remained after accounting for that sensitivity. The simulated judgments used the DICES assignment pattern, with 200 new panels and two independent implementations. [Registration](docs/design/stage-15/week20/DICES_ANCHOR.md).
+
+Each row combines one measure of item strength with one item mix. Peers uses the other simulated responses to the item. External uses an independent noisy measurement of its strength. Lower and higher shift a bell curve one standard deviation. Left and right skew put a longer tail on the corresponding side. Each number counts panels out of 200, with shared draws across conditions. The arrows show the largest number of mistaken detections across pure doses and applicable reference points. Proportional counts separate preference calls when a shifted slope exactly explains the pattern. The limit is 10 for each of those error columns. Both recovered gives the smaller number of correct double detections over two joint challenges, with a floor of 170. Checks missed also covers the direction of dose recovery and all control limits in the registration.
+
+| Reference | Item mix | Sensitivity alone → preference | Preference alone → sensitivity | Proportional → preference | Both recovered | Checks missed |
+|---|---|---:|---:|---:|---:|---|
+| Peers | Lower | 83 | 65 | 5 | 200 | specificity, dose |
+| Peers | Balanced | 2 | 8 | 14 | 200 | proportional |
+| Peers | Higher | 75 | 62 | 135 | 200 | specificity, dose, proportional |
+| Peers | Left skew | 121 | 94 | 12 | 196 | specificity, dose, proportional |
+| Peers | Right skew | 123 | 83 | 169 | 197 | specificity, dose, proportional |
+| External | Lower | 9 | 7 | 4 | 200 | None |
+| External | Balanced | 4 | 8 | 2 | 200 | None |
+| External | Higher | 8 | 5 | 12 | 200 | proportional |
+| External | Left skew | 12 | 10 | 6 | 200 | specificity |
+| External | Right skew | 12 | 6 | 23 | 200 | specificity, proportional |
+
+**Neither reference qualified.** When weak sensitivity around a fixed zero was the only individual difference, the peer measure called preference in 123 of 200 right-skewed panels. A simulated external measure reduced that count to 9. But it still called preference in 23 of 200 panels where a shift in the reference point fully explained the pattern. The allowable maximum was 10. Peer estimates also lost preference detections as the true preference grew stronger. Two implementations agreed on all 60,000 decisions. No human judgments entered the analysis.
+
+**Curator roll-up.** Individual differences · Does adjusting for sensitivity isolate preference? · Infrastructure · Both references still misclassified some sensitivity effects · Recurrence cannot settle the mechanism · Test continuous strength on fresh panels · Public claim unchanged · Curator decision required — No · [Report and intervals](docs/exchange/r48/W20-EXT-DICES-ANCHOR.md).
+
+### S15-W20-EXT-DICES-CONTINUOUS · Can a continuous scale distinguish preference from sensitivity on skewed items?
+
+**Method.** We fit a continuous curve for each simulated rater on each of two disjoint item sets. We tested whether a preference recurred after accounting for sensitivity, protecting both decisions together. We also retained the original single-test screen. Both independent implementations used 200 fresh panels and the DICES assignment pattern. [Registration](docs/design/stage-15/week20/DICES_CONTINUOUS.md).
+
+Each row combines one measure of item strength with one item mix. Peers uses the other simulated responses to the item. External uses an independent noisy measurement of its strength. Lower and higher shift a bell curve one standard deviation. Left and right skew put a longer tail on the corresponding side. Each number counts panels out of 200, with shared draws across conditions. The arrows show the largest number of mistaken detections across pure doses and applicable reference points. Proportional counts separate preference calls when a shifted slope exactly explains the pattern. The limit is 10 for each of those error columns. Both recovered gives the smaller number of correct double detections over two joint challenges, with a floor of 170. Checks missed also covers the direction of dose recovery and all control limits in the registration.
+
+| Reference | Item mix | Sensitivity alone → preference | Preference alone → sensitivity | Proportional → preference | Both recovered | Checks missed |
+|---|---|---:|---:|---:|---:|---|
+| Peers | Lower | 24 | 3 | 4 | 200 | specificity |
+| Peers | Balanced | 4 | 4 | 6 | 200 | None |
+| Peers | Higher | 25 | 7 | 17 | 200 | specificity, proportional |
+| Peers | Left skew | 61 | 5 | 8 | 197 | specificity |
+| Peers | Right skew | 72 | 8 | 46 | 200 | specificity, proportional |
+| External | Lower | 4 | 6 | 4 | 200 | None |
+| External | Balanced | 5 | 7 | 2 | 200 | None |
+| External | Higher | 7 | 12 | 6 | 200 | specificity |
+| External | Left skew | 4 | 5 | 4 | 200 | None |
+| External | Right skew | 5 | 14 | 6 | 200 | specificity |
+
+**The continuous fit missed the error limit.** With a simulated external reference it recovered both effects together in 200/200 panels in every item mix. But when only preference varied, it falsely detected sensitivity in 14/200 right-skewed panels at the largest dose and 12/200 panels with a higher mean at the middle dose. The limit was 10. Sensitivity alone caused at most 7 false preference calls with that reference. Using peers, weak sensitivity about zero caused 72/200 false preference calls under right skew. Neither reference passed all five mixes under either screen. Both implementations agreed on all 120,000 decisions across the two screens. No human answers were scored.
+
+**Curator roll-up.** Individual differences · Does a continuous curve separate sensitivity from preference? · Infrastructure · The continuous fit exceeded the false detection limit · Correct double detections alone do not identify the two mechanisms · Reconsider only with independent measurement evidence · Public claim unchanged · Curator decision required — No · [Report and intervals](docs/exchange/r48/W20-EXT-DICES-CONTINUOUS.md).
+
+## W20-EXT-THRESHOLD-BIPARTITE · Permanent support closure
+
+Can each rater supply two disjoint halves? We checked graph support before estimation. The complete population failed this requirement. No threshold estimate follows. [Support record](docs/exchange/r48/W20-EXT-THRESHOLD-BIPARTITE.md).
+
+**Curator roll-up.** Individual differences · Do disjoint halves exist for the whole population? · Infrastructure · Incomplete support · No inference about preferences · Keep the row closed under NR · Public claim unchanged · No curator action · Linked support record above.
+
+## Week 21 · Archive eligibility
+
+Which additional inputs support the ordered comparisons? Compare the seven statuses with the R51 inventory. Two packages depend on explicit data terms, one on institutional access and one on missing chronology. These are source limits without human estimates. [Individual dispositions](results/phase_2_4_stage_15/WEEK21/CLAIMS.md).
+
+**Curator roll-up.** Instruments · Can the optional routes open? · Infrastructure · Four routes lack prerequisites · Preserve the original tests · Revisit only with verified source changes · Public claim unchanged · No curator action · [Working return](docs/exchange/WEEK21_RETURN.md).
+
+## W21-WASH-TREE-urai-cal · Calibration hold
+
+Does the instrument distinguish surprise-related history loss from temperature and slow drift? Held-out contiguous blocks, prior surprise and separate nuisance rivals. Use one estimate per simulated participant.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 0 |
+| High | 72 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Does the instrument distinguish surprise-related history loss from temperature and slow drift? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-WASH-TREE-urai-cal.md).
+
+## W21-MODEL-FINAL-sun-cal · Calibration hold
+
+Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? Fixed 0.55 contrast deviation and a linear criterion plant, with signed post-key halo and held people.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 59 |
+| Second null | 15 |
+| Low | 32 |
+| Middle | 192 |
+| High | 199 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-MODEL-FINAL-sun-cal.md).
+
+## W21-WASH-TREE-c1-cal · Calibration hold
+
+Does the instrument distinguish surprise-related history loss from temperature and slow drift? Held-out contiguous blocks, prior surprise and separate nuisance rivals. Use one estimate per simulated participant.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 14 |
+| High | 177 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Does the instrument distinguish surprise-related history loss from temperature and slow drift? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-WASH-TREE-c1-cal.md).
+
+## W21-MODEL-FINAL-life-cal · Calibration hold
+
+Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? Fixed 0.55 contrast deviation and a linear criterion plant, with signed post-key halo and held people.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 141 |
+| Second null | 147 |
+| Low | 200 |
+| Middle | 200 |
+| High | 200 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-MODEL-FINAL-life-cal.md).
+
+## W21-OSCILLATE-0059-cal · Calibration hold
+
+Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? Separate channels with held participants, drift and a single fading state as nulls. Both switching and overlap must recover.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 0 |
+| High | 0 |
+| Second plant low | 0 |
+| Second plant middle | 0 |
+| Second plant high | 0 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-OSCILLATE-0059-cal.md).
+
+## W21-EXT-ATOMOXETINE-PLACEBO · Calibration hold
+
+Does the instrument recover a treatment difference in surprise-related attenuation? Held-out contiguous blocks, prior surprise and separate nuisance rivals. Use one estimate per simulated participant. Pair the two treatment conditions within person. This comparison is outside the fixed five.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 28 |
+| High | 200 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Does the instrument recover a treatment difference in surprise-related attenuation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-EXT-ATOMOXETINE-PLACEBO.md).
+
+## W21-OSCILLATE-0036-cal · Calibration hold
+
+Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? Separate channels with held participants, drift and a single fading state as nulls. Both switching and overlap must recover.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 0 |
+| High | 0 |
+| Second plant low | 0 |
+| Second plant middle | 1 |
+| Second plant high | 1 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-OSCILLATE-0036-cal.md).
+
+## W21-OSCILLATE-0041-cal · Calibration hold
+
+Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? Separate channels with held participants, drift and a single fading state as nulls. Both switching and overlap must recover.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 1 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 1 |
+| High | 2 |
+| Second plant low | 2 |
+| Second plant middle | 1 |
+| Second plant high | 0 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-OSCILLATE-0041-cal.md).
+
+## W21-MODEL-FINAL-bri-cal · Calibration hold
+
+Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? Fixed 0.55 contrast deviation and a linear criterion plant, with signed post-key halo and held people.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 189 |
+| Second null | 9 |
+| Low | 171 |
+| Middle | 200 |
+| High | 200 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-MODEL-FINAL-bri-cal.md).
+
+## W21-MODEL-FINAL-c2b-cal · Calibration hold
+
+Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? Fixed 0.55 contrast deviation and a linear criterion plant, with signed post-key halo and held people.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 23 |
+| Second null | 32 |
+| Low | 1 |
+| Middle | 8 |
+| High | 45 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-MODEL-FINAL-c2b-cal.md).
+
+## W21-CARE-STAKE-winczewski-cal · Calibration hold
+
+Does the instrument distinguish a partner floor from common positivity and fixed additive concern? Hold out complete clusters. Test the self-only and equal-weight competitors, with a floor interaction.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 2 |
+| High | 43 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Does the instrument distinguish a partner floor from common positivity and fixed additive concern? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CARE-STAKE-winczewski-cal.md).
+
+## W21-MODEL-FINAL-tzjgat-cal · Calibration hold
+
+Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? Fixed 0.55 contrast deviation and a linear criterion plant, with signed post-key halo and held people.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 63 |
+| Second null | 29 |
+| Low | 200 |
+| Middle | 200 |
+| High | 200 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-MODEL-FINAL-tzjgat-cal.md).
+
+## W21-CARE-STAKE-0046-cal · Calibration cleared
+
+Does the instrument distinguish a partner floor from common positivity and fixed additive concern? Hold out complete clusters. Test the self-only and equal-weight competitors, with a floor interaction.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 200 |
+| Middle | 200 |
+| High | 200 |
+
+Calibration cleared. Independent disclosure and admission checks still apply.
+
+**Curator roll-up.** Instruments · Does the instrument distinguish a partner floor from common positivity and fixed additive concern? · Infrastructure · Calibration cleared · Independent disclosure and admission checks still apply. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CARE-STAKE-0046-cal.md).
+
+## W21-OSCILLATE-emofilm-cal · Source hold
+
+Does the film archive supply opposed individual channels on the same occasion? Check the same-subject and same-film metadata across both sets of channels.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | Even the union fails the contributor minimum. Film consensus has no rater key. |
+| Human contrasts | 0 |
+
+Require proven simultaneous channels and sufficient people. Retain the consensus series separately.
+
+**Curator roll-up.** Instruments · Does the film archive supply opposed individual channels on the same occasion? · Infrastructure · Source hold · Require proven simultaneous channels and sufficient people. Retain the consensus series separately. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-OSCILLATE-emofilm-cal.md).
+
+## W21-CONE-BRIDGE-mosei-cal · Source hold
+
+Can the monologue archive serve as an aligned bridge test? Check the pinned media inventory and access record.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The source is stopped, with no eligible recordings or subsequent partner response. |
+| Human contrasts | 0 |
+
+Require qualified paired media before evaluating a bridge. Do not fetch under this hold.
+
+**Curator roll-up.** Instruments · Can the monologue archive serve as an aligned bridge test? · Infrastructure · Source hold · Require qualified paired media before evaluating a bridge. Do not fetch under this hold. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CONE-BRIDGE-mosei-cal.md).
+
+## W21-OPT-tzjgat-criteria · Calibration hold
+
+Can this newly promoted criterion qualify for evaluation? Verify the promoted source, key and criterion inventory. Recount its matched control bank.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The promotion passed. Its cohort calibration did not qualify. |
+| Human contrasts | 0 |
+
+Keep the human criterion closed. Retain all failed controls.
+
+**Curator roll-up.** Instruments · Can this newly promoted criterion qualify for evaluation? · Infrastructure · Calibration hold · Keep the human criterion closed. Retain all failed controls. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-OPT-tzjgat-criteria.md).
+
+## W21-OPT-escs-bri94 · Calibration hold
+
+Can this newly promoted criterion qualify for evaluation? Verify the promoted source, key and criterion inventory. Recount its matched control bank.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The promotion passed. Its cohort calibration did not qualify. |
+| Human contrasts | 0 |
+
+Keep the human criterion closed. Retain all failed controls.
+
+**Curator roll-up.** Instruments · Can this newly promoted criterion qualify for evaluation? · Infrastructure · Calibration hold · Keep the human criterion closed. Retain all failed controls. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-OPT-escs-bri94.md).
+
+## W21-EXT-CATECHOLAMINE-ARM · Source hold
+
+Can the crossover compare atomoxetine with donepezil? Check the verified version and treatment keys against the registered contrast.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The second flag changes response mapping. There is no verified donepezil arm. |
+| Human contrasts | 0 |
+
+Keep the two-drug comparison held. The separate placebo control cannot substitute for it.
+
+**Curator roll-up.** Instruments · Can the crossover compare atomoxetine with donepezil? · Infrastructure · Source hold · Keep the two-drug comparison held. The separate placebo control cannot substitute for it. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-CATECHOLAMINE-ARM.md).
+
+## W21-CONE-BRIDGE-crema-cal · Calibration hold
+
+Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? Use held ticks and independent speaker groups. Check cloud support and stranger yokes. All held ticks enter the support test. Each damped map must keep residual carrier energy below 0.15 on all panels.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 11 |
+| Second null | 13 |
+| Low | 23 |
+| Middle | 117 |
+| High | 186 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CONE-BRIDGE-crema-cal.md).
+
+## W21-EXT-STRESS-LOCKIN · Parent control hold
+
+Can a prior stress or rumination report predict a longer negative state? Check each of the three registered diary control decisions before constructing a prior cue.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | No linked diary passed its switching and chord calibration. |
+| Human contrasts | 0 |
+
+Do not infer persistence from missing beeps or score the stress interaction.
+
+**Curator roll-up.** Instruments · Can a prior stress or rumination report predict a longer negative state? · Infrastructure · Parent control hold · Do not infer persistence from missing beeps or score the stress interaction. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-STRESS-LOCKIN.md).
+
+## W21-EXT-POLARITY-TRANSFER · Parent control hold
+
+Does an aspect split transfer between opposite item directions? Check the three linked raw-item calibration banks before any complementary item fits.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | None of the registered transfer parents passed calibration. |
+| Human contrasts | 0 |
+
+Withhold the item-direction comparison. An instrument failure gives no human signal.
+
+**Curator roll-up.** Instruments · Does an aspect split transfer between opposite item directions? · Infrastructure · Parent control hold · Withhold the item-direction comparison. An instrument failure gives no human signal. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-POLARITY-TRANSFER.md).
+
+## W21-CONE-BRIDGE-mess-cal · Source hold
+
+Is the newly received recording set large enough to stand alone? Compare the verified provider roster to the primary contribution minimum without exposing any small counts.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The speaker roster is below the standalone floor. |
+| Human contrasts | 0 |
+
+Use only as an external target if a parent qualifies. Preserve the separate optional transfer.
+
+**Curator roll-up.** Instruments · Is the newly received recording set large enough to stand alone? · Infrastructure · Source hold · Use only as an external target if a parent qualifies. Preserve the separate optional transfer. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CONE-BRIDGE-mess-cal.md).
+
+## W21 · Archive and channel reconciliation
+
+Can the three promotions and the official AMI recordings be reconciled without importing any supplemental channels? Verify each status and promoted entry against the original readback, match official channels through the manual roster, and recover connected groups before restricting coverage.
+
+Structural receipts on W only. None of these counts measures an effect.
+
+| Inventory | Verified scope |
+|---|---:|
+| R51 dispositions | 7 of 7 |
+| R51 promotions bound | 3 of 3 |
+| Official AMI channels | 288 of 288 |
+| AMI components represented | 32 of 34 |
+| External TESS waveforms | 2,800 of 2,800 |
+
+The archive index changed while the individual package entries stayed fixed. Full-channel coverage of a partial edition does not certify turn alignment. Keep the clock, control and disclosure checks separate.
+
+**Curator roll-up.** Instruments · Do the approved recordings match the roster? · Infrastructure · Every official channel mapped · Retain the complete speaker graph · Verify timing · No theory change · No action needed · [Readback](results/phase_2_4_stage_15/WEEK21/SUPPORT_CHECKS.json).
+
+## W21-MODEL-FINAL-c2-cal · Calibration hold
+
+Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? Fixed 0.55 contrast deviation and a linear criterion plant, with signed post-key halo and held people. Aspect-only inputs cannot certify an item-split permutation.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 33 |
+| Second null | 21 |
+| Low | 100 |
+| Middle | 184 |
+| High | 199 |
+
+Calibration hold. Withhold this human comparison. No population inference. The missing raw item sham remains a separate hold.
+
+**Curator roll-up.** Instruments · Can the aspect split be detected beyond broad traits and a two-dimensional social rotation? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. The missing raw item sham remains a separate hold. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-MODEL-FINAL-c2-cal.md).
+
+## W21-CONE-BRIDGE-ami-cal · Calibration hold
+
+Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? Use held ticks and independent speaker groups. Check cloud support and stranger yokes. All held ticks enter the support test. Each damped map must keep residual carrier energy below 0.15 on all panels.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 6 |
+| Second null | 9 |
+| Low | 20 |
+| Middle | 94 |
+| High | 176 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CONE-BRIDGE-ami-cal.md).
+
+## W21-CONE-BRIDGE-c3b-cal · Calibration hold
+
+Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? Use held ticks and independent speaker groups. Check cloud support and stranger yokes. All held ticks enter the support test. Each damped map must keep residual carrier energy below 0.15 on all panels.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 13 |
+| Second null | 10 |
+| Low | 18 |
+| Middle | 90 |
+| High | 174 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CONE-BRIDGE-c3b-cal.md).
+
+## W21-CARE-STAKE-casino-cal · Calibration hold
+
+Does the instrument distinguish a partner floor from common positivity and fixed additive concern? Hold out complete clusters. Test the self-only and equal-weight competitors, with a floor interaction.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 1 |
+| Second null | 1 |
+| Low | 15 |
+| Middle | 61 |
+| High | 140 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Does the instrument distinguish a partner floor from common positivity and fixed additive concern? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CARE-STAKE-casino-cal.md).
+
+## W21-CONE-BRIDGE-candor-cal · Calibration hold
+
+Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? Use held ticks and independent speaker groups. Check cloud support and stranger yokes. All held ticks enter the support test. Each damped map must keep residual carrier energy below 0.15 on all panels.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 13 |
+| Second null | 12 |
+| Low | 19 |
+| Middle | 156 |
+| High | 193 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CONE-BRIDGE-candor-cal.md).
+
+## W21-CONE-BRIDGE-ravdess-cal · Calibration hold
+
+Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? Use held ticks and independent speaker groups. Check cloud support and stranger yokes. All held ticks enter the support test. Each damped map must keep residual carrier energy below 0.15 on all panels.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 9 |
+| Second null | 11 |
+| Low | 17 |
+| Middle | 89 |
+| High | 178 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CONE-BRIDGE-ravdess-cal.md).
+
+## W21-CONE-BRIDGE-tess-cal · Calibration hold
+
+Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? Use held ticks and independent speaker groups. Check cloud support and stranger yokes. All held ticks enter the support test. Each damped map must keep residual carrier energy below 0.15 on all panels.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 10 |
+| Second null | 10 |
+| Low | 23 |
+| Middle | 149 |
+| High | 196 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can a discrete speech structure and its lexical transfer be distinguished from a continuous cloud and yoked voices? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-CONE-BRIDGE-tess-cal.md).
+
+## W21-WASH-TREE-twostep-cal · Calibration cleared
+
+Does the instrument distinguish surprise-related history loss from temperature and slow drift? Held-out contiguous blocks, prior surprise and separate nuisance rivals. Use one estimate per simulated participant. The synthetic participants use the three-run file layout only. A person-level crosswalk is unverified.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 0 |
+| Second null | 0 |
+| Low | 185 |
+| Middle | 200 |
+| High | 200 |
+
+Calibration cleared. Independent disclosure and admission checks still apply.
+
+**Curator roll-up.** Instruments · Does the instrument distinguish surprise-related history loss from temperature and slow drift? · Infrastructure · Calibration cleared · Independent disclosure and admission checks still apply. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-WASH-TREE-twostep-cal.md).
+
+## W21-OSCILLATE-crema-cal · Calibration hold
+
+Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? Separate channels with held participants, drift and a single fading state as nulls. Both switching and overlap must recover.
+
+Instrument calls out of 200 synthetic panels per condition.
+
+| Condition | Calls |
+|---|---:|
+| First null | 7 |
+| Second null | 0 |
+| Low | 0 |
+| Middle | 0 |
+| High | 8 |
+| Second plant low | 6 |
+| Second plant middle | 3 |
+| Second plant high | 6 |
+
+Calibration hold. Withhold this human comparison. No population inference.
+
+**Curator roll-up.** Instruments · Can switching and sustained overlap be distinguished from continuous drift and a single fading mood? · Infrastructure · Calibration hold · Withhold this human comparison. No population inference. · Retain control decision · No public theory change · No curator action · [Report](docs/exchange/r48/W21-OSCILLATE-crema-cal.md).
+
+## W21-MODEL-FINAL · Withheld
+
+Can the ten-aspect model be evaluated against broader alternatives? Require a passing independent 200-panel bank for each source. Recount both nulls and the ordered recovery sequence on all six sources.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | No cohort qualified. Withhold this lead in the fixed family of five. |
+| Human contrasts | 0 |
+
+No human estimate or bound. This does not falsify the ten-aspect account.
+
+**Curator roll-up.** Instruments · Can the ten-aspect model be evaluated against broader alternatives? · Infrastructure · Withheld · No human estimate or bound. This does not falsify the ten-aspect account. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-MODEL-FINAL.md).
+
+## W21-EXT-DOMAIN-SURGERY · Trigger absent
+
+Is a separate non-social domain comparison triggered? Check for a measured full-model gain below the registered margin on an admitted cohort.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | There was no eligible full-model gain. A failed calibration cannot trigger the branch. |
+| Human contrasts | 0 |
+
+No domain test or step-down decision.
+
+**Curator roll-up.** Instruments · Is a separate non-social domain comparison triggered? · Infrastructure · Trigger absent · No domain test or step-down decision. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-DOMAIN-SURGERY.md).
+
+## W21-EXT-CIRCUMPLEX-ANGLE · Withheld
+
+Can an independent social rotation be estimated? Check the six model controls and the availability of independently keyed social axes in diary 0041.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | None of the six model sources qualified. The diary does not supply the missing trait key. |
+| Human contrasts | 0 |
+
+No rotation estimate. Do not substitute a diary-only angle.
+
+**Curator roll-up.** Instruments · Can an independent social rotation be estimated? · Infrastructure · Withheld · No rotation estimate. Do not substitute a diary-only angle. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-CIRCUMPLEX-ANGLE.md).
+
+## W21-CONE-BRIDGE-icsi-cal · Source hold
+
+Can the ICSI speakers support independent meeting folds? Recover the graph before restricting media. Verify the assigned individual channels against the meeting headers.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | Connected groups fall below the required floor. Header agreement is also incomplete. |
+| Human contrasts | 0 |
+
+Keep timing separate from extraction. No assignment of a returning speaker to two folds.
+
+**Curator roll-up.** Instruments · Can the ICSI speakers support independent meeting folds? · Infrastructure · Source hold · Keep timing separate from extraction. No assignment of a returning speaker to two folds. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CONE-BRIDGE-icsi-cal.md).
+
+## W21-EXT-CARE-LAG · Source hold
+
+Can the next same-day report be identified in 0046? Compare the released day and beep fields with the documented diary clock.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | There is no authenticated prior-report order or day boundary. |
+| Human contrasts | 0 |
+
+Hold this extension unless a documented clock becomes available. Preserve the separate synthetic control.
+
+**Curator roll-up.** Instruments · Can the next same-day report be identified in 0046? · Infrastructure · Source hold · Hold this extension unless a documented clock becomes available. Preserve the separate synthetic control. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-CARE-LAG.md).
+
+## W21-EXT-CATAN-FLOOR · Source hold
+
+Can an offer be linked to a unique responder floor? Require a verified addressee, resource assignment and the registered successor for each scored proposal.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The retained C4 documentation does not resolve ambiguous recipients or certify a successor or resource assignment for those offers. |
+| Human contrasts | 0 |
+
+Do not assign the next observed speaker as the counterparty. A verified proposal key and allocation rule are needed.
+
+**Curator roll-up.** Instruments · Can an offer be linked to a unique responder floor? · Infrastructure · Source hold · Do not assign the next observed speaker as the counterparty. A verified proposal key and allocation rule are needed. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-CATAN-FLOOR.md).
+
+## W21-CONE-BRIDGE-seamless-cal · Source hold
+
+Does the full T35 selection have a verified speaker frame? Reconstruct the original 106 pairs from the task dictionary, take both annotation types once per file and check all 1,200 additional dyads against the complete graph.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The task pairs reproduce. The participant table still lacks exact speaker keys, so joint membership cannot be certified. |
+| Human contrasts | 0 |
+
+No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition.
+
+**Curator roll-up.** Instruments · Does the full T35 selection have a verified speaker frame? · Infrastructure · Source hold · No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CONE-BRIDGE-seamless-cal.md).
+
+## W21-OSCILLATE-seamless-cal · Source hold
+
+Does the full T35 selection have a verified speaker frame? Reconstruct the original 106 pairs from the task dictionary, take both annotation types once per file and check all 1,200 additional dyads against the complete graph.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The task pairs reproduce. The participant table still lacks exact speaker keys, so joint membership cannot be certified. |
+| Human contrasts | 0 |
+
+No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition.
+
+**Curator roll-up.** Instruments · Does the full T35 selection have a verified speaker frame? · Infrastructure · Source hold · No extraction or human evaluation. Reopen only on a same-edition identity or scope record and a verified historical partition. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-OSCILLATE-seamless-cal.md).
+
+## W21-CONE-BRIDGE · Withheld
+
+Can a qualified acoustic basis be carried into a conversation? Require the registered continuous-cloud and yoked controls on the eligible frame before transfer.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | No Week 21 acoustic source qualified for the bridge. The separate Week 20 banks remain active. |
+| Human contrasts | 0 |
+
+No inference about human speech categories. Preserve the separate Week 20 results and all five Week 21 positions.
+
+**Curator roll-up.** Instruments · Can a qualified acoustic basis be carried into a conversation? · Infrastructure · Withheld · No inference about human speech categories. Preserve the separate Week 20 results and all five Week 21 positions. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CONE-BRIDGE.md).
+
+## W21-OSCILLATE · Withheld
+
+Can alternating dominance be distinguished from simultaneous affect? Review the separate diary and vocal banks and require two channels on the same person and occasion.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | None of the available cohorts met all control and measurement requirements. |
+| Human contrasts | 0 |
+
+Withhold this position. The evidence cannot distinguish switching from sustained overlap in people.
+
+**Curator roll-up.** Instruments · Can alternating dominance be distinguished from simultaneous affect? · Infrastructure · Withheld · Withhold this position. The evidence cannot distinguish switching from sustained overlap in people. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-OSCILLATE.md).
+
+## W21-CONE-SCRUB-LADDER · Withheld
+
+Can a transformation be chosen on qualified training data? Keep the four predeclared arms. Require low word leakage and validated unselected-tick support.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | No trained Week 21 source cleared the required controls. |
+| Human contrasts | 0 |
+
+No human transfer. Keep speech recordings on W.
+
+**Curator roll-up.** Instruments · Can a transformation be chosen on qualified training data? · Infrastructure · Withheld · No human transfer. Keep speech recordings on W. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CONE-SCRUB-LADDER.md).
+
+## W21-EXT-CONE-GRAMMAR · Withheld
+
+Does speech add predictive information beyond the words? Require a qualified source, aligned speech and a disjoint lexical comparison.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | No trained Week 21 source cleared the required controls. |
+| Human contrasts | 0 |
+
+No human transfer. Keep speech recordings on W.
+
+**Curator roll-up.** Instruments · Does speech add predictive information beyond the words? · Infrastructure · Withheld · No human transfer. Keep speech recordings on W. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-CONE-GRAMMAR.md).
+
+## W21-OPT-mess-bridge · Withheld
+
+Can MESS be used as an external target? Check promotion separately from independent eligibility and transfer support.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | No trained Week 21 source cleared the required controls. |
+| Human contrasts | 0 |
+
+No human transfer. Keep speech recordings on W.
+
+**Curator roll-up.** Instruments · Can MESS be used as an external target? · Infrastructure · Withheld · No human transfer. Keep speech recordings on W. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-OPT-mess-bridge.md).
+
+## W21 · Source reconciliation and first-response audit
+
+Can the intended controls use the original task, participant and schedule definitions? Rebuild the task pairs and importer keys from the archived editions. Compare coverage rules before any evaluation. Count only observations at the corresponding structural gate.
+
+| Gate | Quantity |
+|---|---:|
+| Task-selected improvised sides | 212 |
+| Distinct proposed sides after deduplication | 4,275 |
+| Historical first responses after the raw timing filter | 14,731 |
+| First responses in the preparation window | 5,548 |
+| Two-step contributors shared with the earlier full release | 189 |
+
+Two-step passes the provider-level grouping and joint history check. The forced horizon has different timing support from its historical reference. T35 remains blocked by unverified speaker coverage. No evidence of a psychological effect follows.
+
+**Curator roll-up.** Instruments · Can the identities and timings be reproduced? · Infrastructure · The historical sample is recovered · Preserve the separate preparation window · Qualify observable clocks · No theory change · No action needed · [Source reconciliation](results/phase_2_4_stage_15/WEEK21/SOURCE_RECONCILIATION.md).
+
+## W21-CARE-STAKE · Withheld
+
+Can perceived partner distress improve the prediction of own satisfaction beyond both registered rivals? Require both the cohort control and a valid comparator. Check the release clock independently of the public item list.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | The 0046 control passed, but the first rival needs verified prior own affect. No eligible previous report is documented. Other cohorts failed calibration or access. |
+| Human contrasts | 0 |
+
+Withhold the lead within the fixed five. A documented chronology and full contributor history are required for the diary.
+
+**Curator roll-up.** Instruments · Can perceived partner distress improve the prediction of own satisfaction beyond both registered rivals? · Infrastructure · Withheld · Withhold the lead within the fixed five. A documented chronology and full contributor history are required for the diary. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-CARE-STAKE.md).
+
+## W21 · Two-step order check
+
+Does reversing an artificial roster preserve all held differences? On a constructed 18-group problem, reverse the roster, refit all folds and undo the permutation. An exact dependence among planning, history and shock can change the ridge basis when pivot norms tie.
+
+| Constructed diagnostic | Maximum absolute change |
+|---|---:|
+| Original held gains | 0.0000337085 |
+| Required maximum | strictly below 0.00000001 |
+| Canonical representation | below the required maximum |
+
+The original timing bank cleared its synthetic bands, but a separate fixture failed. Keep it diagnostic and require fresh canonical checks before opening either behavioral fit. Removing one redundant term leaves the common planning adjustment intact. The lagged-time estimate is not a pupil measurement.
+
+**Curator roll-up.** Instruments · Is the comparison independent of row order? · Infrastructure · Original basis was unstable · Require canonical coordinates · Repeat both controls · No theory change · No curator action · [Basis identity](docs/design/stage-15/week21/TWOSTEP_BASIS.md).
+
+## W21-EXT-RAGE-NARROWING · Source hold
+
+Can a verified conflict episode moderate how a partner’s shortfall predicts later satisfaction? Review the negotiation control and inspect only the column dictionaries of the two hassles tables and three daily perception samples.
+
+Source disposition before any human comparison.
+
+| Check | Result |
+|---|---|
+| Admission | CaSiNo did not qualify. The coupled diaries measure closeness or affect and perception without the required linked shortfall and later satisfaction criterion. |
+| Human contrasts | 0 |
+
+Do not substitute closeness or negative affect for satisfaction. A qualifying matched endpoint would be needed.
+
+**Curator roll-up.** Instruments · Can a verified conflict episode moderate how a partner’s shortfall predicts later satisfaction? · Infrastructure · Source hold · Do not substitute closeness or negative affect for satisfaction. A qualifying matched endpoint would be needed. · Preserve the gate · No public theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-RAGE-NARROWING.md).
+
+## W21-BIND · Source and audio inventory
+
+Do the approved inputs match the commissioned scope? Reconstruct each strided channel list and check the source digest, sample header, permitted stereo handling and product checksum. The rows count assigned files. They are not counts of speakers or aligned conversations.
+
+| Source | Files checked |
+|---|---:|
+| Official AMI only | 288 |
+| Assigned ICSI | 468 |
+
+No release of audio or physiological data. Keep only the sources with separately verified history and usable control banks.
+
+**Curator roll-up.** Instruments · Is the complete authorized inventory accounted for? · Infrastructure · Six audio shards verified · Keep time and speaker checks separate · Check eligible cohorts · No theory change · No action needed · [Report](docs/exchange/r48/W21-BIND.md).
+
+## W21-EXT-FORCED-HORIZON · Preparation time after remapping
+
+Does a newly correct response overtake the practiced one as more preparation becomes available? Use all first responses in the registered preparation window, with desired onset subtracted. Recover the old target from visits 1–24 and compare it with the target in visits 25 and 26. Fit the current-minus-old response contrast per person. Give each person equal weight. Both endpoint signs passed and the fitted crossing and simultaneous interval fall inside common support. The 14,731 historical raw reaction-time observations are a separate loader check.
+
+Estimates across the same 14 participants with 95% intervals from 2,000 whole-person draws. The crossing inverts the joint band. Accuracy uses percentiles.
+
+| Quantity | Responses | Estimate | Lower | Upper |
+|---|---:|---:|---:|---:|
+| New over old crossing, ms | 2749 | 298.156653 | 225.609760 | 371.346131 |
+| Unchanged accuracy | 2799 | 0.785410 | 0.740328 | 0.825670 |
+
+The independent implementation reproduced both groups and estimates within 1.71e-13. This is a descriptive crossing in one task. The physiological mechanism remains open. Keep this outside the five. Scope tags · behavioral · preparation · first response · activation unavailable.
+
+**Curator roll-up.** Action timing · When does the new key overtake the practiced key? · Narrows · The fitted transition was near 298 ms · Applies to the registered task clock · Preserve the timing definition · Public theory unchanged · No decision needed · [Report](docs/exchange/r48/W21-EXT-FORCED-HORIZON.md).
+
+## Week 21 · Two-step control checks after the basis correction
+
+Does the corrected specification preserve detection when the slower state is hidden? Repeat the fixed draws and masks, using the same identified features in every row order. Recount all 40 chunks per bank independently.
+
+Calls per 200 simulated panels in each condition. The two nulls test temperature and drift. The last three columns increase the planted reset.
+
+| Control | Temperature | Drift | Low | Middle | High |
+|---|---:|---:|---:|---:|---:|
+| Latent state | 0 | 0 | 185 | 200 | 200 |
+| Behavioral speed only | 0 | 0 | 188 | 200 | 200 |
+
+Both corrected two-step controls cleared the original thresholds after removing the exactly redundant interaction. Retain the earlier streams as diagnostics and require independent estimator replay.
+
+**Curator roll-up.** Instruments · Does calibration survive the column correction? · Infrastructure · Both banks passed · The behavioral comparison is eligible · Verify the full estimator independently · No public claim · No action needed · [Correction](docs/design/stage-15/week21/TWOSTEP_BASIS.md).
+
+## W21-EXT-SURPRISE-PLACEBO · Alignment control
+
+Is a score for attenuation at the preceding event stronger than the same score shifted one trial ahead? Cross-fit nuisance-only choice models by visit. Contrast lag-weighted residual alignment under the two clocks after making predictions. Keep each person's trials together. Only simulated choices enter the timing bank.
+
+Timing detections per 200 panels. Count both tails under each null and require the intended direction for recovery.
+
+| Temperature | Slow drift | Dose 0.20 | Dose 0.30 | Dose 0.45 |
+|---:|---:|---:|---:|---:|
+| 2 | 3 | 23 | 72 | 165 |
+
+The two timing controls made 2 and 3 false calls in 200 panels each. Ordered recovery was 23, 72 and 165 out of 200. The middle dose required 185. Do not score the human timing companion. The primary comparison uses its own control and replay. This concerns measurement sensitivity. No inference about the timing of decisions follows.
+
+**Curator roll-up.** Instruments · Can the method locate the feedback time? · Infrastructure · Middle recovery fell short · Temporal specificity unresolved · Preserve the held companion · No theory change · No action needed · [Report](docs/exchange/r48/W21-EXT-SURPRISE-PLACEBO.md).
+
+## W21-WASH-TREE · Predicting the next choice after unexpected feedback
+
+Does a selective reset of older choices improve prediction beyond both general response gain with immediate slowing and slow latency drift? Fit the corrected behavioral logistic models on two complete runs and predict the third. Recalculate all training scales and fits for 2,000 draws of whole people. Six consecutive responses must precede each scored choice in the same run. All 189 original participants contributed 41,259 held decisions. The surprise variable combines previous rare transition and no reward. There was no pupil recording. Tags · human behavior · next choice · W-only noncommercial research · activation unmeasured.
+
+Paired mean held gains in nats per decision with 95% studentized intervals and unadjusted two-sided probabilities. Higher favors the selective reset.
+
+| Rival | Gain | Lower | Upper | Probability |
+|---|---:|---:|---:|---:|
+| Global response gain and slowing | -3.44491494814e-05 | -0.00015944301021 | 0.000231617696563 | 0.683658170915 |
+| Slow speed drift | 0.000787544943934 | 0.000393369705588 | 0.00139462620061 | 0.007996001999 |
+
+**Missed.** Both rivals were required. The larger probability was 0.683658170915. With all five positions retained, the corrected probability was 1. The lag coefficient had the intended sign. The independent frequency-weighted replay matched all masks, gains, uncertainty estimates and studentized pivots within 1.094e-12. The linked table retains the fixed-prediction diagnostic. The unavailable tests count as one solely for multiplicity. The study cannot identify selective erasure of older choices, preserved planning or a drug effect.
+
+**Curator roll-up.** Action selection · Does surprise selectively erase older choices? · Narrows · General gain and slowing remained competitive · The fitted preference for reset depends on the rival · Preserve both rivals · No new mechanism claim · No decision needed · [Checked report](docs/exchange/r48/W21-WASH-TREE.md).
+
+## Week 21 · Deep control prefix reconciliation
+
+Would the initial simulated choices and partner ratings remain detectable at greater depth? Recheck 30 packs with 90 disjoint 20-panel slices for each source, retaining the initial 200. Rebuild both counts from all sealed chunks. Compare the four depth decisions with the end receipt.
+
+Synthetic calls at each cumulative depth for two nulls and three ordered doses. Each row counts the stated number of panels per world.
+
+| Original instrument | Panels | First null | Second null | Low | Middle | High |
+|---|---:|---:|---:|---:|---:|---:|
+| Two-step original | 1000 | 0 | 0 | 935 | 1000 | 1000 |
+| Two-step original | 2000 | 0 | 0 | 1871 | 2000 | 2000 |
+| Diary 0046 | 1000 | 0 | 0 | 1000 | 1000 | 1000 |
+| Diary 0046 | 2000 | 0 | 0 | 2000 | 2000 | 2000 |
+
+Both original streams retained their constructed calls under the registered checks. The original choice basis remains diagnostic. The diary still lacks a verified prior report. Recount the corrected behavioral and latent controls independently before resolving R1.
+
+**Curator roll-up.** Instruments · Do the original controls hold up at greater depth? · Infrastructure · Both retained their bands · No added human evidence · Complete corrected streams · No theory change · No decision needed · [Recount](results/phase_2_4_stage_15/WEEK21/R1_INITIAL_RECOUNT.json).
+
+## W21-R1 · Passed in simulation
+
+Did the four qualifying instruments retain sensitivity at both deeper checkpoints? The prediction was ordered recovery with few false calls at each depth.
+
+**Method.** Rebuild each bank from its original prefix and every ordered continuation slice. Verify the 60 distinct pack receipts. Never pool original and corrected streams.
+
+Calls by instrument and condition. The second checkpoint includes the first.
+
+| Instrument | Panels per condition | First null | Second null | Low dose | Middle dose | High dose |
+|---|---|---|---|---|---|---|
+| Original choices | 1000 | 0 | 0 | 935 | 1000 | 1000 |
+| Original choices | 2000 | 0 | 0 | 1871 | 2000 | 2000 |
+| Diary 0046 | 1000 | 0 | 0 | 1000 | 1000 | 1000 |
+| Diary 0046 | 2000 | 0 | 0 | 2000 | 2000 | 2000 |
+| Revised latent state | 1000 | 0 | 0 | 935 | 1000 | 1000 |
+| Revised latent state | 2000 | 0 | 0 | 1871 | 2000 | 2000 |
+| Revised measured speed | 1000 | 0 | 0 | 956 | 1000 | 1000 |
+| Revised measured speed | 2000 | 0 | 0 | 1913 | 2000 | 2000 |
+
+All four instruments cleared both depths. Neither null triggered a call. Every middle and high dose was detected across all four banks. The original choice simulation is diagnostic. Diary 0046 still lacks a verified prior report. No revised stream replaces the behavioral comparison. Week 20 acoustic continuations are tracked separately.
+
+**Curator roll-up.** Instruments · Did the four qualifying instruments retain sensitivity at both deeper checkpoints? · Infrastructure · Every tested bank cleared both depth checks · The original choice simulation is diagnostic. Diary 0046 still lacks a verified prior report. No revised stream replaces the behavioral comparison. Week 20 acoustic continuations are tracked separately. · Keep the behavioral and simulated scopes separate · No new theory claim · No decision needed · [Report](docs/exchange/r48/W21-R1.md).
+
+## W21-R2 · Withheld
+
+Could the speech transfer comparison expand to the planned connected sample? Expansion required a qualified training source and a complete connected speaker frame.
+
+**Method.** Verify every original control decision and the connected speaker requirement before expanding the corpus.
+
+Transfer eligibility. Zero sides means no new extraction.
+
+| Speech controls | Qualified | New sides |
+|---|---|---|
+| 6 | 0 | 0 |
+
+None of the 6 speech controls qualified. The speaker frame remains incomplete. No expansion ran. No population effect can be inferred from an admission failure.
+
+**Curator roll-up.** Instruments · Could the speech transfer comparison expand to the planned connected sample? · Infrastructure · No source qualified for training · No population effect can be inferred from an admission failure. · Keep the expansion closed · No new theory claim · No decision needed · [Report](docs/exchange/r48/W21-R2.md).
+
+## W21-R3 · Withheld
+
+Which sources could support a parameter sweep? Every sweep required a calibrated and correctly keyed parent.
+
+**Method.** Verify the frozen control decisions and source keys for every route. Exclude a route if either requirement fails.
+
+Candidate values and source eligibility. No grid fit was admitted.
+
+| Grid | Values | Source routes | Eligible |
+|---|---|---|---|
+| Social rotation | 19 | 5 | 0 |
+| Carrier removal | 11 | 4 | 0 |
+| Partner weight | 16 | 3 | 0 |
+
+No source qualified for a sweep. Ten routes failed calibration, one lacked a trait key and one lacked a verified earlier report. The number of candidate values gives no evidence for or against a parameter effect.
+
+**Curator roll-up.** Instruments · Which sources could support a parameter sweep? · Infrastructure · All grids stayed closed · The number of candidate values gives no evidence for or against a parameter effect. · Preserve the parent decisions · No new theory claim · No decision needed · [Report](docs/exchange/r48/W21-R3.md).
+
+## W21-R4 · Agreement on constructed inputs
+
+Do the second implementations reproduce the registered component calculations? All numerical discrepancies must be below 10⁻⁸ and categorical decisions must agree.
+
+**Method.** Run the primary and alternate calculations on identical generated inputs. Reject shape changes, nonfinite values, a difference at or above the limit, or any changed categorical decision.
+
+Component comparisons across the same synthetic cases. No population interval applies.
+
+| Component | Constructed cases | Largest absolute difference |
+|---|---|---|
+| Partner comparison | 12 | 1.72084568817e-15 |
+| Carrier removal | 12 | 2.6645352591e-15 |
+| Diary dynamics | 12 | 8.21565038223e-15 |
+| Trait comparison | 12 | 1.61648472385e-13 |
+| Speech transfer | 12 | 1.2963588536e-14 |
+| Choice history | 12 | 4.71844785466e-16 |
+
+All six comparisons agreed across the twelve inputs. The largest absolute discrepancy was 1.616e-13. These checks exercise numerical components. Only two eligible behavioral analyses received independent replay on human data.
+
+**Curator roll-up.** Instruments · Do the second implementations reproduce the registered component calculations? · Infrastructure · Independent calculations agreed within tolerance · These checks exercise numerical components. Only two eligible behavioral analyses received independent replay on human data. · Retain the distinction between fixtures and human replay · No new theory claim · No decision needed · [Report](docs/exchange/r48/W21-R4.md).
+
+## W21-CHECK21 · Replay verified
+
+Do independent behavioral analyses agree under the original disclosure and five-test correction rules? The prediction was agreement below 10⁻⁸ with unchanged whole-person membership and the same Holm decisions.
+
+**Method.** Check the aggregate table digests against independent replays, compare whole-population disclosure partitions and recalculate multiplicity across five fixed positions.
+
+Checked human analyses. Each study uses its entire approved population. Only the behavioral lead enters Holm.
+
+| Study | Whole cohort | Refits | Largest absolute difference | Family role |
+|---|---|---|---|---|
+| W21-WASH-TREE | 189 | 2000 | 1.09423581307e-12 | Primary |
+| W21-EXT-FORCED-HORIZON | 14 | 2000 | 1.70530256582e-13 | Separate companion |
+
+Both behavioral replays matched. The largest absolute difference was 1.094e-12. All five adjusted probabilities were one. The behavioral lead missed and four leads remain withheld. Agreement verifies computation. The original pooled estimates and intervals remain in the two linked reports. Unavailable tests provide no evidence of absence.
+
+**Curator roll-up.** Instruments · Do independent behavioral analyses agree under the original disclosure and five-test correction rules? · Infrastructure · Both behavioral replays agreed · Agreement verifies computation. The original pooled estimates and intervals remain in the two linked reports. Unavailable tests provide no evidence of absence. · Retain every unavailable primary position · No new theory claim · No decision needed · [Report](docs/exchange/r48/W21-CHECK21.md).
+
+### S15-W20-DERIVE-1-a2-cal · Acoustic recovery and S15-W20-DERIVE-1-a2 · Speaker eligibility
+
+**Hypothesis.** Stronger planted directions should be at least as easy to detect as weaker ones. Only a passing instrument can test whether the directions and gaps between them recur in unseen speakers.
+
+**METHOD.** The workstation independently recounted all 1,600 synthetic checkpoints in the EmoGator v2 clip layout using the [registered doses and controls](docs/design/stage-15/week20/GEOMETRY.md). The Spark run received dimensions only. The source projection stayed on the workstation.
+
+Each entry counts detections among 200 artificial panels for the indicated signal. The two nulls had no planted dose.
+
+| Input | No signal | Dose 0.15 | Dose 0.25 | Dose 0.40 |
+|---|---:|---:|---:|---:|
+| Smooth null | 0 | — | — | — |
+| Shuffled null | 0 | — | — | — |
+| Sparse mixture | — | 0 | 200 | 199 |
+| Single direction | — | 174 | 200 | 200 |
+
+**Verdict.** At most 10 calls per null and 18 combined. Both series must reach 185 at the middle dose and never decline. Residual nuisance cosine below 0.10. The observed cosine was zero. One sparse panel detected at the middle dose was missed at the highest dose, with no gains in the opposite direction. The detector failed the required ordering. [Independent recount](results/phase_2_4_stage_15/WEEK20/GEOMETRY02_A2_RECOUNT.json) · [Calibration report](docs/exchange/r48/W20-DERIVE-1-a2-cal.md).
+
+**Meaning.** [Speaker evaluation](docs/exchange/r48/W20-DERIVE-1-a2.md) is withheld. The instrument check provides no evidence for or against a human effect. The other acoustic controls retain their own gates and the five protected family positions remain fixed.
+
+**Curator roll-up.** Instruments · Does recovery hold as the artificial signal grows? · Infrastructure · Sparse recovery slipped by one panel · Human generalization remains untested · Exclude this source from deeper continuation and dependent transfers · No new theory claim · No decision needed · [Report](docs/exchange/r48/W20-DERIVE-1-a2-cal.md).
+
+### S15-W20-DERIVE-1-c3-cal · Calibration for the VIVAE speaker comparison
+
+**Hypothesis.** If the detector can recognize planted structure, stronger directions should be at least as easy to recover as weaker ones, with few detections under smooth or shuffled inputs.
+
+**METHOD.** Spark B simulated the dimensions of the [VIVAE layout](https://zenodo.org/records/4066235). The workstation independently counted every checkpoint against the [registered decision](docs/design/stage-15/week20/GEOMETRY.md) and matched the source manifest. Recordings stayed on the workstation.
+
+Each entry gives detections among 200 artificial panels for one condition. Only the planted inputs have doses.
+
+| Input | No signal | Dose 0.15 | Dose 0.25 | Dose 0.40 |
+|---|---:|---:|---:|---:|
+| Smooth null | 0 | — | — | — |
+| Shuffled null | 0 | — | — | — |
+| Sparse mixture | — | 16 | 200 | 200 |
+| Single direction | — | 200 | 200 | 200 |
+
+**Verdict.** Calibration passed. The null counts were below both the individual ceiling of 10 and the combined ceiling of 18. Both planted series met the middle-dose minimum of 185 and neither declined. The largest residual nuisance cosine was zero, below 0.10. [Recount](results/phase_2_4_stage_15/WEEK20/GEOMETRY02_C3_RECOUNT.json) · [Seven-part report](docs/exchange/r48/W20-DERIVE-1-c3-cal.md).
+
+**Meaning.** The C3 detector qualified for its own comparison. The registered test on human voices still requires independent replay and release review. These simulations provide no estimate of speaker behavior or support for a particular emotion label.
+
+**Curator roll-up.** Instruments · Can the detector distinguish both planted signals from unstructured controls? · Infrastructure · Both series met the recovery rule · The source-specific evaluation can proceed · Verify the ordered reserves and independent replay · No new theory claim · No decision needed · [Report](docs/exchange/r48/W20-DERIVE-1-c3-cal.md).
+
+### S15-W20-DERIVE-1-ravdess-cal · Calibration for the RAVDESS speech comparison
+
+**Hypothesis.** The detector should rarely find directions in smooth or shuffled inputs. It should find at least as many when the planted signal gets stronger.
+
+**METHOD.** Spark B simulated the dimensions and split design of the [RAVDESS speech archive](https://zenodo.org/records/1188976). The workstation matched all 1,604 files by digest and independently recounted each panel against the [registered rule](docs/design/stage-15/week20/GEOMETRY.md). Recordings stayed on the workstation.
+
+The table counts detections in 200 simulated panels per condition. A dash marks an inapplicable dose.
+
+| Input | No signal | Dose 0.15 | Dose 0.25 | Dose 0.40 |
+|---|---:|---:|---:|---:|
+| Smooth null | 0 | — | — | — |
+| Shuffled null | 0 | — | — | — |
+| Sparse mixture | — | 20 | 200 | 200 |
+| Single direction | — | 200 | 200 | 200 |
+
+**Verdict.** Calibration passed. Both null counts stayed below 10 and their sum stayed below 18. Both series reached at least 185 detections at the middle dose and neither declined. The maximum residual nuisance cosine was zero, below 0.10. [Recount](results/phase_2_4_stage_15/WEEK20/GEOMETRY02_RAVDESS_RECOUNT.json) · [Seven-part report](docs/exchange/r48/W20-DERIVE-1-ravdess-cal.md).
+
+**Meaning.** This qualifies the RAVDESS instrument only. Speaker estimates require independent replay and release review. These artificial directions carry no emotion labels.
+
+**Curator roll-up.** Instruments · Can the detector recover planted directions in the RAVDESS speech layout while rejecting smooth and shuffled inputs? · Infrastructure · Both planted series met the recovery rule · The detector qualified for the speech comparison · Verify the ordered reserves and independent replay · No new theory claim · No decision needed · [Report](docs/exchange/r48/W20-DERIVE-1-ravdess-cal.md).
+
+### S15-W22-BIND • Which instruments distinguish a signal from a confound?
+
+**Hypothesis.** A test worth applying to people should reject plausible alternatives and still recover a planted effect on the actual measurement layout.
+
+**Method.** Classify the English descriptions of 400 acts before opening responses. Check clocks and historical contributor partitions separately. In each complete bank use 200 panels per condition. The null limits are ten detections per control and eighteen combined. The planted effect must be recovered at least 185 times. For the personality test, balance observed items within each person's two sister groups and key direction, retain the social plane, and evaluate the same cross-fold statistic on all 100 splits. A control on an idealized layout cannot override a failure on the bound layout.
+
+The table gives the number of detections in each constructed condition, in the indicated order, out of 200. No row estimates a human effect.
+
+| Source or control | Order | Detections | Local decision |
+|---|---|---|---|
+| [C1 treatment and signed choice](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-decision-c1.md) | loss-only, scale, both | 0, 0, 200 | Qualified |
+| [Pupil and signed choice](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-decision-urai.md) | loss-only, scale, both | 0, 0, 200 | Qualified |
+| [ESCS rotation](docs/exchange/r48/W22-EXT-CIRCUMPLEX-ANGLE-cal-ext-angle-bri.md) | independent, reflection, positive | 0, 0, 200 | Qualified |
+| [Sun rotation](docs/exchange/r48/W22-EXT-CIRCUMPLEX-ANGLE-cal-ext-angle-sun.md) | independent, reflection, positive | 0, 0, 200 | Qualified |
+| [ESCS cross-key transfer](docs/exchange/r48/W22-EXT-POLARITY-TRANSFER-cal-ext-cross-bri.md) | rotation, sign-reversal, common | 0, 0, 200 | Qualified |
+| [C2b cross-key transfer](docs/exchange/r48/W22-EXT-POLARITY-TRANSFER-cal-ext-cross-c2b.md) | rotation, sign-reversal, common | 1, 0, 198 | Qualified |
+| [Sun cross-key transfer](docs/exchange/r48/W22-EXT-POLARITY-TRANSFER-cal-ext-cross-sun.md) | rotation, sign-reversal, common | 1, 0, 200 | Qualified |
+| [TZJGAT cross-key transfer](docs/exchange/r48/W22-EXT-POLARITY-TRANSFER-cal-ext-cross-tzjgat.md) | rotation, sign-reversal, common | 0, 0, 200 | Qualified |
+| [VIVAE matched positive expression](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-layout-c3-positive.md) | exchangeable, gain, separation | 0, 0, 167 | Held |
+| [SUBESCO matched speech](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-layout-c3b-spoken.md) | exchangeable, gain, separation | 0, 0, 200 | Qualified |
+| [CREMA-D matched speech](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-layout-crema-spoken.md) | exchangeable, gain, separation | 0, 0, 200 | Qualified |
+| [RAVDESS calm and happy](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-layout-ravdess-positive.md) | exchangeable, gain, separation | 0, 0, 189 | Qualified |
+| [RAVDESS calm and neutral](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-layout-ravdess-rest.md) | exchangeable, gain, separation | 8, 8, 200 | Qualified |
+| [RAVDESS matched speech](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-layout-ravdess-spoken.md) | exchangeable, gain, separation | 3, 0, 158 | Held |
+| [Original ESCS behavior mask](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-bri.md) | broad, rotated, d15, d25, d35 | 0, 0, 171, 200, 200 | Superseded |
+| [ESCS common contributor mask](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-bri-common.md) | broad, rotated, d15, d25, d35 | 0, 0, 155, 200, 200 | Qualified |
+| [Cross-informant C2b](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-c2b.md) | broad, rotated, d15, d25, d35 | 0, 0, 20, 174, 200 | Held |
+| [ESCS structural comparison](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-identify-bri.md) | broad, rotation, M1, M2, M3 | 0, 0, 200, 172, 127 | Held |
+| [LIFE structural comparison](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-identify-life.md) | broad, rotation, M1, M2, M3 | 0, 0, 200, 200, 200 | Qualified |
+| [LIFE criteria](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-life.md) | broad, rotated, d15, d25, d35 | 1, 3, 200, 200, 200 | Qualified |
+| [Combined Sun samples](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-sun.md) | broad, rotated, d15, d25, d35 | 0, 0, 102, 199, 200 | Qualified |
+| [IPIP item times](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-timers.md) | broad, rotation order, d15, d25, d35 | 17, 17, 105, 172, 196 | Held |
+| [TZJGAT item holdouts](docs/exchange/r48/W22-MODEL-5PLUS5-cal-os-tzjgat.md) | broad, rotated, d15, d25, d35 | 4, 4, 200, 200, 200 | Qualified |
+| [0019 expanded time windows](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-ot-0019.md) | negative only, drift, signed leak | 0, 0, 1 | Held |
+| [0019 registered interval](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-ot-0019-bound.md) | negative only, drift, signed leak | 0, 0, 0 | Held |
+| [0036 long report intervals](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-ot-0036-long.md) | negative only, drift, signed leak | 0, 0, 0 | Held |
+| [C1 continuous-outcome simulation](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-ot-c1.md) | negative only, drift, signed leak | 7, 0, 200 | Qualified |
+| [Pupil continuous-outcome simulation](docs/exchange/r48/W22-NE-MEANING-LEAK-cal-ot-urai.md) | negative only, drift, signed leak | 8, 0, 200 | Qualified |
+| [Split quiet reference](docs/exchange/r48/W22-BOREDOM-SEEK0-cal-ou-floor-repair1.md) | scale, extra channel, hinge | 0, 0, 200 | Qualified |
+| [Recalled episodes](docs/exchange/r48/W22-TEARS-FALSIFY-cal-ov-tears.md) | sad, arousal, surrender, blocked reverse, blocked forward | 0, 0, 129, 200, 200 | Held |
+| [RAVDESS, VIVAE and Daunay idealized layouts](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-ow-boundary.md) | ravdess-exchangeable, ravdess-gain, ravdess-signal, vivae-exchangeable, vivae-gain, vivae-signal, daunay-exchangeable, daunay-gain, daunay-signal | 0, 0, 200, 2, 2, 200, 2, 2, 167 | Partial |
+| [0046 shared occasion](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-ow-care.md) | self halo, equal, trait hinge | 0, 0, 173 | Held |
+| [Idealized speech and burst layouts](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-cal-ow-volume.md) | exchangeable, gain, signal | 0, 0, 200 | Qualified |
+
+**Verdict.** Of 33 complete calibration banks, 23 passed their designated gate, including a partly usable multi-layout screen and one superseded mask. The replacement ESCS comparison guarantees both sister groups have support under every allowed shuffle. It passed the historical partition test. The quiet-reference repair required observed baselines in both halves, and the original failed attempt remains counted. Two short timing routes lacked support. The [qualification record](docs/design/stage-15/week22/STAGE0_QUALIFICATION.md) distinguishes attempts, sources and the individual gates.
+
+**Meaning.** Only 22 prefixes continue to the deep controls. The split test and the comparison among mechanisms have different evidential requirements. Four complete leads lack a necessary measurement or qualified instrument. Their descriptive components stay separate. The [report index](results/phase_2_4_stage_15/WEEK22/ROW_STATUS.md) records the alternatives, missing prerequisites and links to each seven-part filing.
+
+**Curator roll-up.** Instruments · Which measures can reject confounds and recover known effects? · Infrastructure · Twenty-two control prefixes advance · Interpret only eligible contrasts · Verify the deeper controls and independent implementations · No new theory claim · No decision needed for the current queue · [Working return](docs/exchange/WEEK22_RETURN.md).
+
+### S15-W22-MODEL-5PLUS5 · Can the two parts of a personality trait predict different outcomes?
+
+**Hypothesis.** The registered within-trait divisions should recur across folds more strongly than alternatives with the same key directions. The two halves of the questionnaire should also transfer to one another. Four further questions concern carryover, quiet interest, tears and the details of expression.
+
+**Method.** The exact program scored signed responses on the common permutation support. It compared three non-social domains against 99 matched shuffles in each cohort. It kept all copies of a person in one fold and repeated the computation for 2,000 whole-person resamples. Independent CSV and matrix readers verified the signed key and every comparison. The original readings agreed while omitting 25 reversals. Both were discarded before release, then rechecked with signed category fixtures. The pooled comparison uses five lead positions and no substitution by a description.
+
+The following rows give the measured result, its scope and the link to the seven-part report. Brackets denote 95% bootstrap intervals for human contrasts. The simulation and verification rows report counts or numerical agreement.
+
+| Study | Reading | Estimate and scope |
+|---|---|---|
+| [S15-W22-MODEL-5PLUS5](docs/exchange/r48/W22-MODEL-5PLUS5.md) | Met for Step 1 | ESCS (n=713) 0.00461777 [0.00278415, 0.00632695] and Sun (n=706) 0.0317538 [0.0232619, 0.0395901]. Holm p=0.009995. A reproducible association does not select an architecture or demonstrate a causal mechanism. |
+| [S15-W22-EXT-POLARITY-TRANSFER](docs/exchange/r48/W22-EXT-POLARITY-TRANSFER.md) | Descriptive | ESCS (n=636) 0.00750373 [0.00531798, 0.00982522] and 0.00800301 [0.00518552, 0.0109275]. Sun (n=706) 0.0575275 [0.0488161, 0.0664786] and 0.0575187 [0.0436547, 0.0720296]. Repeated self-report and related item content may contribute to the association. |
+| [S15-W22-EXT-CIRCUMPLEX-ANGLE](docs/exchange/r48/W22-EXT-CIRCUMPLEX-ANGLE.md) | Descriptive | ESCS (n=739) 0.377655 [0.208483, 0.544254] radians. Sun (n=706) 0.441426 [0.365505, 0.523934] radians. Different anchors prevent a common-angle conclusion. |
+| [S15-W22-NE-MEANING-LEAK-c1](docs/exchange/r48/W22-NE-MEANING-LEAK-c1.md) | Descriptive | Win 0.0172003 [0.00310334, 0.0318536], error -0.0189962 [-0.0485058, 0.0105784] (n=19). Binary choices cannot establish independent variance changes, subjective meaning or neurotransmitter levels. |
+| [S15-W22-NE-MEANING-LEAK-urai](docs/exchange/r48/W22-NE-MEANING-LEAK-urai.md) | Descriptive | Win -0.0058656 [-0.0203435, 0.00732518], error 0.000257019 [-0.0189511, 0.0199639] (n=27). Binary choices cannot establish independent variance changes, subjective meaning or neurotransmitter levels. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-crema-spoken](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-crema-spoken.md) | Descriptive | Disgust minus neutral 0.134076 [0.0217071, 0.242715], balanced accuracy 0.636671 [0.617452, 0.657016] (n=91). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-c3b-spoken](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-c3b-spoken.md) | Descriptive | Disgust minus neutral 1.51015 [1.22473, 1.76131], balanced accuracy 0.906917 [0.865458, 0.941438] (n=20). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-rest](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-rest.md) | Descriptive | Calm minus neutral -0.25561 [-0.353498, -0.158137], active minus calm 1.63057 [1.54706, 1.7079] (n=24). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-positive](docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-positive.md) | Descriptive | Cosine gap 0.179949 [0.0536861, 0.309583], accuracy gap 0.0460069 [0.0234375, 0.0737847] (n=24). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-R1](docs/exchange/r48/W22-R1.md) | Mixed | 20 of 22 first gates passed at depth. LIFE had 618 and 612 false calls, TZJGAT 226 and 224 per 2,000. The voice dropout check preserves support in each selected actor and category. |
+| [S15-W22-R2](docs/exchange/r48/W22-R2.md) | Descriptive | Compassion and rule etiquette 0.173772 [0.0919071, 0.253612] (n=546). All 120 shown in registration order. The intervals are pointwise. The atlas cannot choose among four causal accounts. |
+| [S15-W22-R3](docs/exchange/r48/W22-R3.md) | Partial | Happy cosine gap with spectral features 0.304602 [0.131669, 0.485912] (24 actors). These are sensitivity descriptions. Selecting a feature subset after seeing the results would bias inference. |
+| [S15-W22-R4](docs/exchange/r48/W22-R4.md) | Verified | All eight comparisons passed. Largest discrepancy 2.16493e-15. Computational agreement cannot validate the meaning of a scale. |
+| [S15-W22-CHECK22](docs/exchange/r48/W22-CHECK22.md) | Verified | Step 1 passed at raw p=0.001999, Holm p=0.009995. Four unavailable positions stayed at one. The other four full leads remain untested. Descriptions never substitute for their missing arms. |
+
+**Verdict.** Positive for the registered aspect split in these two cohorts. The lead remains undecided on which architecture fits best. The signed-choice and speech results are descriptive. Missing measurements or inadequate controls keep the four complete leads untested.
+
+**Meaning.** Combining the two parts of a trait loses some information about reported acts and well-being. These comparisons cannot identify whether the difference reflects need weights, expected cues, or responses above and below a reference level.
+
+**Curator roll-up.** Trait structure and expression · Do distinct aspect patterns survive held folds and key reversal? · Human observations with constructed controls · The two split comparisons passed, and the architecture remains open · Keep the common support and signed keys · Await verified cross-week aggregates · No engine change · No further decision needed · [Return](docs/exchange/WEEK22_RETURN.md).

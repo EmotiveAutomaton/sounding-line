@@ -164,6 +164,69 @@ def week19_digest():
     return lines
 
 
+def checked_sections(key, data, base):
+    """Recreate a numbered Week 21 report from checked aggregate cells only."""
+    packet = data['aggregate']
+    loc = packet['receipt']
+    if not re.fullmatch(r'[A-Z0-9_-]+\.json', loc):
+        raise ValueError('Bad receipt name ' + key)
+    table = OUT / (key + '.csv')
+    seal = base / loc
+    if (hashlib.sha256(table.read_bytes()).hexdigest() != packet['table'] or
+            hashlib.sha256(seal.read_bytes()).hexdigest() != packet['pin']):
+        raise ValueError('Changed checked quantities ' + key)
+    proof = json.loads(seal.read_bytes())
+    if (proof['unit'] != key or proof['class'] != 'P' or proof['table'] != packet['table']
+            or not proof['agreement'] or not proof['maximum_difference'] < 1e-8
+            or proof['minimum_atom'] < 11 or len(packet['parts']) != 7):
+        raise ValueError('Missing independent check or disclosure proof ' + key)
+    quantities = rows_for(key, {'class': 'P'}, {})
+    if not quantities or any(int(row['size']) < 11 or row['unit'] != 'people' for row in quantities):
+        raise ValueError('Unsafe or empty aggregate ' + key)
+    items = [f"{row['quantity']} {effect(row)} ({row['size']} people, {row['observations']} observations)"
+             for row in quantities]
+    return [piece.format(quantities='. '.join(items), check=format(proof['maximum_difference'], '.3g'))
+            for piece in packet['parts']]
+
+
+def preflight_digest(week):
+    """Include reviewed local dispositions without treating them as publications."""
+    base = ROOT / f'results/phase_2_4_stage_15/WEEK{week}'
+    index = base / 'PREFLIGHT_REPORTS.json'
+    if not index.exists():
+        return []
+    rows = json.loads(index.read_text(encoding='utf8'))
+    roster = json.loads((base / 'ROW_STATUS.json').read_text(encoding='utf8'))
+    summary = ['', f'## Week {week} • Source and instrument decisions', '',
+               ('The reports distinguish independently checked behavioral estimates from synthetic control counts.' if week in (21, 22)
+                else 'Counts refer to constructed panels per world. Human estimates require separate checks.'), '',
+               '| Study | Question | Disposition | Evidence | Limit |',
+               '|---|---|---|---|---|']
+    for key, data in sorted(rows.items()):
+        if not re.fullmatch(rf'W{week}-[a-zA-Z0-9-]+', key) or roster['positions'][key][0] not in ('local', 'closed'):
+            raise ValueError('Unresolved or unregistered decision ' + key)
+        p = OUT / (key + '.md')
+        if hashlib.sha256(p.read_bytes()).hexdigest() != data['source']:
+            raise ValueError(f'Week {week} evidence changed ' + key)
+        lines = p.read_text(encoding='utf8').splitlines()
+        if not all(any(re.match(r'^(?:## )?' + str(i) + r'\. ', s) for s in lines) for i in range(1, 8)):
+            raise ValueError('Missing report section ' + key)
+        if 'released_sha256' in data:
+            if week != 22 or hashlib.sha256((base/'RELEASED.json').read_bytes()).hexdigest() != data['released_sha256']:
+                raise ValueError('Pooled table drift ' + key)
+        if 'aggregate' in data:
+            sections = checked_sections(key, data, base)
+            expected = [f'# {key} • {data["disposition"]}', ''] + [
+                f'{n}. {body}' for n, body in enumerate(sections, 1)]
+            if week != 21 or expected != lines:
+                raise ValueError('Aggregate report drift ' + key)
+        cells = [data[t] for t in ('question','disposition','summary','limit')]
+        if any('|' in v or '\n' in v for v in cells):
+            raise ValueError('Unsafe digest cell')
+        summary.append('| [%s](r48/%s.md) | %s |' % (key, key, ' | '.join(cells)))
+    return summary
+
+
 def build(check=False):
     specs = json.loads(SPECS.read_text(encoding='utf8'))
     extra=json.loads((OUT/'earlier.json').read_text(encoding='utf8'))
@@ -194,6 +257,8 @@ def build(check=False):
               if missing else 'Every inventoried earlier entry has a report.')
     digest += ['', status + ' [Earlier inventory](HELD_RESULTS_INVENTORY.md).']
     digest.extend(week19_digest())
+    for week in (20, 21, 22):
+        digest.extend(preflight_digest(week))
     expected[DIGEST] = '\n'.join(digest) + '\n'
     for path, content in expected.items():
         data = content.encode('utf8')

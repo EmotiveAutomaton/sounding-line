@@ -1,0 +1,109 @@
+{
+  "id": "OPS-W20-ACOUSTIC-READOUT",
+  "design": "ede26e04bbf79f4b99f0ca7ac58eab9339c143e60f91ed450b4a573691a0eb95",
+  "modules": {
+    "week20_acoustic_reader.py": "03841eebe99f594c43fc86641e6336c662d38d090593458800273ff540a92068",
+    "week20_acoustic_drill.py": "3bc8ea26ade87f5631ff723ad7214797fb1cdaad2a4f33d219bd011279432614"
+  },
+  "attempts": {
+    "readout-drill-c3": {
+      "reviewed": "2026-12-30T14:56:30.544908+00:00",
+      "start": "2026-12-30T14:56:32.478187+00:00",
+      "stop": "2026-12-30T14:57:10.611462+00:00",
+      "cpu_seconds": 36.171875,
+      "review": "e709d3e824306d648e4604300d8c4ef7331f7f520f9a3005ff5b57f4ec3b1fca",
+      "usage": "a6f4f1473b2e51ffc44a2b2b23670210810b8e11deb65fa8cd90ae51d6a6de32",
+      "result": "bbd0f6250d47460f110e4a285eb10bd5ba79d6cd73c6019e47614b658bd60ca6",
+      "terminal": "7dc6e18aafeccadfc2e8680e978f315185d0abf77758085a3a3da533136c42e4"
+    },
+    "readout-drill-c3b": {
+      "reviewed": "2026-12-30T14:56:30.631666+00:00",
+      "start": "2026-12-30T14:56:32.581630+00:00",
+      "stop": "2026-12-30T15:01:13.023103+00:00",
+      "cpu_seconds": 278.03125,
+      "review": "daa6d8c513b38532339731a17e6d0a7fe894f89ed3c0f4285dad49083575e325",
+      "usage": "0f6dc7e5d20acf026b2d68d8592e93a73e8d5ecd488bcf7ad54cd5329ccc29cb",
+      "result": "48d6efd3902b0d9be61fabf219556440f80c9c781c229c230480d0ae11a39a6e",
+      "terminal": "f3bca35a6d07bdb9c3c83be6eb2f8999044a841aa7fae03bb4c9692ec850bb18"
+    },
+    "readout-drill-ravdess": {
+      "reviewed": "2026-12-30T14:56:30.715659+00:00",
+      "start": "2026-12-30T14:56:32.696274+00:00",
+      "stop": "2026-12-30T14:57:44.906502+00:00",
+      "cpu_seconds": 69.5625,
+      "review": "8f9fd6672ce6dda9953013580b7741d08934a94c31dbe8d6af5299dbd2656ce0",
+      "usage": "ebdcc5bb0f1ca883b06c7d43c9761a64e1c43efdf79be17b2fa45be5aed0ee4f",
+      "result": "1bcf07be66f88d7adc8f66f10a09024638d56406828933620596f0ad960ddcfa",
+      "terminal": "7744306a27745f84d2198d29692bd9bd48c3bc9cbaf202302ba27bcbc4e3539b"
+    },
+    "readout-drill-crema": {
+      "reviewed": "2026-12-30T14:56:30.804569+00:00",
+      "start": "2026-12-30T14:56:33.830781+00:00",
+      "stop": "2026-12-30T15:01:34.368813+00:00",
+      "cpu_seconds": 297.84375,
+      "review": "41cf1bc7e6089815924e4ce6ee5f305b432e17cba19c8ce8a39f37dfdcfa76a0",
+      "usage": "28f7dc690627be2fb79d35f707b62c8c91c19a9b9696fc88048fb43ba24cbbea",
+      "result": "27b3ba0cd724dd57539482f4c2479cef50a3fd1fabe9e64bcb10fb0f718d962a",
+      "terminal": "1197c1d747ffd0e86371d226e63c0899d014adb4dc8724af4d68b2cd8959c2db"
+    },
+    "readout-drill-a2": {
+      "reviewed": "2026-12-30T14:56:30.889093+00:00",
+      "start": "2026-12-30T14:56:32.923397+00:00",
+      "stop": "2026-12-30T14:57:59.174974+00:00",
+      "cpu_seconds": 83.046875,
+      "review": "52236257fc5966d29af48c3e76c38797d99a728f4dce7ca7d843a40228e41892",
+      "usage": "06677789279a1f9317cfb2a990ba4660d8ad1a096077ba46c671d499f8599784",
+      "result": "73cbc74f2476a755f3d2e74d36d23dc35eee3a302156136c59b95502e9742210",
+      "terminal": "f7738f612afabe993c9d0a856ca6bc98d8349eaa6c9a1011f54ff2b0580620ba"
+    }
+  },
+  "rows": {
+    "c3": {
+      "folds": 11,
+      "references": 22000,
+      "interval_draws": 4000,
+      "max_abs_error": 2.212674488077937e-13
+    },
+    "c3b": {
+      "folds": 25,
+      "references": 50000,
+      "interval_draws": 4000,
+      "max_abs_error": 1.3233858453531866e-13
+    },
+    "ravdess": {
+      "folds": 12,
+      "references": 24000,
+      "interval_draws": 4000,
+      "max_abs_error": 2.928768338961163e-13
+    },
+    "crema": {
+      "folds": 10,
+      "references": 20000,
+      "interval_draws": 4000,
+      "max_abs_error": 3.814726312612038e-13
+    },
+    "a2": {
+      "folds": 1,
+      "references": 1000,
+      "interval_draws": 4000,
+      "max_abs_error": 1.1168843627729075e-13
+    }
+  },
+  "totals": {
+    "folds": 59,
+    "references": 117000,
+    "interval_draws": 20000
+  },
+  "max_abs_error": 3.814726312612038e-13,
+  "worker_tree_cpu_seconds": 764.65625,
+  "hosts": [
+    "W"
+  ],
+  "threads_per_worker": 1,
+  "gpu": false,
+  "release": false,
+  "registered_panels": 0,
+  "human_fold": false,
+  "scope": "Synthetic full layouts with fixed directions. Neither a tournament refit nor an independent human replay. No calibration or reserve credit.",
+  "at": "2026-12-30T15:01:49.442340+00:00"
+}

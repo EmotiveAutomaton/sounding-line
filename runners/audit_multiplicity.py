@@ -1200,6 +1200,53 @@ def atlas_family() -> dict:
             "tested": len(tested), "marked": marked, "role": "descriptive atlas"}
 
 
+def week21_family() -> dict:
+    """Check the five registered leads apart from the earlier legacy families."""
+    source = REPO / "results/phase_2_4_stage_15/WEEK21/WASH_VERIFIED.json"
+    evidence = json.loads(source.read_bytes())
+    plan = json.loads((REPO / "docs/design/stage-15/week21/REGISTRATION.json").read_bytes())
+    names = plan["holm"]
+    assert len(set(names)) == len(names) == plan["m"] == 5
+    assert evidence["agreement"] and evidence["maximum_difference"] < 1e-8
+    assert evidence["unit"] == "W21-WASH-TREE" and names[3] == evidence["unit"]
+    assert evidence["draws"] == 2000 and evidence["minimum_atom"] == 189
+    for mode in ["refit", "diagnostic"]:
+        pair = evidence[mode]["probabilities"]
+        assert len(pair) == 2 and all(0 < x <= 1 and math.isclose(x*2001, round(x*2001)) for x in pair)
+    # Missing tests occupy their positions. Never treat them as observed nulls.
+    raw = [max(evidence["refit"]["probabilities"]) if key == evidence["unit"] else 1. for key in names]
+    corrected = [min(1., max(v * sum(q >= v for q in raw) for v in raw if v <= p)) for p in raw]
+    assert raw == evidence["family_raw"] and corrected == evidence["family_holm"]
+    return {"source": source.relative_to(REPO).as_posix(), "method": "Holm", "threshold": plan["alpha"],
+            "family": names, "raw": raw, "adjusted": corrected, "unavailable_as_one": 4,
+            "co_required": evidence["refit"]["probabilities"],
+            "fixed_prediction_diagnostic": evidence["diagnostic"]["probabilities"]}
+
+
+def week22_family() -> dict:
+    """One step-one gate, four unavailable leads, no contingent substitutions."""
+    source = REPO / "results/phase_2_4_stage_15/WEEK22/RELEASED.json"
+    data = json.loads(source.read_bytes())
+    plan = json.loads((REPO / "docs/design/stage-15/week22/REGISTRATION.json").read_bytes())
+    family = data["parity"]
+    assert family["family"] == plan["family"] and len(set(plan["family"])) == plan["m"] == 5
+    assert family["unavailable"] == plan["family"][1:] and family["maximum_error"] < 1.e-12
+    ps = []
+    for name, control in (("bri", "os-bri-common"), ("sun", "os-sun")):
+        x = data["model"][name]
+        assert x["draws"] == 2000 and 0 < x["p"] <= 1
+        assert math.isclose(2001*x["p"], round(2001*x["p"]))
+        ok = data["depth"][control]["passed"] and x["rank"] <= 2 and x["peak"] > 2.8 and x["lower"] > 0
+        ps.append(x["p"] if ok else 1.)
+        assert ps[-1] == x["gated"]
+    raw = [min(1., max(4*sorted(ps+[1.]*3)[1], 2*min(ps[0], 1.)))] + [1.]*4
+    adjusted = [min(1., max(v * sum(x >= v for x in raw) for v in raw if v <= p)) for p in raw]
+    assert raw == family["probabilities"] and adjusted == family["adjusted"]
+    return {"source": source.relative_to(REPO).as_posix(), "method": "Holm", "threshold": plan["alpha"],
+            "family": plan["family"], "raw": raw, "adjusted": adjusted, "unavailable_as_one": 4,
+            "scope": "Aspect divergence only. No mechanism selection.", "cohort_gates": ps}
+
+
 def main() -> None:
     fam = [t for t in TESTS if t[2] == "primary"]
     ps = [t[1] for t in fam]
@@ -1270,7 +1317,8 @@ def main() -> None:
          "controls_corrected": {"summary": summ_c, "tests": rows_c},
          "all_one_family": {"summary": summ_all, "tests": rows_all},
          "primary_conclusions_that_flip": flips,
-         "controls_that_would_stop_firing": ctrl_lost, "week9_diary_atlas": atlas_family()}, indent=2),
+         "controls_that_would_stop_firing": ctrl_lost, "week9_diary_atlas": atlas_family(),
+         "week21_holm": week21_family(), "week22_holm": week22_family()}, indent=2),
         encoding="utf-8", newline="\n")
     print(f"\nwrote {(RESULTS / 'multiplicity.json').relative_to(REPO)}")
 

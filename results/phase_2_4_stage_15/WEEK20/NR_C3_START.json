@@ -1,0 +1,75 @@
+{
+  "at": "2026-12-31T12:46:49.224762+00:00",
+  "study": "W20-R1",
+  "priority": "NR",
+  "state": "running",
+  "host": "W",
+  "scope": "Synthetic C3 continuation only. Independent recount and whole-batch acceptance outstanding.",
+  "human_fold": false,
+  "release": false,
+  "roster_additions": 0,
+  "gear": 2,
+  "gpu": false,
+  "threads_per_worker": 1,
+  "workers": 3,
+  "callback_slots_protected": 2,
+  "parent": {
+    "ticket": "683256310ba96fda535b746a375c1303cd44d06228f2b97984ec40105f4130da",
+    "recount": "197a31849a41c28fc70387eaa7a0fbd28a0c255b46a39a814a538de1421ac740",
+    "readback": "940a9b00be75aecafcfcd6ebc1a6f102356e5161c84419bc031061e5a50e5746",
+    "primary": "8e210dd1fb4287052be28a2af783fd6aa28fb5e234a3b35766e3190a867f4930",
+    "remaining_spark_controls": [
+      "c3b",
+      "crema",
+      "ravdess"
+    ]
+  },
+  "allocation": {
+    "source": "c3",
+    "first": 200,
+    "exclusive_stop": 2000,
+    "slice_width": 20,
+    "ranges": 90,
+    "conditions_per_panel": 8,
+    "launches": [
+      "2026-12-31T12:38:52.197012+00:00",
+      "2026-12-31T12:38:52.403164+00:00",
+      "2026-12-31T12:38:52.620021+00:00"
+    ],
+    "prior_panels_redrawn": 0,
+    "plan_sha256": "8359dc04083d7c7f9808394321372b344c19e6e29bbb36b0188a97b333f29c1c",
+    "reviews": {
+      "nr-c3-0": "aca8a3466683d65a01c3a2c3053c2f9e106f4b3c0045edf75decc8a9540411d9",
+      "nr-c3-1": "8fe0d49520ea9f493f95e6fe2ef4e8d73d6971223272c97d977bea38e6ef2a90",
+      "nr-c3-2": "1bfc5389d4b7d094ddb484c19dfa72ec713acf1fb1de8154b46a0555fe5e70df"
+    },
+    "allocation_sha256": "ec10b20bc0e3ab3c45fddb5cb873699eccc6a9e74bcfbd333c65502c095c4e88"
+  },
+  "validation": {
+    "local_tests_passed": 12,
+    "constructed_recount_panels": 2000,
+    "known_fixture": true,
+    "spark_successor_native_checked": false,
+    "spark_depth_ticket": false,
+    "spark_deployed": false,
+    "full_reconciliation": false,
+    "live_worker_identities_verified": 3,
+    "verified_new_world_files": 6,
+    "cpu_seconds_lower_bound": 1420.6875,
+    "active_cpu_at": "2026-12-31T12:46:49.224762+00:00",
+    "idle_nominal_slot_hours_after_primary": 4.4616,
+    "cost_scope": "Aggregate live times from the three Windows jobs. Final inclusive usage replaces this lower bound. Do not add slice times."
+  },
+  "code_and_design": {
+    "docs/design/stage-15/week21/ACOUSTIC_W.md": "be59bc8698488746ea59ecf397f5a66c5dee89600bbbaa4e9b72346d1b2b6818",
+    "runners/drive/cards/week21_acoustic_local.py": "a6a8d19b4773f5e66c4059517862e2f651216b3624dc1f1d6316165984ba4a8a",
+    "runners/drive/cards/week21_acoustic_split_queue.py": "91f126fcbe7f9b1c6b3a1d74f22d73b55f7bcafefb9d70498cd2f32b2ac23f20",
+    "runners/drive/cards/week20_nr_split.py": "5abb3a6ae00f2ef3f041fc289c3da11385083c1a286248863c60e6c0594a6135",
+    "runners/drive/cards/week21_shards.py": "5af998ccb17222c44df443f67e841c721cc990e87d4f752cfe4fb066ce422019",
+    "runners/drive/cards/week20_depth.py": "5b714330ea55375724bd6e9e9ff23b5a8dfbddaa356b0b9dd3ff2e41014989a9",
+    "runners/drive/cards/week20_geometry.py": "dc4c75cdd375a7e37495d865a8fc2aa43a0d8b111e97788c917261d98bc56a01",
+    "tests/test_week21_acoustic_local.py": "20d6de7bc7a2f7931e7026c4a80bc88d29df7c335c9252e2a89f7952fa6d10e4",
+    "tests/test_week21_acoustic_queue.py": "fbad00349c31deb94b8ff6f4e6a89a902f2e9ef27ed4088108d08fd09057f4c7",
+    "tests/test_week20_nr_split.py": "ad59a75b0c5995712fac0e8d6d5630f968609022172ce7026bbc9eadc693837c"
+  }
+}

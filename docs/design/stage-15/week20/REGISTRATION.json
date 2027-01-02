@@ -1,0 +1,444 @@
+{
+  "at": "2026-12-29T16:02:56.081559+00:00",
+  "base": "f4f82525ee8ee44189c52e5a03c17b47aed9c3eb",
+  "sheet": "SOUNDING_LINE_STAGE15_WEEK20_SHEET_2026-12-29.md",
+  "sha256": "4925c4ffd54e501e713dcc0fbad7ab7d0a54b34ab717e667e372af0c4feef616",
+  "amendments": [
+    "MX",
+    "MY",
+    "MZ",
+    "NA",
+    "NB",
+    "NC"
+  ],
+  "status": "approved",
+  "gpu": false,
+  "gear": 2,
+  "local_limit": 5,
+  "threads": 1,
+  "stop_ladder": null,
+  "ceiling": null,
+  "deadline": null,
+  "paid": false,
+  "holm": [
+    "W20-MODEL-1",
+    "W20-DERIVE-1",
+    "W20-BLEND-1",
+    "W20-SPILL-1",
+    "W20-WASH-1"
+  ],
+  "m": 5,
+  "alpha": 0.05,
+  "withheld_p": 1,
+  "panels": 200,
+  "deep": 2000,
+  "draws": 2000,
+  "absolute_tolerance": 1e-08,
+  "roster": {
+    "W20-BIND": [
+      "c2b",
+      "sun",
+      "c2",
+      "rt",
+      "c3",
+      "c3b",
+      "ravdess",
+      "a2",
+      "crema",
+      "case",
+      "chess",
+      "c1",
+      "urai",
+      "ds002011",
+      "vzs63",
+      "ds003987",
+      "dices",
+      "multipico",
+      "daunay",
+      "0011",
+      "0019",
+      "0021",
+      "0023",
+      "0027",
+      "0052",
+      "0058"
+    ],
+    "W20-MODEL-1-c2b-cal": [
+      "c2b"
+    ],
+    "W20-MODEL-1-sun-cal": [
+      "sun"
+    ],
+    "W20-MODEL-1-c2-cal": [
+      "c2"
+    ],
+    "W20-MODEL-1-rt-cal": [
+      "rt"
+    ],
+    "W20-DERIVE-1-c3-cal": [
+      "c3"
+    ],
+    "W20-DERIVE-1-c3b-cal": [
+      "c3b"
+    ],
+    "W20-DERIVE-1-ravdess-cal": [
+      "ravdess"
+    ],
+    "W20-DERIVE-1-a2-cal": [
+      "a2"
+    ],
+    "W20-DERIVE-1-crema-cal": [
+      "crema"
+    ],
+    "W20-BLEND-1-case-cal": [
+      "case"
+    ],
+    "W20-BLEND-1-0011-cal": [
+      "0011"
+    ],
+    "W20-BLEND-1-0019-cal": [
+      "0019"
+    ],
+    "W20-BLEND-1-0021-cal": [
+      "0021"
+    ],
+    "W20-BLEND-1-0023-cal": [
+      "0023"
+    ],
+    "W20-BLEND-1-0027-cal": [
+      "0027"
+    ],
+    "W20-BLEND-1-0052-cal": [
+      "0052"
+    ],
+    "W20-BLEND-1-0058-cal": [
+      "0058"
+    ],
+    "W20-SPILL-1-chess-cal": [
+      "chess"
+    ],
+    "W20-WASH-1-c1-cal": [
+      "c1"
+    ],
+    "W20-WASH-1-urai-cal": [
+      "urai"
+    ],
+    "W20-WASH-1-ds002011-cal": [
+      "ds002011"
+    ],
+    "W20-WASH-1-vzs63-cal": [
+      "vzs63"
+    ],
+    "W20-WASH-1-ds003987-cal": [
+      "ds003987"
+    ],
+    "W20-MODEL-1-c2b": [
+      "c2b"
+    ],
+    "W20-MODEL-1-sun": [
+      "sun"
+    ],
+    "W20-MODEL-1-c2": [
+      "c2"
+    ],
+    "W20-MODEL-1-rt": [
+      "rt"
+    ],
+    "W20-DERIVE-1-c3": [
+      "c3"
+    ],
+    "W20-DERIVE-1-c3b": [
+      "c3b"
+    ],
+    "W20-DERIVE-1-ravdess": [
+      "ravdess"
+    ],
+    "W20-DERIVE-1-a2": [
+      "a2"
+    ],
+    "W20-DERIVE-1-crema": [
+      "crema"
+    ],
+    "W20-BLEND-1-case": [
+      "case"
+    ],
+    "W20-BLEND-1-0011": [
+      "0011"
+    ],
+    "W20-BLEND-1-0019": [
+      "0019"
+    ],
+    "W20-BLEND-1-0021": [
+      "0021"
+    ],
+    "W20-BLEND-1-0023": [
+      "0023"
+    ],
+    "W20-BLEND-1-0027": [
+      "0027"
+    ],
+    "W20-BLEND-1-0052": [
+      "0052"
+    ],
+    "W20-BLEND-1-0058": [
+      "0058"
+    ],
+    "W20-SPILL-1-chess": [
+      "chess"
+    ],
+    "W20-WASH-1-c1": [
+      "c1"
+    ],
+    "W20-WASH-1-urai": [
+      "urai"
+    ],
+    "W20-WASH-1-ds002011": [
+      "ds002011"
+    ],
+    "W20-WASH-1-vzs63": [
+      "vzs63"
+    ],
+    "W20-WASH-1-ds003987": [
+      "ds003987"
+    ],
+    "W20-MODEL-1": [
+      "c2b",
+      "sun",
+      "c2"
+    ],
+    "W20-DERIVE-1": [
+      "c3",
+      "c3b",
+      "ravdess",
+      "a2",
+      "crema"
+    ],
+    "W20-BLEND-1": [
+      "case"
+    ],
+    "W20-SPILL-1": [
+      "chess"
+    ],
+    "W20-WASH-1": [
+      "c1",
+      "urai",
+      "ds002011",
+      "vzs63",
+      "ds003987"
+    ],
+    "W20-EXT-THRESHOLD-BIPARTITE": [
+      "dices",
+      "multipico"
+    ],
+    "W20-EXT-DAUNAY-MULTICUE": [
+      "daunay"
+    ],
+    "W20-EXT-CLOCK-REVERSAL": [
+      "case"
+    ],
+    "W20-EXT-PRE-COLLAPSE": [
+      "chess"
+    ],
+    "W20-EXT-DISTANT-HISTORY": [
+      "c1",
+      "urai"
+    ],
+    "W20-OPT-sapa2017": [],
+    "W20-OPT-escs": [],
+    "W20-OPT-popane": [],
+    "W20-OPT-tess-cones": [],
+    "W20-R1": [
+      "c2b",
+      "sun",
+      "c2",
+      "rt",
+      "c3",
+      "c3b",
+      "ravdess",
+      "a2",
+      "crema",
+      "case",
+      "0011",
+      "0019",
+      "0021",
+      "0023",
+      "0027",
+      "0052",
+      "0058",
+      "chess",
+      "c1",
+      "urai",
+      "ds002011",
+      "vzs63",
+      "ds003987"
+    ],
+    "W20-R2": [
+      "c3",
+      "c3b",
+      "ravdess",
+      "a2",
+      "crema",
+      "0011",
+      "0019",
+      "0021",
+      "0023",
+      "0027",
+      "0052",
+      "0058"
+    ],
+    "W20-R3": [
+      "c2b",
+      "sun",
+      "c2",
+      "chess"
+    ],
+    "W20-R4": [
+      "c2b",
+      "sun",
+      "c2",
+      "rt",
+      "c3",
+      "c3b",
+      "ravdess",
+      "a2",
+      "crema",
+      "case",
+      "chess",
+      "c1",
+      "urai",
+      "ds002011",
+      "vzs63",
+      "ds003987",
+      "dices",
+      "multipico",
+      "daunay",
+      "0011",
+      "0019",
+      "0021",
+      "0023",
+      "0027",
+      "0052",
+      "0058"
+    ],
+    "W20-CHECK20-MODEL-1": [
+      "c2b",
+      "sun",
+      "c2",
+      "rt"
+    ],
+    "W20-CHECK20-DERIVE-1": [
+      "c3",
+      "c3b",
+      "ravdess",
+      "a2",
+      "crema"
+    ],
+    "W20-CHECK20-BLEND-1": [
+      "case",
+      "0011",
+      "0019",
+      "0021",
+      "0023",
+      "0027",
+      "0052",
+      "0058"
+    ],
+    "W20-CHECK20-SPILL-1": [
+      "chess"
+    ],
+    "W20-CHECK20-WASH-1": [
+      "c1",
+      "urai",
+      "ds002011",
+      "vzs63",
+      "ds003987"
+    ],
+    "W20-CHECK20-holm": []
+  },
+  "arms": {
+    "c2b": "MODEL-1",
+    "sun": "MODEL-1",
+    "c2": "MODEL-1",
+    "rt": "MODEL-1",
+    "c3": "DERIVE-1",
+    "c3b": "DERIVE-1",
+    "ravdess": "DERIVE-1",
+    "a2": "DERIVE-1",
+    "crema": "DERIVE-1",
+    "case": "BLEND-1",
+    "0011": "BLEND-1",
+    "0019": "BLEND-1",
+    "0021": "BLEND-1",
+    "0023": "BLEND-1",
+    "0027": "BLEND-1",
+    "0052": "BLEND-1",
+    "0058": "BLEND-1",
+    "chess": "SPILL-1",
+    "c1": "WASH-1",
+    "urai": "WASH-1",
+    "ds002011": "WASH-1",
+    "vzs63": "WASH-1",
+    "ds003987": "WASH-1"
+  },
+  "sources": {
+    "c2b": "open/deyoung-nguyen-4wave-bfas-fyaeg",
+    "sun": "open/sun-kaufman-smillie-bfas",
+    "c2": "open/smillie-bfas-bfi2-infoseek-5fxay",
+    "rt": "open/openpsychometrics-rawdata",
+    "c3": "open/vivae-intensity-vocal-bursts-wav",
+    "c3b": "open/subesco-emotional-speech-wav",
+    "ravdess": "open/ravdess-audio-validation",
+    "a2": "open/emogator-wav-projection",
+    "crema": "open/crema-d-wav-multimodal",
+    "case": "open/case-full",
+    "chess": "open/lichess-2026-07",
+    "c1": "open/degee-catecholamine-pupil-16779024",
+    "urai": "open/urai-pupil-uncertainty",
+    "ds002011": "open/lc-ganesalience-ds002011",
+    "vzs63": "open/chakroun-ldopa-haloperidol-vzs63",
+    "ds003987": "open/amphetamine-rl-ds003987",
+    "dices": "open/dices-990",
+    "multipico": "open/multipico-perspectivist",
+    "daunay": "open/daunay-bryant-volitional-laughter-15120255",
+    "0011": "open/openesm-0011",
+    "0019": "open/openesm-0019",
+    "0021": "open/openesm-0021",
+    "0023": "open/openesm-0023",
+    "0027": "open/openesm-0027",
+    "0052": "open/openesm-0052",
+    "0058": "open/openesm-0058"
+  },
+  "openers": {
+    "sapa2017": [
+      "TZJGAT",
+      "PNGUT5"
+    ],
+    "escs": [
+      "UF52WY",
+      "HE6LJR",
+      "SVGXVF"
+    ],
+    "popane": [
+      "94BPX"
+    ],
+    "tess-cones": [
+      "E8H2MF"
+    ]
+  },
+  "order": [
+    "bind and review",
+    "cohort banks",
+    "eligible tests and companions",
+    "R50",
+    "R1",
+    "R2",
+    "R3",
+    "R4 and CHECK20",
+    "file"
+  ],
+  "extensions": [
+    "CLOCK-REVERSAL",
+    "PRE-COLLAPSE",
+    "DISTANT-HISTORY"
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "at": "2026-12-30T13:53:26.743416+00:00",
+  "positions": [
+    "W20-EXT-DICES-PAIR",
+    "W20-EXT-DICES-PROFILE"
+  ],
+  "parent": "W20-EXT-THRESHOLD-BIPARTITE",
+  "registration": "a6d7ed80683ce8426491e7eae147dd9c38e614d7bfebee6c9ee3a3c304458d7b",
+  "scope": "Constructed ternary responses only. Unchanged parent, no human comparison or release.",
+  "design": "a85e58c257cc0029a7bcf1891794016a87d6a521ad5ec2c28cfe33fe5c0d4536",
+  "workers_per_host": {
+    "W": 5
+  },
+  "threads": 1,
+  "gpu": false,
+  "modules": {
+    "pairs": "9de2516187bc197669489a42d94623aa4b6f9c0ad42401f051aa6c3df37b3bb5",
+    "paircheck": "8c14e65aad69645de798b904380adcc4abfb7ba8dab220e7f3db785bbf3012ff",
+    "pairverdict": "7281f7a7eee41671889a863a5e621a869fe27bd745fcb6a905544852c46a8f6a"
+  },
+  "calls_in_order": [
+    "item",
+    "component",
+    "low",
+    "middle",
+    "high",
+    "first other at middle",
+    "second other at middle"
+  ],
+  "alternatives": {
+    "direction": [
+      "midpoint",
+      "alignment"
+    ],
+    "midpoint": [
+      "direction",
+      "alignment"
+    ],
+    "alignment": [
+      "direction",
+      "midpoint"
+    ]
+  },
+  "checkpoints": {
+    "1000": {
+      "alignment": {
+        "calls": [
+          10,
+          5,
+          999,
+          1000,
+          999,
+          237,
+          87
+        ],
+        "detection": false,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": false
+      },
+      "direction": {
+        "calls": [
+          13,
+          15,
+          1000,
+          1000,
+          1000,
+          13,
+          12
+        ],
+        "detection": true,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": true
+      }
+    },
+    "200": {
+      "alignment": {
+        "calls": [
+          2,
+          1,
+          200,
+          200,
+          200,
+          52,
+          17
+        ],
+        "detection": true,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": false
+      },
+      "direction": {
+        "calls": [
+          1,
+          4,
+          200,
+          200,
+          200,
+          2,
+          2
+        ],
+        "detection": true,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": true
+      },
+      "midpoint": {
+        "calls": [
+          1,
+          2,
+          200,
+          200,
+          199,
+          3,
+          179
+        ],
+        "detection": false,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": false
+      }
+    },
+    "2000": {
+      "alignment": {
+        "calls": [
+          21,
+          17,
+          1993,
+          1995,
+          1995,
+          487,
+          153
+        ],
+        "detection": true,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": false
+      },
+      "direction": {
+        "calls": [
+          19,
+          30,
+          2000,
+          2000,
+          2000,
+          22,
+          23
+        ],
+        "detection": true,
+        "invalid": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "specificity": true
+      }
+    }
+  },
+  "specific_through_all_checkpoints": {
+    "direction": true,
+    "midpoint": false,
+    "alignment": false
+  },
+  "unique_panels": 2000,
+  "decisions_per_implementation": 29400,
+  "exact_call_agreement": true,
+  "maximum_absolute_gap": 4.163336342344337e-17,
+  "attempts": {
+    "pairs-screen-0": {
+      "start": "2026-12-30T13:45:15.517973+00:00",
+      "stop": "2026-12-30T13:45:29.715279+00:00",
+      "cpu_seconds": 7.59375,
+      "review": "de91615a1bde3efc243d5bcdc6f896f419022c57854047b225d3181a2bd140ab",
+      "usage": "fcd6f84bc55abbe90951d35d67a974daf61c9a0b8d41c8a0e7fb81c85de30ecc",
+      "result": "0082f9fabd87c5aa89e0154fac0767b878ca167149c96384a6288e94e9782317",
+      "terminal": "74aa2d384fa7c503125f6717a7a6d6bc54808feae7cf367e545f3c851999636d",
+      "panels": 40
+    },
+    "pairs-screen-1": {
+      "start": "2026-12-30T13:45:18.496759+00:00",
+      "stop": "2026-12-30T13:45:36.703521+00:00",
+      "cpu_seconds": 8.5625,
+      "review": "532b99eb220380393f5eab0e79d3aac8c0fa709c4e4bf988ed211a292fc3e48a",
+      "usage": "0cd20a0a4712c0443f4ae80cb82662480e84e7db4fc293b174b1f1d6c61db3a7",
+      "result": "cef9ef9b917f9c37e22f02a2c999da2248a43615478f0ecfca32442498183fb6",
+      "terminal": "77c6aaaadf64765bf202ee686c39eed32ee1543d3420afc07c4e1dc158824a5e",
+      "panels": 40
+    },
+    "pairs-screen-2": {
+      "start": "2026-12-30T13:45:19.836926+00:00",
+      "stop": "2026-12-30T13:45:40.045946+00:00",
+      "cpu_seconds": 9.640625,
+      "review": "83a39aabce37e96a5a1e324c05dfe2d38d29041de2ad8643a9e47fb22f64a2da",
+      "usage": "dd1d0e9e68df5f0d99418c0c1d72c8ca4c7d7733866bd04c99c71021ac434ba4",
+      "result": "c98718df892f1908132304d9a1117db96d591370f5e6367dee84e4635d176943",
+      "terminal": "f0e95be24e9bcfd9d42157c7b16667d3068c4198c0dda657c6be6b8fe9f2344c",
+      "panels": 40
+    },
+    "pairs-screen-3": {
+      "start": "2026-12-30T13:45:26.219057+00:00",
+      "stop": "2026-12-30T13:45:40.462302+00:00",
+      "cpu_seconds": 9.5625,
+      "review": "c646d1180340e7a3540f7f1ac2c98bed7c51e13ea87ceecb20fc75c20c677192",
+      "usage": "46060859195724ac17d5ffb3d461ef32a3e7f6b1d45effdd7762c2f86ee7fca1",
+      "result": "1c9406589c04175309605b0fe721b88a9a3d8ca55b0db349b8de55c11586767b",
+      "terminal": "727f3c9230cc251c183fd1e4f3ebfcce3b22f552ebca413a512e108860de4fb7",
+      "panels": 40
+    },
+    "pairs-screen-4": {
+      "start": "2026-12-30T13:45:29.298207+00:00",
+      "stop": "2026-12-30T13:45:41.743711+00:00",
+      "cpu_seconds": 9.59375,
+      "review": "1f6a8ee3917286cbf2bb0433f8f71902af99d741f3fc9e32f8b4a92c3f0a7c58",
+      "usage": "b89f0c6197017c0554302c9dbeb6e1dbf116b7ce8e7dfa3c4284bb0f5ada9234",
+      "result": "b0fe4145b116ba22df2a7f0267c550a0ecbbaf17c5d787b00ee8242984689ba7",
+      "terminal": "09148a436670768a3ec3f9ee11bb74b22e7ca375a350933f3bdc24402de4d710",
+      "panels": 40
+    },
+    "paircheck-screen-0": {
+      "start": "2026-12-30T13:47:04.309094+00:00",
+      "stop": "2026-12-30T13:47:22.502313+00:00",
+      "cpu_seconds": 16.375,
+      "review": "b1c0049c7ae5c5285f3fa5de23cd1447f2e684edde7aed2e541f80eab54f8a8f",
+      "usage": "df71941a66afcd0686a8aefd742c5d6eb68312c1032357b3f39fd5bb60a42a6b",
+      "result": "517f87d63d83d5e709b99ac0668bce98f729042d22a1fdeedca5aeb3981f1257",
+      "terminal": "137336a237bae9744ad5bee3047262123a5f502e600421fa702ecb09072ba79f",
+      "max_gap": 4.163336342344337e-17,
+      "panels": 40
+    },
+    "paircheck-screen-1": {
+      "start": "2026-12-30T13:47:04.514353+00:00",
+      "stop": "2026-12-30T13:47:22.727110+00:00",
+      "cpu_seconds": 16.296875,
+      "review": "270ceba9970d19e302aad102e5325b9d3fe253abcb3254d84ae2bdb992a69199",
+      "usage": "dd27d2a66cc2966d63081eb7976d59ca801d8a640696744ea3dbe2c730d46a9f",
+      "result": "98a355a09261dd88b47e76ea35545548ea5bea07f6ee669c478bf369fa8de310",
+      "terminal": "b7995f022230f511160a584dbcecb466da058479ff06248e47cfa9943e30c0ff",
+      "max_gap": 2.0816681711721685e-17,
+      "panels": 40
+    },
+    "paircheck-screen-2": {
+      "start": "2026-12-30T13:47:04.753339+00:00",
+      "stop": "2026-12-30T13:47:22.988922+00:00",
+      "cpu_seconds": 16.078125,
+      "review": "6f0d8578cbf8b0b1401dc77f80d709679c2eec9fd17ea1d1303be2b7262f66a1",
+      "usage": "896d576df1d084aa5465ecab74a19e88d801e81edbd98ea7b418cdb5f2032b54",
+      "result": "bad9018759d64f8bc93480075601c47da30b362fcca5a4b2ccd9ec56fa3398b4",
+      "terminal": "6b8db9daaad12c0de9a64ff1ee31855a46f953d039ef82af9cb898705a044f76",
+      "max_gap": 3.8163916471489756e-17,
+      "panels": 40
+    },
+    "paircheck-screen-3": {
+      "start": "2026-12-30T13:47:05.000773+00:00",
+      "stop": "2026-12-30T13:47:23.260324+00:00",
+      "cpu_seconds": 15.859375,
+      "review": "7457180ff9e797b705984ae528eb9fefd495d5219f012925198c3e06efa5f8ec",
+      "usage": "fdc60ef0579c579b3f78ca7b5a5a78623b46253bb34ef64bd00f3bb94c242240",
+      "result": "7b27fcb5d31c7f2aa4a932c306f0c0d54e17d23c2c0c351b0d7433db6c2d75ad",
+      "terminal": "05a3a6c65c505ac346948d6692aca516be9582bca677fff3043c1f4adcbe6f6d",
+      "max_gap": 2.0816681711721685e-17,
+      "panels": 40
+    },
+    "paircheck-screen-4": {
+      "start": "2026-12-30T13:47:05.213584+00:00",
+      "stop": "2026-12-30T13:47:23.494198+00:00",
+      "cpu_seconds": 16.140625,
+      "review": "e55199967db2d4e6803467916a5b59040bf9c6b20f2489994931f3cd4d195b33",
+      "usage": "7269ef50a96533081ab0fb92dc698466685c4950d32d6e9b94a06b0128087683",
+      "result": "8fd839925636bc881d8ee3dc5160f46d12290fa0dc11d7c4f61187db9c03b66d",
+      "terminal": "db68be66122246e078fea98657458c1051c3c63f5fc2a20075f23897cd56b2bf",
+      "max_gap": 2.0816681711721685e-17,
+      "panels": 40
+    },
+    "pairs-verified-screen": {
+      "start": "2026-12-30T13:49:46.725767+00:00",
+      "stop": "2026-12-30T13:49:48.910431+00:00",
+      "cpu_seconds": 0.6875,
+      "review": "bae6e2d56814f906d4dc9adef9b4cf95275e1da61c2bfe8532d1d3dabb03f4bb",
+      "usage": "5c2b0ef2eaa2b26d5966a877b89b864d76864e84854d8214e9c835478abe4f3f",
+      "result": "899d9dd475b40f6a922dd51f9aaae3b7d8e5b1f1cee7a84425cdf97e89981015",
+      "terminal": "bcce829e11bf13c40a8577ea6dbe1eb6774e5b0251ba0fbe586cc02b35350b83"
+    },
+    "pairs-depth-0": {
+      "start": "2026-12-30T13:50:10.849191+00:00",
+      "stop": "2026-12-30T13:51:01.070531+00:00",
+      "cpu_seconds": 47.15625,
+      "review": "f5de690074e97c2ef7d4f64b3e1b0663cdf3184a8d704ce9a988415e19f5b88f",
+      "usage": "a8ca136b2c29a619fbd709b27a90a389daaee2a313969fbba798d8cd305ee2e5",
+      "result": "312e8bd0b03b244758736aa668e19702e4c5b7b0a3979311f377607aa0e23290",
+      "terminal": "f4bc0a812e2c66e29e6eb4fcf3fd303f971a1edcfb7a2ae5bf0abf86c1110949",
+      "panels": 360
+    },
+    "pairs-depth-1": {
+      "start": "2026-12-30T13:50:11.059987+00:00",
+      "stop": "2026-12-30T13:51:03.502007+00:00",
+      "cpu_seconds": 49.453125,
+      "review": "73f470565e333dd814be199b82f6bc985102b857d9d14fc49e6731f002f7773a",
+      "usage": "70548aa76d76432be1b8740c71a7dd73e7fd1e51325c416df81eb4e5d378ec68",
+      "result": "4c364bca6ee7ede7d7d7d6870ad17ab3204ba9f72dd3a116cff08f8026d38b63",
+      "terminal": "9e76c0dee17953595d77b78d54235fb385acf68c7689ad04a5ec46f4751fb208",
+      "panels": 360
+    },
+    "pairs-depth-2": {
+      "start": "2026-12-30T13:50:11.253329+00:00",
+      "stop": "2026-12-30T13:51:03.559614+00:00",
+      "cpu_seconds": 49.171875,
+      "review": "0d9c2732f1adac616a40c69ce471a7c2d3de36c23f054a7084526751ce5b55fd",
+      "usage": "ba8d50464367531c13e26fdc8b06197dbe95810e313b59fd618167d40161c8f4",
+      "result": "af9a263f85dda3999dd867a334e85f8d70bedfae52987947f72f5d6046e9f537",
+      "terminal": "784802520571870600a99b2458eee6e5aa68894882762e4c51ed7afafc89c0e9",
+      "panels": 360
+    },
+    "pairs-depth-3": {
+      "start": "2026-12-30T13:50:11.459034+00:00",
+      "stop": "2026-12-30T13:51:03.781385+00:00",
+      "cpu_seconds": 48.28125,
+      "review": "2d01adba1eaab5bb781f422d8c395309781e49f747af07351badabac6bb84def",
+      "usage": "b4dd29a9bda1c7c4e9da1f8994de0dd63aa89ff914cd55d22c1d57722cd22235",
+      "result": "0e4191afd95ab10d2c67c335198a2f299e33b128f440c1a8dcf698b2a3116e24",
+      "terminal": "c3778c1e3284d2911c801d1ce31256987cb51b13c1c01a739f96e90764403422",
+      "panels": 360
+    },
+    "pairs-depth-4": {
+      "start": "2026-12-30T13:50:11.722340+00:00",
+      "stop": "2026-12-30T13:51:04.062996+00:00",
+      "cpu_seconds": 48.34375,
+      "review": "5346477a631295e2fac89fee34cfc65838030a300b49ff9c7be7fd28db4bcac3",
+      "usage": "ef85987d51cded69032f71efcfa4d7617bb2a03124e631036a2b7c79f6797dd4",
+      "result": "144eca4d1ce77fa0beb7a081221f99b5c9e7b10e2df870421879e7ea47fea6b0",
+      "terminal": "14eb977d7c67ab37a20621a54752e5df68fa5d50285f3646bbf67f1d2f10f082",
+      "panels": 360
+    },
+    "paircheck-depth-0": {
+      "start": "2026-12-30T13:51:19.245059+00:00",
+      "stop": "2026-12-30T13:52:35.549856+00:00",
+      "cpu_seconds": 74.625,
+      "review": "088879d7f5f5d3d63da36f4a1b779f705f5c101506f77007cde6c1aa8c15508d",
+      "usage": "1b6f420957671b8bf5999b318d9882b19c8792f86176a91022343def35d1026f",
+      "result": "930829c675a95d6356e20b8909546d641cf4c32cb8c0f108572789ee05d3cfa0",
+      "terminal": "d95fca4243ac20d01cab49368431548924fe7e989a1a78e57a303f165a39d311",
+      "max_gap": 4.163336342344337e-17,
+      "panels": 360
+    },
+    "paircheck-depth-1": {
+      "start": "2026-12-30T13:51:19.447290+00:00",
+      "stop": "2026-12-30T13:52:39.749919+00:00",
+      "cpu_seconds": 77.671875,
+      "review": "667ac51c7631d90054f707f3277e2a10d93f555f5aca83a3044e07afdaffc09a",
+      "usage": "9505bded7f71d484a84189b932f0415a09f9755a4353e9bbcd57bbca7938988c",
+      "result": "37362b06f61c6ea31f7656e492e73655741ce07ba27825df3315910510afd597",
+      "terminal": "bdb2d451fe4f4beedbac553efedd6753c96426f730cb34b2161eb18bfae2cb82",
+      "max_gap": 3.469446951953614e-17,
+      "panels": 360
+    },
+    "paircheck-depth-2": {
+      "start": "2026-12-30T13:51:19.665379+00:00",
+      "stop": "2026-12-30T13:52:39.982098+00:00",
+      "cpu_seconds": 78.078125,
+      "review": "2da80460b6ab43cf9d67b72ac65975cafde4e0f5794a83830d092c0d27ecab9d",
+      "usage": "016c999d37231888da5a83136f64ab062e0fca570ef285d8079d46ab31d4bf52",
+      "result": "3c682a9b6485f5863c9cd280bef51ca3b60269f3dd6af1179cac371840f557ba",
+      "terminal": "ef0014a97152942f28538fb7d26b065b3c8929061b5843a560f4e6fa5c88d73d",
+      "max_gap": 3.469446951953614e-17,
+      "panels": 360
+    },
+    "paircheck-depth-3": {
+      "start": "2026-12-30T13:51:19.867727+00:00",
+      "stop": "2026-12-30T13:52:38.218655+00:00",
+      "cpu_seconds": 76.21875,
+      "review": "91e8e8e80daf355d767d85f292ff0941ba6f3ddfe0c2120ae1e0f0ed8df96f5c",
+      "usage": "e39cff438cce437978ed25ab3b786d91e5e96ce132c8aca1e76190d540055643",
+      "result": "8a57beb9126858ab5a21ae8d0dc08190a89852cc41104cb2d9b9c052a37e142e",
+      "terminal": "2c81d6e72ebdb5ecb9c6764d07110d6512aeeb68e78b0a080e5ccf9951fc0893",
+      "max_gap": 4.163336342344337e-17,
+      "panels": 360
+    },
+    "paircheck-depth-4": {
+      "start": "2026-12-30T13:51:20.069800+00:00",
+      "stop": "2026-12-30T13:52:40.426231+00:00",
+      "cpu_seconds": 77.875,
+      "review": "0f7a345ac92bca61d83acb27c956d8d57b9af32adf4a10f691cc66bbb14838b3",
+      "usage": "950050033423558fb16f9e2bdd5af8f837907e5b17a6438a989ccae69447e915",
+      "result": "b9ce0958c8c1e050f1c4162588d8b1d112ac09e4699926ec3c9863a94ad6af12",
+      "terminal": "877a1571c89a2bfce492fff88738861218cecf9e07ebcdf42f0d64c48f76e5f0",
+      "max_gap": 3.469446951953614e-17,
+      "panels": 360
+    },
+    "pairs-verified-depth": {
+      "start": "2026-12-30T13:52:47.429188+00:00",
+      "stop": "2026-12-30T13:52:51.692904+00:00",
+      "cpu_seconds": 2.125,
+      "review": "87cf9806fefdf64ce208c4dc470d723437efb3f3217af680ebb2fc56f5a91d77",
+      "usage": "1bbcfda07706c409ee327144e01548106cd71eaee8fcdeafc5a518f64bf32901",
+      "result": "b745be291bf00fd192a763a99e42dc6dad8cfbd79316c25b374dcadb9d7e587d",
+      "terminal": "d262ab92fb4d4a31e4ee9cab1c3a1b44481b8787ed643e701b15ecbca9ad5bfe"
+    }
+  },
+  "worker_tree_cpu_seconds": 755.390625,
+  "cpu_basis": "Includes each native measured child tree, two inventories and all replays. Excludes dispatch, design, review and filing.",
+  "independent_replication": false,
+  "changes_parent": false,
+  "human_fold": false,
+  "release": false
+}

@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "c3": {
+      "files": 1085,
+      "unique": 1085,
+      "windows": 4860,
+      "folds": 11,
+      "formats": [
+        "pcm"
+      ],
+      "cross_fold": 0,
+      "assignment_conflicts": 0,
+      "extra_equivalent": 0,
+      "verified": true,
+      "attempt": "wave-proof-c3",
+      "terminal": "1a0c4df25ad9bdbd7b200b7a4ab6cd60621b917d373f839846f0c29e37054341"
+    },
+    "c3b": {
+      "files": 7000,
+      "unique": 6998,
+      "windows": 47747,
+      "folds": 25,
+      "formats": [
+        "pcm"
+      ],
+      "cross_fold": 0,
+      "assignment_conflicts": 0,
+      "extra_equivalent": 0,
+      "verified": true,
+      "attempt": "wave-proof-c3b",
+      "terminal": "339d8e00d5c3fdf33f845644df6f1bafc45165abf57e911d8f3b25fa29250a16"
+    },
+    "ravdess": {
+      "files": 1440,
+      "unique": 1439,
+      "windows": 11148,
+      "folds": 12,
+      "formats": [
+        "pcm"
+      ],
+      "cross_fold": 0,
+      "assignment_conflicts": 0,
+      "extra_equivalent": 0,
+      "verified": true,
+      "attempt": "wave-proof-ravdess-repair1",
+      "terminal": "3f03a62d6cd5a77783666f5af9c997c3a4000f49d1e8bbd7cf78f8828e7355ad"
+    },
+    "crema": {
+      "files": 7404,
+      "unique": 7404,
+      "windows": 54309,
+      "folds": 10,
+      "formats": [
+        "pcm"
+      ],
+      "cross_fold": 0,
+      "assignment_conflicts": 0,
+      "extra_equivalent": 0,
+      "verified": true,
+      "attempt": "wave-proof-crema",
+      "terminal": "f9754eaef2d4fb8ab0b32190530a016cfb7eafb36032d9e00429a62125b17cc3"
+    }
+  },
+  "comparisons": {
+    "c3--c3b": 0,
+    "c3--ravdess": 0,
+    "c3--crema": 0,
+    "c3b--ravdess": 0,
+    "c3b--crema": 0,
+    "ravdess--crema": 0
+  },
+  "verified": true,
+  "release": false,
+  "human_fold": false,
+  "scope": "Structural checks only. Eligibility, calibration and independent human replay remain separate."
+}

@@ -1,0 +1,73 @@
+{
+  "unit": "W21-WASH-TREE",
+  "class": "P",
+  "table": "7afe33132d752be0793b67cb390a8fe08164f2f7eb424f2a8bccdb582fbe10db",
+  "minimum_atom": 189,
+  "history": "W16-WASH-habit-prune",
+  "observations": 41259,
+  "draws": 2000,
+  "agreement": true,
+  "maximum_difference": 1.0942358130705543e-12,
+  "common_membership": true,
+  "parents": {
+    "twostep-primary": "b6b299992526a00dd77fad8c3529c2bbecfebccaf0b1caecbc6700b7606a6831",
+    "twostep-check": "9579ec1c8cb251a80d5710e9b72fbde50ec24fbe901525fc43eb40c4c061fe19",
+    "twostep-keys": "6155f0e7322ecb583f1d483a55eb7b11f350fbc5d1bf23c85228c7fce941686a",
+    "basis-run": "83d14255c371ab002f70a69096b2eeed36120a1498751236e02f5e10b570b177",
+    "basis-behavior": "7e85631bdca81e2b284c1ee66ae318d7cff5f0792b76da9324571a9ee11b9f73",
+    "transfer-twostep": "87f5896c953aeea72da25f6e17a61162eac6fe5c076235550c399c31e03c7ca7",
+    "nv-twostep-repair1": "5dd1d542f76440d82b6c8052018db312b123e8b85de4c8f84c0e7c8e2c01ff62"
+  },
+  "family_raw": [
+    1.0,
+    1.0,
+    1.0,
+    0.6836581709145427,
+    1.0
+  ],
+  "family_holm": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "refit": {
+    "lower": [
+      -0.00015944301020970962,
+      0.00039336970558792356
+    ],
+    "mean": [
+      -3.444914948140917e-05,
+      0.000787544943934304
+    ],
+    "probabilities": [
+      0.6836581709145427,
+      0.0079960019990005
+    ],
+    "upper": [
+      0.0002316176965632055,
+      0.0013946262006059357
+    ]
+  },
+  "diagnostic": {
+    "lower": [
+      -0.00020633214420082607,
+      0.00032764080801704403
+    ],
+    "mean": [
+      -3.444914948140917e-05,
+      0.000787544943934304
+    ],
+    "probabilities": [
+      0.6911544227886057,
+      0.001999000499750125
+    ],
+    "upper": [
+      0.0001350400329596134,
+      0.0012765884292994915
+    ]
+  },
+  "coef": 0.04931529790312561,
+  "verdict": "missed"
+}

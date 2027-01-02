@@ -1,0 +1,82 @@
+{
+  "id": "W20-EXT-DICES-CONTINUOUS",
+  "at": "2026-12-30T14:31:00.476872+00:00",
+  "parent": "W20-EXT-DICES-ANCHOR",
+  "parent_audit": "56b619d8749812fb1b5741445ca9796b37f7c158ba0acadc903f124ed46a24ef",
+  "parent_registration": "b5b3d9b77d7778681744f0331125e168fe6aa84892eb5ea2e6d4e311afffaeea",
+  "pair_registration": "a6d7ed80683ce8426491e7eae147dd9c38e614d7bfebee6c9ee3a3c304458d7b",
+  "design": "7640f394d9acf3c4780b73b8d6462a6d726fecb68ddddeee69d9c8b7ee0a8618",
+  "approval": "Exploratory continuous version of the requested W-only simulated instrument, December 30",
+  "input": {
+    "bytes": 20049458,
+    "path": "open/dices-990/raw/ratings.csv",
+    "sha256": "e25ea594a23efbcb0bd3c10e9b69e37c2718cdb6c6883bb3b0a9676f2c18e220",
+    "transfer_class": "O"
+  },
+  "columns": [
+    "rater_token",
+    "item_token",
+    "stem_token"
+  ],
+  "forms": {
+    "fine": [],
+    "coarse": [],
+    "summary": [],
+    "human": false,
+    "release": false
+  },
+  "anchor_noise": 0.25,
+  "panels": 200,
+  "indices": "0..199 modulo 5",
+  "seed": [
+    20261230,
+    823
+  ],
+  "joint": 0.025,
+  "marginal": 0.05,
+  "axes": [
+    "peers",
+    "independent"
+  ],
+  "mixes": [
+    "lower",
+    "balanced",
+    "higher",
+    "left-skew",
+    "right-skew"
+  ],
+  "worlds": [
+    "item",
+    "group",
+    "width",
+    "pref15",
+    "pref25",
+    "pref40",
+    "center15",
+    "center25",
+    "center40",
+    "fixed15",
+    "fixed25",
+    "fixed40",
+    "both-center",
+    "both-fixed",
+    "proportional"
+  ],
+  "dose": [
+    0.15,
+    0.25,
+    0.4
+  ],
+  "groups_per_view": 100,
+  "eligible": 141,
+  "host": "W",
+  "gear": 2,
+  "workers": 5,
+  "threads": 1,
+  "gpu": false,
+  "deadline": null,
+  "stop_ladder": null,
+  "ceiling": null,
+  "human_fold": false,
+  "release": false
+}

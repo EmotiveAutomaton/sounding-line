@@ -1,0 +1,7 @@
+# R1 · Receipt handoff
+
+The local pass checks the original ten completed banks and eight source holds against the separate registration and bind ledger. For the three local banks eligible at 200, verify the unaltered prefix and recount the 1,000 and 2,000 panel decisions, the primary and any required distant-history candidate by receipt. The operator inspects no human values in this pass. Count the five acoustic decisions as pending, including the clip-only projection. A provisional W file must always say incomplete.
+
+After the five first-bank decisions, require the exact geometry02 batch and exit receipts. Recount each source. For every passing source require its primary and the three depths with an unchanged prefix and authenticated continuation. A deeper failure preserves the primary but withholds the affected transfer. If no source passes, require no continuation. Mixed decisions, a missing source, an unverified decision, a skipped depth, a missing recount and premature eligibility are covered by constructed checks. Use the existing independent counters, expected cost seconds for W and proportional to all retained control files for the full pass. No sampling, deadline or ceiling.
+
+Only a verified full terminal can supply R1.json for subsequent review. The operator checks its review, result and costs, then copies that exact result once. No automatic launch, human scoring, release, or change of earlier records. On an interrupted inspection repeat the reader under a fresh name after verifying dependencies. Preserve every attempt.

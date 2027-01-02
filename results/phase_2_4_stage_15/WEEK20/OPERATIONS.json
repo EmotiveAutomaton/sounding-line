@@ -1,0 +1,758 @@
+{
+  "at": "2026-12-29T19:05:32.603651+00:00",
+  "terminal_cpu": 18016.640625,
+  "active_cpu_lower_bound": 0.0,
+  "attempts": {
+    "acoustic-fixture": {
+      "start": "2026-12-29T17:44:24.746020+00:00",
+      "through": "2026-12-29T17:44:28.862828+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.117,
+      "cpu_seconds": 2.265625,
+      "review": "a3788786e7419ad6e0c7cb353e815d5a2fe4ad82fe54c7fff65a7ea39660651d",
+      "terminal": "6fd09394e1ccd781c846f7231635fc182d7023362597dedc70a5995fbe24266d"
+    },
+    "actual-c1": {
+      "start": "2026-12-29T16:58:31.395670+00:00",
+      "through": "2026-12-29T16:58:35.435265+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 4.04,
+      "cpu_seconds": 1.6875,
+      "review": "109d7d3ff888c8767db4f1f795167efbb3e3763400a0c9adacb01516a14ce689",
+      "terminal": "5d0deb7647738273df3a5512df269b0032fb17c113a10c9931179d988f0ad23a"
+    },
+    "actual-c1-repair1": {
+      "start": "2026-12-29T17:00:02.648943+00:00",
+      "through": "2026-12-29T17:00:06.764061+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.115,
+      "cpu_seconds": 2.046875,
+      "review": "7eb68daf9d5836e839a910c0089fcefa3422808d469e04962951c6cd76a594b2",
+      "terminal": "07eebd0b4546f91668a2106482f4ca5b26a5438963098177e602bff4bf71dbc0"
+    },
+    "actual-urai": {
+      "start": "2026-12-29T17:06:05.597002+00:00",
+      "through": "2026-12-29T17:06:09.798927+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.202,
+      "cpu_seconds": 2.390625,
+      "review": "65ce2cf59e235e16d0b72183751f2d22e86c92d79b6d3a6ef2206d5701a28a19",
+      "terminal": "1ee719b6eb8a6188b0dfc048206e72bd79d25f804360c359681e6fcfe907f68c"
+    },
+    "choice-c1": {
+      "start": "2026-12-29T16:39:07.609082+00:00",
+      "through": "2026-12-29T16:50:56.783472+00:00",
+      "state": "complete",
+      "elapsed_seconds": 709.174,
+      "cpu_seconds": 704.671875,
+      "review": "4682c2e3e96c60e99cf17267d94677c2517f482f4d64caf41a02f7fd9f4150de",
+      "terminal": "bb1c6816a2fff2c41475309aac5fabf11c8a297c26242dfde64aa3131abfe48b"
+    },
+    "choice-urai": {
+      "start": "2026-12-29T16:39:08.757821+00:00",
+      "through": "2026-12-29T16:48:57.705543+00:00",
+      "state": "complete",
+      "elapsed_seconds": 588.948,
+      "cpu_seconds": 584.984375,
+      "review": "fc8985414e095baf105dbe544fe9b97708f0a556e2504eb8506ca545a8c791a6",
+      "terminal": "582d13bb464a8182816bb21e9c8e023e5bd5c8834b0f37cd69623a0c0dea9e2b"
+    },
+    "clock01": {
+      "start": "2026-12-29T16:08:27.961567+00:00",
+      "through": "2026-12-29T16:10:34.220531+00:00",
+      "state": "complete",
+      "elapsed_seconds": 126.259,
+      "cpu_seconds": 51.109375,
+      "review": "85fe013ad4937dab42a992266b35f08696c2801cc9567fe128c472c20cdad051",
+      "terminal": "8c7c0732df7a0f9f35a42fd9180ac0122bc0ab022f72a4e9684c3a4c74ceb860"
+    },
+    "clock02": {
+      "start": "2026-12-29T16:19:30.601720+00:00",
+      "through": "2026-12-29T16:21:06.832880+00:00",
+      "state": "complete",
+      "elapsed_seconds": 96.231,
+      "cpu_seconds": 51.953125,
+      "review": "7db11a306941a0d199fd375d8b5ce73f62bd4dd49e6eea447be8cd861ee23a47",
+      "terminal": "284f10ed6126b1cd43db7fbd4443a17caf4311bee922c6da3a9c04815be96fa2"
+    },
+    "cmp-laugh": {
+      "start": "2026-12-29T16:43:10.095381+00:00",
+      "through": "2026-12-29T16:43:14.290821+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.195,
+      "cpu_seconds": 3.515625,
+      "review": "5a5163052f7674b78d9e96f8766e23bd90d4771c214b8aa39b228c3d39fa09ef",
+      "terminal": "ea60372ccfe94317f6553b90f510dce10cce4a61bacda0e4b9cd6d618aacd79c"
+    },
+    "cmp-multi": {
+      "start": "2026-12-29T16:43:09.001235+00:00",
+      "through": "2026-12-29T16:43:21.209436+00:00",
+      "state": "complete",
+      "elapsed_seconds": 12.208,
+      "cpu_seconds": 10.75,
+      "review": "f9f325b6ec557770d5b04fbdd0337e4764f4088aad73edaa89852590a8db723a",
+      "terminal": "0cfa0df871848b0a03c51943575aed00de47a6287de67adc3bafea2a86b52775"
+    },
+    "cmp-slope": {
+      "start": "2026-12-29T17:54:44.140048+00:00",
+      "through": "2026-12-29T17:54:52.282957+00:00",
+      "state": "complete",
+      "elapsed_seconds": 8.143,
+      "cpu_seconds": 5.890625,
+      "review": "901e2befb6b0fc16c62c27406df345bd27b9d9d3ee11941e53e1a30bc389b5f1",
+      "terminal": "5be3b3fac582d93d8fcf457dcc710f6ec79a25c010b93c5e8eb0a97b1ce49a83"
+    },
+    "coarse01": {
+      "start": "2026-12-29T16:11:58.276940+00:00",
+      "through": "2026-12-29T16:13:39.799920+00:00",
+      "state": "complete",
+      "elapsed_seconds": 101.523,
+      "cpu_seconds": 31.84375,
+      "review": "0d8ab4afd3c4490a4ba7dfa76ae5750eac48f3ee029340d0f7a32939e75d4243",
+      "terminal": "c818054fee213716551ff8aa001d981cca13611fd24422c6a760aeb4a531bf78"
+    },
+    "codes02": {
+      "start": "2026-12-29T16:26:13.031256+00:00",
+      "through": "2026-12-29T16:26:32.295615+00:00",
+      "state": "complete",
+      "elapsed_seconds": 19.264,
+      "cpu_seconds": 1.671875,
+      "review": "5ac13ccadb39ecb98efcf736c2476e3684822d9eecc4a47c3de640b596638ce4",
+      "terminal": "be4a30c0d538c97694c76c8aa9b0db8612893866ac0c018d6f212af45bf01fdb"
+    },
+    "codes03": {
+      "start": "2026-12-29T16:29:03.596087+00:00",
+      "through": "2026-12-29T16:29:07.704829+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.109,
+      "cpu_seconds": 1.78125,
+      "review": "01675b01f3c8910d0eec57c0fc781c68a6042d347b7df1b000a04c2b0884168a",
+      "terminal": "d14f22c7946ad010973569504c873e18bc693d0121f01c8c6a7c7dada9ddc271"
+    },
+    "deep-c1": {
+      "start": "2026-12-29T17:14:13.655626+00:00",
+      "through": "2026-12-29T18:55:05.436594+00:00",
+      "state": "complete",
+      "elapsed_seconds": 6051.781,
+      "cpu_seconds": 6010.234375,
+      "review": "849e361e4bfa1872209f3687ed889533cd302aa41c0c4e827841c7bc1c9a2325",
+      "terminal": "cb8b91d7b7045198dd1f0abf158ddbd73e7be27db5c31fd9fac57a6dd711517a"
+    },
+    "deep-rt": {
+      "start": "2026-12-29T17:08:37.994112+00:00",
+      "through": "2026-12-29T17:41:26.996887+00:00",
+      "state": "complete",
+      "elapsed_seconds": 1969.003,
+      "cpu_seconds": 1958.640625,
+      "review": "8e1ad85bac77ae66f015a6ef6ed7f3ca695c9549444e7c04b38b20fe0d6f4740",
+      "terminal": "2a3708021b78bc7e2d5538d8d57d571971d7b24e4abbfe3a3c428a5196a95ef9"
+    },
+    "deep-urai": {
+      "start": "2026-12-29T17:12:41.084637+00:00",
+      "through": "2026-12-29T18:38:23.739671+00:00",
+      "state": "complete",
+      "elapsed_seconds": 5142.655,
+      "cpu_seconds": 5110.375,
+      "review": "e896f05db8d26b9515107c78f3c6985ba1a2824d6399b0b928d22c42a9588d69",
+      "terminal": "29cba636c54fb7ca378f5a9bda2d3a1170da77f27198db08c4a36854f7fb9515"
+    },
+    "depth-fixture": {
+      "start": "2026-12-29T18:07:33.584995+00:00",
+      "through": "2026-12-29T18:07:35.699691+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.115,
+      "cpu_seconds": 0.34375,
+      "review": "e18f6500f4d8c9e153425ba9c92a0f25b06a015b55bb92525973a52b9ccb8226",
+      "terminal": "ec0132369d7ca6193897896f6c23c76e43844b6fd132614de4c1278b4ff58d27"
+    },
+    "diary01": {
+      "start": "2026-12-29T16:22:43.193365+00:00",
+      "through": "2026-12-29T16:22:49.393536+00:00",
+      "state": "complete",
+      "elapsed_seconds": 6.2,
+      "cpu_seconds": 0.984375,
+      "review": "a345e65426599d011e009a94de62ff47f6a2922d9b9247932773d5c4d876577a",
+      "terminal": "ef9e3fb7f9d8eae83cac5643e9d9f3db5cf19192761b4ea89cd3e5a2f8540b19"
+    },
+    "distant-c1": {
+      "start": "2026-12-29T17:00:58.191977+00:00",
+      "through": "2026-12-29T17:12:57.240584+00:00",
+      "state": "complete",
+      "elapsed_seconds": 719.049,
+      "cpu_seconds": 714.046875,
+      "review": "f8037dd02152f1433cb4c3188d8f9f9668001f7435be6bef1f3e742219d7b789",
+      "terminal": "057d4aac36ce8d6e2fe51bb46af13e5a2696b689d6f89123a3231b9320b82e4a"
+    },
+    "distant-urai": {
+      "start": "2026-12-29T17:00:57.161006+00:00",
+      "through": "2026-12-29T17:10:54.035050+00:00",
+      "state": "complete",
+      "elapsed_seconds": 596.874,
+      "cpu_seconds": 592.59375,
+      "review": "4061392d0f4367a356da7da229d8f97944a5b75a5f02330cff33a216cb1ba8df",
+      "terminal": "72a04daae125e4c52babb42ee85ef43626c5c0bc4df165fb15ba6179480d6ef9"
+    },
+    "factor01": {
+      "start": "2026-12-29T16:29:51.394388+00:00",
+      "through": "2026-12-29T16:29:53.492829+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.098,
+      "cpu_seconds": 1.640625,
+      "review": "f892276d0d373bacfe98008569025f8ab04aa553f44d03d97c6e7c81da61b423",
+      "terminal": "57593aa5e41086156f59faa201016cd092ecbfef5e95b3dc68a1aa6b0c275b4e"
+    },
+    "family-fixture": {
+      "start": "2026-12-29T17:35:56.224632+00:00",
+      "through": "2026-12-29T17:35:58.390106+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.165,
+      "cpu_seconds": 0.984375,
+      "review": "0fb9b15a5e57a23023f03064bbcf2969d0221cdd51749b0df54407e170342afb",
+      "terminal": "335e1f0066bd39168bf0d46ca9b474999473f54dde7f27985fa77e02c1b661d8"
+    },
+    "frame-c3": {
+      "start": "2026-12-29T17:03:46.269322+00:00",
+      "through": "2026-12-29T17:04:00.442766+00:00",
+      "state": "complete",
+      "elapsed_seconds": 14.173,
+      "cpu_seconds": 7.84375,
+      "review": "443f77b690c0f9f38872deb2b362c9a7d020476f5d3316b03527fa3d20cb6036",
+      "terminal": "47dc51c57b55c274edab0770fc4592cacd0fd7a1e65228b12cf810149550f900"
+    },
+    "frame-c3b": {
+      "start": "2026-12-29T17:03:46.073762+00:00",
+      "through": "2026-12-29T17:06:22.405092+00:00",
+      "state": "complete",
+      "elapsed_seconds": 156.331,
+      "cpu_seconds": 94.484375,
+      "review": "323d11ed8cea6257fe32a3455f003137beb5047db2b30774884f03c351f66c15",
+      "terminal": "659d2a7220a7af00c0699d0f4aca813cd0f767d2bcbd77cd11de6b448651b70f"
+    },
+    "frame-crema": {
+      "start": "2026-12-29T17:03:47.182858+00:00",
+      "through": "2026-12-29T17:05:13.489092+00:00",
+      "state": "complete",
+      "elapsed_seconds": 86.306,
+      "cpu_seconds": 66.21875,
+      "review": "ffa2579afd8944559328e08a64809750bf741f5ce7a12e2eb0f4b0baaa4b5266",
+      "terminal": "edbf899ec7f2ee1cdd601dfd74f5c9a8a15654645a95f50012c72327b7e0719c"
+    },
+    "frame-ravdess": {
+      "start": "2026-12-29T17:04:22.382985+00:00",
+      "through": "2026-12-29T17:05:16.609851+00:00",
+      "state": "complete",
+      "elapsed_seconds": 54.227,
+      "cpu_seconds": 23.734375,
+      "review": "19bb2ffa0a30b0488a434bedbe10d68bd5da0d1bc9b3be705b6d0fc2997d7e66",
+      "terminal": "ba57e748770133986f5de67d7326e45f65980a272eb402a488c993d880b36056"
+    },
+    "geo-enumeration": {
+      "start": "2026-12-29T17:38:06.133959+00:00",
+      "through": "2026-12-29T17:38:20.299484+00:00",
+      "state": "complete",
+      "elapsed_seconds": 14.166,
+      "cpu_seconds": 12.796875,
+      "review": "f3d801d8d69a119b23dad4929ca5df074a790e76cffdd46f83fa8eaeb8da7596",
+      "terminal": "bb79c8b443a5078405c12a46d5b337213d20a95a5ca2f12e6b28d514abb5469d"
+    },
+    "geo-fixture": {
+      "start": "2026-12-29T17:17:52.473291+00:00",
+      "through": "2026-12-29T17:18:02.604380+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 10.131,
+      "cpu_seconds": 8.734375,
+      "review": "8e7ae527e96fd0e2c9cc78fe3ab012cd84a1c336677f876ccd6c574f36ba80c5",
+      "terminal": "e9906edd49f8c572fbbfec0b817a82b8ea31d9a4f05393bd3c675b06143916be"
+    },
+    "geo-fixture-repair1": {
+      "start": "2026-12-29T17:18:49.874541+00:00",
+      "through": "2026-12-29T17:19:04.044790+00:00",
+      "state": "complete",
+      "elapsed_seconds": 14.17,
+      "cpu_seconds": 13.734375,
+      "review": "e5bb62ed938bf134232561add202364c47081ad6504bdaa317e66992eebe13a1",
+      "terminal": "087650fd58e8b39526b488862bec1673e2b1eaed95530adf2b685d983d62398d"
+    },
+    "islands-c3": {
+      "start": "2026-12-29T16:45:26.629168+00:00",
+      "through": "2026-12-29T16:45:36.814307+00:00",
+      "state": "complete",
+      "elapsed_seconds": 10.185,
+      "cpu_seconds": 7.671875,
+      "review": "1c0b4388ce68105acc56235619a5b3f3af287f31003644df6c9a617fde935c9a",
+      "terminal": "45afc32b6954be4de4eb26768240d87b205435db24bcf8bd95ab64a9521b63b2"
+    },
+    "islands-c3b": {
+      "start": "2026-12-29T16:46:13.825466+00:00",
+      "through": "2026-12-29T16:48:32.153136+00:00",
+      "state": "complete",
+      "elapsed_seconds": 138.328,
+      "cpu_seconds": 113.34375,
+      "review": "dca88da9fa9242ebc8b76e0febd270d5bea31a3c6ff692a7d9876afecd6950f7",
+      "terminal": "9db758517a0f96ace5820de332c68e1d62a0e20263826c6f4617234e892a528d"
+    },
+    "islands-crema": {
+      "start": "2026-12-29T16:45:26.905439+00:00",
+      "through": "2026-12-29T16:46:41.191600+00:00",
+      "state": "complete",
+      "elapsed_seconds": 74.286,
+      "cpu_seconds": 66.59375,
+      "review": "e6959d3b5ff06c26dc2496178976c693d35f4adb400378c50a53753a222d8955",
+      "terminal": "0cbecf6309a7fe56f522059d7ed1c76c04deb40dd25b56c2ed17afce0f5083fb"
+    },
+    "islands-ravdess": {
+      "start": "2026-12-29T16:45:42.766368+00:00",
+      "through": "2026-12-29T16:46:10.974220+00:00",
+      "state": "complete",
+      "elapsed_seconds": 28.208,
+      "cpu_seconds": 23.8125,
+      "review": "7f4940950c04df7faabe13bbfbf810a2cccdbdecab45eaea431cbd38cf8a8988",
+      "terminal": "58997295d2c376c1652c0a99935bf4270d8bf1a96985b00d70654fd2eed31d30"
+    },
+    "items-c2": {
+      "start": "2026-12-29T16:15:45.501307+00:00",
+      "through": "2026-12-29T16:15:47.626112+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.125,
+      "cpu_seconds": 1.203125,
+      "review": "e6d273ddc2b4ca6b9b658a626a398a4dac60a579a54bbcda42a09ad993e55593",
+      "terminal": "2c3c63651a16ede94555997f46d2e10bfb41419fed8ac8d7cdae8218d82a2121"
+    },
+    "items-c2b": {
+      "start": "2026-12-29T16:15:45.288774+00:00",
+      "through": "2026-12-29T16:15:49.389980+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.101,
+      "cpu_seconds": 1.3125,
+      "review": "ae98885b5f82fd867f0c0211fd1515c2a939d65ca61dedd34c64838e4864aa29",
+      "terminal": "47891a44629fdfbbe70f773cfe9e10a0319b7d93d56cab0610191e1755efa25d"
+    },
+    "items-sun": {
+      "start": "2026-12-29T16:15:45.399169+00:00",
+      "through": "2026-12-29T16:15:47.501358+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.102,
+      "cpu_seconds": 1.359375,
+      "review": "713c570b0ebf7e6bcc13fa23156c19d2503a8ba9309e5115b9cb68ddcd0a7348",
+      "terminal": "ea39cfb119ee43587374656b3b1103bf1d9b071136c831494e3a0e2f6659c5ce"
+    },
+    "key02": {
+      "start": "2026-12-29T16:20:17.340855+00:00",
+      "through": "2026-12-29T16:20:21.503153+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.162,
+      "cpu_seconds": 1.84375,
+      "review": "74397d989663f465d09fdf532d2bffdc84f5919ff95e5b29001790eb09766978",
+      "terminal": "8ad44a2879c26051371c8781466617d6a61e1acaf172c8b68bc00e7455caca3b"
+    },
+    "lag-0019": {
+      "start": "2026-12-29T16:35:07.845201+00:00",
+      "through": "2026-12-29T16:35:17.964767+00:00",
+      "state": "complete",
+      "elapsed_seconds": 10.12,
+      "cpu_seconds": 7.828125,
+      "review": "f8cfb95de9e0fe6eae0a0d8d79095a76e972e61ead404d89c2eafbc2d82557cd",
+      "terminal": "608cd230a0da50f41c00227d9de7f3faf448e9221d1eec2c0d2ea0146b31f6db"
+    },
+    "lag-0052": {
+      "start": "2026-12-29T16:35:07.950663+00:00",
+      "through": "2026-12-29T16:35:22.101798+00:00",
+      "state": "complete",
+      "elapsed_seconds": 14.151,
+      "cpu_seconds": 12.6875,
+      "review": "4c038be0a149c25c5c61ed71076db29de3f6a720bbcd927917e38bff172e73e8",
+      "terminal": "de7068235e746278374585c1f5b6181962e35f6453afb017964cd1f4ccf65886"
+    },
+    "mask-c1": {
+      "start": "2026-12-29T17:13:29.536769+00:00",
+      "through": "2026-12-29T17:13:33.748167+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.211,
+      "cpu_seconds": 2.59375,
+      "review": "a9a8babb1aca5f5ec8efb0ebedd4b7b6b74180d5f53ba4d1d79a83e979cef13c",
+      "terminal": "13df51bf61051c48a53b006fdf220dbcfd692806b214cd8ed4cf5b577cd303ba"
+    },
+    "mask-urai": {
+      "start": "2026-12-29T17:11:31.058983+00:00",
+      "through": "2026-12-29T17:11:35.223629+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.165,
+      "cpu_seconds": 3.109375,
+      "review": "9bbce35a88e99d963afe18db9b311975f06b8b7af9350090cadcbec335eb5a09",
+      "terminal": "32383d78008fe1fdb31f63da4a0e8b6a07c42e7e0e1460925c30b9a2b76ae419"
+    },
+    "mix-case": {
+      "start": "2026-12-29T16:40:55.816215+00:00",
+      "through": "2026-12-29T16:52:12.860706+00:00",
+      "state": "complete",
+      "elapsed_seconds": 677.044,
+      "cpu_seconds": 672.8125,
+      "review": "cc93079addd07119c1b86d31b1590a96175f80becaf0c5b6587ce5de7523e9f3",
+      "terminal": "cf98b8f09b725b831efdc716eab94ce572decaa0c8cfb1790b502cffbfa9c30c"
+    },
+    "model-h1": {
+      "start": "2026-12-29T16:28:48.484405+00:00",
+      "through": "2026-12-29T16:28:52.637234+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.153,
+      "cpu_seconds": 1.640625,
+      "review": "9ad60c86675bcdc35b1d755b6d79de65ce94a3206312b4f8eafdd995c341d7ab",
+      "terminal": "145283c7ac66ea6ae4ad0c4320593afe2195d8ec2c59f06405b0c43a96e0abb9"
+    },
+    "model02": {
+      "start": "2026-12-29T16:26:11.043477+00:00",
+      "through": "2026-12-29T16:26:45.150293+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 34.107,
+      "cpu_seconds": 1.375,
+      "review": "d66eb6e1042bd718683691aa3189fc225a5d4ef6896d58f86e8ca8a30d87ffad",
+      "terminal": "03a2a13cf4fb4175edfa99888e7b04cea9af74e98ffb746a8066b95006fd15ef"
+    },
+    "model03": {
+      "start": "2026-12-29T16:27:36.807308+00:00",
+      "through": "2026-12-29T16:27:52.893858+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 16.087,
+      "cpu_seconds": 1.21875,
+      "review": "e7384e665d8a8d3cb970eacaa7fcf78e90e9f47001f9669cd4f618986542236b",
+      "terminal": "4fc45192d0366c9aec1fe91e095a68008a99092b14b23895367eca3324a709c9"
+    },
+    "month01": {
+      "start": "2026-12-29T16:23:14.232161+00:00",
+      "through": "2026-12-29T16:28:38.741377+00:00",
+      "state": "complete",
+      "elapsed_seconds": 324.509,
+      "cpu_seconds": 24.703125,
+      "review": "c2b31b68eeab97e01edfcd01c49dec6f5a42598d996c35bbc8d09783a04e4470",
+      "terminal": "a525504103df021119ef828c35ae20cb1d6cd85fd32aade6b912ed44d71a5a03"
+    },
+    "mx-c2": {
+      "start": "2026-12-29T16:36:40.690568+00:00",
+      "through": "2026-12-29T16:39:33.141201+00:00",
+      "state": "complete",
+      "elapsed_seconds": 172.451,
+      "cpu_seconds": 169.34375,
+      "review": "6daac8270cbdd6f0bbd9551fd5cd0f11e393bf08cb2ed8f858e826fa9618a11f",
+      "terminal": "0dfa81e1002ffc50b47797518e7a472eeb9c52d2c680545bb601451489b5c515"
+    },
+    "mx-c2b": {
+      "start": "2026-12-29T16:36:40.496433+00:00",
+      "through": "2026-12-29T16:37:48.726027+00:00",
+      "state": "complete",
+      "elapsed_seconds": 68.23,
+      "cpu_seconds": 67.078125,
+      "review": "905362e435b1981ecab5c8262a063dc88a3d685adc0360056a330636c141206b",
+      "terminal": "0a423320074c07cdee0aa15c2c3305bd82d226f588b441a531a0b16501827266"
+    },
+    "mx-sun": {
+      "start": "2026-12-29T16:36:41.632648+00:00",
+      "through": "2026-12-29T16:39:10.049087+00:00",
+      "state": "complete",
+      "elapsed_seconds": 148.416,
+      "cpu_seconds": 146.171875,
+      "review": "9a783a52fc849f46852640bd14218a85f45ab3e0c6cbaca1f4c6570307bec493",
+      "terminal": "b60a1e04427e3ae8e0e1b81624aa137b55f445a0a8beeae7dd31d6ffac0d0d9c"
+    },
+    "nested-rehearsal-c3": {
+      "start": "2026-12-29T19:00:33.190992+00:00",
+      "through": "2026-12-29T19:00:53.354994+00:00",
+      "state": "complete",
+      "elapsed_seconds": 20.164,
+      "cpu_seconds": 17.96875,
+      "review": "ee65796eb3eb8ec426c85c95993d6bcacca093cf9682efeb73a5884ddc911962",
+      "terminal": "90c1e7ad3d5e8279fdc5ce9ce5dd455b750c8275b5708db15c2136968570327b"
+    },
+    "nested-rehearsal-c3b": {
+      "start": "2026-12-29T19:00:31.958783+00:00",
+      "through": "2026-12-29T19:01:10.096561+00:00",
+      "state": "complete",
+      "elapsed_seconds": 38.138,
+      "cpu_seconds": 35.953125,
+      "review": "fd5c9ddbaa9188e4d0f639b33f8353809f00060c3fa323d3affdf6a6c184194d",
+      "terminal": "c9666d5fa4a443867988b707620ab2fbf89dc7ae7c30370d10bbfc0cc0c9cbdb"
+    },
+    "nested-rehearsal-crema": {
+      "start": "2026-12-29T19:00:31.861981+00:00",
+      "through": "2026-12-29T19:01:26.012027+00:00",
+      "state": "complete",
+      "elapsed_seconds": 54.15,
+      "cpu_seconds": 51.890625,
+      "review": "1f86f7638fe882de02062ab88b2d2197a7fe40ef05a26dec1d707e96222318f6",
+      "terminal": "a935b7f87cbcf1ec0cbbbc0aea920c002470c56fa06c2b456281830e1578088a"
+    },
+    "nested-rehearsal-ravdess": {
+      "start": "2026-12-29T19:00:32.067473+00:00",
+      "through": "2026-12-29T19:00:54.222498+00:00",
+      "state": "complete",
+      "elapsed_seconds": 22.155,
+      "cpu_seconds": 19.984375,
+      "review": "9449771cdb166ebc8b310b65594f90be6b381a0df3b530fc405d32bc5bdc209b",
+      "terminal": "b4854b96a84c055e2ca6d624c0ba1f1947c041e205644bfa21fe41bb34add5e3"
+    },
+    "pace01": {
+      "start": "2026-12-29T16:33:53.224554+00:00",
+      "through": "2026-12-29T16:33:55.310363+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.086,
+      "cpu_seconds": 1.6875,
+      "review": "88ae7cc6175621570022835eaf0c32fa8526e739fc78d03c693c453db5215574",
+      "terminal": "685717c82dce73d6742ff79bfe0d0363781f3d340253cb504dd83df31f3e81e0"
+    },
+    "rater-fixture": {
+      "start": "2026-12-29T17:55:55.459026+00:00",
+      "through": "2026-12-29T17:55:57.585356+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.126,
+      "cpu_seconds": 0.46875,
+      "review": "d5900b2ec73dd128dd33eb0ea34342481550da318ba8f32ba805c123a8304774",
+      "terminal": "90ebafe8debe571011ea8c30a479933cbda38e8229ab22fee0ce67c6793303b9"
+    },
+    "ratings01": {
+      "start": "2026-12-29T16:22:44.291054+00:00",
+      "through": "2026-12-29T16:22:48.464576+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.174,
+      "cpu_seconds": 1.125,
+      "review": "7a95557023ef9116dd5e0b6feca65196a26880324f110c684ddc7e3d4716d485",
+      "terminal": "2809fa4ff50c9a7163af701de431fc2ef21670ea5dc8276dfb44ef43faaf3a13"
+    },
+    "readback-fixture": {
+      "start": "2026-12-29T17:39:35.116443+00:00",
+      "through": "2026-12-29T17:39:37.265920+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.149,
+      "cpu_seconds": 0.390625,
+      "review": "9a30991e3e95896ffd56630ca11bfcd7470a1f422f554f8486e454fd5865e8e2",
+      "terminal": "006407e9a4335c710a8e0bdfc6f65a0f32b83c38c60f97a9b9f30e8eb778af25"
+    },
+    "recount-c1": {
+      "start": "2026-12-29T18:55:49.127957+00:00",
+      "through": "2026-12-29T18:55:51.249490+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.122,
+      "cpu_seconds": 0.5625,
+      "review": "4dc361735b95cf71172b0d65dbb29120673873469b448923a3039c1ff5604483",
+      "terminal": "241c3f38e6b6f6b6dd850bcc8499341d0969ec7678a9a87d04fb1bc2ebc3510d"
+    },
+    "recount-rt": {
+      "start": "2026-12-29T17:42:08.778995+00:00",
+      "through": "2026-12-29T17:42:10.894794+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.116,
+      "cpu_seconds": 0.53125,
+      "review": "5f9244854da70ae9866b797eae1240c3225f1e9d2212a577e86c35a21179a06c",
+      "terminal": "890b3411fe1f141257915e01f87ef068e1a40063bacfb563bb4815d14212bcfa"
+    },
+    "recount-urai": {
+      "start": "2026-12-29T18:39:44.009555+00:00",
+      "through": "2026-12-29T18:39:46.109632+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.1,
+      "cpu_seconds": 0.5,
+      "review": "786756597888682e57af95b5c0c249cd47bdfe450e0375e6c933426182d13f30",
+      "terminal": "dd014395bedf4d9e6d629b1e5efea8f6c7dc9faf83e99102f25dcd1ab7e60ef0"
+    },
+    "replay-fixture": {
+      "start": "2026-12-29T17:22:03.683424+00:00",
+      "through": "2026-12-29T17:22:07.921183+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.238,
+      "cpu_seconds": 3.09375,
+      "review": "97d08b203b00ccd3e7a09ae3b9a2271023ef121c7bfc82e3370dce914da9e481",
+      "terminal": "081684588137661f45ec54560065b7b8f6b71943e1f9a467cbf91a9bd3500dc1"
+    },
+    "reserve-local-check": {
+      "start": "2026-12-29T19:04:46.865886+00:00",
+      "through": "2026-12-29T19:04:48.950521+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.085,
+      "cpu_seconds": 0.90625,
+      "review": "8e4cc6684e27b07be276a352d2603930aabeb2a2108ad7bd4f47211433e00829",
+      "terminal": "c309f8c07aec86526e36ae627009bcbecc0f1e0fc3db330617be4d4f17bb049b"
+    },
+    "rt-primary": {
+      "start": "2026-12-29T16:49:16.228772+00:00",
+      "through": "2026-12-29T16:49:40.422843+00:00",
+      "state": "complete",
+      "elapsed_seconds": 24.194,
+      "cpu_seconds": 22.1875,
+      "review": "909421326483aa6198893a7d823b6cceeb1e258e2a6dd28e096d76b423605a5e",
+      "terminal": "b535ef80681c19e6ee0ed5de324d67d37d093ddd786c6a06b321230323f1a5fa"
+    },
+    "rt01": {
+      "start": "2026-12-29T16:35:07.736933+00:00",
+      "through": "2026-12-29T16:38:50.124618+00:00",
+      "state": "complete",
+      "elapsed_seconds": 222.388,
+      "cpu_seconds": 220.109375,
+      "review": "a93a60d8e2bb29e90fbad0a25acfdd6727ab68b0c0e49c07c54b480aa7d920f8",
+      "terminal": "6773e130b112411af4cf78880eaffadacb09272e17ac16453ca3c58a6e0c5bf1"
+    },
+    "schema-c1": {
+      "start": "2026-12-29T16:59:22.008470+00:00",
+      "through": "2026-12-29T16:59:24.086935+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.078,
+      "cpu_seconds": 0.78125,
+      "review": "429c9183a5d264f7921168974a60ba10dab996b069963c7550886c25e7e1fdff",
+      "terminal": "0c1820413aa201d0787037608acacb054432272645cc898e5abb230fa05fedb8"
+    },
+    "schema-urai": {
+      "start": "2026-12-29T16:59:22.100128+00:00",
+      "through": "2026-12-29T16:59:24.191776+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.092,
+      "cpu_seconds": 0.859375,
+      "review": "22d6aeebe57a5ffb176b7a56ed2d400e2d03895fc4f30f139e0947e099ef6817",
+      "terminal": "cb27fbe3a09309533801b98db54fb785af61fba1dddaba08127a7b2790afac54"
+    },
+    "secondary-fixture": {
+      "start": "2026-12-29T18:03:41.338938+00:00",
+      "through": "2026-12-29T18:03:43.449554+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.111,
+      "cpu_seconds": 0.375,
+      "review": "9014fdac4c3a294112ac398fba4eb36238ab213a7c59a223187ca8c1e15e8d79",
+      "terminal": "3fd5572e5980d49af8175a49bd1b6b8c37e919e8a72288222238c4ac542d5d1a"
+    },
+    "tess-structure": {
+      "start": "2026-12-29T17:46:28.158185+00:00",
+      "through": "2026-12-29T17:46:32.348630+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.19,
+      "cpu_seconds": 1.28125,
+      "review": "47f8fde209692029887a4f1d0859b30ee4f48fe3cbc33b488c4fcad343488ddb",
+      "terminal": "a46f74e73186b8db89b6319814d05a39986636568c743125eec0cf8efcd52613"
+    },
+    "time02": {
+      "start": "2026-12-29T16:26:12.040987+00:00",
+      "through": "2026-12-29T16:26:30.896216+00:00",
+      "state": "complete",
+      "elapsed_seconds": 18.855,
+      "cpu_seconds": 1.265625,
+      "review": "191f390dd8d15ee36b835d2e952b8c998cd11383d25f5e66c6c6a940d4b80a15",
+      "terminal": "7d44ad85f75c177d0c4c59790988c948e27bb07bed04f3016a35fb1479eb054d"
+    },
+    "timer01": {
+      "start": "2026-12-29T16:22:43.441525+00:00",
+      "through": "2026-12-29T16:22:53.625457+00:00",
+      "state": "complete",
+      "elapsed_seconds": 10.184,
+      "cpu_seconds": 6.40625,
+      "review": "f4ef40b99ac589c7beecd02b99c43409ebd15cb85ed7f5e00f0f7037d29797c8",
+      "terminal": "7a8b4733968d5e74581314a868b1f1b732d2bc888e1f0e8d9248ae680c8e1241"
+    },
+    "transfer-fixture": {
+      "start": "2026-12-29T17:51:59.186804+00:00",
+      "through": "2026-12-29T17:52:03.301343+00:00",
+      "state": "complete",
+      "elapsed_seconds": 4.115,
+      "cpu_seconds": 1.953125,
+      "review": "4f89b076432b79a5855849cdcf76f95fa4ebe95b61cb6e38f5c5264de276c438",
+      "terminal": "0792f6190ea9c6d1c6185657be035786d31f9ca47c8f4633940948306d0968bd"
+    },
+    "version-c1": {
+      "start": "2026-12-29T16:57:50.881649+00:00",
+      "through": "2026-12-29T16:57:52.959019+00:00",
+      "state": "complete",
+      "elapsed_seconds": 2.077,
+      "cpu_seconds": 1.0,
+      "review": "c76b659cc4f9d90103b3eb7c92929416dd1240033bc4d7ad11d6ac0945cd788e",
+      "terminal": "e642c6618d3719d00f294b9e327f4d4d87705ad2394b088b597f08058cc23628"
+    },
+    "voice01": {
+      "start": "2026-12-29T16:08:28.211822+00:00",
+      "through": "2026-12-29T16:09:32.365836+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 64.154,
+      "cpu_seconds": 3.484375,
+      "review": "b362893138d8c3eae7d689bb693ade0d62fbb498491c9d992f02a71b557055d8",
+      "terminal": "1885a0ca46f1e289df14882dc8ddb45498d2ac822705bd91c39541ae8f209dc9"
+    },
+    "voice02": {
+      "start": "2026-12-29T16:08:28.553556+00:00",
+      "through": "2026-12-29T16:08:38.660194+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 10.107,
+      "cpu_seconds": 0.765625,
+      "review": "df6d6ede4fe785d9818cdd49ec1538ccc8145583c214702d82d1e607906a217a",
+      "terminal": "7465c782234c23801d3a76e4b33e609365940cbb81054869fcf20c676193a308"
+    },
+    "voice03": {
+      "start": "2026-12-29T16:10:54.296399+00:00",
+      "through": "2026-12-29T16:11:10.462804+00:00",
+      "state": "complete",
+      "elapsed_seconds": 16.166,
+      "cpu_seconds": 4.875,
+      "review": "853b6758a7741ba5e9de6e1339b4e2ebe1326ffd6f32866a5f128016e2e44afa",
+      "terminal": "0c91603218f0b201ae19c3b74493a51f3f4c9354b0a49ad70400668bd6d431df"
+    },
+    "voice04": {
+      "start": "2026-12-29T16:12:49.743944+00:00",
+      "through": "2026-12-29T16:14:17.968399+00:00",
+      "state": "complete",
+      "elapsed_seconds": 88.224,
+      "cpu_seconds": 9.09375,
+      "review": "6ce88029664782fe6a1802b62b6b9cbc2100b3e85a758bf28cc1b6ac8ba00598",
+      "terminal": "7f92447727d53b2441e53b58ceac9c1cb1d9d3bebf475323353672b4493e95eb"
+    },
+    "wash01": {
+      "start": "2026-12-29T16:22:42.942522+00:00",
+      "through": "2026-12-29T16:22:49.117431+00:00",
+      "state": "complete",
+      "elapsed_seconds": 6.175,
+      "cpu_seconds": 1.265625,
+      "review": "8aaf1496b4a59cb5a025664f0b1fbf0d2b42be653618a01592f3f8624dbb7a31",
+      "terminal": "7ba940f2c73da557aefb1c8b48c475187bb208cc661a3bb5fa9a48c5343cc76f"
+    },
+    "wave-proof-c3": {
+      "start": "2026-12-29T18:55:04.558152+00:00",
+      "through": "2026-12-29T18:55:18.720401+00:00",
+      "state": "complete",
+      "elapsed_seconds": 14.162,
+      "cpu_seconds": 7.828125,
+      "review": "f44528e6c65df38df8727dc6d9f660baf164083d1164e1bba1da049d0dfb4ecc",
+      "terminal": "1a0c4df25ad9bdbd7b200b7a4ab6cd60621b917d373f839846f0c29e37054341"
+    },
+    "wave-proof-c3b": {
+      "start": "2026-12-29T18:55:04.256670+00:00",
+      "through": "2026-12-29T18:57:24.532035+00:00",
+      "state": "complete",
+      "elapsed_seconds": 140.275,
+      "cpu_seconds": 109.328125,
+      "review": "433ef7beb4db04a35ff8bacaee0fe73a0d4e80d4f170f2b98f901ab31608f70d",
+      "terminal": "339d8e00d5c3fdf33f845644df6f1bafc45165abf57e911d8f3b25fa29250a16"
+    },
+    "wave-proof-crema": {
+      "start": "2026-12-29T18:55:04.364957+00:00",
+      "through": "2026-12-29T18:56:20.578036+00:00",
+      "state": "complete",
+      "elapsed_seconds": 76.213,
+      "cpu_seconds": 61.78125,
+      "review": "fc5cbb31fbf3831a25b8486c13a1c89d1161ef9a01e7f445717adf4e54f08e7a",
+      "terminal": "f9754eaef2d4fb8ab0b32190530a016cfb7eafb36032d9e00429a62125b17cc3"
+    },
+    "wave-proof-ravdess": {
+      "start": null,
+      "through": "2026-12-29T18:55:05.771709+00:00",
+      "state": "preserved failure",
+      "elapsed_seconds": 0,
+      "cpu_seconds": 0.0,
+      "review": "a900ea7fe6430b9aa7fd50c056089590502731db7d57aa2895e48a553216bcd0",
+      "terminal": "97f76fa83684130571b309183820529289e587adcb7e043cc4fa6a9797c60e5c",
+      "basis": "Admission failed before lease and before any numerical process. No worker charge. No supervisor CPU measurement."
+    },
+    "wave-proof-ravdess-repair1": {
+      "start": "2026-12-29T18:56:37.108170+00:00",
+      "through": "2026-12-29T18:57:05.242633+00:00",
+      "state": "complete",
+      "elapsed_seconds": 28.134,
+      "cpu_seconds": 25.28125,
+      "review": "5abf8c3aa272f7d8afc79303529ee0dcdc8c4bc9a14bb83febd89c404acd4f17",
+      "terminal": "3f03a62d6cd5a77783666f5af9c997c3a4000f49d1e8bbd7cf78f8828e7355ad"
+    }
+  },
+  "W_unoccupied_nominal_slot_hours": 9.8944,
+  "B_unoccupied_nominal_slot_hours": 15.2174,
+  "basis": "Five nominal slots per host. W counted occupancy from lease to terminal or latest status. Includes build, verification and load waits in unoccupied time. No new B workers in this inspection interval. No claim of uninterrupted hardware availability."
+}

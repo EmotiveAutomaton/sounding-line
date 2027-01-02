@@ -1,0 +1,626 @@
+{
+  "registered_utc": "2026-12-30T15:50:15.115069+00:00",
+  "sheet": "SOUNDING_LINE_STAGE15_WEEK21_QUEUED_ADDENDUM_2026-12-30.md",
+  "sha256": "5681fa4344d39809fc17a2a209a793e366cf4ae0a83bc97c4b12157baf36adaf",
+  "amendments": [
+    "NR",
+    "NS",
+    "NT",
+    "NU",
+    "NV",
+    "NW"
+  ],
+  "window": null,
+  "stop_ladder": null,
+  "ceiling": null,
+  "gpu": false,
+  "gear": 2,
+  "threads": 1,
+  "workstation_max": 3,
+  "reserved_for_handoff": 2,
+  "holm": [
+    "W21-MODEL-FINAL",
+    "W21-CONE-BRIDGE",
+    "W21-OSCILLATE",
+    "W21-WASH-TREE",
+    "W21-CARE-STAKE"
+  ],
+  "m": 5,
+  "alpha": 0.05,
+  "panels": 200,
+  "draws": 2000,
+  "deep": 2000,
+  "shard": 20,
+  "sigma_u": 0.55,
+  "alternatives": [
+    [
+      0.15,
+      0.25,
+      0.35
+    ],
+    [
+      0.15,
+      0.25,
+      0.4
+    ],
+    [
+      0.2,
+      0.3,
+      0.45
+    ],
+    [
+      0.2,
+      0.3,
+      0.45
+    ],
+    [
+      0.15,
+      0.25,
+      0.4
+    ]
+  ],
+  "sources": {
+    "c2b": [
+      "open/deyoung-nguyen-4wave-bfas-fyaeg"
+    ],
+    "sun": [
+      "open/sun-kaufman-smillie-bfas"
+    ],
+    "c2": [
+      "open/smillie-bfas-bfi2-infoseek-5fxay"
+    ],
+    "c3b": [
+      "open/subesco-emotional-speech-wav"
+    ],
+    "crema": [
+      "open/crema-d-wav-multimodal"
+    ],
+    "ravdess": [
+      "open/ravdess-audio-validation"
+    ],
+    "urai": [
+      "open/urai-pupil-uncertainty"
+    ],
+    "c1": [
+      "open/degee-catecholamine-pupil-16779024"
+    ],
+    "0036": [
+      "open/openesm-0036"
+    ],
+    "0059": [
+      "open/openesm-0059"
+    ],
+    "0041": [
+      "open/openesm-0041"
+    ],
+    "0046": [
+      "open/openesm-0046"
+    ],
+    "tzjgat": [
+      "open/sapa-tzjgat"
+    ],
+    "tess": [
+      "open/tess-e8h2mf"
+    ],
+    "seamless": [
+      "open/seamless-interaction-audio",
+      "open/seamless-interaction-transcript-vad-annotations"
+    ],
+    "ami": [
+      "open/ami-close-talk",
+      "open/repository-ami-icsi"
+    ],
+    "icsi": [
+      "open/icsi-close-talk",
+      "open/repository-ami-icsi"
+    ],
+    "mosei": [
+      "open/cmu-mosei"
+    ],
+    "emofilm": [
+      "open/emo-film-annotations"
+    ],
+    "twostep": [
+      "open/twostep-planning-ctfzd"
+    ],
+    "hardwick": [
+      "open/hardwick-forced-rt-2019"
+    ],
+    "winczewski": [
+      "open/winczewski-empathic-accuracy-fkmbh"
+    ],
+    "casino": [
+      "open/casino"
+    ],
+    "hassles": [
+      "open/couples-daily-hassles"
+    ],
+    "sened": [
+      "open/sened-couples-daily"
+    ],
+    "stac": [
+      "open/stac-catan-multiparty"
+    ],
+    "candor": [
+      "private/candor-w16-acoustics",
+      "private/candor-w17-words"
+    ],
+    "life": [
+      "open/sapa-tzjgat-criteria"
+    ],
+    "bri": [
+      "open/escs-goldberg-94"
+    ],
+    "mess": [
+      "open/morgan-emotional-speech-7378320"
+    ],
+    "emovome": [
+      "open/emovome-voice-messages-10694370"
+    ],
+    "vaccaro": [
+      "open/vaccaro-mixed-emotion-2t43c"
+    ],
+    "loossens": [
+      "open/loossens-affective-ising-k8q5n"
+    ],
+    "dyadic": [
+      "open/dyadic-conflict-eqkwv"
+    ]
+  },
+  "conditional": {
+    "life": "sapa-tzjgat-criteria",
+    "bri": "escs-goldberg-94",
+    "mess": "morgan-emotional-speech-7378320",
+    "emovome": "emovome-voice-messages-10694370",
+    "vaccaro": "vaccaro-mixed-emotion-2t43c",
+    "loossens": "loossens-affective-ising-k8q5n",
+    "dyadic": "dyadic-conflict-eqkwv"
+  },
+  "cohorts": {
+    "W21-MODEL-FINAL": [
+      "tzjgat",
+      "c2b",
+      "sun",
+      "c2",
+      "life",
+      "bri"
+    ],
+    "W21-CONE-BRIDGE": [
+      "crema",
+      "ravdess",
+      "c3b",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "candor",
+      "mess",
+      "emovome"
+    ],
+    "W21-OSCILLATE": [
+      "emofilm",
+      "0036",
+      "0059",
+      "0041",
+      "crema",
+      "seamless",
+      "vaccaro",
+      "loossens"
+    ],
+    "W21-WASH-TREE": [
+      "urai",
+      "c1",
+      "twostep"
+    ],
+    "W21-CARE-STAKE": [
+      "winczewski",
+      "0046",
+      "casino",
+      "dyadic"
+    ]
+  },
+  "companions": [
+    "W21-EXT-POLARITY-TRANSFER",
+    "W21-EXT-SURPRISE-PLACEBO",
+    "W21-EXT-CARE-LAG"
+  ],
+  "roster": {
+    "W21-BIND": [
+      "c2b",
+      "sun",
+      "c2",
+      "c3b",
+      "crema",
+      "ravdess",
+      "urai",
+      "c1",
+      "0036",
+      "0059",
+      "0041",
+      "0046",
+      "tzjgat",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "emofilm",
+      "twostep",
+      "hardwick",
+      "winczewski",
+      "casino",
+      "hassles",
+      "sened",
+      "stac",
+      "candor",
+      "life",
+      "bri",
+      "mess",
+      "emovome",
+      "vaccaro",
+      "loossens",
+      "dyadic"
+    ],
+    "W21-MODEL-FINAL-tzjgat-cal": [
+      "tzjgat"
+    ],
+    "W21-MODEL-FINAL-c2b-cal": [
+      "c2b"
+    ],
+    "W21-MODEL-FINAL-sun-cal": [
+      "sun"
+    ],
+    "W21-MODEL-FINAL-c2-cal": [
+      "c2"
+    ],
+    "W21-MODEL-FINAL-life-cal": [
+      "life"
+    ],
+    "W21-MODEL-FINAL-bri-cal": [
+      "bri"
+    ],
+    "W21-CONE-BRIDGE-crema-cal": [
+      "crema"
+    ],
+    "W21-CONE-BRIDGE-ravdess-cal": [
+      "ravdess"
+    ],
+    "W21-CONE-BRIDGE-c3b-cal": [
+      "c3b"
+    ],
+    "W21-CONE-BRIDGE-tess-cal": [
+      "tess"
+    ],
+    "W21-CONE-BRIDGE-seamless-cal": [
+      "seamless"
+    ],
+    "W21-CONE-BRIDGE-ami-cal": [
+      "ami"
+    ],
+    "W21-CONE-BRIDGE-icsi-cal": [
+      "icsi"
+    ],
+    "W21-CONE-BRIDGE-mosei-cal": [
+      "mosei"
+    ],
+    "W21-CONE-BRIDGE-candor-cal": [
+      "candor"
+    ],
+    "W21-CONE-BRIDGE-mess-cal": [
+      "mess"
+    ],
+    "W21-CONE-BRIDGE-emovome-cal": [
+      "emovome"
+    ],
+    "W21-OSCILLATE-emofilm-cal": [
+      "emofilm"
+    ],
+    "W21-OSCILLATE-0036-cal": [
+      "0036"
+    ],
+    "W21-OSCILLATE-0059-cal": [
+      "0059"
+    ],
+    "W21-OSCILLATE-0041-cal": [
+      "0041"
+    ],
+    "W21-OSCILLATE-crema-cal": [
+      "crema"
+    ],
+    "W21-OSCILLATE-seamless-cal": [
+      "seamless"
+    ],
+    "W21-OSCILLATE-vaccaro-cal": [
+      "vaccaro"
+    ],
+    "W21-OSCILLATE-loossens-cal": [
+      "loossens"
+    ],
+    "W21-WASH-TREE-urai-cal": [
+      "urai"
+    ],
+    "W21-WASH-TREE-c1-cal": [
+      "c1"
+    ],
+    "W21-WASH-TREE-twostep-cal": [
+      "twostep"
+    ],
+    "W21-CARE-STAKE-winczewski-cal": [
+      "winczewski"
+    ],
+    "W21-CARE-STAKE-0046-cal": [
+      "0046"
+    ],
+    "W21-CARE-STAKE-casino-cal": [
+      "casino"
+    ],
+    "W21-CARE-STAKE-dyadic-cal": [
+      "dyadic"
+    ],
+    "W21-MODEL-FINAL": [
+      "tzjgat",
+      "c2b",
+      "sun",
+      "c2",
+      "life",
+      "bri"
+    ],
+    "W21-CONE-BRIDGE": [
+      "crema",
+      "ravdess",
+      "c3b",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "candor",
+      "mess",
+      "emovome"
+    ],
+    "W21-OSCILLATE": [
+      "emofilm",
+      "0036",
+      "0059",
+      "0041",
+      "crema",
+      "seamless",
+      "vaccaro",
+      "loossens"
+    ],
+    "W21-WASH-TREE": [
+      "urai",
+      "c1",
+      "twostep"
+    ],
+    "W21-CARE-STAKE": [
+      "winczewski",
+      "0046",
+      "casino",
+      "dyadic"
+    ],
+    "W21-EXT-DOMAIN-SURGERY": [
+      "tzjgat",
+      "c2b",
+      "sun",
+      "c2",
+      "life",
+      "bri"
+    ],
+    "W21-EXT-CIRCUMPLEX-ANGLE": [
+      "tzjgat",
+      "c2b",
+      "sun",
+      "c2",
+      "life",
+      "bri",
+      "0041"
+    ],
+    "W21-CONE-SCRUB-LADDER": [
+      "crema",
+      "ravdess",
+      "c3b",
+      "tess"
+    ],
+    "W21-EXT-CONE-GRAMMAR": [
+      "crema",
+      "ravdess",
+      "c3b",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "candor",
+      "mess",
+      "emovome"
+    ],
+    "W21-EXT-STRESS-LOCKIN": [
+      "0059",
+      "0036",
+      "0041"
+    ],
+    "W21-EXT-CATECHOLAMINE-ARM": [
+      "c1"
+    ],
+    "W21-EXT-FORCED-HORIZON": [
+      "hardwick"
+    ],
+    "W21-EXT-RAGE-NARROWING": [
+      "casino",
+      "hassles",
+      "sened"
+    ],
+    "W21-EXT-CATAN-FLOOR": [
+      "stac"
+    ],
+    "W21-OPT-tzjgat-criteria": [
+      "life"
+    ],
+    "W21-OPT-escs-bri94": [
+      "bri"
+    ],
+    "W21-OPT-mess-bridge": [
+      "mess"
+    ],
+    "W21-OPT-emovome-bridge": [
+      "emovome"
+    ],
+    "W21-OPT-vaccaro-ising": [
+      "vaccaro",
+      "loossens"
+    ],
+    "W21-OPT-dyadic-conflict": [
+      "dyadic"
+    ],
+    "W21-EXT-POLARITY-TRANSFER": [
+      "tzjgat",
+      "c2b",
+      "sun"
+    ],
+    "W21-EXT-SURPRISE-PLACEBO": [
+      "urai",
+      "c1",
+      "twostep"
+    ],
+    "W21-EXT-CARE-LAG": [
+      "0046"
+    ],
+    "W21-R1": [
+      "c2b",
+      "sun",
+      "c2",
+      "c3b",
+      "crema",
+      "ravdess",
+      "urai",
+      "c1",
+      "0036",
+      "0059",
+      "0041",
+      "0046",
+      "tzjgat",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "emofilm",
+      "twostep",
+      "hardwick",
+      "winczewski",
+      "casino",
+      "hassles",
+      "sened",
+      "stac",
+      "candor",
+      "life",
+      "bri",
+      "mess",
+      "emovome",
+      "vaccaro",
+      "loossens",
+      "dyadic"
+    ],
+    "W21-R2": [
+      "crema",
+      "ravdess",
+      "c3b",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "candor",
+      "mess",
+      "emovome"
+    ],
+    "W21-R3": [
+      "tzjgat",
+      "bri",
+      "sun",
+      "c2b",
+      "0041",
+      "crema",
+      "ravdess",
+      "c3b",
+      "tess",
+      "winczewski",
+      "0046",
+      "casino"
+    ],
+    "W21-R4": [
+      "c2b",
+      "sun",
+      "c2",
+      "c3b",
+      "crema",
+      "ravdess",
+      "urai",
+      "c1",
+      "0036",
+      "0059",
+      "0041",
+      "0046",
+      "tzjgat",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "emofilm",
+      "twostep",
+      "hardwick",
+      "winczewski",
+      "casino",
+      "hassles",
+      "sened",
+      "stac",
+      "candor",
+      "life",
+      "bri",
+      "mess",
+      "emovome",
+      "vaccaro",
+      "loossens",
+      "dyadic"
+    ],
+    "W21-CHECK21": [
+      "c2b",
+      "sun",
+      "c2",
+      "c3b",
+      "crema",
+      "ravdess",
+      "urai",
+      "c1",
+      "0036",
+      "0059",
+      "0041",
+      "0046",
+      "tzjgat",
+      "tess",
+      "seamless",
+      "ami",
+      "icsi",
+      "mosei",
+      "emofilm",
+      "twostep",
+      "hardwick",
+      "winczewski",
+      "casino",
+      "hassles",
+      "sened",
+      "stac",
+      "candor",
+      "life",
+      "bri",
+      "mess",
+      "emovome",
+      "vaccaro",
+      "loossens",
+      "dyadic"
+    ]
+  }
+}

@@ -4045,6 +4045,13 @@ One line per released estimate, check or inventory.
 | [S15-W17-CHECK17-NONFUNG-3b-esm](../../docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) | reproduced |
 | [S15-W17-R1-DEEP-1000-BANKS](../../docs/exchange/r48/W17-R1-DEEP-1000-BANKS.md) | descriptive calibration |
 | [S15-W17-R2-FULL-CHESS-AND-SPEECH-SWEEP](../../docs/exchange/r48/W17-R2-FULL-CHESS-AND-SPEECH-SWEEP.md) | coverage verified |
+| [S15-W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY](../../docs/exchange/r48/W17-R3-LEAVE-ONE-COHORT-OUT-AND-REPLAY.md) | descriptive transfer and verified replay |
+| [S15-W17-EXT-VOICE](../../docs/exchange/r48/W17-EXT-VOICE.md) | unsupported |
+| [S15-W17-EXT-PLAY](../../docs/exchange/r48/W17-EXT-PLAY.md) | withheld |
+| [S15-W17-EXT-HALO](../../docs/exchange/r48/W17-EXT-HALO.md) | control hold |
+| [S15-W17-EXT-GAP](../../docs/exchange/r48/W17-EXT-GAP.md) | withheld |
+| [S15-W17-EXT-PUPIL](../../docs/exchange/r48/W17-EXT-PUPIL.md) | control hold |
+| [S15-W17-R4-GPT-EXTENSIONS](../../docs/exchange/r48/W17-R4-GPT-EXTENSIONS.md) | no additional estimate cleared |
 <!-- End Week 17 evidence -->
 
 <!-- Week 19 evidence -->
@@ -4080,3 +4087,123 @@ The numerical queues were empty at 2026-12-29 07:10:54.926942 UTC (2026-12-28 23
 | [S15-W19-OPT-virgin-openesm-nonfung](../../docs/exchange/r48/W19-OPT-virgin-openesm-nonfung.md) | All six editions duplicated existing inputs. |
 | [S15-W19-OPT-ghost-v42-bridge](../../docs/exchange/r48/W19-OPT-ghost-v42-bridge.md) | No public V42 summary at the verified revision. |
 <!-- End Week 19 evidence -->
+
+<!-- Week 20 instruments -->
+## Week 20 • Source checks, calibration and eligibility
+
+Each identifier links to a registered position. Counts refer to constructed controls or eligibility. Human effects remain outside this table.
+
+| Position | Operational finding |
+|---|---|
+| [S15-W20-BIND](../../docs/exchange/r48/W20-BIND.md) | Verified 23 attempts, including four preserved engineering failures. |
+| [S15-W20-MODEL-1-c2b-cal](../../docs/exchange/r48/W20-MODEL-1-c2b-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 1, 0, 1, 4, 34. Hold for sensitivity. |
+| [S15-W20-MODEL-1-sun-cal](../../docs/exchange/r48/W20-MODEL-1-sun-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 0, 0, 0, 1, 162. Hold for sensitivity. |
+| [S15-W20-MODEL-1-c2-cal](../../docs/exchange/r48/W20-MODEL-1-c2-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 0, 2, 0, 0, 5. Hold for sensitivity. |
+| [S15-W20-MODEL-1-rt-cal](../../docs/exchange/r48/W20-MODEL-1-rt-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 4, 5, 200, 200, 200. Qualifies a source-specific check only. |
+| [S15-W20-BLEND-1-case-cal](../../docs/exchange/r48/W20-BLEND-1-case-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 0, 0, 0, 0, 0, 0, 0, 0. Hold for sensitivity. |
+| [S15-W20-BLEND-1-0011-cal](../../docs/exchange/r48/W20-BLEND-1-0011-cal.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0019-cal](../../docs/exchange/r48/W20-BLEND-1-0019-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 10, 7, 16, 22, 32. Hold for sensitivity. |
+| [S15-W20-BLEND-1-0021-cal](../../docs/exchange/r48/W20-BLEND-1-0021-cal.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0023-cal](../../docs/exchange/r48/W20-BLEND-1-0023-cal.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0027-cal](../../docs/exchange/r48/W20-BLEND-1-0027-cal.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0052-cal](../../docs/exchange/r48/W20-BLEND-1-0052-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 13, 19, 11, 13, 14. Hold for first null, second null, joint null, sensitivity. |
+| [S15-W20-BLEND-1-0058-cal](../../docs/exchange/r48/W20-BLEND-1-0058-cal.md) | No eligible estimate. |
+| [S15-W20-SPILL-1-chess-cal](../../docs/exchange/r48/W20-SPILL-1-chess-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 1, 4, 11, 21, 52. Hold for sensitivity. |
+| [S15-W20-WASH-1-c1-cal](../../docs/exchange/r48/W20-WASH-1-c1-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 0, 0, 200, 200, 200. Qualifies a source-specific check only. |
+| [S15-W20-WASH-1-urai-cal](../../docs/exchange/r48/W20-WASH-1-urai-cal.md) | In constructed worlds, calls per 200 panels in nulls and ascending plant series — 0, 0, 200, 200, 200. Qualifies a source-specific check only. |
+| [S15-W20-WASH-1-ds002011-cal](../../docs/exchange/r48/W20-WASH-1-ds002011-cal.md) | No eligible estimate. |
+| [S15-W20-WASH-1-vzs63-cal](../../docs/exchange/r48/W20-WASH-1-vzs63-cal.md) | No eligible estimate. |
+| [S15-W20-WASH-1-ds003987-cal](../../docs/exchange/r48/W20-WASH-1-ds003987-cal.md) | No eligible estimate. |
+| [S15-W20-MODEL-1-c2b](../../docs/exchange/r48/W20-MODEL-1-c2b.md) | Human estimate withheld after calibration. |
+| [S15-W20-MODEL-1-sun](../../docs/exchange/r48/W20-MODEL-1-sun.md) | Human estimate withheld after calibration. |
+| [S15-W20-MODEL-1-c2](../../docs/exchange/r48/W20-MODEL-1-c2.md) | Human estimate withheld after calibration. |
+| [S15-W20-BLEND-1-case](../../docs/exchange/r48/W20-BLEND-1-case.md) | Human estimate withheld after calibration. |
+| [S15-W20-BLEND-1-0011](../../docs/exchange/r48/W20-BLEND-1-0011.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0019](../../docs/exchange/r48/W20-BLEND-1-0019.md) | Human estimate withheld after calibration. |
+| [S15-W20-BLEND-1-0021](../../docs/exchange/r48/W20-BLEND-1-0021.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0023](../../docs/exchange/r48/W20-BLEND-1-0023.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0027](../../docs/exchange/r48/W20-BLEND-1-0027.md) | No eligible estimate. |
+| [S15-W20-BLEND-1-0052](../../docs/exchange/r48/W20-BLEND-1-0052.md) | Human estimate withheld after calibration. |
+| [S15-W20-BLEND-1-0058](../../docs/exchange/r48/W20-BLEND-1-0058.md) | No eligible estimate. |
+| [S15-W20-SPILL-1-chess](../../docs/exchange/r48/W20-SPILL-1-chess.md) | Human estimate withheld after calibration. |
+| [S15-W20-WASH-1-ds002011](../../docs/exchange/r48/W20-WASH-1-ds002011.md) | No eligible estimate. |
+| [S15-W20-WASH-1-vzs63](../../docs/exchange/r48/W20-WASH-1-vzs63.md) | No eligible estimate. |
+| [S15-W20-WASH-1-ds003987](../../docs/exchange/r48/W20-WASH-1-ds003987.md) | No eligible estimate. |
+| [S15-W20-MODEL-1](../../docs/exchange/r48/W20-MODEL-1.md) | No cohort cleared the required controls for this primary. |
+| [S15-W20-BLEND-1](../../docs/exchange/r48/W20-BLEND-1.md) | No eligible estimate. |
+| [S15-W20-SPILL-1](../../docs/exchange/r48/W20-SPILL-1.md) | No eligible estimate. |
+| [S15-W20-EXT-THRESHOLD-BIPARTITE](../../docs/exchange/r48/W20-EXT-THRESHOLD-BIPARTITE.md) | held_bipartite_support under NR. Permanent closure with zero human scoring. Five supplements retained separately. |
+| [S15-W20-EXT-DAUNAY-MULTICUE](../../docs/exchange/r48/W20-EXT-DAUNAY-MULTICUE.md) | In constructed worlds, the laughter instrument did not qualify. |
+| [S15-W20-EXT-CLOCK-REVERSAL](../../docs/exchange/r48/W20-EXT-CLOCK-REVERSAL.md) | The required parent instrument did not qualify. |
+| [S15-W20-EXT-PRE-COLLAPSE](../../docs/exchange/r48/W20-EXT-PRE-COLLAPSE.md) | The required parent instrument did not qualify. |
+| [S15-W20-OPT-sapa2017](../../docs/exchange/r48/W20-OPT-sapa2017.md) | Required inputs did not clear promotion. |
+| [S15-W20-OPT-escs](../../docs/exchange/r48/W20-OPT-escs.md) | Required inputs did not clear promotion. |
+| [S15-W20-OPT-popane](../../docs/exchange/r48/W20-OPT-popane.md) | Required inputs did not clear promotion. |
+| [S15-W20-OPT-tess-cones](../../docs/exchange/r48/W20-OPT-tess-cones.md) | The full speaker universe fails the Week 20 floor. |
+<!-- End Week 20 instruments -->
+
+### Week 20 • Separate DICES simulations
+
+The links give the full control tables. Both entries concern instruments with invented responses.
+
+| Instrument | What the controls establish |
+|---|---|
+| [S15-W20-EXT-DICES-PAIR](../../docs/exchange/r48/W20-EXT-DICES-PAIR.md) | Direction passed all three checkpoints in simulation. |
+| [S15-W20-EXT-DICES-PROFILE](../../docs/exchange/r48/W20-EXT-DICES-PROFILE.md) | Midpoint use and excess agreement both responded to rival mechanisms. |
+| [S15-W20-EXT-DICES-SHIFT](../../docs/exchange/r48/W20-EXT-DICES-SHIFT.md) | Sensitivity alone produced recurring directional shifts when the item mix moved. |
+| [S15-W20-EXT-DICES-ANCHOR](../../docs/exchange/r48/W20-EXT-DICES-ANCHOR.md) | Even a simulated independent measure of strength left false preference calls in skewed panels. |
+| [S15-W20-EXT-DICES-CONTINUOUS](../../docs/exchange/r48/W20-EXT-DICES-CONTINUOUS.md) | The continuous fit still confused a stable preference with sensitivity in skewed simulations. |
+
+## Week 21 • NR through NW
+
+[Current cohort decisions and seven-part evidence](WEEK21/CLAIMS.md). The new family remains fixed at five positions.
+
+[Behavioral history](../../docs/exchange/r48/W21-WASH-TREE.md) missed against general sensitivity and slowing. The other four lead positions are withheld. [Response timing](../../docs/exchange/r48/W21-EXT-FORCED-HORIZON.md) describes a behavioral crossover in a separate task. Neither licenses a physiological interpretation.
+
+All 62 positions have individual source bindings under the prefix `S15-W21-`. The [reserve receipt](WEEK21/RESERVE_VERIFIED.json) separates the two behavioral replays from the constructed checks. The [index](WEEK21/CLAIMS.md) links each identifier to its full report. Remote verification pending.
+
+## Week 20 · A2 calibration and speaker eligibility
+
+Each row gives the local decision for one registered position. The calibration counts refer to artificial panels only.
+
+| Record | Decision | Evidence and limit |
+|---|---|---|
+| [S15-W20-DERIVE-1-a2-cal](../../docs/exchange/r48/W20-DERIVE-1-a2-cal.md) | constructed check held | Per 200 simulations, the two nulls gave 0 and 0 calls. Sparse mixtures gave 0, 200, 199 and single directions gave 174, 200, 200 at ascending doses. The last sparse count declined. Hold calibration under the registered rule. |
+| [S15-W20-DERIVE-1-a2](../../docs/exchange/r48/W20-DERIVE-1-a2.md) | withheld | Human evaluation withheld. No human fold opened. The sparse recovery check failed. No estimate of generalization is available. |
+
+## Week 20 · VIVAE synthetic calibration
+
+The counts below are detections in artificial panels. The human comparison is a separate position.
+
+| Record | Decision | Evidence and limit |
+|---|---|---|
+| [S15-W20-DERIVE-1-c3-cal](../../docs/exchange/r48/W20-DERIVE-1-c3-cal.md) | constructed check passed | Per 200 artificial panels, the two nulls gave 0 and 0 detections. Sparse mixtures gave 16, 200, 200 and single directions gave 200, 200, 200 at ascending doses. Qualifies the C3 instrument only. Human results require independent replay and release review. |
+
+## Week 20 · RAVDESS synthetic calibration
+
+The detector was tested on artificial speech layouts. The speaker evaluation remains private.
+
+| Study | Disposition | Scope |
+|---|---|---|
+| [S15-W20-DERIVE-1-ravdess-cal](../../docs/exchange/r48/W20-DERIVE-1-ravdess-cal.md) | constructed check passed | In 200 panels per condition, the smooth and shuffled controls produced 0 and 0 detections. Across increasing doses, sparse mixtures produced 20, 200, 200 and single directions produced 200, 200, 200. This qualifies the RAVDESS instrument only. Speaker estimates require independent replay and release review. |
+
+## Week 22 · Signed estimates and independent verification
+
+The first step addresses differences within broad traits. Descriptions have no place in the five-test adjustment. [Evidence](WEEK22/RELEASED.json).
+
+| Record | Decision | Evidence and limit |
+|---|---|---|
+| [S15-W22-MODEL-5PLUS5](../../docs/exchange/r48/W22-MODEL-5PLUS5.md) | Met for Step 1 | ESCS (n=713) 0.00461777 [0.00278415, 0.00632695] and Sun (n=706) 0.0317538 [0.0232619, 0.0395901]. Holm p=0.009995. A reproducible association does not select an architecture or demonstrate a causal mechanism. |
+| [S15-W22-EXT-POLARITY-TRANSFER](../../docs/exchange/r48/W22-EXT-POLARITY-TRANSFER.md) | Descriptive | ESCS (n=636) 0.00750373 [0.00531798, 0.00982522] and 0.00800301 [0.00518552, 0.0109275]. Sun (n=706) 0.0575275 [0.0488161, 0.0664786] and 0.0575187 [0.0436547, 0.0720296]. Repeated self-report and related item content may contribute to the association. |
+| [S15-W22-EXT-CIRCUMPLEX-ANGLE](../../docs/exchange/r48/W22-EXT-CIRCUMPLEX-ANGLE.md) | Descriptive | ESCS (n=739) 0.377655 [0.208483, 0.544254] radians. Sun (n=706) 0.441426 [0.365505, 0.523934] radians. Different anchors prevent a common-angle conclusion. |
+| [S15-W22-NE-MEANING-LEAK-c1](../../docs/exchange/r48/W22-NE-MEANING-LEAK-c1.md) | Descriptive | Win 0.0172003 [0.00310334, 0.0318536], error -0.0189962 [-0.0485058, 0.0105784] (n=19). Binary choices cannot establish independent variance changes, subjective meaning or neurotransmitter levels. |
+| [S15-W22-NE-MEANING-LEAK-urai](../../docs/exchange/r48/W22-NE-MEANING-LEAK-urai.md) | Descriptive | Win -0.0058656 [-0.0203435, 0.00732518], error 0.000257019 [-0.0189511, 0.0199639] (n=27). Binary choices cannot establish independent variance changes, subjective meaning or neurotransmitter levels. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-crema-spoken](../../docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-crema-spoken.md) | Descriptive | Disgust minus neutral 0.134076 [0.0217071, 0.242715], balanced accuracy 0.636671 [0.617452, 0.657016] (n=91). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-c3b-spoken](../../docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-c3b-spoken.md) | Descriptive | Disgust minus neutral 1.51015 [1.22473, 1.76131], balanced accuracy 0.906917 [0.865458, 0.941438] (n=20). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-rest](../../docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-rest.md) | Descriptive | Calm minus neutral -0.25561 [-0.353498, -0.158137], active minus calm 1.63057 [1.54706, 1.7079] (n=24). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-positive](../../docs/exchange/r48/W22-FEELINGS-ACOUSTIC-SOCIAL-ravdess-positive.md) | Descriptive | Cosine gap 0.179949 [0.0536861, 0.309583], accuracy gap 0.0460069 [0.0234375, 0.0737847] (n=24). Acted speech does not establish felt emotion or the behavior of wordless bursts. |
+| [S15-W22-R1](../../docs/exchange/r48/W22-R1.md) | Mixed | 20 of 22 first gates passed at depth. LIFE had 618 and 612 false calls, TZJGAT 226 and 224 per 2,000. The voice dropout check preserves support in each selected actor and category. |
+| [S15-W22-R2](../../docs/exchange/r48/W22-R2.md) | Descriptive | Compassion and rule etiquette 0.173772 [0.0919071, 0.253612] (n=546). All 120 shown in registration order. The intervals are pointwise. The atlas cannot choose among four causal accounts. |
+| [S15-W22-R3](../../docs/exchange/r48/W22-R3.md) | Partial | Happy cosine gap with spectral features 0.304602 [0.131669, 0.485912] (24 actors). These are sensitivity descriptions. Selecting a feature subset after seeing the results would bias inference. |
+| [S15-W22-R4](../../docs/exchange/r48/W22-R4.md) | Verified | All eight comparisons passed. Largest discrepancy 2.16493e-15. Computational agreement cannot validate the meaning of a scale. |
+| [S15-W22-CHECK22](../../docs/exchange/r48/W22-CHECK22.md) | Verified | Step 1 passed at raw p=0.001999, Holm p=0.009995. Four unavailable positions stayed at one. The other four full leads remain untested. Descriptions never substitute for their missing arms. |

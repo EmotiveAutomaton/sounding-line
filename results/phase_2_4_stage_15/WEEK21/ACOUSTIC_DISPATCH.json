@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-30T18:38:27.909631+00:00",
+  "scope": "NR scheduler only. Dimension-only W20 acoustic continuations. Preserve geometry02 and handoff01.",
+  "local_fixture": true,
+  "files": {
+    "week20_depth_check.py": "415a17d6c912133aee6a43722fc002424e7c1e9570e557d5ab53e356b1171e9a",
+    "week21_shards.py": "5af998ccb17222c44df443f67e841c721cc990e87d4f752cfe4fb066ce422019",
+    "week21_acoustic_prepare.py": "73a0a091ae5d9d319bf2af82dadbca7f5c68990f2097b34cdf07fe789de16432",
+    "week21_acoustic_queue.py": "edc996922b94e8bfb45f0487bf1eb19ad101dfe2f8242a545cd8a47e67b41af4",
+    "ACOUSTIC_SLICES.md": "e555bc92ca376c27a1d90d4961bfecc38bbe19557a9e8b0fc22f7ea12f39b55b",
+    "test_week21_acoustic_queue.py": "fbad00349c31deb94b8ff6f4e6a89a902f2e9ef27ed4088108d08fd09057f4c7"
+  },
+  "priority": {
+    "ROW_STATUS.json": "ede693e5fdb3ad172877f6dfabf5bbfd2b44d6494512a63a35b8eeab8a254536",
+    "RESERVE_VERIFIED.json": "06798cba6ea423743d3c6c9ef106fb79c2bed55f716cd5ccfb755f2b24968a18",
+    "R1_SLICES.json": "724519258c6be8d0c61bb798c21c04c18607fc992ce26a982448ea5c17b7430c"
+  },
+  "frozen_engine": {
+    "week20_spark.py": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d",
+    "week20_geometry.py": "dc4c75cdd375a7e37495d865a8fc2aa43a0d8b111e97788c917261d98bc56a01",
+    "week20_depth.py": "5b714330ea55375724bd6e9e9ff23b5a8dfbddaa356b0b9dd3ff2e41014989a9"
+  },
+  "fixture": {
+    "command": "python -B -m unittest discover -s tests -p test_week21_acoustic_queue.py -v",
+    "tests": 4,
+    "seconds": 155.435,
+    "passed": [
+      "capsule and refusal of modified scope",
+      "single-source schedule with five simulated CPU slots, 90 ranges and one reduction, 14400 constructed files, original serial recount, mutation and duplicate rejection",
+      "nonzero charge and missing produce",
+      "known answers, source ranges, limits and owner mismatch"
+    ],
+    "limits": "Real Windows file I/O and pinned engine fixture. Constructed counters and simulated POSIX process, lock and resource events. No Spark launch or human data."
+  },
+  "gates": [
+    "All 62 Week 21 positions locally resolved, including seven formal closures",
+    "Require the existing W20 ticket with full parent block, all source recounts and applicable primary terminals",
+    "Require fresh B check, native receipts, lock and load controls before admission",
+    "Require independent W recount and verified cost and range coverage before downstream use"
+  ],
+  "native_spark_check": false,
+  "admitted": false,
+  "deployed": false,
+  "launched": false,
+  "release": false
+}

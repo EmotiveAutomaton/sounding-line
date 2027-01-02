@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-30T17:21:10.416560+00:00",
+  "sources": [
+    "twostep",
+    "hardwick"
+  ],
+  "scope": "Provider frames only. Each analysis requires separate verified control receipts before scoring.",
+  "units": [
+    "W21-WASH-TREE",
+    "W21-EXT-FORCED-HORIZON"
+  ],
+  "source_proofs": {
+    "hardwick": "bafec5887c970b0bf67565091c6104435b51eec52706e4a78c5c941c769cf021",
+    "twostep": "6155f0e7322ecb583f1d483a55eb7b11f350fbc5d1bf23c85228c7fce941686a"
+  },
+  "minimum_atoms": {
+    "hardwick": 14,
+    "twostep": 189
+  },
+  "prior_masks": "Reconstructed full original groups for both. Only the pooled summary is eligible.",
+  "eligible": true,
+  "release": false,
+  "host": "W",
+  "requires": {
+    "twostep": [
+      "nv-twostep-repair1",
+      "transfer-twostep",
+      "basis-behavior",
+      "basis-run"
+    ],
+    "hardwick": [
+      "horizon-control"
+    ]
+  }
+}

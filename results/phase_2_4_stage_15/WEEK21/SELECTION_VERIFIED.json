@@ -1,0 +1,59 @@
+{
+  "attempts": {
+    "selection-replay-0": {
+      "review": "21c56bbd1b0b8cd82acd160c5c26245bca404092941885770bd283a6ac4099b5",
+      "start": "2026-12-31T06:09:11.493976+00:00",
+      "stop": "2026-12-31T06:19:12.362427+00:00",
+      "terminal": "77ade1b4f0448f67daf2be5ced1accf72f1ad685df4be389e44ca0db6fb167ef",
+      "usage": "2ffed6b2acb1368c84847487b5f9911c04f28230fbf226d920da0163f0b32e37",
+      "result": "ce8721f2fb7f8c44a72cbe102fa3ef97b5d0ba3144a346f7c1a641ea9bdb6e3c",
+      "cpu_seconds": 596.15625,
+      "folds": 20,
+      "max_abs_error": 7.793765632868599e-14
+    },
+    "selection-replay-1": {
+      "review": "4fc4ac5bc550f29c6fe5c5e602d25660bfb05053919ece10c095756740ac00eb",
+      "start": "2026-12-31T06:09:11.593058+00:00",
+      "stop": "2026-12-31T06:19:12.483260+00:00",
+      "terminal": "05d207ae8559abed61de8bafb5715e5b2936d1a0143d16f76e8c6966f96aeb96",
+      "usage": "5621053d8552db01846cade562fbb0ce5ead6f779602dfbccbdbd39b1f8765f4",
+      "result": "f1833de57059dc1fa3b9ddbae4fd808a6074048c9f95c367ce4604cbbeed7634",
+      "cpu_seconds": 597.46875,
+      "folds": 20,
+      "max_abs_error": 8.358591596646647e-14
+    },
+    "selection-replay-2": {
+      "review": "927b6ab64dd19c225073ae83a437e59e5a69a6ed37ed857a2c53af56ee7a1253",
+      "start": "2026-12-31T06:09:11.772894+00:00",
+      "stop": "2026-12-31T06:18:38.668552+00:00",
+      "terminal": "bc34f66eeacd40b7bc83d92baf754c4f000d4259b76ce5cd8a579fbc42a92645",
+      "usage": "e308829eead51fd3bd49594268ae40fe999549089cf2bbc553549319791dd3a2",
+      "result": "877415134cdc938170d5f71ab92f2769dad08b199f5ff786d9a786437fe14c50",
+      "cpu_seconds": 563.015625,
+      "folds": 19,
+      "max_abs_error": 8.358591596646647e-14
+    }
+  },
+  "admission": "d46e383a99c0aff2a2f62fe9cedb33915324d422f05c635fd3da7314dd218729",
+  "source": "9de9d7adc054dc09bc93f6cfbde07c22e99e48c44d1aa4c374cff3c35b8db06b",
+  "design": "df32e9db79e065887b9d66607ccd148ad8136e59d1ecf3c484e49c391d66a57b",
+  "audit": "3e89c1e9918bb23647528f7fccf2a424d0a783f073d92dc1bb2b3b23731ba896",
+  "layout": {
+    "c3b": 25,
+    "crema": 10,
+    "ravdess": 12,
+    "c3": 11,
+    "a2": 1
+  },
+  "folds": 59,
+  "candidates_per_path": 11328,
+  "starts_per_path": 181248,
+  "max_abs_error": 8.358591596646647e-14,
+  "worker_tree_cpu_seconds": 1756.640625,
+  "shared_solver": true,
+  "artificial": true,
+  "registered_panels": 0,
+  "human_fold": false,
+  "release": false,
+  "operational_check_only": true
+}

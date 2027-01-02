@@ -461,6 +461,192 @@ Matched the plans for 1798173422221892100, 1798173384215375200, 1798173413308310
 
 Run `python -m tools.week17_batch_reports` on the workstation to check the reports from saved evidence. The paired source review and five synthetic controls did not open a human comparison. The family check preserved all six positions and reproduced the adjustment across 63 nonempty subsets. The two descriptions retain the approved writer form, separate site summaries and the eligible complete couple panel. Omitted rows need distinct contributors and sufficient overlap and complement counts. None of these receipts clears the separate individual estimates for the three outstanding pairs.
 
+## 2026-12-25 UTC · Five-turn controls and forecasts verified
+
+The 20 [controls](../../../docs/design/stage-15/week17/FIVE_TURNS.md) in block 1798181050573732200 covered 4,000 synthetic panels and used 26705.78125 CPU seconds. The eight [forecast partitions](../../../docs/design/stage-15/week17/LAG_FORECASTS.md) in block 1798186505230057600 used 40.671875 CPU seconds. Together they used 26746.453125 measured worker CPU seconds. The control replay inside the second review does not add a second control charge.
+
+The successor verified eligibility before admission. The [independent review](../../../docs/design/stage-15/week17/REVIEW_FIVE_TURNS.md) matched both role schedules, checked whole-session assignment and applied the paired resampling rule to eligible comparisons. Checked all source pins, native exits, single-thread settings, checkpoints, reservations and metered charges. Local evidence f9dc592b0be6e86a6d4aaad8a6b094026521430165fd0b368f349617cdd8815b covers 28 partition receipts and two block receipts. The estimates remain private to DERIVE-2. Counts of sessions alone cannot establish distinct human support. No new study or protected decision.
+
+## 2026-12-25 UTC · Connected speech controls and conditional handoff
+
+The two completed five-turn blocks have 30 matched acknowledgements. Six older scientific receipts remain open for paired report checks. The interval between the earlier forecast terminal at 08:15:21 UTC and the first paired control at 08:29:44 UTC was 862.8 seconds. Replay, construction and review occupied that interval. First use of a worker followed admission by 0.265 seconds. This was local implementation time. No external archive request was needed.
+
+The [control block](../../../docs/design/stage-15/week17/DYAD_CLOCKS.md) has 20 admitted jobs. At 2026-12-25T08:44:49.424266+00:00 the native check found 5 operating workers, 5 completed jobs and 10 reserved jobs. No failed attempt or slot hold was present in this block. Projected block finish at the observed aggregate rate was 09:01 UTC, subject to shared workstation load. The projection never governs admission. The workstation has five CPU slots under live load controls and one numerical thread per worker. No GPU, Spark allocation, CPU ceiling or deadline applies.
+
+The [measurement and forecast plan](../../../docs/design/stage-15/week17/DYAD_MEASURE.md) has five measurement batches and eight horizon and fold partitions. Verified the waiting process, its exact dependency, thirteen fixtures and source pins. It holds no research slot. The controller checks all 20 control records before reading any recording. It checks complete clock coverage again before forecasting. A failed qualification or changed input holds the dependent work. See the [replay instructions](../../../docs/design/stage-15/week17/REVIEW_DYAD.md). Keep the large-component sensitivity, both null screens and all forecasts under the parent. No new study or public finding.
+
+The first five measurement and prediction tests passed. A signed artificial input produced a logarithm warning in an unused voting transformation. The pinned measurement path supplies nonnegative inputs. Both horizons and all four folds passed a separate nonnegative constructed check of the eleven included methods with invalid arithmetic fatal. Three independent aggregation fixtures checked unequal group sizes, flat intervals and support failures. The owner watcher retains one fallback with earlier delivery on a failed job or completed block.
+
+## 2026-12-25 UTC · Paired speech controls verified · 1798187383874312400
+
+All 20 jobs passed replay of 40 five-panel checkpoints apiece. The 4,000 constructed panels cover both horizons, both nulls and the eight planted conditions. The verification matched history support across doses and horizons, preserved prior exclusions and checked the two same-horizon screens. Matched the plan, source pins, one-thread profiles, native exits, released leases, result digests and descendant CPU charges. This block used 9314.750000 worker CPU seconds. Earlier stages of the [paired review](../../../docs/design/stage-15/week17/REVIEW_DYAD.md) are excluded from this subtotal. The local evidence matches the block receipt and 20 job receipts. These are DERIVE-2 components only. No additional study, public estimate or change to the six protected positions.
+
+## 2026-12-25 UTC · Paired acoustic measurements verified · 1798189309656075800
+
+Verified all five disjoint call batches and their local array digests. Matched their ordering and eligibility to the completed controls. A missing track prevents a forecast on the registered roster. Matched the plan, source pins, one-thread profiles, native exits, released leases, result digests and descendant CPU charges. This block used 993.656250 worker CPU seconds. Earlier stages of the [paired review](../../../docs/design/stage-15/week17/REVIEW_DYAD.md) are excluded from this subtotal. The local evidence matches the block receipt and 5 job receipts. These are DERIVE-2 components only. No additional study, public estimate or change to the six protected positions.
+
+## 2026-12-25 UTC · Held component forecasts verified · 1798190502285969300
+
+Replayed all eight horizon and fold partitions. Checked the scheduled speakers as whole components and validated 2,000 paired component draws on each supported horizon, retaining all holds. Matched the plan, source pins, one-thread profiles, native exits, released leases, result digests and descendant CPU charges. This block used 26.937500 worker CPU seconds. Earlier stages of the [paired review](../../../docs/design/stage-15/week17/REVIEW_DYAD.md) are excluded from this subtotal. The local evidence matches the block receipt and 8 job receipts. These are DERIVE-2 components only. No additional study, public estimate or change to the six protected positions.
+
+## 2026-12-25 UTC · Words and voice controls verified · 1798190524419751200
+
+Verified 4,000 synthetic panels, both controls, eight plants and the common schedules across the two horizons. Preserved both null exclusions and every gradient. Replayed the [matched comparison](../../../docs/design/stage-15/week17/REVIEW_MODAL.md) against its signed sources, checkpoints, thread records and descendant usage. The 20 workers in this block used 640.859375 CPU seconds, excluding all prior blocks. The local evidence covers 21 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · DERIVE-2 words and voice handoff
+
+The [M15 comparison](../../../docs/design/stage-15/week17/DYAD_MODAL.md) uses the same connected groups and clocks as the acoustic controls. The paired sequence has priority. Its completed forecast block is the trigger for the 20 synthetic checks. Only a qualified horizon permits the five timed language batches, followed by the eight scheduled fold records on complete support. Neither waiting process claims a computational lease. No additional study, family vote, separate reminder or external transfer.
+
+Three control fixtures checked the original 15-method path, held-target isolation and dose pairing. Four measurement fixtures checked late or missing words, placement by call and speaker, fixed language axes and null-screen boundaries. Two [independent replay checks](../../../docs/design/stage-15/week17/REVIEW_MODAL.md) covered reference agreement and paired dose changes. Use the original forecast check for the acoustic stage. Count only the newly verified worker charges at each return.
+
+At 2026-12-25T09:25:37.186642+00:00 the workstation inspection verified 5 active numerical workers. week17_dyad_clock began 14.12 seconds after the preceding terminal, including 0.58 seconds from admission to the first lease. week17_dyad_forecast began 14.13 seconds after the preceding terminal, including 0.56 seconds from admission to the first lease. week17_modal_control began 10.42 seconds after the preceding terminal, including 0.39 seconds from admission to the first lease. week17_modal_words began 19.21 seconds after the preceding terminal, including 0.93 seconds from admission to the first lease. The last registered wake arrived through the owner watcher. Keep the single block or failure delivery and its existing six-hour fallback. Spark has no assignment. Poll R47 again at the next handoff.
+
+## 2026-12-25 UTC · Timed words verified · 1798190687410702500
+
+Verified the five nonoverlapping sets of indices, frozen projection and timed prefix support. Missing clocks remain separate from measured silence. Replayed the [matched comparison](../../../docs/design/stage-15/week17/REVIEW_MODAL.md) against its signed sources, checkpoints, thread records and descendant usage. The 5 workers in this block used 214.843750 CPU seconds, excluding all prior blocks. The local evidence covers 6 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Words and voice forecasts verified · 1798190794669472400
+
+Verified both sets of four held speaker folds and every available reference comparison. Retained all holds and used 2,000 paired whole-component draws on each eligible horizon. Replayed the [matched comparison](../../../docs/design/stage-15/week17/REVIEW_MODAL.md) against its signed sources, checkpoints, thread records and descendant usage. The 8 workers in this block used 21.734375 CPU seconds, excluding all prior blocks. The local evidence covers 9 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Meeting M15 control admission · 1798191544143707900
+
+All 72 receipts for the six preceding speech blocks matched their acknowledged hashes, including the original paired block. Six prior scientific receipts still require their own review. This entry adds no charge for those completed jobs. The last paired word forecast closed at 2026-12-25T09:26:48.881447+00:00. The next first worker started at 2026-12-25T09:39:04.608133+00:00. The build, workstation access and native qualification gap was 735.7 seconds or 1.022 nominal slot-hours across five slots, including 0.462 seconds from admission to first start. The next comparison was still being built during this gap. This was a local delay. No archive delivery was required.
+
+The [meeting control](../../../docs/design/stage-15/week17/ROOM_MODAL.md) runner passed three fixtures and a full-size invented panel. Preflight matched 53 assigned rooms and 330 participant microphones before exclusions. The two clocks retained 47 rooms each. Earlier design checks reported missing explanations in existing pinned sources. Preserve the original identities and review those explanations before publication. The new control and successor runners passed their targeted design checks.
+
+At 2026-12-25T09:46:37.332905+00:00 native process identities, single-thread leases, two progress readings and checkpoints confirmed 5 Gear 2 workers. Across 20 partitions, 15 were reserved and 0 finished. No failure or hold in this block. The aggregate work rate suggested 11:08 UTC for the control terminal, subject to competing load. The [conditional handoff](../../../docs/design/stage-15/week17/ROOM_WORDS.md) uses no computational lease while waiting. Verified all 66 source pins, 21 fixtures and five targeted tests. Four [review tests](../../../docs/design/stage-15/week17/REVIEW_ROOM_MODAL.md) covered unequal meeting sizes, changed membership, flat results and held folds. Check every completed phase before acknowledgement. Keep the single block or failure delivery with the original fallback at 13:36 UTC. No Spark assignment, external transfer, GPU use, new study or public result. R47 checked again with eight source entries.
+
+## 2026-12-25 UTC · Meeting words and voice controls verified · 1798191544143707900
+
+Verified 4,000 synthetic panels from 800 five-panel checkpoints with the original and stricter timing masks. Matched the prefixes across both horizons and both strengths at each rank. Reapplied both null screens for each mask and horizon without changing earlier exclusions. Replayed the [matched comparison](../../../docs/design/stage-15/week17/REVIEW_ROOM_MODAL.md) against its signed sources, checkpoints, thread records and descendant usage. The 20 workers in this block used 24191.906250 CPU seconds, excluding all prior blocks. The local evidence covers 21 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Meeting word clocks verified · 1798196529826479200
+
+Replayed five separate measurements. Verified the projection basis, source hashes and aligned mapping across every eligible room, including windows with no qualifying speech. Replayed the [matched comparison](../../../docs/design/stage-15/week17/REVIEW_ROOM_MODAL.md) against its signed sources, checkpoints, thread records and descendant usage. The 5 workers in this block used 163.046875 CPU seconds, excluding all prior blocks. The local evidence covers 6 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Meeting words and voice forecasts verified · 1798196651257724400
+
+Replayed all sixteen fold records on both timing masks and horizons. Verified the matched acoustic rival wherever supported, retained all holds and checked 2,000 paired whole-meeting draws for each supported setting. Replayed the [matched comparison](../../../docs/design/stage-15/week17/REVIEW_ROOM_MODAL.md) against its signed sources, checkpoints, thread records and descendant usage. The 16 workers in this block used 68.500000 CPU seconds, excluding all prior blocks. The local evidence covers 17 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Call control admission · 1798197854509837900
+
+Verified all 44 acknowledged receipts for the three preceding meeting blocks against their file digests. Six older scientific receipts still require interval or historical contributor checks. The last meeting forecast closed at 2026-12-25T11:04:37.624275+00:00. Call controls started at 2026-12-25T11:24:14.776426+00:00. The local build and qualification interval lasted 1177.2 seconds or 1.635 nominal slot-hours across five slots. This includes 0.264 seconds from admission to first start. No external data delivery was required.
+
+The first invented panel missed its censoring requirement. The initial version let every conversation in a connected network share one random scale. Preserved that pilot and its charge. The [single pre-outcome correction](../../../docs/design/stage-15/week17/CALL_CONTROLS.md) uses one scale per call and keeps the full network together for testing. The same timing and floor checks passed on 1,200 distinct fixed histories. A full pilot panel used 1.203125 CPU seconds. Prior failed pilot, diagnostic and qualification are separate overhead records. No change to the scientific roster or its protected tests.
+
+At 2026-12-25T11:33:41.068803+00:00 verified the native controller and 4 local single-thread workers in Gear 2, fresh progress and checkpoint files. The 20 partitions had 10 completed, 5 in execution and 5 reserved. No current failures or holds. Across both horizons 2015 of 4,000 synthetic panels were accounted for at inspection. The observed rate suggested a block terminal near 11:42 UTC, subject to peer load.
+
+Checked the [reviewer](../../../docs/design/stage-15/week17/REVIEW_CALL.md) and the [one conditional alignment check](../../../docs/design/stage-15/week17/CALL_CLOCK.md). Its live waiting process uses no research slot. It checks the original terminal, review, prior gates and 34 source pins before access to identifiers and time keys on W. No response field, acoustic measure, public estimate or remote job. R47 still has 8 authenticated sources. Keep the first block or failure signal and one existing fallback at 13:36 UTC. Inspect each completed phase before acknowledging its receipts.
+
+    ## 2026-12-25 UTC · Call prosody controls verified · 1798197854509837900
+
+    Replayed all 4,000 simulated panels in 800 checkpoints. Verified prefix identity across matched horizons and doses. Rechecked both weightings and both null rules, preserving earlier exclusions. Verified the [call comparison](../../../docs/design/stage-15/week17/REVIEW_CALL.md) against its signed sources, checkpoints, thread records and descendant usage. The 20 workers in this block used 5318.046875 CPU seconds, excluding all prior blocks. The local evidence covers 21 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+    ## 2026-12-25 UTC · Call clock alignment verified · 1798198964183828000
+
+    Verified the conditional timing check against its private replay receipt, byte allowance and parent proof. The joint-clock prerequisite passed. No additional archive pass or outcome read was made during filing. Verified the [call comparison](../../../docs/design/stage-15/week17/REVIEW_CALL.md) against its signed sources, checkpoints, thread records and descendant usage. The 1 workers in this block used 24.562500 CPU seconds, excluding all prior blocks. The local evidence covers 2 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Voice report pair verified
+
+The [published pair](https://github.com/EmotiveAutomaton/sounding-line/commit/237a327035652be97f8512a872f335ac4aaf6d7e) matches both original Stage 3 receipts, the joined recovery monitor, the fit diagnostic and the previously released six-test correction. Checked the two table and report pairs, their receipts, registry and digest against the published tree. Earlier claims and evidence remained intact. The source inventory describes available files. Human estimates remain withheld. Do not count these two reports as two new tests or charge the original jobs twice.
+
+## 2026-12-25 UTC · Paired call forecasts verified · 1798201268209563000
+
+The repeated support check identified a measurement issue before any fit. Keep this route on hold for a private schema check. The interval from the timing terminal to start was 0.632 hours, or 3.158 nominal Gear 2 slot-hours. That gap included report filing, implementation and qualification. The wall interval does not establish how many shared slots remained eligible throughout. Verified the [call comparison](../../../docs/design/stage-15/week17/CALL_SIGNAL.md) against its signed sources, checkpoints, thread records and descendant usage. The local worker used 64.031250 CPU seconds, excluding all prior blocks. The local evidence covers 2 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Call measurement support verified · 1798201707197753600
+
+The forecast completed its support checks without fitting. Preserved its hold and independently checked the fixed window masks on two further authenticated passes. No replacement, reselection, fit or public cell. The original launch needed a design-header clarification before admission. Its filing check ran before the owner exited and passed after exit without repeating the private worker. The archive team was asked for the projection convention and its source version only. No new human analysis or source change was requested. The first verification checked the watcher before both entries were indexed. The check was repeated against the same immutable outputs. Preparation and review of the missingness audit took 0.103 hours since the last terminal (0.513 nominal slot-hours, shared capacity not continuously measured). Verified the [call comparison](../../../docs/design/stage-15/week17/CALL_SUPPORT.md) against its signed sources, checkpoints, thread records and descendant usage. The local worker used 65.609375 CPU seconds, excluding all prior blocks. The local evidence covers 2 receipts. This remains a DERIVE-2 component. No public estimate or protected decision.
+
+## 2026-12-25 UTC · Gear 2 resumed · 1798203590472936600
+
+The earlier support check finished at 2026-12-25T12:29:38.795148+00:00. The first new worker started at 2026-12-25T12:59:51.386314+00:00. The interval of 0.503 hours represents 2.520 nominal idle slot-hours up to the five starts. Shared capacity was not continuously observed. The source question delayed a single branch. Implementation could have continued on independent branches. The short roster prompt surfaced filings first. It now promotes recovery, eligible admissions and builds ahead of routine filings and reports the size of its remainder. All eight coverage tests passed.
+
+The producer documented unavailable measurements per field and turn ownership including pauses. Keep the original complete-measurement hold. The [mask control](../../../docs/design/stage-15/week17/CALL_OBSERVED.md) required an explicit direction in its design header before admission. Three constructed checks passed. At 2026-12-25T13:08:52.894710+00:00 the workstation showed five live children and five matching leases, one numerical thread requested per child. Checkpointed 1025 of 4,000 constructed panels. Free physical memory 50.4 GiB, commit headroom 41.8 GiB and free disk 582.2 GiB. No failure or custody change at inspection. The qualified successor is attached to the parent process. It checks all five terminal receipts and the original synthetic histories before opening a fit. The block is a component of DERIVE-2. Final accounting awaits native exits. No human estimate or new protected position.
+
+## 2026-12-25 UTC · Observed call controls verified · 1798203590472936600
+
+Reconciled all five timescale and dose partitions against the frozen prefix and original two null rules, using measured availability on synthetic panels. The original hold remains in force. Verified the source review, replay, native exits and descendant usage against 6 watcher receipts. The 5 workers used 9334.968750 CPU seconds, excluding prior blocks. The [component record](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress) contributes only to its parent study. No separate finding or public cell.
+
+## 2026-12-25 UTC · Three-wave dictionary verified · 1798204241474276400
+
+Reconciled the three family dictionaries locally. No person outcome comparison or participant-level release is authorized by this inventory. Verified the source review, replay, native exits and descendant usage against 2 watcher receipts. The 1 workers used 4.843750 CPU seconds, excluding prior blocks. The [component record](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress) contributes only to its parent study. No separate finding or public cell.
+
+## 2026-12-25 UTC · Full-call acoustic support verified · 1798205006896804700
+
+Checked support across the full call inventory. The voice-only component cannot stand in for the registered text comparison. Verified the source review, replay, native exits and descendant usage against 2 watcher receipts. The 1 workers used 39.265625 CPU seconds, excluding prior blocks. The [component record](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress) contributes only to its parent study. No separate finding or public cell.
+
+## 2026-12-25 UTC · Observed call sensitivity verified · 1798205543835041200
+
+Rechecked the separate conditional comparison against its synthetic eligibility record. It does not supersede the original complete-measurement hold. Verified the source review, replay, native exits and descendant usage against 2 watcher receipts. The 1 workers used 70.109375 CPU seconds, excluding prior blocks. The [component record](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress) contributes only to its parent study. No separate finding or public cell.
+
+## 2026-12-25 UTC · Video turn support verified · 1798204350545194000
+
+Checked timing and other-speaker coverage for the matching transcript edition. Kept the existing source exclusions. Verified the source review, replay, native exits and descendant usage against 2 watcher receipts. The 1 workers used 132.140625 CPU seconds, excluding prior blocks. The [component record](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress) contributes only to its parent study. No separate finding or public cell.
+
+## 2026-12-25 UTC · Video reply comparison verified · 1798205651764050800
+
+Verified the separate video comparison and source pins. The parent requires the cross-cohort table and disclosure review. Verified the source review, replay, native exits and descendant usage against 2 watcher receipts. The 1 workers used 273.703125 CPU seconds, excluding prior blocks. The [component record](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress) contributes only to its parent study. No separate finding or public cell.
+
+## December 25 UTC · SOCIAL-3 local table checked
+
+Replayed the cohort summary and authenticated the chain from video support through comparison to the [combined local receipt](../../../docs/design/stage-15/week17/SOCIAL_TABLE.md) in block 1798205932577067100. The path check detected two invalid path expressions before admission. Both were corrected and the three constructed tests repeated before launch. The parent used 2.890625 CPU seconds. Separate protocols, original clock holds and private suppression remain intact. Report and disclosure review are pending. The two parent receipts remain open.
+
+## December 25 UTC · Paired archive contrasts checked · 1798206153442049700
+
+The positive-mass guard stopped the first actor reduction. The [verified song roster](../../../docs/design/stage-15/week17/ACTOR_SUPPORT.md) has 23 observed actors and one empty slot. The retry preserved all speech and song recordings and their original fold assignments. The failed attempt remains charged. The install order was corrected before the first launch. The 6 attempts used 16.531250 CPU seconds. Checked the starts, thread profiles, native exits, checkpoints, charges and 8 receipts for blocks 1798206153442049700, 1798206678706015300. See the [component table](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress). These are components only. No public cells or new protected tests.
+
+## December 25 UTC · Linked speech and diary contrasts checked · 1798206606776021100
+
+Reconciled the linked pairs, delay, diary and conditional call summaries against their saved checkpoints. A design-header check required clarification of the bias direction before launch. The 5 attempts used 14.687500 CPU seconds. Checked the starts, thread profiles, native exits, checkpoints, charges and 6 receipts for blocks 1798206606776021100. See the [component table](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress). These are components only. No public cells or new protected tests.
+
+## December 25 UTC · Ordered speech source checked · 1798206611394003100
+
+Verified the exact 2020 ordered speech source under the sealed byte rule. Linked the existing item and turn maps with no transcript export or survey read. The 1 attempts used 209.781250 CPU seconds. Checked the starts, thread profiles, native exits, checkpoints, charges and 2 receipts for blocks 1798206611394003100. See the [component table](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress). These are components only. No public cells or new protected tests.
+
+## December 25 UTC · Event dates and respondent roles checked · 1798207512326178100
+
+Checked the three-wave survey timing and respondent role dictionaries twice on the workstation, without reading survey answers. Keep transition-only events separate from dated events and third-party questions out of the focal exposure. The [routing review](../../../docs/design/stage-15/week17/FAMILY_EVENT.md) does not release any records. The 1 attempts used 4.593750 CPU seconds. Checked the starts, thread profiles, native exits, checkpoints, charges and 2 receipts for blocks 1798207512326178100. See the [component table](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress). These are components only. No public cells or new protected tests.
+
+## December 25 UTC · DERIVE-2 assembled on W · W17-DERIVE-2-repair1
+
+The first assembly required 57,941 comments from the original design. The retained roster after removing unmarked ballots and omitting singleton contexts has 57,877 eligible comments. All ten controls and all five original forecast seeds confirm that count. The [corrected assembly](../../../docs/design/stage-15/week17/DERIVE_RETAINED.md) additionally requires the eligible vote count to match, with no changed estimates or new fits. Preserved the failed attempt, charged both blocks 1798206981817730600, 1798207818166279200 (8.781250 CPU seconds), confirmed native release and replayed ten dynamic panels plus five static references. Local result only. The R48 record and publication proof remain required. See [Week 17](../../../docs/exchange/WEEK17_RETURN.md).
+
+## December 25 UTC · R47 preparation for A4 and C1 checked · 1798208544614799600
+
+Checked 800 synthetic panels in four banks using only the grouping layouts. The design lint flagged a missing direction and the original test fixture assigned fewer than eleven scoring judges per channel. Corrected the fixture, retained the minimum and passed all four tests before dispatch. Channel comparisons and actor-level descriptions still require companion receipts. See the [two conditional readers](../../../docs/design/stage-15/week17/R47_OUTCOMES.md). The 4 attempts used 44.093750 CPU seconds. Checked the starts, thread profiles, native exits, checkpoints, charges and 5 receipts for blocks 1798208544614799600. See the [component table](../../../docs/exchange/WEEK17_RETURN.md#companion-work-in-progress). These are components only. No public cells or new protected tests.
+
+## December 25 UTC · Five workers and the R47 handoff
+
+At 2026-12-25T14:32:20.843909+00:00, the CANDOR pass was active in block 1798206967892403200 with a current CPU charge of 2150.27 seconds. The four new control workers in 1798208544614799600 overlapped that run from 2026-12-25T14:22:28.158084+00:00 to 2026-12-25T14:22:35.512482+00:00. The [intake criteria](../../../docs/design/stage-15/week17/R47_COMPARISONS.md) apply independently to each archive. The roster is open. Verified locks, thread limits, active identities, intake, reserve order and owner delivery. The timing service is separate from admission. Preserve all pending scientific receipts until release checks finish.
+
+Earlier full gaps of over thirty seconds within this set of starts and local terminals were 13:38:57 to 13:42:33 UTC (0.0602 h). 13:42:39 to 13:50:07 UTC (0.1243 h). 13:53:47 to 13:56:08 UTC (0.0391 h). The operator was implementing or qualifying successors during those intervals. These are observed gaps between workstation jobs. The original missed opportunity before recovery remains recorded separately. No inference about another project's capacity. Keep the two comparisons and first reserve contingent on all required evidence.
+
+## December 25 UTC · PERSON-4 timing review on W
+
+Verified the [assessment gate](../../../docs/design/stage-15/week17/FAMILY_TIMING.md), all three survey dictionaries and two adjacent intervals. The local survey clocks cannot establish the required order between self-administered responses and events. The worker stopped at the source gate, with no human observations, effect estimate, sensitivity or disclosure request. Its measured charge was 4.578125 CPU seconds. Retain a source hold and the original passing calibration separately. Keep the release pending. Recheck any new dated administration records with the archive owner before reopening.
+
+## December 25 UTC · Verified one-use dispatch · 636772507fcf
+
+At 2026-12-25T14:36:06.396399+00:00, verified the matching CANDOR native child, its active CPU lease and updated checkpoint. Verified an independent live coordinator and current pulse in the same workstation session. The source lock covers 218 files. The watcher includes the failure path, and dispatchers register each actual block. A source hold closes only the affected measurement. The reserve starts after both R47 receipts and the unchanged intake check. The 97 continuing worlds add 77,600 panels using indices 200 through 999. These are prospective jobs. No completion or scientific result is implied. The initial coordinator check caught an addendum module reference before attachment. The three constructed transition tests passed after correction.
+
+## December 25 UTC · R1 precision and independent continuation review
+
+At 2026-12-25T14:47:09.502761+00:00, five constructed review tests passed. The [independent continuation check](../../../docs/design/stage-15/week17/R1_PRECISION.md) distinguishes all 97 synthetic worlds and 368 dose curves. A threshold reversal or a crossing outside the tested range receives an explicit status. The first 200 panels informed eligibility. Estimate prospective sensitivity from the next 800, keeping all 1,000 in the requested summary. No participant data, new outcome scores or worker changes. The active handoff still passes its pinned input checks. Eight scheduling regressions passed with pytest. The unittest discovery command did not discover the function tests. Record view consistency passed.
+
+## December 25 UTC · R1 reliability handoff · cc620be2e0ed
+
+At 2026-12-25T15:13:45.996226+00:00 the corrected companion was active. Verified native identities, the predecessor controller, new receipt monitor, pinned source and watcher failure path. Only the existing owner wake remains. The [reliability plan](../../../docs/design/stage-15/week17/R1_SENSITIVITY.md) covers 388 measurement variants and 19 original-quality lead sensitivities. These 407 jobs await the 97 completed control worlds and their independent precision review. No completed result is implied. The first family fixture showed a final-digit difference from precomputing the error variance ratio. Restoring the original multiply then divide order allowed exact replay with the original assertion. Ten combined transition, grid and formula tests passed. No protected decision, intake gate, publication condition or actual worker allocation changed.
+
+## December 25 UTC · CANDOR grouping correction and recovery
+
+The first attempt stopped at the first support check during nested validation. Its numeric representation expanded the connected keys into more than one dimension. Preserve the failed block 1798206967892403200, its charged 3582.593750 CPU seconds, and both downstream hold receipts. The repair assigns one scalar index per complete component and verifies the grouping with a repeated two-meeting graph and the registered text width. The seal retained no derived embeddings. Both sealed passes therefore restart from source. The original support, outcomes, folds, group bootstrap, review and release rules still apply. The new worker began at 2026-12-25T15:07:16.024427+00:00, after the failed terminal at 2026-12-25T14:56:23.095185+00:00. Only the admitted attempt in block 1798211235681488800 can release the verified intake and sensitivity handoffs. No result from this attempt has been filed.
+
+## December 25 UTC · Recovery evidence reconciled
+
+The interval between the failed terminal and the start of its separately reviewed retry was 652.9 seconds (0.907 nominal empty slot hours before shared load checks). Confirmed one native worker and its lease, two conditional supervisors with fresh pulses, and the two retired controllers. The earlier attempt's block, failure and two dependent hold receipts have a local digest record. These four operational events carry no scientific result. The remaining study receipts still require release checks. The archive team confirmed that available fieldwork and telephone timing do not establish the required questionnaire dates.
+
 ## December 25 UTC · Four companion blocks reconciled
 
 At 2026-12-25T15:29:33.475922+00:00 all four native owners and children had exited. The signed items, launch reservations, charges, terminal digests and eight delivery identities matched. The three successful assemblies replayed their checkpoints. These four attempts used 16.25 CPU seconds in total, excluding the component fits already charged separately.
@@ -556,6 +742,43 @@ GitHub main matched the [three reports and evidence ledgers](https://github.com/
 
 At 2026-12-25T17:43:38.522885+00:00, R1 control continuation · 7/97 finished, 5 native workers, 85 reserved. The full tier also requires the addendum grid. Nominal unused capacity since 16:41:11 UTC was about 2.60 slot-hours across five slots, estimated from native start and terminal records. Most of this interval preceded release of the single remaining companion and the dependent intake. The coordinator admitted the first reserve upon verification. Sensitivities depend on completion and review of every continuation.
 
+
+## Week 17 · Reserve capacity on 25 December
+
+At 21:24 UTC, 36 of 97 continuation jobs had passed replay and cost checks. All 36 receipts were acknowledged. Four single-threaded workers were advancing and 57 jobs were reserved. The first reserve still counts as one open study.
+
+Five slots would have provided about 1.02 more slot-hours than the recorded native runs used from 17:43:58 to 21:24:30 UTC. This estimate includes turnover. After a worker finished at 20:30:33 UTC, the shared memory check prevented an immediate fifth start. At the latest check Windows offered 38.38 GiB of commit headroom against 41.41 GiB required. The dispatcher retries every four seconds. The earlier gaps lack per-attempt measurements. Both controllers were live and all 407 dependent jobs retained their checks.
+
+## Week 17 · First reserve handoff on 26 December UTC
+
+The ready list remained open. At 26 December, 00:24 UTC, 59 of 68 records (86.8%) had both a local terminal and a verified GitHub report. R1 is one open study. Its controls and sensitivity jobs add no separate reports to the count.
+
+Block 1798219147366401000 completed at 00:00:37 UTC on 26 December. All 97 control worlds passed replay with 200 original panels and 800 additional panels each. The checks matched all 80 saved batches per world, the prior panel records and the independent reconstruction of 368 curves. The 97 jobs used 109,984.45 CPU-seconds. The block, plan and controller receipts agreed.
+
+The controller wrote its final receipt before exiting. The [watcher](../../../docs/TOOLS.md) had looked for a status field absent from this receipt. We retained the alert, tested the identity and digest checks, then reloaded the watcher alone and verified its new scan. No research worker needed a restart.
+
+The next controller approved the 407 sensitivity jobs at 00:05:30 UTC. Block 1798243757322541800 started work at 00:09:20 UTC. At this inspection, 20 jobs passed replay of 100 checkpoints apiece and cost review (2,524.89 CPU-seconds). The private inspection ledger lists each receipt by digest. R1 reliability and resampling · 20/407 finished, 5 native workers, 382 reserved. The full tier also requires the addendum grid.
+
+From 21:24:30 UTC on 25 December to 00:24:54 UTC on 26 December, nominal unused capacity was about 2.31 slot-hours out of five slots. This estimate uses process starts and terminals. The 8.7-minute interval between blocks includes review and admission. The remainder includes the preceding memory constraint, the final few jobs and turnover. No more precise cause is assigned to unmeasured intervals. The R47 source receipt was unchanged. The 192 addendum settings still require separate verification before R1 can close.
+
+## Week 17 · Handoff receipt reconciliation
+
+At 00:29:11 UTC on 26 December, the event store confirmed 83 acknowledgments after the first write-through. This included all 20 events in the delivered message. The next inspection verified 24 of the 407 sensitivity jobs cumulatively, with 4,614.97 CPU-seconds recorded. R1 reliability and resampling · 24/407 finished, 5 native workers, 378 reserved. The full tier also requires the addendum grid. The next fixture verified the inventory of 12 direct repeats and 180 additional settings against the existing input and publication records. The measured parent must recheck those inputs before execution. The watcher also covers all 407 hold paths for this block.
+
+## Week 17 · R1 at the six-hour inspection on 26 December UTC
+
+The ready list remained open at 06:46:40 UTC. Week 17 has 59 of 68 registered records verified locally and on GitHub (86.8%). The sensitivity block is part of the first reserve study. Its components have no separate reading or publication.
+
+The six-hour check covered 51 new job receipts, including the 20 in the delivered batch. Each matched its reservation, source review, one-thread execution, exit, cost and 100 ten-panel checkpoints. The replay reproduced the saved summaries. Of the 407 jobs, 76 have passed these checks. Their recorded charges total 109,565.77 CPU-seconds, including 104,950.80 since the first 24. The local inspection ledger links each event to its terminal and replay proof.
+
+R1 reliability and resampling · 76/407 finished, 5 native workers, 326 reserved. The full tier also requires the addendum grid. The active coordinator, 5 native workers and their leases matched. No failed attempt, held job or stop marker appeared. The workstation had 51.47 GiB of available RAM, 41.15 GiB of commit headroom and 581.57 GiB of free disk space. No recovery was needed.
+
+From 00:30:16 UTC to 06:46:40 UTC, native start and terminal times account for 30.05 of 31.37 available slot-hours. The 1.32 slot-hours between assignments include turnover and admission waits. Their individual causes were not logged.
+
+The monitor matched its loaded source. Its block, failure and hold paths are registered. The six-hour check and the job batch share this inspection. The six carried dependencies and the R47 handoff remain unchanged. No Spark job has separate admission for this local block. The addendum check matched all 60 input pins and 192 settings. It requires the verified R1 parent. R2, R3, the five extensions and R4 retain their dependencies.
+
+At 06:48:15 UTC the next 1 receipts passed the same replay and charge checks. The cumulative total is 76/407 and 109,565.77 CPU-seconds. The ready list remains open.
+
 ## Paired diary follow-up and R1 continuity · 2026-12-26T12:53:17 UTC
 
 The [two-diary follow-up](../../../docs/exchange/r48/W17-NONFUNG-3b-esm.md) took 17.953125 CPU-seconds and its [independent implementation](../../../docs/exchange/r48/W17-CHECK17-NONFUNG-3b-esm.md) took 19.484375. Both ran in a spare Gear 2 slot. The original negative pair fingerprints, charges, four sets of pair identities, ten estimates and twenty bounds passed verification. Joint recovery failed. Both protected families retain their original decisions.
@@ -563,3 +786,123 @@ The [two-diary follow-up](../../../docs/exchange/r48/W17-NONFUNG-3b-esm.md) took
 The original 97 continuations finished. The local inspection record authenticates 148/407 sensitivity terminals, each with 100 checkpoint files and a charge. Cumulative sensitivity work used 201,410.98 CPU-seconds. The dispatcher and 3 native workers passed identity checks. No failed attempt, hold or stop was observed. A further 192 addendum settings require the parent. The local block has no Spark allocation.
 
 From 06:48 UTC to the time of this entry the five-slot schedule had 3.259 unoccupied slot-hours including turnover and resource admission waits. Unrecorded causes remain unclassified. The watcher and registered block path passed their checks. No restart was needed.
+
+## R1 workstation recovery · 2026-12-26T16:49:44 UTC
+
+The last recorded worker pulse was 16:23:48 UTC. The workstation restarted at 16:29:44. The watcher detected the lost coordinator and the first replacement started at 16:43:59. The interval between recorded activity and restart was 20.2 minutes. This measures a gap in observations. The precise exit time is unknown. Since 12:53:17 UTC, the five-slot accounting shows 7.690 slot-hours without observed occupancy, including that gap, turnover and admission waits.
+
+The previous coordinator and three child identities were absent. The recovery checked the original plan, source pins and all 407 reservations before it released only their three stale leases under the admission lock. Three new attempts retained all 150 verified ten-panel checkpoints, covering 760, 370 and 370 panels. Their original CPU samples sum to a lower bound of 4015.28125 CPU-seconds. Final usage for those interrupted attempts is unknown. Each new attempt has its own charge. The other 233 reservations retained their original reviews.
+
+All 23 new completions passed a separate checkpoint replay against the original reviews, result files and native usage. Together with the previous 148 receipts, 171/407 settings account for 248010.609375 completed CPU-seconds. The interrupted charges are separate. All 97 earlier continuations are complete. The 192 addendum settings still need the parent. No component closes a tier.
+
+The ready list remains open in Gear 2. At inspection 5 original or replacement workers were advancing and 231 jobs were reserved. Five local leases matched the controller, with one numerical thread per worker. Available memory was 70.8 GiB, commit headroom 68.5 GiB and free disk space 581.4 GiB. The watcher passed its native and source checks. The recovery watch covers disappearance, hold and block completion. The existing single check at 19:03:26 UTC remains in place. No stop, worker failure or new R47 admission was found. This batch remains local. Week 17 has 61/70 reports verified locally and on GitHub (87.1%).
+
+The first replacement completed at 2026-12-26T16:51:33 UTC. Its full replay matched all 1,000 panels, including 760 carried forward. The dispatcher reused the slot after 0.37 seconds. Across 172/407 completed settings the measured total is 248460.375 CPU-seconds, excluding the interrupted lower bound. All 172 thread records passed. Five workers remain active with 230 settings reserved.
+
+## Gear 2 continuity after the restart · 2026-12-26T17:09:04 UTC
+
+The boot time still matched 16:29:44 UTC. The existing supervisor and all five single-threaded workers advanced between samples. Each owned its expected lease. The three latest completions passed checkpoint replay, review, thread and CPU checks, including a second recovered attempt. Each freed slot refilled in 0.35 to 0.40 seconds. The gaps totalled 1.12 slot-seconds. The third recovered job has passed its original prefix. No stop, failed job, hold or duplicate launch was found.
+
+The ready list remains open. The original 97 continuations are complete. The 175/407 verified sensitivity settings account for 251,422.000 completed CPU-seconds, with the interrupted lower bound still separate. Five jobs are running and 227 have reviewed reservations. The 192 additional settings depend on their parent. R47 is unchanged and the block remains local. The watcher, failure routes and existing single check at 19:03:26 UTC passed verification. Week 17 remains at 61/70 locally finished and GitHub-verified reports (87.1%).
+
+## 27 December · R1 parent stopped at a missing bootstrap arm
+
+At 10:42:11 Pacific the original parent failed with one absent arm in a cluster resample. The direct LE calculation raised an exception where the caliper calculations already retained the unsupported history. The failure `892919961e7f423a11e32584` and hold `8dd4466b310ae6c74db4857b` describe one charged attempt. The supervisor notification `9f25399dbdc54baebf2ef659` arrived 2.64 seconds after the hold. The old terminal had no recognized status field. It was present before the watcher check. There was no second job loss. The original owner, child and numerical process were gone and their lease was free.
+
+The original charge of 24,446.531250 CPU-seconds remains separate. The prefix audit used 17.640625 more. The cost, registration, ordered checksums and contents of all 13,920 ten-panel checkpoints verified. The saved prefix covers 139,200 of 192,000 synthetic panels. The first uncommitted chunk begins at offset 200 of the original small-dose LE condition. Work inside that unfinished chunk must be recomputed. All 97 continuations and 407 sensitivities have terminals. The [repair](../../../docs/design/stage-15/week17/R1_TAIL_RECOVERY.md) verifies their inputs again, rebinds only authenticated chunks in a fresh directory and retains the full denominator. Three tests passed, including first and late missing arms, preservation of a supported draw stream and rejection of unrelated errors.
+
+The new review `f82c797ceb5c0d9f27dad044e5f9ad9a06d59ed2cf73913b3d9aefeb8e446269` admitted one single-thread W worker at 10:52:37 under the shared Gear 2 lock. One slot was vacant for 0.1740 hours, including 0.0093 hours from pinning to start. The remaining time covered diagnosis, checkpoint verification, implementation and checks. CPU advanced from 45.625 to 60.375 seconds and the predecessor validation file advanced. The numerical process, measured child, supervisor and shared lease matched. The host had over 49 GiB of available RAM, 45 GiB of commit headroom and 579 GiB free on disk. No operator pause, stale owner or uncharged retry was found.
+
+Spark B was free with its prior actor batch intact, no failed service and no reviewed portable successor. The survey workers finished independently. Four W slots are available for further qualified Week 18 work. R47 and R48 readiness files are unchanged. The existing watcher scanned the new process registration and six terminal paths. The new dispatcher emits explicit completion and failure status. One fallback remains at 15:12 Pacific, with completion or failure eligible earlier. No extra wake was scheduled. Check the full 19,201-file inventory, replay and charges before filing R1 or releasing R2. The protected Week 17 return and original pins remain unchanged. Week 17 is 61/70 filed and verified (87.1%).
+
+At 11:01 Pacific the separate repair completed the original failing chunk. Its saved receipt reproduced the missing arm. The continuation then completed the full setting and advanced to the next one. All 407 predecessor checks and the 13,920 restored chunks passed the first read. At 11:03 the checked workstation leases covered this worker and four Week 18 workers. All three original event digests matched the acknowledgment database after inspection. Keep the mandatory replay and full terminal checks pending.
+
+## 27 December · First reserve filed and second reserve started
+
+The repaired run finished at 13:40 Pacific. All 19,201 files passed the independent inventory and replay check. Both the failed attempt (24,446.531250 CPU seconds) and repair (9,190.828125 CPU seconds) remain charged. The [separate return](../../../docs/exchange/WEEK17_R1_RETURN.md) preserves the original return snapshot and all live pins. Verified the public branch and the report, table, methods and evidence at revision `0740b08ea75925b36b81816c0a85e73bfe431d59`. Only then did the operator acknowledge the result, tail and block. The three digests match the watcher database. Week 17 including both addenda has 62/70 filed and verified (88.6%). Week 18 has 0/67 filed (0%).
+
+The prior publication receipt was verified at 13:58:46 Pacific. The first slot waited 0.110 hours to start the next worker, including 0.0065 hours from creation of its local review. The rest went to building and checking the new work. The two-month chess census started at 14:05:22. The first two of four meeting groups started at 14:09:32 and 14:09:37, 19 and 24 seconds after the last group review. Five naturalistic groups entered the queue at 14:14:54. At 14:23 three single-thread jobs were advancing and seven had reservations. Two available CPU slots could not admit another job. The next meeting group needed 40.35 GiB of commit headroom including the shared reserve. Windows had 37.01 GiB available, with 52.45 GiB available RAM and 579 GiB free disk. The existing controllers retry admission automatically. No override, GPU use or extra spend.
+
+The chess worker is on the independent second read. At the observed rate the first block may finish around 14:35 to 14:45 Pacific, depending on storage throughput. The meetings and paired recordings remain separate blocks. The local inspection record covers all ten reservations, their three controllers, source reviews, leases and alert paths. The read-only `python -m tools.week17_r2_audit --status` passed five constructed valid cases and rejected nine damaged cases. It reports pending until all three blocks reconcile. Review the source partitions, usage including overhead, unsupported clocks and recording attribution before filing this single tier. Treat a failed attempt or new repair as a separate reconciliation. Keep R3 behind verified R2.
+
+One completion or failure delivery remains in effect. The six-hour fallback for the active R2 work replaces the earlier replay timer and is due at 20:23:48 Pacific on 27 December. Recheck source handoffs, Spark eligibility, native slots and completions. Retire the timer on drain or full blockage.
+
+## 27 December · R2 coverage and first two meeting groups
+
+At 14:32:36 Pacific the workstation census finished both months. Its independent header reader reproduced the totals. The controller closed the block at 14:32:37. The plan, review, 33 source and code pins, both parent receipts, test fixture, two sides per game, band accounting, native exit, single-thread profile and cost matched. The measured worker used 1,619.062500 CPU seconds. The separate review and controller entries charge 0.828125 and 5.281250 seconds. Keep the full aggregate census with its local checkpoint. Neither monthly release supplies authoritative game end times. The calibration and timing holds still apply. No outcome was read.
+
+Meeting groups 1 and 4 finished at 14:34:00 and 14:36:28 Pacific. The independent checks reconstructed both meeting rosters against 40 pins each and reconciled 19 checkpoints per group. The worker charges were 1,496.234375 and 1,645.468750 CPU seconds. Keep the open controllers' costs separate until exit. Preserve unresolved and unassigned microphones outside turn attribution. The local evidence ties each terminal to its input review, exact checksums, usage and replay. The three jobs represent part of a single tier. No new study count, inference or public release.
+
+Meeting group 3 acquired the slot 0.635 seconds after chess finished. Group 2 started at 14:33:38. The first naturalistic group started 2.274 seconds after meeting group 4 finished. These two observed replacement delays total 0.00081 slot hours. At 14:39 three active workers and four reservations remained. The next job required 43.43 GiB of commit headroom with the shared reserve. Windows had 36.90 GiB available. The spare slots had no eligible job under that limit. The self-admitting controllers continue to check the live limits.
+
+The 14:39 inspection reconciled all four completion receipts, both live supervisors, the native children, leases, progress, source hashes and alert paths. The chess controller and its descendants had exited and released the lease. The watcher process and its three code hashes match. Spark B had a free lock, unchanged batch digest, no active or failed Week 18 service and no qualified portable successor. R47 and R48 readiness hashes were unchanged. The earlier return remains byte-identical. Week 17 has 62/70 filed and verified (88.6%). Week 18 has 0/67 (0%). Check the next speech block or failure and reconcile all ten jobs before releasing R2.
+
+## 27 December · Meeting block reconciled
+
+Meeting group 3 finished at 14:57:00 Pacific and group 2 finished at 15:00:59. The controller closed the block and released its leases. Both new receipts matched their 40 pins, known-answer fixtures, independent checkpoint reconstructions and single-thread execution records. Their respective charges were 1,471.968750 and 1,651.265625 CPU seconds. All four meeting workers used 6,264.937500 CPU seconds. The review and controller used another 139.359375, for 6,404.296875 in total before the separate component and joint checks. The local inspection ledger records those checks separately.
+
+The new read-only source check accounted for all 75 meetings and all 624 channels once. It compared the meeting assignments to the original manifest, native headers and transcript links. Only the 333 linked channels in 54 meetings enter the turn measurements. The other 135 assigned and 156 unassigned channels retain recording-level diagnostics. The checks reconstructed the inventories and checkpoint summaries without refitting audio. The fixtures reject duplicate, swapped, orphaned and identical-side entries. The four meeting groups and chess account for five of ten R2 jobs. The naturalistic block remains open. No study count, score or scientific decision changes.
+
+The next naturalistic worker started at 15:00:59, 0.121 seconds after group 2 exited. There were 0.0664 hours between the earlier exit and that start. Continuous eligibility during that interval is unknown. At 15:07 the two live workers held verified native leases and three more jobs had reservations. The next required 42.07 GiB of commit headroom, including the shared reserve. Windows had 37.86 GiB available. The controller retries automatically. No stale lease, stop, failed attempt or unclaimed eligible job was found. Spark B had a free lock, its unchanged actor receipt, no active or failed Week 18 service and no cleared portable successor. R47 and R48 handoffs were unchanged.
+
+The watcher and all three of its code hashes matched. The remaining source checks must cover every paired recording and reconcile all ten jobs with `python -m tools.week17_r2_audit` and `python -m tools.week17_r2_rosters` before joint review. Keep R3 behind the verified return. Week 17 remains 62/70 filed and verified (88.6%), Week 18 remains 0/67 (0%).
+
+## R2 liveness on 27 December 2026 at 20:33 Pacific
+
+All five single-thread Gear 2 workers advanced across two samples. Groups 5 and 3 started at 18:52 and 19:27 Pacific. Together the five groups added 896 recording checks in the inspection interval. The controller, six shared leases including the peer lease, review hashes and all checkpoint streams verified. No R2 failures, stale locks or unused eligible workstation slots appeared at inspection. The workstation had 55.59 GiB available RAM, 45.75 GiB of commit headroom and 579.13 GiB free on the work volume. No restart was needed.
+
+Spark B had a free lock, no active or failed Week 18 service and no newly eligible job. The R47 and R48 manifests, twenty earlier source records, two linked reports and producer handoff were unchanged. All 18 due roster entries were reviewed. The watcher matched its three loaded hashes and delivered one inspection event. Keep the five completed components separate from the five running ones pending joint reconciliation. Week 17 remains 62/70 filed and verified (88.6%). Week 18 remains 0/67 (0%).
+
+## Paired speech groups 1 and 4 on 28 December 2026
+
+Both measured exits passed the source, checkpoint, replay and usage checks. Each covered 9,362 pairs in 147 chunks. The independent roster reconstruction reconciled 46,810 distinct pairs across the five assignments and 599 available checkpoints. This check rebuilt the selection and verified the stored totals without refitting waveforms. The two child charges were 8,883.015625 and 8,768.828125 CPU seconds. The joint review still needs groups 2, 3 and 5 and the final controller charge. Seven of ten R2 jobs are reconciled. These are local components of one reserve study. No new interpretation, release or change to the protected count.
+
+## Third reserve handoff on 28 December 2026
+
+The [R3 controller](../../../docs/design/stage-15/week17/R3_BUILD.md) entered standby without taking a worker slot. Seven of ten R2 components are verified. Three protected speech jobs continue. All 12 constructed checks passed. The local plan binds 30 earlier inputs and 134 numerical partitions. A three-block audit and a measured joint replay must both pass before five site jobs can start. The remaining work covers 11 control worlds, ten item groups, two protected checks and 134 numerical replays. The 162 components, one site comparison and one final review count as a single tier. Publication and disclosure checks remain separate. No change to the Week 17 return.
+
+## Paired speech groups 2, 3 and 5 on 28 December 2026
+
+The three remaining groups passed the checkpoint, native exit, usage and source checks. They used 8,433.34375, 8,321.890625 and 8,206.4375 CPU seconds in that order. The controller used 2,321.25. The five assignments cover 46,810 paired recordings and 735 checkpoints. A separate reconstruction agreed with the three-block review across all ten jobs. The joint review finished at 13:41:39 UTC. R3 started its first block at 13:42:07 UTC after the review. Both tiers retain the original limits and one roster position each. The original Week 17 return is unchanged.
+
+## R3 component check b7000c0e4b35 on 2026-12-28
+
+Checked 21 jobs and 2 complete blocks against the original plans, inputs, native exits, usage, fixtures and replay digests. These jobs account for 1402.421875 CPU seconds. See the local inspection keyed by the heading. The site and full-tier reviews remain separate. No result or count change.
+
+## R3 component check 0988aa9ec819 on 2026-12-28
+
+Reconciled 31 jobs and 0 complete blocks against the original plans, inputs, native exits, usage, fixtures and replay digests. Previously recorded jobs are counted once. New jobs account for 1107.03125 CPU seconds. See the local inspection keyed by the heading. The site and full-tier reviews remain separate. No result or count change.
+
+## R2 filing and handoff on 28 December 2026
+
+Verified the [second reserve return](../../../docs/exchange/WEEK17_R2_RETURN.md) and the table, report, digest and supporting records at 6a0f22b4bf18fa506cbe4252bdfafb13547e058b. All ten source charges, six admission and supervision charges and the measured joint check are reconciled. No change to the dated Week 17 return or to a protected test. R3 continues under the original plan.
+
+## R3 component check 0d2985712b7e on 2026-12-28
+
+Reconciled 48 jobs and 3 complete blocks against the original plans, inputs, native exits, usage, fixtures and replay digests. Previously recorded jobs are counted once. New jobs account for 2357.421875 CPU seconds. See the local inspection keyed by the heading. The site and full-tier reviews remain separate. No result or count change.
+
+## R3 component check 9a4f91097f40 on 2026-12-28
+
+Reconciled 42 jobs and 2 complete blocks against the original plans, inputs, native exits, usage, fixtures and replay digests. Previously recorded jobs are counted once. New jobs account for 791.96875 CPU seconds. See the local inspection keyed by the heading. The site and full-tier reviews remain separate. No result or count change.
+
+## R3 component check 55bf0b438a86 on 2026-12-28
+
+Reconciled 31 jobs and 2 complete blocks against the original plans, inputs, native exits, usage, fixtures and replay digests. Previously recorded jobs are counted once. New jobs account for 381.1875 CPU seconds. See the local inspection keyed by the heading. The site and full-tier reviews remain separate. No result or count change.
+
+## R3 component check a0db4aa6c175 on 2026-12-28
+
+Reconciled 36 jobs and 2 complete blocks against the original plans, inputs, native exits, usage, fixtures and replay digests. Previously recorded jobs are counted once. New jobs account for 1548.96875 CPU seconds. See the local inspection keyed by the heading. The site and full-tier reviews remain separate. No result or count change.
+
+## R3 ballot correction and controller reconciliation on 2026-12-28
+
+Original ballot implementation was selected for parents that had used the marked questionnaire correction. Five charged mismatches held the original controller after the last writer exited. No other R3 mismatch. Rebuilt the five parents through the retained-mark operator, with 25 independent fold predictions each. Compared complete sealed payloads including all support and both interval sets at original tolerance. Reconciled both blocks, site transfer and joint. No change to parents, verdicts or holdings. R3 remote review pending. Failed attempts used 25.6875 CPU seconds. Newly recorded components used 55.78125 CPU seconds. Local review 0c6e6d83288a6f541777f039eb0bd6821da07d6b24574f2c23d806a20180892f.
+
+## R4 diary disclosure audit on 28 December
+
+The [filing check](../../../docs/design/stage-15/week17/R4_SCREEN.md) used a single freed slot after the community control workers began exiting. The replay verified the original paired supports and found historical partitions below eleven for every estimable diary comparison. Withhold those quantities. No new study or population. Native charge 6.53125 CPU seconds. Review 367f1f66a525ca44466b871f1e160221c4c97b9e4e4dcecde6d82160515be3b5.
+
+## Final two reserve reviews on 28 December
+
+R3 reconciled 163 components (7644.78125 CPU seconds), five prior charged failures (25.6875) and the joint receipt (8.109375). These totals include the component entries above. R4 used 620.390625 CPU seconds for five checks and their joint receipt, plus 6.53125 for the disclosure review. The [supplement](../../../docs/exchange/WEEK17_R3_R4_RETURN.md) links the seven reports. The evidence under the local inspection key `880d3f47034e630bcdcf3f7a40a295458f8a81cfe92f3c33ec7e73429cc85578` records all ten event digests. Remote verification remains separate.
+
+Between 06:12:12 and 06:41:56 Pacific the five positions had approximately 1.813 unoccupied slot hours. This estimate uses recorded attempt starts and terminals, including four overlapping Week 18 workers, with no credit for controller work. Reconstructing the ballot loader, checking the next admission, implementing the community control and testing the disclosure boundary occupied the intervals between runs. Only the voice job remained during the last part of this interval. No remaining Week 17 worker or reservation. The other week remains open.

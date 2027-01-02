@@ -1,0 +1,41 @@
+{
+  "parents": {
+    "run": {
+      "tag": "basis-run",
+      "engine": "b42b8f8a8d16ecc38015b470b0bf030cf10bca6b944829c6914cfd2ce09591d2",
+      "terminal": "83d14255c371ab002f70a69096b2eeed36120a1498751236e02f5e10b570b177",
+      "review": "977a3790495032a7f05e5cd8e9fbcac142bbf6ee33500a0309f13a32fc75c358",
+      "counts": [
+        0,
+        0,
+        185,
+        200,
+        200
+      ]
+    },
+    "behavior": {
+      "tag": "basis-behavior",
+      "engine": "3974ee07790f7cb99fe31f3bfab6303738cb213ab8e74a712758313c0a95b28c",
+      "terminal": "7e85631bdca81e2b284c1ee66ae318d7cff5f0792b76da9324571a9ee11b9f73",
+      "review": "f702ebcc90f7ffaeb7490a155b272e6b588aff0a36ee82ea4a3bcb070e563a04",
+      "counts": [
+        0,
+        0,
+        188,
+        200,
+        200
+      ]
+    }
+  },
+  "unit": "W21-R1",
+  "at": "2026-12-30T17:33:37.715607+00:00",
+  "host": "W",
+  "panel_interval": [
+    200,
+    2000
+  ],
+  "exclusive_stop": true,
+  "width": 20,
+  "predecessor": "11c8fd72162da47b94a765e632586a39d3eef9285c7c878303824ea6b222c2f4",
+  "comment": "Extend the corrected run and measured latency controls on their exact streams. Do not pool with older bases. Keep the first continuation as a separate diagnostic. No new human comparison. Yield to qualified primary work."
+}

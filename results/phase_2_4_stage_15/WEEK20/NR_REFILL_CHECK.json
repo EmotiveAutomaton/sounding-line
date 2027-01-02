@@ -1,0 +1,50 @@
+{
+  "at": "2026-12-31T13:28:31.839980+00:00",
+  "kind": "operational capacity check",
+  "source": "W20-R1",
+  "human_fold": false,
+  "release": false,
+  "spark": {
+    "at": "2026-12-31T13:24:49.561794+00:00",
+    "ticket": "683256310ba96fda535b746a375c1303cd44d06228f2b97984ec40105f4130da",
+    "scheduler": "d99701f4234d432c3b48dfca20d4eaa6208035a9b71e4cc54685e2dab07c692d",
+    "limit": 5,
+    "active": [
+      "c3b",
+      "crema",
+      "ravdess"
+    ],
+    "remaining_in_dispatch_list": 0,
+    "locked_unused": 2,
+    "available_for_additional_work": 0,
+    "unused_slot_hours_since_each_exit": {
+      "a2": 7.1008,
+      "c3": 2.3486
+    },
+    "reason": "Exclusive batch lock and fixed in-memory job list. No eligible unassigned sibling."
+  },
+  "workstation": {
+    "at": "2026-12-31T13:26:11.800885+00:00",
+    "limit": 5,
+    "active": 3,
+    "protected": 2,
+    "available_for_additional_work": 0,
+    "source": "C3",
+    "ranges": 90
+  },
+  "next": {
+    "state": "locally rehearsed",
+    "queued": false,
+    "native_spark_check": false,
+    "launched": false,
+    "prerequisites": "Original geometry02 terminal, required callbacks, eligible non-C3 parent, lock release and fresh native admission.",
+    "scheduler": "91f126fcbe7f9b1c6b3a1d74f22d73b55f7bcafefb9d70498cd2f32b2ac23f20",
+    "test": "4fc20e6ea3198f5c87f718903372a3e56c8bbe1ffaa56b90cb0902dee4c2cbbd",
+    "admission_test": "ad59a75b0c5995712fac0e8d6d5630f968609022172ce7026bbc9eadc693837c",
+    "workstation_test": "20d6de7bc7a2f7931e7026c4a80bc88d29df7c335c9252e2a89f7952fa6d10e4",
+    "scenarios": 6,
+    "additional_checks": 6,
+    "passed": 12,
+    "rehearsal": "Real NR-W1 scheduling loop on W with simulated processes, telemetry, completions and time. One or three qualified sources. At two early exits, both vacancies refilled with three remaining workers preserved. Memory and load holds deferred refill until the next admissible cycle. Each range and final reduction scheduled once."
+  }
+}

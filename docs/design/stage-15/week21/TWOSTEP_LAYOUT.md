@@ -1,0 +1,5 @@
+# Two-step run support correction
+
+The first attempt failed its layout assertion before fitting any model, opening any evaluation response or writing a panel. It incorrectly required more than twelve six-lag opportunities in every one of the three raw runs separately. The estimator fits the remaining runs across files. Its evaluation unit is a complete held block, and the variance unit is a synthetic participant. The raw run count alone does not establish an estimable block.
+
+Keep the entire inventory. At the start of a file, run or post-omission sequence, require six valid predecessors for each candidate trial. Preserve each file and require at least two nonempty blocks in every file. Hold out each supported run position once. Check full training and test support across files. No omission is bridged and no unsupported block contributes a score. Preserve the original simulator, dose grid, rival arms, 185 middle recoveries, both null limits and seeds. No new participant claim. The cross-session person key remains unverified.

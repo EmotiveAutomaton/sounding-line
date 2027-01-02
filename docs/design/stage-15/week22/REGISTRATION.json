@@ -1,0 +1,231 @@
+{
+  "at": "2027-01-01T21:50:59.649765+00:00",
+  "prefix": "W22",
+  "amendments": [
+    "OS",
+    "OT",
+    "OU",
+    "OV",
+    "OW",
+    "OX"
+  ],
+  "stage": 1,
+  "branch": "main",
+  "closing_time": null,
+  "cpu_ceiling": null,
+  "stops": null,
+  "spend": 0,
+  "gpu": false,
+  "threads": 1,
+  "initial_workers": 1,
+  "workstation_only": true,
+  "family": [
+    "W22-MODEL-5PLUS5",
+    "W22-NE-MEANING-LEAK",
+    "W22-BOREDOM-SEEK0",
+    "W22-TEARS-FALSIFY",
+    "W22-FEELINGS-ACOUSTIC-SOCIAL"
+  ],
+  "m": 5,
+  "alpha": 0.05,
+  "method": "Holm with held positions set to one",
+  "resamples": 2000,
+  "eligible": {
+    "bri": {
+      "files": [
+        "f4495939d11230aa0cffacf371324866a294f66f68a9140d7ac5a066580c7848",
+        "b8e1b0489da85a6014ed6413a71c6121902f36f3930090a9b5c8540983b09bbd",
+        "59bac0e4e6726def4019d7afa7569f6caa2392a411bb1db30906970d47fd498d"
+      ],
+      "history": {
+        "angle": {
+          "cells": 5,
+          "minimum": 11,
+          "passes": true,
+          "people": 739
+        },
+        "atlas": {
+          "cells": 6,
+          "minimum": 11,
+          "passes": true,
+          "people": 546
+        },
+        "model": {
+          "cells": 2,
+          "minimum": 65,
+          "passes": true,
+          "people": 713
+        },
+        "transfer": {
+          "cells": 3,
+          "minimum": 65,
+          "passes": true,
+          "people": 636
+        }
+      },
+      "people": 778
+    },
+    "c1": {
+      "files": [
+        "f5dd4b5d6194d288a3b5ebd0b38bfb5018256ba10852abf817472b9f50d59e7f",
+        "0d451fc5837f3301fe2fe46e2b9d51f8fa3cea1286f23cc869b24bb8de1cb97c"
+      ],
+      "history": {
+        "bias": {
+          "cells": 1,
+          "minimum": 19,
+          "passes": true,
+          "people": 19
+        }
+      },
+      "people": 19
+    },
+    "c3b": {
+      "files": [
+        "4f30b892500be33b22c9c8c84c3f86a90d1b5e877c8da39e81e8a2b2f82698f8",
+        "2cbaf8ae8f3cbfebdff183a54306977f945f254c790f44bf001852d26dbe5528"
+      ],
+      "history": {
+        "spoken": {
+          "cells": 1,
+          "minimum": 20,
+          "passes": true,
+          "people": 20
+        }
+      },
+      "people": 20
+    },
+    "crema": {
+      "files": [
+        "3690ffffa272af4cb38c1ec4d541c2f406450228d8c9f5ed3709fa0cd94bcd41",
+        "d0687be486ecbaf9e3b201310aff279c92a63915c4359071a75adb90bb010bff",
+        "4119096fa0edfec45ae9623f491d383a695901c15652474b9508d1b0aa8abf82",
+        "dc358d42b1e9343e3b99d23f403522d8e844fcd8a990036e51b9ccf370d65494",
+        "9363f0ca88c6ecf5dd649e1d4268c59069cca724a44b3d8fdce3ccd0d729e69a"
+      ],
+      "history": {
+        "spoken": {
+          "cells": 1,
+          "minimum": 91,
+          "passes": true,
+          "people": 91
+        }
+      },
+      "people": 91
+    },
+    "ravdess": {
+      "files": [
+        "5d208e01632cc3e5242106fa2af3273e6dc5239fb8143131979ac74c4aa40657"
+      ],
+      "history": {
+        "positive": {
+          "cells": 1,
+          "minimum": 24,
+          "passes": true,
+          "people": 24
+        },
+        "rest": {
+          "cells": 1,
+          "minimum": 24,
+          "passes": true,
+          "people": 24
+        }
+      },
+      "people": 24
+    },
+    "sun": {
+      "files": [
+        "41f8c149f3ecfe836246750686e7ba84794c196ca96c4417e2145027644657bc",
+        "57cc9fb18fe601598f051b5ebdf9645df443c331e6b94c3ec70f50334f221649",
+        "398cf5f78426acc37df83a3bff5d91af1b2eb918f511d159fdb9287712c815e1",
+        "81c4a91e1f0bd4c8c301accced3980fd8405f00868b3a252f623d734af571271"
+      ],
+      "history": {
+        "angle": {
+          "cells": 2,
+          "minimum": 205,
+          "passes": true,
+          "people": 706
+        },
+        "model": {
+          "cells": 2,
+          "minimum": 205,
+          "passes": true,
+          "people": 706
+        },
+        "transfer": {
+          "cells": 2,
+          "minimum": 205,
+          "passes": true,
+          "people": 706
+        }
+      },
+      "people": 706
+    },
+    "urai": {
+      "files": [
+        "99ea157070c37da9501f88aa4ed244c21fba2fa1b74577b2913c0f28dbe948c6"
+      ],
+      "history": {
+        "bias": {
+          "cells": 1,
+          "minimum": 27,
+          "passes": true,
+          "people": 27
+        }
+      },
+      "people": 27
+    }
+  },
+  "stage0_digest": "23516b0cd6b83fad1d097c8f4580b29c9d2316a4fdcc650dc4e2f72bf2264b98",
+  "pins": {
+    "SOUNDING_LINE_STAGE15_WEEK22_SHEET_2027-01-01.md": "049dd3ad13e48eb49076d0706c29eee24f430b15ad88fbb2794ffeb10c572984",
+    "docs/design/stage-15/week22/BRI_400_BLIND_KEY.json": "8b67963d1a9675b9fb5a6471a695cf4b351e807777a35249bcefa6305ce517bc",
+    "docs/design/stage-15/week22/BRI_KEY_RECEIPT.json": "a6ec5427491e5ce4d86ece73e87c297974770cc41ea19750f5d7dc45a6ecf8ae",
+    "docs/design/stage-15/week22/DESIGN.md": "040ceb3f6c6d6c577c46c6979cc0700bf504fae4432584a83932f35b2b6163bc",
+    "docs/design/stage-15/week22/FORMS.json": "51eb690a8327776df8c5d942457837739dd61e32602f5b13aa537e995b91fedc",
+    "docs/design/stage-15/week22/GPT_PREFLIGHT_REVIEW.md": "c2583474340e3c710ff44666de25f0a4979763f2981d7ac4f288e09a88eabf26",
+    "docs/design/stage-15/week22/STAGE0_QUALIFICATION.md": "af5fbeb79ec15958e434eb36dab935decb960306ac310537950163e47fb2c9de",
+    "results/phase_2_4_stage_15/WEEK22/STAGE0_VERIFIED.json": "23516b0cd6b83fad1d097c8f4580b29c9d2316a4fdcc650dc4e2f72bf2264b98",
+    "runners/drive/cards/week22_acoustic.py": "9f4751812f316a4e39d4678ec39b4736bcf757912d8e0143c8a24fbf8b3b6a7b",
+    "runners/drive/cards/week22_audit.py": "c867c9ef1049a9cb09d4af6f955509023b63b90d3ad4f950a420fc36196ab845",
+    "runners/drive/cards/week22_bank.py": "f048c226dba9b1ccca4359ade1089b9084fe779e0910864d5fef390552fe5ce5",
+    "runners/drive/cards/week22_boredom.py": "6e40cebe07f65140e610aab1e3366455d07ea1e4d7efe4cc0086ef8bcbebe684",
+    "runners/drive/cards/week22_care.py": "cd6251d455c401a79d6a085bf90968c31a2eea4fafc3a779eb3233cea69b51bb",
+    "runners/drive/cards/week22_contest.py": "2d7ff878b98ddaead01491cacf28e5794c114b7cdb99a419b236599311ca0cbd",
+    "runners/drive/cards/week22_cross.py": "6ffcf021daab0e4ce0932c8a9cabc9714217a40f0d795f50d169f145af66ec6b",
+    "runners/drive/cards/week22_frameproof.py": "9e7d223e801220245b7781dcf83565b20c19f73d3d62dde2be99155292ef49ef",
+    "runners/drive/cards/week22_leak.py": "eb7a1cbc2404dfa528edd50ac309b7931ef97aa912e7c1dc5527761f70811a1c",
+    "runners/drive/cards/week22_model.py": "5fa742cac3b6d37dca28f74f3d301ee96a5796c3dbb2ec682eed373de54ecb3c",
+    "runners/drive/cards/week22_oriented.py": "66183c64a419cd99eadf69329f638f251d05252b3ef8b65f8e637a0c5ac60c43",
+    "runners/drive/cards/week22_schemas.py": "a07ff6da329fccdc5ba74c6cfd3d3dc3c1ea9cbe9b14e1dd818f4c83853d1eba",
+    "runners/drive/cards/week22_stats.py": "d52b3be21d0ce315331f794238c97fb4d6d89c430426e7b3953aa01694790046",
+    "runners/drive/cards/week22_tears.py": "32ee0424ea6ed66914364bf90187d4a3f980a28e6811ae9de398d5dbbfa57528",
+    "runners/drive/cards/week22_timers.py": "b4f7e8e88fea60c70bff68ae07692721f66b645f90523d7f04e2ee20bb4de178",
+    "runners/drive/cards/week22_transfer.py": "16758f50868109ee8f14f33e6dc03bf57ac3d83f992cb64e79341ca0bc84d754",
+    "runners/drive/cards/week22_trials.py": "8ce372daf915b85482433df6b25477e92a9a3bfe80f902320f847c7104a6aa84",
+    "runners/drive/cards/week22_voice.py": "888f7b633179ea7966aa16bf1dddb103d50181a594b544cffc06c96f9c57f932"
+  },
+  "reserve": {
+    "R1": "200:2000, reporting separate baseline and ordinal or heavy-tail and missing design perturbations",
+    "R2": "complete common aspect atlas only",
+    "R3": "censoring, time bin and intensity checks on supported intersections only",
+    "R4": "independent numerical replay, absolute error < 1e-12"
+  },
+  "extensions": [
+    "POLARITY-TRANSFER",
+    "CIRCUMPLEX-ANGLE",
+    "NEUROTICISM-VOLATILITY",
+    "W20-SYNTH"
+  ],
+  "holds": [
+    "historical intersection for shared SAPA frame",
+    "two of three ESCS model identification plants below target",
+    "no qualifying complete IUT",
+    "no explicit fully licensed boredom layout",
+    "unrecovered tears plant and missing predictors",
+    "no wordless disgust control",
+    "no volatile-block trait link"
+  ],
+  "dispatch": "Only native fixture-approved reviews bound to these pins. No automatic promotion from a dimension check."
+}

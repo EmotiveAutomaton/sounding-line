@@ -1,0 +1,338 @@
+{
+  "at": "2026-12-30T18:22:39.864778+00:00",
+  "terminal": "08b0981bea4f758d7526177780a617f03f00cd4f4e401982d545b668359c8156",
+  "review": "0589ad07485f1154d6617a7873985c7cec51e4b34a6c3230ed9a988adb41a819",
+  "result": "af98d6030f89dd1b57f27d5b090d35d5fa49b722770f7218fc4a1a5859dd1d6e",
+  "manifest": "30c098caf209db6de699220c814b45c0ae72ecb0332ed7d15da93e360f9d7f06",
+  "dispatch": "3287464433a4c90c825defb9ad37373e86dce0e1748a0333be91da10bf9bf83f",
+  "completed_utc": "2026-12-30T18:21:42.569606+00:00",
+  "charges": {
+    "reserve-reconciliation": 13.5625,
+    "depth02": 2718.71875,
+    "depth03b": 6709.765625
+  },
+  "scope": "Independent synthetic and aggregate checks only. Original and corrected controls kept separate. No new human estimates. Week 20 is still pending.",
+  "streams": {
+    "depth02": {
+      "plan": "11c8fd72162da47b94a765e632586a39d3eef9285c7c878303824ea6b222c2f4",
+      "terminal": "5edde52025ae5d0336d3e5169f3dd5eda32d670adc22ddb4af232c35484f3003",
+      "pack_digests": {
+        "depth-0200": "0d00d174107cff7f5e5fd00b0fdf23d3ba39231c718503a998ebb8752a41cb27",
+        "depth-0260": "3db9bf0dfb56515acfb59c0506071ac34c447b64e21db63ad5002331184c56e1",
+        "depth-0320": "8ae4a0e21317c6ef7155a51c309749c57912df35228b8a382b13736bc7e0d016",
+        "depth-0380": "5671973ddb69877779a7558bf8319bbf7fc18a98c126c74b0961df3828002122",
+        "depth-0440": "1946bd3103ac39d6f26def76ed913f1f16bff68c7917a59623f4e55f213d68ad",
+        "depth-0500": "ab3953b98bb6264f2938afe758f5679bdcfc4767c55bf7c61eeffeb483f79111",
+        "depth-0560": "2845deafcd6f670a73426aff88b53500d063c8c12e2b0c7239cc1ef7cfedf409",
+        "depth-0620": "176de39144da7216948ac5a442b13c0f044384bb24a2d8d4bc4151fa8f70fa8d",
+        "depth-0680": "e0228be5d9feea6cc55043af7fba0a1f67ed03c5d89a0370d3e02d821adf1f6a",
+        "depth-0740": "358f723bfde94ac5b0a6e41f4459843f1f6e99d46755b2157b05e6e8b51c48cc",
+        "depth-0800": "6e61f2852e293d50cfa59e95bb633c066c6564ee499279abbc0398b392bec921",
+        "depth-0860": "928d39f69a5453ff73bf898b1b4c5f8909cd9f2651ab52863ee9c26a9ca04a70",
+        "depth-0920": "adadb442f7ba9939b22edfc81899be8e9cb57de15e0bf9eb675c2ce5a8a45b5d",
+        "depth-0980": "cf5cf3326f7c081f0a39b3d5e3e82809cc9614966ab08d4af59af713e58a4127",
+        "depth-1040": "1bdb516f7c5695df8cf90601a4f972526c83084bfe9068581baa2582bce2e82a",
+        "depth-1100": "7b21b99e43f756532c1f24bec788ad04ed08796d346f799ef31713a5f1fb4dfc",
+        "depth-1160": "f9c087122130ac0ce87d1e5165f2a3058daa284fc5139b78dfa2260d93e39e57",
+        "depth-1220": "a3d212f68d11072b9aa1a04098dc3069212324486f38b45b6fa886a02e9118a8",
+        "depth-1280": "7de13aab86914c679dc4c8d431309d5791e756eb55b8a3fb8b3309362ae936d8",
+        "depth-1340": "e46aa77dffc1ed15516cefdfa1347dfa4645dd4edefa9dc327153314c5421296",
+        "depth-1400": "d8e9acd119fe7858d3ab9972f9848a981dbf4823a3bc12b1b1cd9917f2981875",
+        "depth-1460": "b4a9d83e2eebad06108a0669916144e1775177b2bff7192967cb052140ef836a",
+        "depth-1520": "f531f487ba5faeee1742f75df4150c145d00085ad5cc302798132cccd7a62a52",
+        "depth-1580": "90fbb55a89f8f6d1deb22ae29f2a9b5e09ba686b629499dacee9b466c59348e9",
+        "depth-1640": "66b00e88bdf3b8fec9fc5482cc0376ace7d4a976bf590a5a9fe946eb99aaaaff",
+        "depth-1700": "b95d8caa43624cef086c250bca94b0b100309ba67069607cf3efd693cc2e903c",
+        "depth-1760": "56c1263cd82a79eae97b3470ec2ad293d70dd046cbcd2daeed316a9be9281eb8",
+        "depth-1820": "421f69e09890a9815eb6343445446995f45c95bf8252eac37f42efbc63cb083e",
+        "depth-1880": "96346fa656909513c206789dfd428ed5cb85984b6f501c60fe44c903b595afa0",
+        "depth-1940": "f70acc81d5420cd7948a629dd6405f3b4261890222210fd44f506bf5221f3c64"
+      },
+      "streams": {
+        "twostep": {
+          "1000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              935,
+              1000,
+              1000
+            ]
+          },
+          "2000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              1871,
+              2000,
+              2000
+            ]
+          }
+        },
+        "0046": {
+          "1000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              1000,
+              1000,
+              1000
+            ]
+          },
+          "2000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              2000,
+              2000,
+              2000
+            ]
+          }
+        }
+      },
+      "slices_per_source": 90
+    },
+    "depth03b": {
+      "plan": "25a5cf73d8acb081a981ef2912938d4e99581386a19ca8c561d5ecb939c08bb7",
+      "terminal": "99d41fc412de5d1c44193639b4015197a53f476b2b0429f22e4d9f29405836b7",
+      "pack_digests": {
+        "depth-stable-0200": "681364b5dca1eb1145c4c05ea0f0bd798c4e40c6c7bdc69c82fc8c970c134214",
+        "depth-stable-0260": "440fb5e54f5163ba4ba1541b26a45a23ebed9792ebec821110dd0b69c6e53f32",
+        "depth-stable-0320": "1008908db8936474ece412935efa89cf7f7ff386fea4e54faf31c23e76ba9d70",
+        "depth-stable-0380": "c65dd77f08e83947aa4af098eb34d518e7ec03ae095e599c0d5d849120f67673",
+        "depth-stable-0440": "1194b01c36aa91f712ee2d12dc5b4c311d4d589f42b6571d1517812fd3bceaff",
+        "depth-stable-0500": "bcf44b83a2457b46c9a89e1c4599fee00e77435f23351e8cf098e8344b6be2f6",
+        "depth-stable-0560": "0e49645f8663395dbdd796ce9f28a6fafad4df6792f28863be19e745040be8bb",
+        "depth-stable-0620": "12e3c98f4493ffbdab3e3c126d1f256f9962d64acc8132f46510e352e7ec5684",
+        "depth-stable-0680": "4929492647ea82ff989c106bfd00b5c67b38eaa912c7d8a485a18f4e6c57bab7",
+        "depth-stable-0740": "1db64bb25fe045a571d590e2fe0e583c27823ee352946720e53c00c1c9830473",
+        "depth-stable-0800": "bcb18c05a98b5b89cb4b2e0baa377f49db002058842d5ba71684ab113ad30163",
+        "depth-stable-0860": "c76709356db839c0e7893eacb8f6cbefbc42f66884b52f55364ff523d4b38f10",
+        "depth-stable-0920": "d66055bc73c3e9458b932bd94527e170fc537fef59439e306c17407a89be5702",
+        "depth-stable-0980": "57a79d6dff585110bcbefe7567fadc51bdf43258947fc4a3d1a844fd6d38cb44",
+        "depth-stable-1040": "b1337d95545bfa3aad135ea340d8dbb691839ebcba7c58d8b9146c5684ba0bef",
+        "depth-stable-1100": "22e46ec41904cda2b26c517ab4ed03980251c05371a6444661422637996b9483",
+        "depth-stable-1160": "997e15cb26a9664eec00f5d0c7ace9f420d64a17ecc41dd01f50612ec3e0942a",
+        "depth-stable-1220": "66f36d0eff20e1babf2ac54e0ca18875d52e236ed4663c9e99924659630856f2",
+        "depth-stable-1280": "96b965c4f5c7a7c8d06eedbb8ca5e4c04a4aea4c4c3665f33e710882eaa24719",
+        "depth-stable-1340": "01fa7ed65074318783edcac8e8fe4564524d5b7f6ddb8a3a9c01701e31bd84ed",
+        "depth-stable-1400": "b97b23f1b25984bf50c55ebb8ce9b2a282e233b1eaac8d8856781663da2481a5",
+        "depth-stable-1460": "a92a9c07296760915b01f8ac37cd2d0c29a7bb84f97e53e2a184b8d68cf00f41",
+        "depth-stable-1520": "173a1dfca6b99447677c36489b8301d71adf41b2d719ebcdb721a0fa43e4063c",
+        "depth-stable-1580": "6f1cc966a5dceeed18ec5a203eb7566927847c00b30e83904763abbd789673cb",
+        "depth-stable-1640": "476df70f36c10e2a67fb14e75a0acb3354bc4a6254b1262e0907a684b4f5e115",
+        "depth-stable-1700": "4d2a12347034ea33b28b821f3e74ad7916a2fbf15aaee03d5311684554b6af94",
+        "depth-stable-1760": "2984e7f62272bccbb4f53c3d72c4960dc2efedbf48050533507a2381e457e5fd",
+        "depth-stable-1820": "140a558e7fa8959909db845557e354bd53cfe1eab120bcf9b4e4a1fa3104662e",
+        "depth-stable-1880": "4ebaba2bf765bdcc07f5dc615cb6351303266293ab8501521b7a4da0f184af7f",
+        "depth-stable-1940": "09c9c68beccc9bb5fe900974010298a0cafec88e65bb4430777d89fb46570c1b"
+      },
+      "streams": {
+        "run": {
+          "1000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              935,
+              1000,
+              1000
+            ]
+          },
+          "2000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              1871,
+              2000,
+              2000
+            ]
+          }
+        },
+        "behavior": {
+          "1000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              956,
+              1000,
+              1000
+            ]
+          },
+          "2000": {
+            "eligible": true,
+            "counts": [
+              0,
+              0,
+              1913,
+              2000,
+              2000
+            ]
+          }
+        }
+      },
+      "slices_per_source": 90
+    }
+  },
+  "routes": {
+    "controls": {
+      "ns-bri": false,
+      "ns-c2": false,
+      "ns-c2b": false,
+      "ns-life": false,
+      "ns-sun": false,
+      "ns-tzjgat": false,
+      "nt-ami": false,
+      "nt-c3b": false,
+      "nt-candor": false,
+      "nt-crema": false,
+      "nt-ravdess": false,
+      "nt-tess": false,
+      "nu-0036": false,
+      "nu-0041": false,
+      "nu-0059": false,
+      "nu-crema": false,
+      "nv-atx": false,
+      "nv-c1": false,
+      "nv-twostep-repair1": true,
+      "nv-urai": false,
+      "nw-0046": true,
+      "nw-casino": false,
+      "nw-winczewski": false
+    },
+    "opened": 0,
+    "r2": {
+      "eligible": false,
+      "expanded": 0,
+      "reason": "No trained source passed the transfer controls. Incomplete connected frame."
+    },
+    "r3": {
+      "angle": {
+        "axis": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          80,
+          85,
+          90
+        ],
+        "holds": {
+          "0041": "no trait key",
+          "bri": "held calibration",
+          "c2b": "held calibration",
+          "sun": "held calibration",
+          "tzjgat": "held calibration"
+        }
+      },
+      "damping": {
+        "axis": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0
+        ],
+        "holds": {
+          "c3b": "held calibration",
+          "crema": "held calibration",
+          "ravdess": "held calibration",
+          "tess": "held calibration"
+        }
+      },
+      "weight": {
+        "axis": [
+          0.0,
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0,
+          1.1,
+          1.2,
+          1.3,
+          1.4,
+          1.5
+        ],
+        "holds": {
+          "0046": "prior lag chronology unavailable",
+          "casino": "held calibration",
+          "winczewski": "held calibration"
+        }
+      }
+    }
+  },
+  "synthetic": {
+    "agreement": true,
+    "generated_inputs": 12,
+    "human_fold": false,
+    "maxima": {
+      "care": 1.7208456881689926e-15,
+      "erasure": 2.6645352591003757e-15,
+      "oscillate": 8.215650382226158e-15,
+      "traits": 1.616484723854228e-13,
+      "transfer": 1.296358853597468e-14,
+      "wash": 4.718447854656915e-16
+    },
+    "products": {},
+    "real_replay": false,
+    "release": false
+  },
+  "verified": {
+    "actual_refits": 2000,
+    "fixed": [
+      "W21-MODEL-FINAL",
+      "W21-CONE-BRIDGE",
+      "W21-OSCILLATE",
+      "W21-WASH-TREE",
+      "W21-CARE-STAKE"
+    ],
+    "holm": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "independent_pivot_error": 1.0942358130705543e-12,
+    "unavailable": 4,
+    "whole_populations": [
+      14,
+      189
+    ]
+  },
+  "independent_reports": {
+    "WASH": "a4a9cd476ff2a6698d9b3ef8acc99229b3709572dbf0efb64ed8dc42139e1d4e",
+    "HORIZON": "5a4b501ce92389d6901208c143c71946f0a54e8d17a7ef29a522b33c08652b3f"
+  },
+  "release": false
+}

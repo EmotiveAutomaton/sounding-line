@@ -1,0 +1,637 @@
+{
+  "CHECK22": {
+    "family": [
+      "W22-MODEL-5PLUS5",
+      "W22-NE-MEANING-LEAK",
+      "W22-BOREDOM-SEEK0",
+      "W22-TEARS-FALSIFY",
+      "W22-FEELINGS-ACOUSTIC-SOCIAL"
+    ],
+    "probabilities": [
+      0.001999000499750125,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "adjusted": [
+      0.009995002498750623,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "architecture": "withheld",
+    "maximum_error": 2.1649348980190553e-15,
+    "unavailable": [
+      "W22-NE-MEANING-LEAK",
+      "W22-BOREDOM-SEEK0",
+      "W22-TEARS-FALSIFY",
+      "W22-FEELINGS-ACOUSTIC-SOCIAL"
+    ],
+    "replays": {
+      "bri": 2.1649348980190553e-15,
+      "sun": 1.5543122344752192e-15,
+      "c1": 1.1900203045200897e-15,
+      "urai": 4.354155924701786e-16,
+      "ravdess-positive": 1.249000902703301e-16,
+      "ravdess-rest": 6.661338147750939e-16,
+      "crema-spoken": 2.220446049250313e-16,
+      "c3b-spoken": 1.1102230246251565e-16
+    },
+    "draws": 2000,
+    "shams": 99,
+    "threshold": 1e-12
+  },
+  "R1": {
+    "added": 39600,
+    "prior_prefix": 4400,
+    "panels_per_prefix": 2000,
+    "streams": 22,
+    "reused": 26600,
+    "continued": 13000,
+    "duplicates": 0,
+    "verification": "26231e524764f8c8df8e116c403def03e68f8a9c708226a4dfae8c53b566ea30"
+  },
+  "R2": "Signed common ESCS profile only",
+  "R3": "Speaker feature sets only",
+  "R4": "Eight rebuilds plus atlas",
+  "at": "2027-01-02T01:07:47.230184+00:00",
+  "attempts": {
+    "bias-c1": {
+      "at": "2027-01-01T21:53:35.320072+00:00",
+      "cpu_seconds": 2.25,
+      "review": "6d60fed566d03f0a78eec1718166a5e74b3a7c6d03066c50159487188ce7ad3d",
+      "state": "superseded failure",
+      "terminal": "bc47dc8ca497d1e3b25627133a14e64e1697605bb8f4427b0c4b52bb7e38daf8",
+      "usage": "00dcbe13e926a8be30f7cc9f580f2f73a2d105cf5388c1fb4b1f573463bb5b49"
+    },
+    "bias-c1-repair1": {
+      "at": "2027-01-01T21:56:29.162090+00:00",
+      "cpu_seconds": 2.59375,
+      "review": "53bf8a82e005251388ce0276110d6b8148c72c25f72862ed7d05b118b50420b4",
+      "state": "private candidate",
+      "terminal": "0dc5712ff9c560b789e4e41bcfcf2d7cb90bb03bd4a89da63c18f0350063153d",
+      "usage": "3f5f0160e7b68bafdd4862246fb75871310fcb19eb713a7edb8c5b5eeb3747cd"
+    },
+    "bias-urai": {
+      "at": "2027-01-01T21:53:41.009319+00:00",
+      "cpu_seconds": 2.125,
+      "review": "ab13fc7a6161f058d3a750ed9e8f8e1da1800424cce935e583c1e89c1eebd289",
+      "state": "private candidate",
+      "terminal": "44ac211d3b14ddab1067bce35a612b0452a4ad0a16831237fd66b4a4ffbcfa78",
+      "usage": "c3457bfb8f7c9800f835b52f2d40bc3c6bbbb028ab9cef65db5aa2a317a2f182"
+    },
+    "c3b-spoken": {
+      "at": "2027-01-01T21:55:11.019823+00:00",
+      "cpu_seconds": 1.515625,
+      "review": "d435d27e13e027c92e57848ff2c78a1a304761a18399f96c027e02fdefab2f2e",
+      "state": "private candidate",
+      "terminal": "16506f16634c93efaabcb990c608d75ce1b35cab288a386e13ba51ccf27553ce",
+      "usage": "84d5da1e02f09472143599eebd5bc1cd359842fcfd0611439c573dbfa95b8e7a"
+    },
+    "companion-bri": {
+      "at": "2027-01-01T21:56:34.207240+00:00",
+      "cpu_seconds": 1.671875,
+      "review": "4598d2089daab23152a6c629929fe69e5136b53af369c2a78a16590b28a43847",
+      "state": "private candidate",
+      "terminal": "7b506672c9fdefb95ff0366b9131e889a890e9328604de90ec47764e0782595e",
+      "usage": "5e8c5a17d9e152ab387075e6f40979b30ac56957b58561382a2b4a564e585b16"
+    },
+    "companion-sun": {
+      "at": "2027-01-01T21:56:49.588726+00:00",
+      "cpu_seconds": 1.65625,
+      "review": "82245b66cae7d9669b2159d06e91ed8996ec37f36453ffd711dac30d58315055",
+      "state": "private candidate",
+      "terminal": "c13f5ac7411fb2f9a6beee36f29e9ac5ab722ccf090e29354a8c6023d92bc5f8",
+      "usage": "b161009f5d79631a660998eb6e84c05ee0a694d935719114575185b58bf9c006"
+    },
+    "crema-spoken": {
+      "at": "2027-01-01T21:54:55.542755+00:00",
+      "cpu_seconds": 1.328125,
+      "review": "0f8b29958ea7a8f65f00f0e3a25becc8b9d3738964cfe05aa2701b7fe2502a9a",
+      "state": "private candidate",
+      "terminal": "e8b0dbf59da03e08aaf489d015b439809d4e40345e5f27c2829d9da786dba9d9",
+      "usage": "235421d437e058495d6fca1092858b2366bbc13b9d8cda2e90488b74f5d63ab6"
+    },
+    "model-bri": {
+      "at": "2027-01-01T21:52:31.302930+00:00",
+      "cpu_seconds": 1.40625,
+      "review": "296e167eef5fd0635f4b41f4c99aba7c4efd3406dca82e8b9a7545df701fede4",
+      "state": "private candidate",
+      "terminal": "ba106342a286cc06f8bb971e7219093ac6503122ec9e98b8ee31df04717eeb58",
+      "usage": "f925a1b78afd07cde605ea56a44e79cbcfbf84efedf0f4e6b8609d204729df7f"
+    },
+    "model-sun": {
+      "at": "2027-01-01T21:52:36.701440+00:00",
+      "cpu_seconds": 1.453125,
+      "review": "4fe8fd43b84c57e5079c10b2c0244b324d67b6b2a0ef0994b59c67efe203789d",
+      "state": "private candidate",
+      "terminal": "b6ac97825ba79034d05bd2c454c55c8a5cc03360603b0250b71ccc6614ba7a4e",
+      "usage": "e55928d746079a87fdfb946dc1045fc65dbe90ab3fbc67b59687c77d08b43a26"
+    },
+    "ravdess-positive": {
+      "at": "2027-01-01T21:54:40.127502+00:00",
+      "cpu_seconds": 1.21875,
+      "review": "67f474d89a3b91bc427fb7eeceae02249a1c0cd91a389a84f9b20d53bbe764cb",
+      "state": "private candidate",
+      "terminal": "4314adfa878db515b6d69f0fa3ba867e8594e5250d37eaeee5bcef7614f64292",
+      "usage": "9ce64220eeee7b5e2b1b5cb60415754c24c7732f039676b51ccf0078d2119490"
+    },
+    "ravdess-rest": {
+      "at": "2027-01-01T21:54:34.650207+00:00",
+      "cpu_seconds": 1.203125,
+      "review": "eb9f5c689b4f6c2a0cb637e15760bf1e4dd419f0f68cb860b513776380cc3705",
+      "state": "private candidate",
+      "terminal": "48f920fb4bdb44487d7379b7ecbd8b3385d5662159569ecd9b74a1532c9666ec",
+      "usage": "8d2e1fa65b4e491dc542094908f4739dc5d2b66acf9a381f2284df8beb2f419a"
+    }
+  },
+  "complete": true,
+  "passive_plan": "1392e177737cc431a0fa33db9be2b37e5116b8289d2fed5931942807c8d3376e",
+  "recovery": {
+    "closed_cpu_with_prior_attempts": 7748.03125,
+    "failed_cpu_seconds": 6392.625,
+    "failed_review": "06ad7d558980e291468d0796e5c707bb4cb7934859e567897a062dd327d3a024",
+    "first_unsaved": "ow-boundary/1400",
+    "original_indices_credited_twice": 0,
+    "original_plan": "0d36fc29fc34b3d83d0ffe93c7700c902ec2cd411efc4492e40bce7e7a7c78de",
+    "original_terminals": [
+      "64fc36373b6d2da5413c3cd2a9024a882f26a4a916e865f183cbe250e0c67d02",
+      "ff85294876c52bb3b4436dd8a4a75c24a7505f2b1b22081cfe1fa667843b0f37"
+    ],
+    "preserved_digest": "59a89e0298429100d6e7c18ed494809d3a9026ae49a31cf1d8794f52dbd7b923",
+    "recovery_target": 13000,
+    "saved_panels": 26600,
+    "voice_mask": "Protect first clip only for an otherwise empty synthetic actor class"
+  },
+  "registration": "df79b2f190021c779fe2ae44504580578562639ae2aacb7a6b2c42f36e851ed8",
+  "release": "Pooled tables only",
+  "spend": 0,
+  "stage0": "23516b0cd6b83fad1d097c8f4580b29c9d2316a4fdcc650dc4e2f72bf2264b98",
+  "stage0_cpu": 1336.984375,
+  "stage1_closed_attempt_cpu": 18.421875,
+  "successors": [
+    [
+      "r2-atlas",
+      "recovery_tier",
+      "atlas"
+    ],
+    [
+      "r3-grid",
+      "recovery_tier",
+      "grid"
+    ],
+    [
+      "check-bri",
+      "check",
+      "bri"
+    ],
+    [
+      "check-sun",
+      "check",
+      "sun"
+    ],
+    [
+      "check-c1",
+      "confirm_recovery",
+      "c1"
+    ],
+    [
+      "check-urai",
+      "confirm_recovery",
+      "urai"
+    ],
+    [
+      "check-ravdess-positive",
+      "confirm_recovery",
+      "ravdess-positive"
+    ],
+    [
+      "check-ravdess-rest",
+      "confirm_recovery",
+      "ravdess-rest"
+    ],
+    [
+      "check-crema-spoken",
+      "confirm_recovery",
+      "crema-spoken"
+    ],
+    [
+      "check-c3b-spoken",
+      "confirm_recovery",
+      "c3b-spoken"
+    ],
+    [
+      "check22",
+      "confirm_recovery",
+      "holm"
+    ]
+  ],
+  "verified": true,
+  "predecessor": {
+    "verified": false,
+    "complete": false,
+    "release": false,
+    "at": "2027-01-02T00:00:21.887815+00:00",
+    "spend": 0,
+    "R1": {
+      "added_target": 39600,
+      "closed_panel_files": 2810,
+      "expected_files": 3960,
+      "panel_file_width": 10,
+      "prefixes": [
+        "decision-c1",
+        "decision-urai",
+        "ext-angle-bri",
+        "ext-angle-sun",
+        "ext-cross-bri",
+        "ext-cross-c2b",
+        "ext-cross-sun",
+        "ext-cross-tzjgat",
+        "layout-c3b-spoken",
+        "layout-crema-spoken",
+        "layout-ravdess-positive",
+        "layout-ravdess-rest",
+        "os-bri-common",
+        "os-identify-life",
+        "os-life",
+        "os-sun",
+        "os-tzjgat",
+        "ot-c1",
+        "ot-urai",
+        "ou-floor-repair1",
+        "ow-boundary",
+        "ow-volume"
+      ],
+      "retained": 4400,
+      "review": "dd5b609a93b3895a661cc66a59beb90032e8cd090f88699b9b8488e1e883793a",
+      "status": "in progress"
+    },
+    "R2": "queued",
+    "R3": "queued",
+    "R4": "queued",
+    "CHECK22": "queued"
+  },
+  "released_sha256": "cffacc33cd487be4df180732ca61eaceed85347ff08fecf75ef14cd0469a3d11",
+  "accounting": {
+    "terminals": {
+      "serial01": "64fc36373b6d2da5413c3cd2a9024a882f26a4a916e865f183cbe250e0c67d02",
+      "serial02": "400e495883926f067c1cfbe3b15206395cb19d08bb820c2f0fe95da36f65f73a",
+      "serial03": "28ab694f331a7c38cd0b4e3aaf46514abe3ae6a0376c95d6447d58b4a458d2cd",
+      "serial04": "6d66c9356f77443b727ec1ebb537e5c763dd1d34edd4f8cadea56652b41eda40",
+      "serial05": "4c796d9b1ca224824d2d41fb037a29737dd47fa6117225bc17f8fb57dd6718bc"
+    },
+    "workers": {
+      "bias-c1": {
+        "cpu_seconds": 2.25,
+        "terminal": "bc47dc8ca497d1e3b25627133a14e64e1697605bb8f4427b0c4b52bb7e38daf8",
+        "state": "failed"
+      },
+      "bias-c1-repair1": {
+        "cpu_seconds": 2.59375,
+        "terminal": "0dc5712ff9c560b789e4e41bcfcf2d7cb90bb03bd4a89da63c18f0350063153d",
+        "state": "verified"
+      },
+      "bias-urai": {
+        "cpu_seconds": 2.125,
+        "terminal": "44ac211d3b14ddab1067bce35a612b0452a4ad0a16831237fd66b4a4ffbcfa78",
+        "state": "verified"
+      },
+      "bind-frames": {
+        "cpu_seconds": 3.453125,
+        "terminal": "9afe0bb80be22b205388fc56cd90e54bc8aa0fb517ed19f2917efbc22a42dbca",
+        "state": "verified"
+      },
+      "c3b-spoken": {
+        "cpu_seconds": 1.515625,
+        "terminal": "16506f16634c93efaabcb990c608d75ce1b35cab288a386e13ba51ccf27553ce",
+        "state": "verified"
+      },
+      "check-bri": {
+        "cpu_seconds": 2.609375,
+        "terminal": "6c81bb538b4c4af0c3b4d32754601ec4a41007327fc952e0bf714b06429cfe0a",
+        "state": "superseded"
+      },
+      "check-bri-key2": {
+        "cpu_seconds": 3.4375,
+        "terminal": "567721779610dc75134c1a6cb573183afc1c5ecc9863b3bda67550bdc5a5f42d",
+        "state": "verified"
+      },
+      "check-c1": {
+        "cpu_seconds": 2.5,
+        "terminal": "ff4ab85b52d9fbac0526860304f4229d07e8e446e1033c81ffa3c295f9404dd1",
+        "state": "verified"
+      },
+      "check-c3b-spoken": {
+        "cpu_seconds": 2.0,
+        "terminal": "4d7a729f52c4f9f199d4f3394b503f0b290245a07d2971bad32d26868df0b31d",
+        "state": "verified"
+      },
+      "check-crema-spoken": {
+        "cpu_seconds": 1.890625,
+        "terminal": "2db83fc3e9dc59be8f9d95f993662cd58fcc6d23ccfa3577ad67ec63d3c7cb08",
+        "state": "verified"
+      },
+      "check-ravdess-positive": {
+        "cpu_seconds": 2.03125,
+        "terminal": "27dfc76a1c9b23329b12ab6bee43cc10a06ad58db1df278dcdd2730b19a2f33d",
+        "state": "verified"
+      },
+      "check-ravdess-rest": {
+        "cpu_seconds": 1.8125,
+        "terminal": "e12831f31432d108c8aa9dfb3e04fab7575933e1b75aae74ca71d16ea7841d32",
+        "state": "verified"
+      },
+      "check-sun": {
+        "cpu_seconds": 2.5,
+        "terminal": "d5b1911f5c500d1ee6597d5984273734961fc0e1c31ee850644a1ea6c60aeede",
+        "state": "verified"
+      },
+      "check-urai": {
+        "cpu_seconds": 2.296875,
+        "terminal": "df69239f4721c594cbbb37ebf64ff34e1d0f76511f26464dee42e1893f8e6d62",
+        "state": "verified"
+      },
+      "check22": {
+        "cpu_seconds": 5.578125,
+        "terminal": "4c6f6521b93a62ed1173cd4e49950099f7e1eaef920b2829fbac458246d209f5",
+        "state": "superseded"
+      },
+      "check22-key2": {
+        "cpu_seconds": 7.015625,
+        "terminal": "80bb36eb0d6acfbc60bb6d276b06fa32252e7c611159af002aa3bf6425a18a5e",
+        "state": "verified"
+      },
+      "companion-bri": {
+        "cpu_seconds": 1.671875,
+        "terminal": "7b506672c9fdefb95ff0366b9131e889a890e9328604de90ec47764e0782595e",
+        "state": "superseded"
+      },
+      "companion-bri-key2": {
+        "cpu_seconds": 2.453125,
+        "terminal": "0dee36b3c54178d623084045657f0d216e1322f0159f58f7fe69c87d75a977f0",
+        "state": "verified"
+      },
+      "companion-sun": {
+        "cpu_seconds": 1.65625,
+        "terminal": "c13f5ac7411fb2f9a6beee36f29e9ac5ab722ccf090e29354a8c6023d92bc5f8",
+        "state": "verified"
+      },
+      "crema-spoken": {
+        "cpu_seconds": 1.328125,
+        "terminal": "e8b0dbf59da03e08aaf489d015b439809d4e40345e5f27c2829d9da786dba9d9",
+        "state": "verified"
+      },
+      "decision-c1": {
+        "cpu_seconds": 5.6875,
+        "terminal": "89b2e225e6c65bfc8c6f80d249afd1a67aa947d79bbb52d5c42d37839bd402ed",
+        "state": "verified"
+      },
+      "decision-urai": {
+        "cpu_seconds": 4.671875,
+        "terminal": "f00f7fe2c9819162719db3a5dbcc15e06fccb4ef61699d68bf63081bf9205db2",
+        "state": "verified"
+      },
+      "ext-angle-bri": {
+        "cpu_seconds": 0.578125,
+        "terminal": "698421058bdead740e94dd1db4a39f0f33a779636fc748cc742459886247cfc2",
+        "state": "verified"
+      },
+      "ext-angle-sun": {
+        "cpu_seconds": 0.515625,
+        "terminal": "152464f643c9c370c6bd91facc1597fdff3c2de4369aa174e06798c8c5fda54e",
+        "state": "verified"
+      },
+      "ext-cross-bri": {
+        "cpu_seconds": 16.140625,
+        "terminal": "3663c962339191c7d22ff959650c65939a52e24d17564493a4c79d01a7c90912",
+        "state": "verified"
+      },
+      "ext-cross-c2b": {
+        "cpu_seconds": 9.21875,
+        "terminal": "71f0b011cffb1ab68ece3f74ad07c8687837a37ef55e6c87d5c4b4bfc87f830f",
+        "state": "verified"
+      },
+      "ext-cross-sun": {
+        "cpu_seconds": 10.84375,
+        "terminal": "5a3534ddb1f6be7d1cb9e6ad19c55e6952ee764aa0a8041b306d44befc5cf970",
+        "state": "verified"
+      },
+      "ext-cross-tzjgat": {
+        "cpu_seconds": 135.515625,
+        "terminal": "be63ac1b304206fea66a9dd2ac53179c3886688cdfa96e8fd34c65342d889007",
+        "state": "verified"
+      },
+      "history-joint": {
+        "cpu_seconds": 1.375,
+        "terminal": "bc6cddff787abac803c19c36c6ff95fd0dc0b0b3ac96d3b9177d069916537adb",
+        "state": "verified"
+      },
+      "layout-c3-positive": {
+        "cpu_seconds": 1.390625,
+        "terminal": "efaa805e3861a47cc006b15d6c6af5863457ca38587899916f855dcbb0ecf827",
+        "state": "verified"
+      },
+      "layout-c3b-spoken": {
+        "cpu_seconds": 2.890625,
+        "terminal": "1779a5e51133d8fb229f47c66e8920101bb83c182a9596da2706fc665c2a3e20",
+        "state": "verified"
+      },
+      "layout-crema-spoken": {
+        "cpu_seconds": 3.234375,
+        "terminal": "09b4933f3ba80357c039f11e8e0fdbf1a9b412191f9e7fcf2122a61558abe662",
+        "state": "verified"
+      },
+      "layout-ravdess-positive": {
+        "cpu_seconds": 1.71875,
+        "terminal": "8690eea5649f478d3ce3c881adfb249bea4049cc6d61557154155f23f52c4b24",
+        "state": "verified"
+      },
+      "layout-ravdess-rest": {
+        "cpu_seconds": 0.96875,
+        "terminal": "cf3ffebf0330ef36b5a451b5cebca346a61d2afcc23b1ecbd355ee4be8d70a0c",
+        "state": "verified"
+      },
+      "layout-ravdess-spoken": {
+        "cpu_seconds": 1.296875,
+        "terminal": "f497cd012e172c4e2b9569270ce1aa1c31272b040fc6b6002b87d1e0aa140f83",
+        "state": "verified"
+      },
+      "model-bri": {
+        "cpu_seconds": 1.40625,
+        "terminal": "ba106342a286cc06f8bb971e7219093ac6503122ec9e98b8ee31df04717eeb58",
+        "state": "superseded"
+      },
+      "model-bri-key1": {
+        "cpu_seconds": 1.859375,
+        "terminal": "62d7e799f96dbc38411a7221f7c48e6d172a706e2da0ec4e5d74ea469d383e71",
+        "state": "failed"
+      },
+      "model-bri-key2": {
+        "cpu_seconds": 2.65625,
+        "terminal": "d03ecbeaee1115afd34c7f15ff1a45b722550bf07e0171d3df1abc8cd5a4df63",
+        "state": "verified"
+      },
+      "model-sun": {
+        "cpu_seconds": 1.453125,
+        "terminal": "b6ac97825ba79034d05bd2c454c55c8a5cc03360603b0250b71ccc6614ba7a4e",
+        "state": "verified"
+      },
+      "os-bri": {
+        "cpu_seconds": 4.140625,
+        "terminal": "05c837c97aa25c49bd6a78cdb0f6a7846f61558a7f2104128e8907b8d21ecc04",
+        "state": "verified"
+      },
+      "os-bri-common": {
+        "cpu_seconds": 4.375,
+        "terminal": "48a6cdff01da043b988fc6e14d52370ea1b0f34fd0127ec0a5b6b186cf309fe1",
+        "state": "verified"
+      },
+      "os-c2b": {
+        "cpu_seconds": 2.296875,
+        "terminal": "7a52f55f6f05950790ded8a93fdc8aea6c02539257b9092967436f15d74d7b85",
+        "state": "verified"
+      },
+      "os-identify-bri": {
+        "cpu_seconds": 11.890625,
+        "terminal": "e4405c0a8164f89e26550049e18d6160da006ee7910f7349ffc3aa25660da8d2",
+        "state": "verified"
+      },
+      "os-identify-life": {
+        "cpu_seconds": 105.65625,
+        "terminal": "767365b6e93d64e1421bb704dbec6e4565f31f88534c78428fb65e6f304dafaa",
+        "state": "verified"
+      },
+      "os-life": {
+        "cpu_seconds": 290.921875,
+        "terminal": "7355a7c6c3185cbc77c7f7295334c7794af0421c08b6fa0dbecc0aef421c0f1a",
+        "state": "verified"
+      },
+      "os-sun": {
+        "cpu_seconds": 3.796875,
+        "terminal": "d0a1263977203cd3d25f14896adc8fba86e179d4242570edbaa519f6837b18f4",
+        "state": "verified"
+      },
+      "os-timers": {
+        "cpu_seconds": 96.875,
+        "terminal": "cf58dea72bf520ccc3fd7b33448c5afe4adb3a9586998ebed3f24d43a5683c08",
+        "state": "verified"
+      },
+      "os-tzjgat": {
+        "cpu_seconds": 276.8125,
+        "terminal": "ee7b869a6ca62485fe2fcc00bc790d6c3ad89547531c33b3a9fa8a271593fa17",
+        "state": "verified"
+      },
+      "ot-0019": {
+        "cpu_seconds": 100.84375,
+        "terminal": "264ad88da7a3132176ec8837268df5ca1e109a26d5301473f8dc30507e2b019c",
+        "state": "verified"
+      },
+      "ot-0019-bound": {
+        "cpu_seconds": 24.875,
+        "terminal": "8f0a472265b4577ff98a5f68252df7e75e2d5e0bc1ac1fa9bd2f3c910a5475a5",
+        "state": "verified"
+      },
+      "ot-0036": {
+        "cpu_seconds": 1.703125,
+        "terminal": "26b8479bc44429da3fb1cb2ad9dca6df293bc99cf4b12cc81c6bd3f8dfd049fd",
+        "state": "verified"
+      },
+      "ot-0036-clock": {
+        "cpu_seconds": 1.78125,
+        "terminal": "80b6b8449f5cdad61595cf4f52651cafe9ec6de3d0f19af19d8bf726d1f3d069",
+        "state": "verified"
+      },
+      "ot-0036-long": {
+        "cpu_seconds": 72.953125,
+        "terminal": "53a37c1f55fe327410640c8f775bb483fbbb13b787b2480c7ef5a876a69ad559",
+        "state": "verified"
+      },
+      "ot-c1": {
+        "cpu_seconds": 31.40625,
+        "terminal": "eef7139057052f90c3b5c8d599a460fff9bec7af560a53503afa71810652ce71",
+        "state": "verified"
+      },
+      "ot-urai": {
+        "cpu_seconds": 24.203125,
+        "terminal": "45844c56c70d72ba19d35785ffee0f7d4a3cd8f6b23321d4b6bbf6f881cd8c1b",
+        "state": "verified"
+      },
+      "ou-floor": {
+        "cpu_seconds": 0.640625,
+        "terminal": "7e9686566cdc4457ef14623bf3232ce6d0da574b52e29c54d21cd88ffcb98dd6",
+        "state": "failed"
+      },
+      "ou-floor-repair1": {
+        "cpu_seconds": 4.5625,
+        "terminal": "6839958ec9de126275a1a171bccc9649158e05aaad53d20e74d18d2d97cb18e6",
+        "state": "verified"
+      },
+      "ov-tears": {
+        "cpu_seconds": 43.15625,
+        "terminal": "aed652e133599a242e25ac79c20d487f2465bec5a9a042881b9ea905f862a928",
+        "state": "verified"
+      },
+      "ow-boundary": {
+        "cpu_seconds": 4.125,
+        "terminal": "f1771e206c91e8bda91911e54b547532665365d5299c4f3d13c34560aa33f836",
+        "state": "verified"
+      },
+      "ow-care": {
+        "cpu_seconds": 21.234375,
+        "terminal": "ca6d05fa186d82d534b1a7a2b770ab4ed2c404adae0c7d3d38093856b9ca0f13",
+        "state": "verified"
+      },
+      "ow-volume": {
+        "cpu_seconds": 9.234375,
+        "terminal": "48ebc80c53986dc47560982b0bef92f03b3e45542e68cd559dccba7e6511aa62",
+        "state": "verified"
+      },
+      "r1-lane-0": {
+        "cpu_seconds": 6392.625,
+        "terminal": "ff85294876c52bb3b4436dd8a4a75c24a7505f2b1b22081cfe1fa667843b0f37",
+        "state": "failed"
+      },
+      "r1-resume1": {
+        "cpu_seconds": 3239.96875,
+        "terminal": "24a2cb51548314861859eb40fdf9c7a9da876e48f6a04816fb14e90526bfd488",
+        "state": "verified"
+      },
+      "r2-atlas": {
+        "cpu_seconds": 5.703125,
+        "terminal": "1127f34a3a49eb114e640e587e6d11c1d6cc4e4e4cdc7246d7eab6cf09047963",
+        "state": "failed"
+      },
+      "r2-atlas-key2": {
+        "cpu_seconds": 3.015625,
+        "terminal": "353cf1aacca5a35a028ee4d5f562ec8c75b90ca173ed84a049b8df663a4f0dc7",
+        "state": "verified"
+      },
+      "r2-atlas-repair1": {
+        "cpu_seconds": 6.1875,
+        "terminal": "35fb82e0e1f428c9d1053491f6c94687de88fdcbb84d5ec32a487bca5adf00a8",
+        "state": "superseded"
+      },
+      "r3-grid": {
+        "cpu_seconds": 2.140625,
+        "terminal": "ba90cd10d80d62a926deadaa76c066687ff94ac8544e6cec83c7f541c37a3ef3",
+        "state": "verified"
+      },
+      "ravdess-positive": {
+        "cpu_seconds": 1.21875,
+        "terminal": "4314adfa878db515b6d69f0fa3ba867e8594e5250d37eaeee5bcef7614f64292",
+        "state": "verified"
+      },
+      "ravdess-rest": {
+        "cpu_seconds": 1.203125,
+        "terminal": "48f920fb4bdb44487d7379b7ecbd8b3385d5662159569ecd9b74a1532c9666ec",
+        "state": "verified"
+      }
+    },
+    "total_cpu_seconds": 11045.6875,
+    "failed_attempt_cpu": 6403.078125,
+    "cloud_usd": 0
+  },
+  "scope": "Eligible Week 22 reserves only. W20 synthesis pending."
+}

@@ -1,0 +1,5 @@
+# Week 21 headset clarification
+
+Use the official 288 AMI Meeting Corpus channels (Carletta et al., 2005, CC BY 4.0) only, as confirmed by the curator, and only on W. The Week 18 supplement and its 394 mirrors are excluded. The base intake flag identifies the incomplete 682-channel inventory. Do not extrapolate coverage. The separate ICSI inventory uses the 468 participant assignments in the original MRT header map. Exclude the other 156 channels.
+
+Before analysis verify each channel, sample rate, input hash, native sample count and output clock. Use the pinned decoder and PCM checksum for compressed SPHERE. Skip stereo channels for inspection. Hold timing concerns apart from extraction, preserve sample offsets and prohibit turn alignment until a valid mapping exists. No audio, features, participant labels or speaker-level figures may leave W. Hold intact speaker components, prior-group intersections and missing-partner checks as independent gates. These records cannot establish recipient identity.

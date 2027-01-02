@@ -65,6 +65,11 @@ def build():
         elif k=='W17-R2-FULL-CHESS-AND-SPEECH-SWEEP':
             action=('Require verified game end times and a qualified control before testing stopping. '
                     'Keep unlinked channels out of speaker comparisons.')
+        elif k.startswith('W17-R3-'):
+            change='Descriptive evidence'
+            action='Keep the site forecasts descriptive and withhold the film estimates pending a safe contributor partition.'
+        elif k.startswith(('W17-EXT-', 'W17-R4-')):
+            action='Maintain the support, disclosure and control holds. Neither protected family changes.'
         elif k=='W17-PERSON-4':
             action='Require matched questionnaire dates for a usable adjacent interval, then verify the event and comparison group.'
         elif k in ('W17-SOCIAL-2','W17-CHECK17-SOCIAL-2'):
