@@ -1,5 +1,7 @@
 # Week 21 • Working return under NR through NW
 
+**Publication check, January 2 UTC.** All 62 positions have verified reports (100%). The roster records the earlier local filing and stays pinned to the acoustic dispatch. [Verified commit](https://github.com/EmotiveAutomaton/sounding-line/commit/0c88fdc16c857f7e5bbfc6f23d414ec31a0a68b2) · [Report hashes](../../results/phase_2_4_stage_15/PUBLICATION_20270102.json).
+
 ## Missed and withheld comparisons
 
 [W21-WASH-TREE](r48/W21-WASH-TREE.md) missed. The behavioral reset model gained 0.000787545 nats per decision against slow latency drift, but -0.000034449 against general sensitivity and immediate slowing. The second comparison allowed gains up to 0.000231617696563 at the upper 95% limit. All five positions entered the Holm check. The other four lead positions were withheld. A [separate preparation task](r48/W21-EXT-FORCED-HORIZON.md) placed the fitted change in preference at 298 ms, with a 95% interval from 226 to 371 ms. Neither task identifies a neuromodulator.
@@ -148,10 +150,10 @@ The first two streams completed 30 disjoint batches. [Original control counts](.
 
 ## Local accounting
 
-All 62 roster positions have local dispositions, including seven source closures. Remote verification is pending for all of them. No additional human fold opened in the reserve. The [verified reserve receipt](../../results/phase_2_4_stage_15/WEEK21/RESERVE_VERIFIED.json) binds each plan, terminal, and independent check.
+All 62 roster positions have local dispositions, including seven source closures. All 62 reports are verified on GitHub. No additional human fold opened in the reserve. The [verified reserve receipt](../../results/phase_2_4_stage_15/WEEK21/RESERVE_VERIFIED.json) binds each plan, terminal, and independent check.
 
 At 18:21:42 UTC on December 30 the last numerical Week 21 worker finished. The 60 reserve packs and verification worker used 9,442.046875 CPU seconds. Across Week 21 the 124 completed worker attempts used 23,132.031250 CPU seconds, including five failed attempts. These totals exclude monitoring and filing. The separate Week 20 acoustic controls are still running. No paid work or GPU use was added.
 
 ## Operational verification · December 31 UTC
 
-The three local workers completed all 59 artificial selection splits. The [verified receipt](../../results/phase_2_4_stage_15/WEEK21/SELECTION_VERIFIED.json) records agreement across five layouts using a shared solver. This tests the selection logic, adds no registered panels and opens no human data. Week 21 remains locally resolved at 62/62 (100%), with 0/62 (0%) remotely verified.
+The three local workers completed all 59 artificial selection splits. The [verified receipt](../../results/phase_2_4_stage_15/WEEK21/SELECTION_VERIFIED.json) records agreement across five layouts using a shared solver. This tests the selection logic, adds no registered panels and opens no human data. Week 21 remains locally resolved at 62/62 (100%), with 62/62 (100%) remotely verified.

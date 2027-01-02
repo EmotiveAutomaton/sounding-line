@@ -1,5 +1,7 @@
 # Stage 15 • Week 22 · OS through OX
 
+**Publication check, January 2 UTC.** GitHub verification covers 53 of 54 positions (98.1%). The last comparison requires verified Week 20 aggregates. [Verified commit](https://github.com/EmotiveAutomaton/sounding-line/commit/0c88fdc16c857f7e5bbfc6f23d414ec31a0a68b2) · [Report hashes](../../results/phase_2_4_stage_15/PUBLICATION_20270102.json).
+
 [Review](../design/stage-15/week22/GPT_PREFLIGHT_REVIEW.md) · [Blind qualification](../design/stage-15/week22/STAGE0_QUALIFICATION.md) · [Decision contract](../design/stage-15/week22/DESIGN.md) · [Registration](../design/stage-15/week22/REGISTRATION.json) · [Live roster](../../results/phase_2_4_stage_15/WEEK22/ROW_STATUS.md)
 
 ## Verified observations · 2 January 2027 UTC
