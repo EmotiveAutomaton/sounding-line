@@ -1,6 +1,6 @@
 # Week 20 • 50 of 71 locally resolved (70.4%)
 
-This roster counts the source audit once, and tracks calibration and evaluation separately. Source closures remove neither family slots nor the original attempt. The [January 2 publication record](../PUBLICATION_20270102.json) covers 49 of 71 positions (69.0%).
+This roster counts the source audit once, and tracks calibration and evaluation separately. Source closures remove neither family slots nor the original attempt. GitHub verification covers 50 of 71 positions (70.4%). The [earlier batch](../PUBLICATION_20270102.json) accounts for 49 and the [CREMA-D verification](PUBLICATION_CREMA_20270102.json) adds one.
 
 | Position | State | Evidence or next requirement |
 |---|---|---|

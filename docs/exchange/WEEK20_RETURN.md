@@ -1,6 +1,6 @@
 # Week 20 • Working return under amendments MX through NC
 
-**Publication check, January 2 UTC.** GitHub verification covers 49 of 71 positions (69.0%) and all five separate DICES reports. The remaining positions depend on active controls, the reserves and independent checks. [Verified commit](https://github.com/EmotiveAutomaton/sounding-line/commit/0c88fdc16c857f7e5bbfc6f23d414ec31a0a68b2) · [Report hashes](../../results/phase_2_4_stage_15/PUBLICATION_20270102.json).
+**Publication check, January 2 UTC.** GitHub verification covers 50 of 71 positions (70.4%) and all five separate DICES reports. The [earlier publication](../../results/phase_2_4_stage_15/PUBLICATION_20270102.json) covered 49 positions. The [CREMA-D calibration](https://github.com/EmotiveAutomaton/sounding-line/commit/d3e431f0c033591730e567eedf6a932a5b6f1e4f) adds one. The [verification record](../../results/phase_2_4_stage_15/WEEK20/PUBLICATION_CREMA_20270102.json) covers the report, table and supporting files. Human estimates remain private pending their own checks.
 
 **CREMA-D, January 2 UTC.** Can the detector distinguish planted structure from noise in the CREMA-D layout? The workstation independently recounted all 1,600 simulations. The [instrument](r48/W20-DERIVE-1-crema-cal.md) passed its registered controls but missed the weakest sparse mixtures. The separate speaker evaluation finished while C3b continued. Its estimates remain private through the reserves, independent replay and release review.
 
